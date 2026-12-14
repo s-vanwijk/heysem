@@ -491,6 +491,14 @@ select{appearance:none;padding-right:40px;background-image:url("data:image/svg+x
        <label class="f"><span data-t="mk.subt"></span><input type="text" data-sub></label>
       </div>
       <div class="f"><span data-t="mk.tpl"></span><div class="tpls" data-tpls></div></div>
+      <div class="f"><span data-t="vo.t"></span><div class="chips" id="vOpts">
+       <button class="chip" data-vo="subs"><span class="ck"><svg class="i"><use href="#i-check"/></svg></span><span data-t="vo.subs"></span></button>
+       <button class="chip" data-vo="safe"><span class="ck"><svg class="i"><use href="#i-check"/></svg></span><span data-t="vo.safe"></span></button>
+       <button class="chip" data-vo="end"><span class="ck"><svg class="i"><use href="#i-check"/></svg></span><span data-t="vo.end"></span></button>
+      </div></div>
+      <p class="note" id="vSafeN" data-t="vo.safeN"></p>
+      <label class="f" id="vSubsW"><span data-t="vo.subsL"></span><textarea id="vSubs" rows="5" data-ph="vo.subsPh"></textarea><span class="note" data-t="vo.subsN"></span></label>
+      <label class="f" id="vEndW"><span data-t="vo.endL"></span><input type="text" id="vEndLine" data-ph="vo.endPh"></label>
       <div class="row"><button class="pill" id="dlV"><span data-t="mk.dlV"></span><span class="dot"><svg class="i"><use href="#i-dl"/></svg></span></button><span class="note" data-dlnote role="status"></span></div>
      </div>
     </div>
@@ -565,7 +573,8 @@ tpl:['Basis','Nieuws','Event','Alleen logo'],
 fws:[['Waardestapel','Lijst met tips of middelen. Het aantal is de hook.'],['Probleem-bewijs','Resultaat, de aanpak erachter, bewijs.'],['Tips-reeks','Meerdere technieken rond één thema.'],['Mening','Een duidelijke stelling, eerlijk onderbouwd.'],['Stap voor stap','Laat een werkwijze of product zien.']],
 'vid.t':'Videoscript schrijven','vid.st':'Opbouw','vid.len':'Lengte (s)','vid.ph':'Bijv. een dag met onze teeltadviseur in de kas','vid.go':'Schrijf script','vid.mk':'Video met overlay',
 vsts:['Probleem → oplossing','Lijst','Tutorial'],
-'vid.scenes':'Scènes','vid.subs':'Ondertitels','vid.cap':'Begeleidende tekst','vid.visual':'Beeld','vid.voice':'Voice-over','vid.overlay':'Tekst in beeld','vid.useT':'Titel op video',
+'vid.scenes':'Scènes','vid.subs':'Ondertitels','vid.cap':'Begeleidende tekst','vid.visual':'Beeld','vid.voice':'Voice-over','vid.overlay':'Tekst in beeld','vid.useT':'Titel op video','vid.toSubs':'Ondertitels in video',
+'vo.t':'Opties','vo.subs':'Ondertitels','vo.safe':'Veilige zone','vo.end':'Eindbeeld','vo.subsL':'Ondertitels · één regel per ondertitel','vo.subsPh':'Dit ras verraste\nzelfs *onze telers*\nKijk wat er gebeurde','vo.subsN':'Verdeeld over je video. *woord* krijgt een accentkleur.','vo.endL':'Tekst op eindbeeld (optioneel)','vo.endPh':'Bijv. Meer weten? Link in bio','vo.safeN':'Stippellijn: daarbuiten liggen de knoppen van TikTok en Reels. Alleen zichtbaar in de preview.',
 're.t':'Hergebruiken','re.s':'Plak een bestaande tekst. Je krijgt posts per kanaal, een carrousel en een video-idee.','re.src':'Bron','re.ph':'Persbericht, nieuwsbrief, artikel of notities…','re.go':'Maak content','re.out':'Resultaat','re.empty':'Hier verschijnt je content.',
 're.posts':'Posts','re.car':'Carrousel','re.vid':'Video-idee','re.toCar':'Open in Carrousel','re.toVid':'Maak videoscript','re.need':'Plak eerst een tekst.',
 'copied':'Gekopieerd','defTitle':'Jouw kop hier','defSub':'Korte subtekst'},
@@ -599,7 +608,8 @@ tpl:['Basic','News','Event','Logo only'],
 fws:[['Value stack','A list of tips or resources. The count is the hook.'],['Problem-proof','A result, the approach behind it, proof.'],['Hack list','Several techniques on one theme.'],['Opinion','A clear stance, argued fairly.'],['Step by step','Show a workflow or product.']],
 'vid.t':'Write a video script','vid.st':'Structure','vid.len':'Length (s)','vid.ph':'E.g. a day with our growing advisor in the greenhouse','vid.go':'Write script','vid.mk':'Video with overlay',
 vsts:['Problem → solution','List','Tutorial'],
-'vid.scenes':'Scenes','vid.subs':'Subtitles','vid.cap':'Caption','vid.visual':'Visual','vid.voice':'Voice-over','vid.overlay':'On-screen text','vid.useT':'Title on video',
+'vid.scenes':'Scenes','vid.subs':'Subtitles','vid.cap':'Caption','vid.visual':'Visual','vid.voice':'Voice-over','vid.overlay':'On-screen text','vid.useT':'Title on video','vid.toSubs':'Subtitles in video',
+'vo.t':'Options','vo.subs':'Subtitles','vo.safe':'Safe zone','vo.end':'End card','vo.subsL':'Subtitles · one line per subtitle','vo.subsPh':'This variety surprised\neven *our growers*\nSee what happened','vo.subsN':'Spread across your video. *word* gets an accent colour.','vo.endL':'End card text (optional)','vo.endPh':'E.g. Want to know more? Link in bio','vo.safeN':'Dotted line: outside it sit the TikTok and Reels buttons. Only shown in the preview.',
 're.t':'Repurpose','re.s':'Paste an existing text. You get posts per channel, a carousel and a video idea.','re.src':'Source','re.ph':'Press release, newsletter, article or notes…','re.go':'Create content','re.out':'Result','re.empty':'Your content appears here.',
 're.posts':'Posts','re.car':'Carousel','re.vid':'Video idea','re.toCar':'Open in Carousel','re.toVid':'Write video script','re.need':'Paste a text first.',
 'copied':'Copied','defTitle':'Your headline here','defSub':'Short subline'}
@@ -694,7 +704,7 @@ function apply(){
  $('#pKind').innerHTML=opts(t('kinds'),$('#pKind').value||0);
  $('#pHook').innerHTML=opts(t('hooks'),$('#pHook').value||0);
  $('#vSt').innerHTML=opts(t('vsts'),$('#vSt').value||0);
- renderMods();renderPH();renderChips();renderAdvice();renderFmts();renderTpls();renderThemes();renderFws();renderBrand();renderAxia();renderTabs();greet();route();drawAll();renderSlides();
+ renderMods();renderPH();renderChips();renderAdvice();renderFmts();renderTpls();renderThemes();renderFws();renderBrand();renderAxia();renderTabs();renderVO();greet();route();drawAll();renderSlides();
 }
 
 function renderMods(){
@@ -839,9 +849,9 @@ function bindDrop(el,fn){
 const loadImg=(f,cb)=>{if(!f||!f.type.startsWith('image/'))return;const i=new Image();i.onload=()=>cb(i);i.src=URL.createObjectURL(f)};
 bindDrop($('[data-drop=img]'),f=>loadImg(f,i=>{photo=i;drawAll()}));
 bindDrop($('[data-drop=cover]'),f=>loadImg(f,i=>{cover=i;renderSlides()}));
-bindDrop($('[data-drop=vid]'),f=>{if(!f||!f.type.startsWith('video/'))return;if(vid)URL.revokeObjectURL(vid.src);vid=document.createElement('video');vid.src=URL.createObjectURL(f);vid.muted=true;vid.loop=true;vid.playsInline=true;vid.onloadeddata=()=>{setVideoLoop();drawAll()};vid.play().catch(()=>{})});
-let raf=0;
-function setVideoLoop(){cancelAnimationFrame(raf);if(tab==='vid'&&vid){const loop=()=>{drawMaker($('#vmaker'));raf=requestAnimationFrame(loop)};loop()}}
+bindDrop($('[data-drop=vid]'),f=>{if(!f||!f.type.startsWith('video/'))return;if(audio){try{audio.ac.close()}catch(e){}audio=null}if(vid)URL.revokeObjectURL(vid.src);outroAt=0;vid=document.createElement('video');vid.src=URL.createObjectURL(f);vid.muted=true;vid.playsInline=true;vid.onloadeddata=()=>{setVideoLoop();drawAll()};vid.onended=()=>{if(exporting)return;if(VO.end){outroAt=performance.now();setTimeout(()=>{outroAt=0;if(!exporting){vid.currentTime=0;vid.play().catch(()=>{})}},OUTRO*1000)}else{vid.currentTime=0;vid.play().catch(()=>{})}};vid.play().catch(()=>{})});
+let raf=0,outroAt=0;
+function setVideoLoop(){cancelAnimationFrame(raf);if(tab==='vid'&&vid&&!exporting){const loop=()=>{drawMaker($('#vmaker'));raf=requestAnimationFrame(loop)};loop()}}
 
 /* canvas helpers */
 function cover_(c,src,W,H,x=0,y=0){const sw=src.videoWidth||src.naturalWidth,sh=src.videoHeight||src.naturalHeight;if(!sw)return;const s=Math.max(W/sw,H/sh),w=sw*s,h=sh*s;c.save();c.beginPath();c.rect(x,y,W,H);c.clip();c.drawImage(src,x+(W-w)/2,y+(H-h)/2,w,h);c.restore()}
@@ -866,44 +876,129 @@ function swoosh(c,W,u,y,endX){ // Axia double line from the brand book
 }
 
 /* post / video visual */
-function paint(c,W,H,media,title,sub){
- const B=brand(),u=Math.min(W,H)/100,pad=6*u,F=B.font;
+const isTall=(W,H)=>H/W>1.7;
+const safeArea=(W,H)=>isTall(W,H)?{x:W*120/1080,y:H*288/1920,w:W*768/1080,h:H*960/1920}:{x:0,y:0,w:W,h:H};
+const ease=x=>1-Math.pow(1-Math.max(0,Math.min(1,x)),3);
+// o: {area, anim 0..1, caps:[...], t, dur, guides}
+function paint(c,W,H,media,title,sub,o={}){
+ const B=brand(),u=Math.min(W,H)/100,pad=6*u,F=B.font,A=o.area||{x:0,y:0,w:W,h:H},a=o.anim??1,e=ease(a);
  c.clearRect(0,0,W,H);
  if(media)cover_(c,media,W,H);
  else{const g=c.createLinearGradient(0,0,W,H);if(B.ax){g.addColorStop(0,'#e9f5e3');g.addColorStop(1,'#bfe2b0')}else{g.addColorStop(0,B.main);g.addColorStop(1,'#0b5a45')}c.fillStyle=g;c.fillRect(0,0,W,H)}
  title=title||t('defTitle');sub=sub||t('defSub');
+ if(tpl===1){const g=c.createLinearGradient(0,H*.4,0,H);g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(1,`rgba(0,0,0,${.75*e})`);c.fillStyle=g;c.fillRect(0,0,W,H)}
+ if(tpl===2){c.save();c.globalAlpha=e;c.strokeStyle=B.acc;c.lineWidth=2.4*u;rr(c,1.2*u,1.2*u,W-2.4*u,H-2.4*u,5*u);c.stroke();c.restore()}
+ let top=A.y+A.h; // top edge of the bottom overlay, for captions
+ c.save();c.translate(A.x,A.y);const w=A.w,h=A.h;
  c.textAlign='left';c.textBaseline='alphabetic';
+ const slide=(1-e)*6*u;
+ c.save();c.globalAlpha=e;c.translate(0,slide);
  if(tpl===0){
-  const bh=Math.max(26*u,H*.24),y0=H-bh-pad*.6;
-  c.fillStyle=B.main;rr(c,pad*.6,y0,W-pad*1.2,bh,4*u);c.fill();
-  c.fillStyle=B.ax?'#fff':B.acc;c.font=`700 ${6.4*u}px ${F}`;const h=text(c,title,pad*1.4,y0+bh*.36,W-pad*2.8,7*u,2);
-  c.fillStyle=B.ax?'#bfe6b0':'#fff';c.font=`400 ${3.4*u}px ${F}`;text(c,sub,pad*1.4,y0+bh*.36+h+.6*u,W-pad*2.8,4.4*u,2);
-  if(B.ax){c.fillStyle=B.acc;c.fillRect(pad*1.4,y0+bh*.36-9*u,10*u,.8*u)}
-  plate(c,B,W-pad,pad,u,true);
+  const bh=Math.max(26*u,h*.24),y0=h-bh-pad*.6;top=A.y+y0;
+  c.fillStyle=B.main;rr(c,pad*.6,y0,w-pad*1.2,bh,4*u);c.fill();
+  c.fillStyle=B.ax?'#fff':B.acc;c.font=`700 ${6.4*u}px ${F}`;const hh=text(c,title,pad*1.4,y0+bh*.36,w-pad*2.8,7*u,2);
+  c.fillStyle=B.ax?'#bfe6b0':'#fff';c.font=`400 ${3.4*u}px ${F}`;text(c,sub,pad*1.4,y0+bh*.36+hh+.6*u,w-pad*2.8,4.4*u,2);
+  if(B.ax){c.fillStyle=B.acc;c.fillRect(pad*1.4,y0+bh*.36-9*u,10*u*e,.8*u)}
  }else if(tpl===1){
-  const g=c.createLinearGradient(0,H*.4,0,H);g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(1,'rgba(0,0,0,.75)');c.fillStyle=g;c.fillRect(0,0,W,H);
-  c.font=`600 ${3.2*u}px ${F}`;const lbl=lang==='nl'?'Nieuws':'News',tw=c.measureText(lbl).width;c.fillStyle=B.acc;rr(c,pad,pad,tw+5*u,7*u,3.5*u);c.fill();c.fillStyle=B.ax?'#fff':B.main;c.textBaseline='middle';c.fillText(lbl,pad+2.5*u,pad+3.6*u);c.textBaseline='alphabetic';
-  c.font=`700 ${7*u}px ${F}`;const n=lines(c,title,W-pad*2,2).length;c.fillStyle='#fff';text(c,title,pad,H-pad-6*u-(n-1)*7.6*u,W-pad*2,7.6*u,2);
-  c.font=`400 ${3.4*u}px ${F}`;c.fillStyle='rgba(255,255,255,.88)';text(c,sub,pad,H-pad,W-pad*2,4.4*u,1);
-  plate(c,B,W-pad,pad,u,true);
+  c.font=`700 ${7*u}px ${F}`;const n=lines(c,title,w-pad*2,2).length,ty=h-pad-6*u-(n-1)*7.6*u;top=A.y+ty-8*u;
+  c.fillStyle='#fff';text(c,title,pad,ty,w-pad*2,7.6*u,2);
+  c.font=`400 ${3.4*u}px ${F}`;c.fillStyle='rgba(255,255,255,.88)';text(c,sub,pad,h-pad,w-pad*2,4.4*u,1);
  }else if(tpl===2){
-  c.strokeStyle=B.acc;c.lineWidth=2.4*u;rr(c,1.2*u,1.2*u,W-2.4*u,H-2.4*u,5*u);c.stroke();
-  const bw=Math.min(W*.8,72*u),bh=30*u;c.fillStyle=B.ax?B.main:B.acc;rr(c,pad,H-pad-bh,bw,bh,4*u);c.fill();
-  c.fillStyle=B.ax?'#fff':B.main;c.font=`700 ${6*u}px ${F}`;const h=text(c,title,pad+4*u,H-pad-bh+10*u,bw-8*u,6.6*u,2);
-  c.fillStyle=B.ax?'#bfe6b0':B.main;c.font=`500 ${3.4*u}px ${F}`;text(c,sub,pad+4*u,H-pad-bh+10*u+h+u,bw-8*u,4.4*u,1);
-  plate(c,B,pad+1.5*u,pad+1.5*u,u,false);
- }else plate(c,B,W-pad,H-pad-(B.ax?11:8.5)*u,u,true);
- if(B.ax&&tpl<3)swoosh(c,W,u,tpl===2?H-pad-30*u-4*u:3.2*u,tpl===2?W*.55:W-pad-28*u);
+  const bw=Math.min(w*.8,72*u),bh=30*u;top=A.y+h-pad-bh;c.fillStyle=B.ax?B.main:B.acc;rr(c,pad,h-pad-bh,bw,bh,4*u);c.fill();
+  c.fillStyle=B.ax?'#fff':B.main;c.font=`700 ${6*u}px ${F}`;const hh=text(c,title,pad+4*u,h-pad-bh+10*u,bw-8*u,6.6*u,2);
+  c.fillStyle=B.ax?'#bfe6b0':B.main;c.font=`500 ${3.4*u}px ${F}`;text(c,sub,pad+4*u,h-pad-bh+10*u+hh+u,bw-8*u,4.4*u,1);
+ }
+ c.restore();
+ // labels and logo (fade only)
+ c.save();c.globalAlpha=e;
+ if(tpl===1){c.font=`600 ${3.2*u}px ${F}`;const lbl=lang==='nl'?'Nieuws':'News',tw=c.measureText(lbl).width;c.fillStyle=B.acc;rr(c,pad,pad,tw+5*u,7*u,3.5*u);c.fill();c.fillStyle=B.ax?'#fff':B.main;c.textBaseline='middle';c.fillText(lbl,pad+2.5*u,pad+3.6*u);c.textBaseline='alphabetic'}
+ if(tpl===2)plate(c,B,pad+1.5*u,pad+1.5*u,u,false);
+ else if(tpl===3)plate(c,B,w-pad,h-pad-(B.ax?11:8.5)*u,u,true);
+ else plate(c,B,w-pad,pad,u,true);
+ c.restore();
+ if(B.ax&&tpl<3){const ex=tpl===2?w*.55:w-pad-28*u;swoosh(c,w,u,tpl===2?h-pad-30*u-4*u:3.2*u,ex*Math.max(.02,e))}
+ c.restore();
+ if(o.caps&&o.caps.length)drawCaption(c,W,H,u,B,A,top,o);
+ if(o.guides&&isTall(W,H)){
+  c.save();c.fillStyle='rgba(0,0,0,.28)';c.beginPath();c.rect(0,0,W,H);c.rect(A.x,A.y,A.w,A.h);c.fill('evenodd');
+  c.setLineDash([1.2*u,1*u]);c.strokeStyle='#fff';c.lineWidth=.35*u;c.strokeRect(A.x,A.y,A.w,A.h);c.restore();
+ }
+}
+// captions: one line per group, spread evenly; *word* = accent
+function capAt(caps,t,dur){
+ const s0=.2,s1=Math.max(s0+.5,dur-.1),d=(s1-s0)/caps.length,i=Math.floor((t-s0)/d);
+ if(t<s0||i<0||i>=caps.length)return null;
+ const st=s0+i*d;return {text:caps[i],k:(t-st),d};
+}
+function drawCaption(c,W,H,u,B,A,top,o){
+ const cur=o.dur?capAt(o.caps,o.t,o.dur):{text:o.caps[0],k:1,d:2};
+ if(!cur)return;
+ const inA=ease(cur.k/.14),outA=Math.min(1,Math.max(0,(cur.d-cur.k)/.12)),alpha=Math.min(inA,outA),sc=.9+.1*inA;
+ const fs=(isTall(W,H)?6.6:5.4)*u,F=B.font,maxW=A.w*.94;
+ let on=0;const words=String(cur.text).split(/\s+/).filter(Boolean).map(w=>{const st=w.startsWith('*');if(st)on=1;const hi=on;if(/\*[.,!?:;]*$/.test(w)&&(w.length>1||!st))on=0;return {w:w.replace(/\*/g,''),hi}}).filter(x=>x.w);
+ c.save();c.font=`700 ${fs}px ${F}`;
+ const sp=c.measureText(' ').width,rows=[[]];let rw=0;
+ for(const x of words){x.m=c.measureText(x.w).width;if(rw&&rw+sp+x.m>maxW){rows.push([]);rw=0}rows[rows.length-1].push(x);rw+=(rw?sp:0)+x.m}
+ const rows2=rows.slice(0,2),lh=fs*1.18,px=2.2*u,py=1.3*u;
+ const bottom=Math.min(A.y+A.h,top-3*u),cy=bottom-rows2.length*lh-py*2;
+ const cx=A.x+A.w/2;
+ c.translate(cx,cy+(rows2.length*lh+py*2)/2);c.scale(sc,sc);c.globalAlpha=alpha;
+ rows2.forEach((r,ri)=>{
+  const rwid=r.reduce((s,x,i)=>s+x.m+(i?sp:0),0),y=-((rows2.length*lh)/2)+ri*lh;
+  c.fillStyle=B.ax?'rgba(0,61,165,.92)':B.main;rr(c,-rwid/2-px,y-py,rwid+px*2,lh+py*2-(ri<rows2.length-1?py*2:0),1.6*u);c.fill();
+ });
+ c.textBaseline='middle';
+ rows2.forEach((r,ri)=>{
+  const rwid=r.reduce((s,x,i)=>s+x.m+(i?sp:0),0);let x=-rwid/2;const y=-((rows2.length*lh)/2)+ri*lh+lh/2;
+  for(const wd of r){c.fillStyle=wd.hi?(B.ax?'#b6f09c':B.acc):'#fff';c.fillText(wd.w,x,y);x+=wd.m+sp}
+ });
+ c.restore();
+}
+// end card
+const OUTRO=2.2;
+function paintEnd(c,W,H,k){
+ const B=brand(),u=Math.min(W,H)/100,e=ease(k/.6),line=$('#vEndLine').value.trim();
+ if(B.ax){const g=c.createLinearGradient(0,0,W,H);g.addColorStop(0,'#f3faef');g.addColorStop(1,'#a9d99a');c.fillStyle=g}else c.fillStyle=B.main;
+ c.globalAlpha=Math.min(1,k/.25);c.fillRect(0,0,W,H);c.globalAlpha=1;
+ if(B.ax)swoosh(c,W,u,H*.5+(line?30:18)*u,W*.15+W*.7*e);
+ const lw=Math.min(W*.62,60*u),lh=lw*.34;
+ c.save();c.globalAlpha=e;c.translate(0,(1-e)*4*u);
+ logoAt(c,B,(W-lw)/2,H*.5-lh/2-4*u,lw,lh,!B.ax,u);
+ if(line){c.fillStyle=B.ax?B.main:'#fff';c.font=`600 ${4.6*u}px ${B.font}`;c.textAlign='center';c.fillText(line,W/2,H*.5+lh/2+8*u)}
+ c.restore();c.textAlign='left';
+}
+// one frame of the video timeline
+function videoFrame(c,W,H,tm,dur,root,guides){
+ const opt=vopts();
+ if(opt.end&&tm>=dur){paintEnd(c,W,H,tm-dur);return}
+ const caps=opt.subs?$('#vSubs').value.split('\n').map(s=>s.trim()).filter(Boolean):[];
+ paint(c,W,H,vid,$('[data-title]',root).value,$('[data-sub]',root).value,{area:safeArea(W,H),anim:Math.min(1,tm/.45),caps,t:tm,dur,guides:guides&&opt.safe});
 }
 function drawMaker(root){
  const s=$('[data-fmt]',root),f=fmtOf(s),frame=$('[data-frame]',root),cv=$('canvas',frame);
  frame.style.aspectRatio=f.w+'/'+f.h;frame.style.maxWidth=f.h>f.w?'340px':'100%';
  const sc=Math.min(1,900/Math.max(f.w,f.h)),W=Math.round(f.w*sc),H=Math.round(f.h*sc);
  if(cv.width!==W||cv.height!==H){cv.width=W;cv.height=H}
- paint(cv.getContext('2d'),W,H,root.id==='vmaker'?vid:photo,$('[data-title]',root).value,$('[data-sub]',root).value);
+ const x=cv.getContext('2d');
+ if(root.id==='vmaker'){
+  if(vid&&vid.duration){const tm=outroAt?vid.duration+(performance.now()-outroAt)/1000:vid.currentTime;videoFrame(x,W,H,tm,vid.duration,root,true)}
+  else{const opt=vopts(),caps=opt.subs?$('#vSubs').value.split('\n').map(s=>s.trim()).filter(Boolean):[];paint(x,W,H,null,$('[data-title]',root).value,$('[data-sub]',root).value,{area:safeArea(W,H),caps,guides:opt.safe})}
+ }else paint(x,W,H,photo,$('[data-title]',root).value,$('[data-sub]',root).value);
  $('[data-meta]',root).textContent=`${f.r} · ${f.w}×${f.h}px`;
 }
 function drawAll(){drawMaker($('#maker'));drawMaker($('#vmaker'))}
+
+/* video options */
+const VO=store.get('vo',{subs:true,safe:true,end:true});
+const vopts=()=>VO;
+function renderVO(){
+ $$('#vOpts [data-vo]').forEach(b=>b.setAttribute('aria-pressed',!!VO[b.dataset.vo]));
+ $('#vSubsW').hidden=!VO.subs;$('#vEndW').hidden=!VO.end;$('#vSafeN').hidden=!VO.safe;
+}
+$('#vOpts').addEventListener('click',e=>{const b=e.target.closest('[data-vo]');if(!b)return;VO[b.dataset.vo]=!VO[b.dataset.vo];store.set('vo',VO);renderVO();drawAll()});
+$('#vSubs').value=store.get('vsubs','');$('#vEndLine').value=store.get('vend','');
+$('#vSubs').addEventListener('input',()=>{store.set('vsubs',$('#vSubs').value);drawAll()});
+$('#vEndLine').addEventListener('input',()=>{store.set('vend',$('#vEndLine').value);drawAll()});
 
 /* downloads */
 let dlApi=null;
@@ -918,20 +1013,29 @@ $('#dlP').onclick=async()=>{
  const c=document.createElement('canvas');c.width=f.w;c.height=f.h;paint(c.getContext('2d'),f.w,f.h,photo,$('[data-title]',root).value,$('[data-sub]',root).value);
  save(await toBlob(c),`${axia?'axia':'heysem'}-${f.w}x${f.h}.png`,n);
 };
+let audio=null; // {ac,dest}
+let exporting=false;
 $('#dlV').onclick=async()=>{
  const root=$('#vmaker'),f=fmtOf($('[data-fmt]',root)),n=$('[data-dlnote]',root);n.textContent='';
  if(!vid){n.textContent=t('mk.needv');return}
  const s=Math.min(1,1280/Math.max(f.w,f.h)),W=Math.round(f.w*s/2)*2,H=Math.round(f.h*s/2)*2;
  const c=document.createElement('canvas');c.width=W;c.height=H;const x=c.getContext('2d');
- const type=['video/mp4','video/webm;codecs=vp9','video/webm'].find(m=>window.MediaRecorder&&MediaRecorder.isTypeSupported(m));
+ const type=['video/mp4','video/webm;codecs=vp9,opus','video/webm'].find(m=>window.MediaRecorder&&MediaRecorder.isTypeSupported(m));
  if(!type){n.textContent=t('ai.fail');return}
- const rec=new MediaRecorder(c.captureStream(30),{mimeType:type,videoBitsPerSecond:6e6}),parts=[];let l;
+ const stream=c.captureStream(30);
+ try{if(!audio){const ac=new AudioContext(),src=ac.createMediaElementSource(vid),dest=ac.createMediaStreamDestination();src.connect(dest);audio={ac,dest}}await audio.ac.resume();audio.dest.stream.getAudioTracks().forEach(tr=>stream.addTrack(tr))}catch(e){}
+ const rec=new MediaRecorder(stream,{mimeType:type,videoBitsPerSecond:6e6}),parts=[];let l;
  rec.ondataavailable=e=>e.data.size&&parts.push(e.data);
- rec.onstop=()=>{cancelAnimationFrame(l);$('#dlV').disabled=false;save(new Blob(parts,{type}),`${axia?'axia':'heysem'}-video.${type.includes('mp4')?'mp4':'webm'}`,n)};
- $('#dlV').disabled=true;vid.loop=false;vid.currentTime=0;await vid.play().catch(()=>{});
- const ti=$('[data-title]',root).value,su=$('[data-sub]',root).value;
- const loop=()=>{paint(x,W,H,vid,ti,su);n.textContent=t('mk.rec')+Math.round(vid.currentTime/vid.duration*100)+'%';l=requestAnimationFrame(loop)};loop();rec.start(250);
- vid.onended=()=>{rec.stop();vid.loop=true;vid.play().catch(()=>{});vid.onended=null};
+ const finish=()=>{cancelAnimationFrame(l);exporting=false;vid.muted=true;$('#dlV').disabled=false;outroAt=0;vid.currentTime=0;vid.play().catch(()=>{});setVideoLoop();save(new Blob(parts,{type:type.split(';')[0]}),`${axia?'axia':'heysem'}-video.${type.includes('mp4')?'mp4':'webm'}`,n)};
+ rec.onstop=finish;
+ exporting=true;cancelAnimationFrame(raf);$('#dlV').disabled=true;
+ const dur=vid.duration,total=dur+(VO.end?OUTRO:0);let endAt=0;
+ vid.pause();vid.currentTime=0;vid.muted=false;await new Promise(r=>vid.addEventListener('seeked',r,{once:true}));
+ rec.start(250);await vid.play().catch(()=>{});
+ const loop=()=>{const tm=endAt?dur+(performance.now()-endAt)/1000:vid.currentTime;videoFrame(x,W,H,tm,dur,root,false);n.textContent=t('mk.rec')+Math.min(100,Math.round(tm/total*100))+'%';
+  if(vid.ended&&!endAt)endAt=performance.now();
+  if(endAt&&tm>=total){rec.stop();return}
+  l=requestAnimationFrame(loop)};loop();
 };
 
 /* carousel rendering */
@@ -1051,8 +1155,8 @@ $('#vGo').onclick=async()=>{
  const prompt=`You write a short-form vertical video script (Reels, TikTok, Shorts).
 ${ctx('vid')}
 STRUCTURE: ${VST_EN[st]}. Total length: ${len} seconds.
-The first 3 seconds need a visual hook, a spoken hook and on-screen text at the same time.
-On-screen text: max 2 lines, 3-5 words per line. Subtitles: split the full voice-over into chunks of 3-5 words.
+The first 3 seconds need a visual hook, a spoken hook and on-screen text at the same time. Frame 0 is the thumbnail: never black, never only a logo.\nPacing: shots of 1-2 seconds, a new beat every 2-4 seconds, the payoff before people swipe. Many people watch muted, so the picture and on-screen text must carry the hook without sound.
+On-screen text: max 2 lines, max 5 words per line: cut words, never cram. Subtitles: split the full voice-over into chunks of 3-5 words, in order; wrap the one key word of a chunk in *asterisks* when it deserves emphasis (at most every third chunk).
 Be practical: visuals must be things a small team can film in a greenhouse, office or field.
 TOPIC / INPUT: ${topic}
 Reply with only JSON: {"title":"max 6 words","scenes":[{"time":"0-3s","visual":"...","voice":"...","overlay":"..."}],"subtitles":["3-5 words"],"caption":"post caption","hashtags":["#Example"]}`;
@@ -1062,8 +1166,9 @@ Reply with only JSON: {"title":"max 6 words","scenes":[{"time":"0-3s","visual":"
  out.innerHTML=`<div class="res">
  <div class="it"><div class="hd">${esc(r.title||'')}</div><div class="row"><button class="ibtn" id="useVT"><svg class="i"><use href="#i-text"/></svg>${esc(t('vid.useT'))}</button></div></div>
  <div class="it"><div class="hd">${esc(t('vid.scenes'))}</div><div class="scenes">${sc.map(s=>`<div class="scene"><span class="tm">${esc(s.time)}</span><div><small>${esc(t('vid.visual'))}</small>${esc(s.visual)}</div><div><small>${esc(t('vid.voice'))}</small>${esc(s.voice)}</div><div><small>${esc(t('vid.overlay'))}</small><b>${esc(s.overlay)}</b></div></div>`).join('')}</div></div>
- <div class="it"><div class="hd">${esc(t('vid.subs'))}<button class="ibtn" style="margin-left:auto" data-copy="${esc(subs.join('\n'))}"><svg class="i"><use href="#i-copy"/></svg>${esc(t('ai.copy'))}</button></div><div class="subs">${subs.map(x=>`<span>${esc(x)}</span>`).join('')}</div></div>
+ <div class="it"><div class="hd">${esc(t('vid.subs'))}<button class="ibtn" style="margin-left:auto" id="toSubs"><svg class="i"><use href="#i-text"/></svg>${esc(t('vid.toSubs'))}</button></div><div class="subs">${subs.map(x=>`<span>${esc(String(x).replace(/\*/g,''))}</span>`).join('')}</div></div>
  <div class="it"><div class="hd">${esc(t('vid.cap'))}</div><div class="tx">${esc(cap)}</div><div class="row"><button class="ibtn" data-copy="${esc(cap)}"><svg class="i"><use href="#i-copy"/></svg>${esc(t('ai.copy'))}</button></div></div></div>`;
+ $('#toSubs').onclick=()=>{$('#vSubs').value=subs.join('\n');store.set('vsubs',$('#vSubs').value);VO.subs=true;store.set('vo',VO);renderVO();drawAll();$('#vSubsW').scrollIntoView({behavior:'smooth',block:'center'})};
  $('#useVT').onclick=()=>{$('#vmaker [data-title]').value=r.title||'';drawAll();$('#vmaker').scrollIntoView({behavior:'smooth',block:'start'})};
 };
 

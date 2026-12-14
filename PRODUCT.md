@@ -29,3 +29,11 @@ Werkplatform voor Sem (Axia Vegetable Seeds) en collega's. Eén plek om werk te 
 - Carrousel: 5 opbouwen, slides 1080×1350 met optionele coverfoto.
 - Video: script met scènes, tekst in beeld en ondertitels (3–5 woorden).
 - Bron logo: `assets/` (omgezet uit Axia_logo_CMYK.ai). Bouwen: `python3 build.py` → `index.html`.
+
+## Update — Video (route A, kennis uit HyperFrames)
+- Ondertitels: één regel per ondertitel, verdeeld over de video, pop-in animatie, `*woord*` = accent; "Ondertitels in video" vanuit het AI-script.
+- Veilige zone (9:16): kop, logo en ondertitels blijven binnen 120–888 × 288–1248 px; stippellijn alleen in de preview.
+- Hook in de eerste seconde: overlay schuift binnen 0,45 s in, nooit zwart of alleen logo.
+- Eindbeeld (2,2 s) met logo en optionele tekst.
+- Export met origineel geluid.
+- Videoscript-AI kreeg tempo-, hook- en ondertitelregels.
