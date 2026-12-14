@@ -18,3 +18,9 @@ Mode: **Operate** (tool). Referentie: CodePix-stijl — rond, zacht, pill-knoppe
 - Kaarten/panelen: radius 32px. Pills: radius 999px. Icoontegels: 18px.
 - Primaire knop: groene pill met wit rondje + chevron rechts.
 - Zwevende witte header met zachte schaduw.
+
+## Axia-modus (posts/carrousels)
+- Kleuren: Axia-blauw #003DA5 (Pantone 293 C), Axia-groen #43B02A (Pantone 361 C).
+- Lettertype: Fira Sans (staat in het huisstijlboek; Aller is niet als webfont beschikbaar).
+- Logo op foto altijd op wit plaatje; op blauw/groen vlak wit logo.
+- Lichte groene verloopachtergrond + dubbele blauw/groene lijn bovenaan (zoals het brandbook).

@@ -21,3 +21,11 @@ Werkplatform voor Sem (Axia Vegetable Seeds) en collega's. Eén plek om werk te 
 - Definitieve kleuren (nu: fris groen + donkergroen).
 - Axia-logo en huisstijl-templates voor de overlay.
 - Inhoud Power BI en Market Intelligence.
+
+## Update — Social Media v2
+- **Axia-stijl-schakelaar** rechtsboven: beelden in Axia-huisstijl (logo, #003DA5 / #43B02A, Fira Sans, dubbele lijn uit het huisstijlboek) en AI schrijft als Axia. Uit = eigen huisstijl.
+- Tabbladen: **Post · Carrousel · Video · Hergebruiken**.
+- AI: thema's (Axia-standaard + eigen), soort post, type opening, regels tegen AI-taal, tekenteller per kanaal.
+- Carrousel: 5 opbouwen, slides 1080×1350 met optionele coverfoto.
+- Video: script met scènes, tekst in beeld en ondertitels (3–5 woorden).
+- Bron logo: `assets/` (omgezet uit Axia_logo_CMYK.ai). Bouwen: `python3 build.py` → `index.html`.

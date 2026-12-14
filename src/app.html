@@ -1,0 +1,1100 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hey Sem.AI</title>
+<meta name="claude:search" content="Hey Sem.AI is a bilingual (Dutch/English) work platform with a collapsible side menu for Power BI, Market Intelligence and Social Media. The Social Media studio has tabs for posts, carousels, video scripts and repurposing long texts, a brand-style switch for Axia Vegetable Seeds, format advice and character counters per channel, and a built-in AI writer. Rounded, friendly green and deep-green design.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Fira+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--accent:#74de80;--accent-2:#5fcf6c;--on-accent:#03362b;
+--deep:light-dark(#03362b,#0e2a23);--on-deep:#eaf7ef;--on-deep-2:#b9dcc6;--deep-2:#0b4536;--deep-line:#1f6552;
+--bg:light-dark(#f5f9f6,#0a1713);--surface:light-dark(#ffffff,#10231e);--surface-2:light-dark(#eef5f0,#163029);
+--ink:light-dark(#08291f,#e6f2ec);--muted:light-dark(#4b665c,#9fbab0);--line:light-dark(#e1ebe4,#1f3a33);
+--warn:light-dark(#b42318,#ff9f8f);
+--ax-blue:#003da5;--ax-green:#43b02a;
+--shadow:0 12px 28px -14px light-dark(rgba(0,0,0,.18),rgba(0,0,0,.55));
+--r-lg:32px;--r-md:22px;--r-sm:14px;--side:264px;--side-c:100px}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Outfit,system-ui,sans-serif;overflow-x:clip}
+::selection{background:var(--accent);color:var(--on-accent)}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:12px}
+h1,h2,h3{margin:0;line-height:1.08;font-weight:400;letter-spacing:-.02em;text-wrap:balance}
+h1 b,h2 b{font-weight:700}
+p{margin:0}
+svg.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+[hidden]{display:none!important}
+
+/* shell */
+.app{display:grid;grid-template-columns:var(--side) minmax(0,1fr);min-height:100vh;transition:grid-template-columns .35s cubic-bezier(.2,.8,.2,1)}
+.app.c{grid-template-columns:var(--side-c) minmax(0,1fr)}
+aside{position:sticky;top:0;height:100vh;padding:18px 14px}
+.sidecard{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);box-shadow:var(--shadow);height:100%;display:flex;flex-direction:column;padding:16px 12px;gap:6px;overflow:hidden}
+.c .sidecard{padding:16px 10px}
+.brand{display:flex;align-items:center;gap:10px;padding:6px 8px 18px;font-size:22px;font-weight:600;letter-spacing:-.02em;white-space:nowrap;color:var(--ink);text-decoration:none}
+.brand .mark{width:40px;height:40px;border-radius:14px;background:var(--deep);display:grid;place-items:center;flex:none}
+.brand span b{color:var(--accent-2);font-weight:700}
+nav a{display:flex;align-items:center;gap:14px;padding:12px 14px;border-radius:999px;color:var(--ink);text-decoration:none;font-weight:500;white-space:nowrap;transition:background .2s}
+nav a:hover{background:var(--surface-2)}
+nav a[aria-current=page]{background:var(--accent);color:var(--on-accent)}
+.c nav a{justify-content:center;padding:12px}
+.c .lbl,.c .brand>span:last-child{display:none}
+.c .brand{justify-content:center}
+.side-foot{margin-top:auto}
+.toggle{display:flex;align-items:center;gap:12px;width:100%;padding:12px 14px;border:1px solid var(--line);background:none;border-radius:999px;color:var(--muted);white-space:nowrap}
+.toggle:hover{color:var(--ink);background:var(--surface-2)}
+.c .toggle{justify-content:center;padding:12px}
+.c .toggle svg{transform:rotate(180deg)}
+
+/* header */
+main{padding:18px 18px 48px 4px;display:flex;flex-direction:column;gap:22px}
+header.top{position:sticky;top:12px;z-index:20;display:flex;align-items:center;gap:12px;padding:10px 12px 10px 20px;background:color-mix(in srgb,var(--surface) 88%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:var(--r-lg);box-shadow:var(--shadow)}
+.crumb{font-weight:500;font-size:17px}
+.menu-btn{display:none;border:0;background:var(--surface-2);width:44px;height:44px;border-radius:50%;place-items:center}
+.spacer{flex:1}
+
+/* axia switch */
+.axsw{display:flex;align-items:center;gap:10px;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:6px 8px 6px 12px;min-height:44px;font-weight:500;white-space:nowrap}
+.axsw img{width:18px;height:24px}
+.axsw .tr{width:44px;height:26px;border-radius:999px;background:var(--surface-2);border:1px solid var(--line);position:relative;transition:background .25s}
+.axsw .tr::after{content:"";position:absolute;top:2px;left:2px;width:20px;height:20px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.25);transition:transform .25s cubic-bezier(.2,.8,.2,1)}
+.axsw[aria-checked=true]{border-color:var(--ax-green)}
+.axsw[aria-checked=true] .tr{background:var(--ax-green);border-color:var(--ax-green)}
+.axsw[aria-checked=true] .tr::after{transform:translateX(18px)}
+
+.pill{display:inline-flex;align-items:center;gap:12px;border:0;border-radius:999px;background:var(--accent);color:var(--on-accent);font-weight:500;padding:6px 6px 6px 20px;min-height:44px;text-decoration:none;transition:background .2s,transform .2s;white-space:nowrap}
+.pill:hover{background:var(--accent-2)}
+.pill:active{transform:scale(.98)}
+.pill .dot{width:34px;height:34px;border-radius:50%;background:#fff;color:var(--on-accent);display:grid;place-items:center;flex:none}
+.pill .dot svg{width:18px;height:18px}
+.pill.ghost{background:var(--surface);color:var(--ink);border:1px solid var(--line)}
+.pill.ghost .dot{background:var(--accent)}
+.pill.ghost:hover{background:var(--surface-2)}
+.pill[disabled]{opacity:.5;cursor:not-allowed}
+.pill.sm{min-height:38px;padding:4px 4px 4px 14px;font-size:14px;gap:8px}
+.pill.sm .dot{width:30px;height:30px}
+
+/* language */
+.lang{position:relative}
+.lang>button{display:flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:8px 14px 8px 10px;min-height:44px;font-weight:500}
+.flag{width:24px;height:16px;border-radius:4px;overflow:hidden;flex:none;outline:1px solid rgba(0,0,0,.08)}
+.lang ul{position:absolute;right:0;top:calc(100% + 8px);margin:0;padding:6px;list-style:none;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);box-shadow:var(--shadow);min-width:180px;opacity:0;transform:translateY(-6px);pointer-events:none;transition:.2s}
+.lang.open ul{opacity:1;transform:none;pointer-events:auto}
+.lang li button{display:flex;width:100%;align-items:center;gap:10px;padding:10px 12px;border:0;background:none;border-radius:14px;text-align:left}
+.lang li button:hover,.lang li button[aria-selected=true]{background:var(--surface-2)}
+.lang li small{margin-left:auto;color:var(--muted)}
+.chev{width:16px;height:16px;transition:transform .2s}
+.lang.open .chev{transform:rotate(180deg)}
+
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:22px}
+.greet{background:var(--deep);color:var(--on-deep);border-radius:var(--r-lg);padding:clamp(26px,4vw,48px);display:flex;flex-direction:column;gap:18px;position:relative;overflow:hidden;min-height:300px;justify-content:flex-end}
+.greet h1{font-size:clamp(34px,4.4vw,54px);color:var(--on-deep)}
+.greet h1 b{color:var(--accent)}
+.greet p{color:var(--on-deep-2);max-width:46ch}
+.greet .bgmark{position:absolute;right:-40px;top:-30px;width:300px;opacity:.07;pointer-events:none}
+.clock{font-size:15px;color:var(--on-deep-2);display:flex;gap:10px;align-items:center}
+.clock .live{width:8px;height:8px;border-radius:50%;background:var(--accent)}
+.quick{background:var(--accent);color:var(--on-accent);border-radius:var(--r-lg);padding:clamp(24px,3vw,40px);display:flex;flex-direction:column;gap:14px}
+.quick h2{font-size:clamp(26px,2.6vw,34px)}
+.quick .row{margin-top:auto}
+.quick .pill{background:var(--deep);color:var(--on-deep)}
+.quick .pill:hover{background:#0b4a3c}
+.quick .pill .dot{background:var(--accent)}
+
+.mods{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.mod{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);padding:26px;display:flex;flex-direction:column;gap:14px;text-decoration:none;color:var(--ink);transition:transform .25s,box-shadow .25s}
+.mod:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.tile{width:56px;height:56px;border-radius:18px;display:grid;place-items:center;color:#fff;flex:none}
+.tile svg{width:26px;height:26px}
+.t-bi{background:#f2b632;color:#3b2a00}.t-mi{background:#5b7cfa}.t-sm{background:var(--accent);color:var(--on-accent)}
+.mod h3{font-size:24px;font-weight:600}
+.mod p{color:var(--muted)}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tag{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:6px 14px;font-size:14px}
+.soon{font-size:13px;font-weight:500;background:var(--surface-2);color:var(--muted);border-radius:999px;padding:4px 12px;align-self:flex-start}
+
+.phead{display:flex;flex-wrap:wrap;align-items:flex-end;gap:16px 24px;padding:8px 6px 0}
+.phead h1{font-size:clamp(32px,4vw,48px)}
+.phead p{color:var(--muted);max-width:52ch}
+.ph{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);padding:clamp(20px,2.6vw,32px);display:flex;flex-direction:column;gap:16px}
+.panel h2{font-size:24px;font-weight:600;display:flex;align-items:center;gap:12px}
+.panel .sub{color:var(--muted);font-size:15px;margin-top:-8px}
+.deep{background:var(--deep);color:var(--on-deep);border:0}
+.deep .sub{color:var(--on-deep-2)}
+.deep .tag{background:transparent;border-color:rgba(255,255,255,.18);color:var(--on-deep)}
+
+/* social: tabs */
+.tabs{display:flex;gap:6px;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:6px;overflow-x:auto;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{display:flex;align-items:center;gap:10px;border:0;background:none;border-radius:999px;padding:10px 20px 10px 14px;min-height:48px;font-weight:500;white-space:nowrap;color:var(--muted);flex:1;justify-content:center;transition:.2s}
+.tabs button:hover{color:var(--ink);background:var(--surface-2)}
+.tabs button[aria-selected=true]{background:var(--deep);color:var(--on-deep)}
+.tab{display:none}.tab.on{display:grid;animation:in .4s cubic-bezier(.2,.8,.2,1)}
+.studio{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:22px;align-items:start}
+.col{display:flex;flex-direction:column;gap:22px}
+
+/* channels bar */
+.chbar{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px}
+.chbar .lab{font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:7px 14px 7px 8px;min-height:42px;font-weight:500;transition:.2s;font-size:15px}
+.chip .ck{width:22px;height:22px;border-radius:50%;border:1.5px solid var(--line);display:grid;place-items:center;transition:.2s}
+.chip .ck svg{width:14px;height:14px;opacity:0}
+.chip[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.chip[aria-pressed=true] .ck{background:#fff;border-color:#fff}
+.chip[aria-pressed=true] .ck svg{opacity:1}
+.chip:hover{border-color:var(--accent)}
+details.adv-d{border-top:1px solid var(--line);padding-top:12px}
+details.adv-d summary{cursor:pointer;font-weight:500;color:var(--muted);list-style:none;display:flex;align-items:center;gap:8px;min-height:32px}
+details.adv-d summary::-webkit-details-marker{display:none}
+details.adv-d summary svg{width:16px;height:16px;transition:transform .2s}
+details.adv-d[open] summary svg{transform:rotate(180deg)}
+.advice{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:0 24px;margin-top:8px}
+.adv{border-top:1px solid var(--line);padding:14px 0;display:grid;gap:8px}
+.adv h3{font-size:17px;font-weight:600;display:flex;align-items:center;gap:8px}
+.adv h3 svg{width:18px;height:18px}
+.adv dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;font-size:14px}
+.adv dt{color:var(--muted)}
+.adv dd{margin:0;font-variant-numeric:tabular-nums}
+.empty{border:1.5px dashed var(--line);border-radius:var(--r-md);padding:20px;color:var(--muted);text-align:center}
+
+/* form */
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+label.f,.f{display:grid;gap:6px;font-size:14px;font-weight:500;color:var(--muted)}
+select,input[type=text],textarea{width:100%;border:1px solid var(--line);background:var(--surface);border-radius:var(--r-sm);padding:12px 14px;font-size:16px;color:var(--ink)}
+textarea{resize:vertical;min-height:96px;line-height:1.5}
+select{appearance:none;padding-right:40px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' stroke='%234b665c' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='m4 6 4 4 4-4'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+
+/* AI panel (deep) */
+.ai{background:var(--deep);color:var(--on-deep);border:0}
+.ai .sub{color:var(--on-deep-2)}
+.ai label.f,.ai .f{color:var(--on-deep-2)}
+.ai select,.ai textarea,.ai input[type=text]{background-color:var(--deep-2);border-color:var(--deep-line);color:var(--on-deep)}
+.ai select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' stroke='%23b9dcc6' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='m4 6 4 4 4-4'/%3E%3C/svg%3E")}
+.ai textarea::placeholder,.ai input::placeholder{color:#86b39e}
+.ai .chip{background:transparent;border-color:var(--deep-line);color:var(--on-deep)}
+.ai .chip[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.ai .chip .ck{border-color:var(--deep-line)}
+.ai .chip.add{border-style:dashed;padding-left:14px}
+.ai .chip .x{border:0;background:none;color:inherit;padding:0 0 0 4px;opacity:.6;font-size:18px;line-height:1}
+.ai .pill.ghost{background:transparent;color:var(--on-deep);border-color:var(--deep-line)}
+.ai .pill.ghost:hover{background:var(--deep-2)}
+.axnote{display:flex;align-items:center;gap:10px;background:var(--deep-2);border-radius:999px;padding:6px 14px 6px 8px;font-size:14px;align-self:flex-start;color:var(--on-deep)}
+.axnote img{width:16px;height:22px;background:#fff;border-radius:6px;padding:2px}
+.err{color:#ffb4a8;font-size:14px}
+.busy{display:flex;align-items:center;gap:12px;color:var(--on-deep-2);padding:18px 0}
+.busy i{width:18px;height:18px;border-radius:50%;border:2px solid var(--deep-line);border-top-color:var(--accent);animation:spin .8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.res{display:grid;gap:0}
+.res>.it{border-top:1px solid var(--deep-line);padding:16px 0;display:grid;gap:10px}
+.res .hd{display:flex;align-items:center;gap:10px;font-weight:600}
+.res .hd svg{width:18px;height:18px}
+.res .tx{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.6;color:var(--on-deep)}
+.res .ht{color:var(--accent)}
+.cnt{margin-left:auto;font-size:13px;font-weight:500;font-variant-numeric:tabular-nums;color:var(--on-deep-2);background:var(--deep-2);border-radius:999px;padding:3px 10px}
+.cnt.over{background:#5c1d14;color:#ffb4a8}
+.ibtn{border:1px solid var(--deep-line);background:none;color:var(--on-deep);border-radius:999px;min-height:36px;padding:4px 12px;font-size:14px;display:inline-flex;align-items:center;gap:6px}
+.ibtn:hover{background:var(--deep-2)}
+.ibtn svg{width:16px;height:16px}
+.scenes{display:grid;gap:0}
+.scene{display:grid;grid-template-columns:72px minmax(0,1fr);gap:4px 14px;border-top:1px solid var(--deep-line);padding:12px 0}
+.scene .tm{font-weight:600;color:var(--accent);font-variant-numeric:tabular-nums;grid-row:span 3}
+.scene small{color:var(--on-deep-2);font-size:12px;display:block}
+.subs{display:flex;flex-wrap:wrap;gap:6px}
+.subs span{background:var(--deep-2);border-radius:10px;padding:4px 10px;font-size:14px}
+
+/* frameworks */
+.fws{display:grid;gap:8px}
+.fw{display:flex;gap:12px;align-items:flex-start;text-align:left;border:1px solid var(--deep-line);background:none;color:var(--on-deep);border-radius:var(--r-sm);padding:12px 14px}
+.fw b{display:block;font-weight:600}
+.fw small{color:var(--on-deep-2);font-size:14px}
+.fw .ck{width:22px;height:22px;border-radius:50%;border:1.5px solid var(--deep-line);flex:none;margin-top:2px;display:grid;place-items:center}
+.fw .ck svg{width:14px;height:14px;opacity:0}
+.fw[aria-pressed=true]{border-color:var(--accent);background:var(--deep-2)}
+.fw[aria-pressed=true] .ck{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.fw[aria-pressed=true] .ck svg{opacity:1}
+
+/* maker */
+.drop{border:1.5px dashed var(--line);border-radius:var(--r-md);padding:16px;display:flex;align-items:center;gap:14px;cursor:pointer;transition:.2s}
+.drop:hover,.drop.over{border-color:var(--accent);background:var(--surface-2)}
+.drop .tile{width:48px;height:48px;border-radius:16px}
+.drop b{display:block;font-weight:600}
+.drop small{color:var(--muted)}
+.stage{background:var(--surface-2);border-radius:var(--r-md);padding:16px;display:grid;place-items:center}
+.frame{position:relative;width:100%;border-radius:12px;overflow:hidden;box-shadow:var(--shadow);background:#0c2a22}
+.frame canvas{display:block;width:100%;height:100%}
+.meta{font-size:13px;color:var(--muted);text-align:center;font-variant-numeric:tabular-nums}
+.tpls{display:flex;gap:8px;flex-wrap:wrap}
+.tpls button{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:8px 16px;min-height:40px;font-weight:500}
+.tpls button[aria-pressed=true]{background:var(--deep);border-color:var(--deep);color:var(--on-deep)}
+.note{font-size:13px;color:var(--muted)}
+.brandkit{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.sw{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--muted)}
+.sw input{width:40px;height:40px;border:1px solid var(--line);border-radius:12px;padding:3px;background:var(--surface);cursor:pointer}
+.swatch{width:40px;height:40px;border-radius:12px;border:1px solid var(--line)}
+.axlogo{height:44px;width:auto}
+
+/* carousel slides */
+.slides{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 14px}
+.slides figure{margin:0;flex:0 0 min(78%,300px);scroll-snap-align:start;display:grid;gap:8px}
+.slides canvas{width:100%;aspect-ratio:4/5;border-radius:12px;box-shadow:var(--shadow);display:block}
+.slides figcaption{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:var(--muted)}
+.slides figcaption button{border:1px solid var(--line);background:var(--surface);border-radius:999px;min-height:34px;padding:2px 12px;font-size:13px;display:inline-flex;gap:6px;align-items:center}
+.slides figcaption svg{width:14px;height:14px}
+
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);background:var(--deep);color:var(--on-deep);padding:12px 20px;border-radius:999px;opacity:0;transition:.3s;pointer-events:none;z-index:50;box-shadow:var(--shadow)}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+.view{display:none;flex-direction:column;gap:22px}
+.view.on{display:flex;animation:in .45s cubic-bezier(.2,.8,.2,1)}
+@keyframes in{from{opacity:0;transform:translateY(8px)}}
+.scrim{display:none}
+
+@media (max-width:1100px){.studio,.hero{grid-template-columns:minmax(0,1fr)}.mods{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media (max-width:860px){
+ .app,.app.c{grid-template-columns:minmax(0,1fr)}
+ aside{position:fixed;z-index:40;left:0;top:0;width:280px;transform:translateX(-105%);transition:transform .3s cubic-bezier(.2,.8,.2,1)}
+ .app.m aside{transform:none}
+ .app.m .scrim{display:block;position:fixed;inset:0;background:rgba(3,30,24,.4);z-index:30}
+ .c .lbl,.c .brand>span:last-child{display:inline}.c nav a{justify-content:flex-start;padding:12px 14px}.c .brand{justify-content:flex-start}
+ .side-foot{display:none}
+ main{padding:12px 12px 40px}
+ .menu-btn{display:grid}
+ .mods,.ph,.grid2,.grid3{grid-template-columns:minmax(0,1fr)}
+ .crumb,.lang .code,.axsw .axt{display:none}
+ .tabs{display:grid;grid-template-columns:1fr 1fr;border-radius:var(--r-md)}
+ .tabs button{border-radius:16px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20h14V9.5"/><path d="M10 20v-6h4v6"/></symbol>
+ <symbol id="i-bi" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 16v-4M12 16V8M16 16v-6"/></symbol>
+ <symbol id="i-mi" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5M8 13l2-2.5 2 1.5 2-3"/></symbol>
+ <symbol id="i-sm" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="4"/><circle cx="9" cy="10" r="1.8"/><path d="m21 15-5-4.5L6 20"/></symbol>
+ <symbol id="i-side" viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></symbol>
+ <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/></symbol>
+ <symbol id="i-arrow" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+ <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+ <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+ <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M18 6l-2.5 2.5M8.5 15.5 6 18"/></symbol>
+ <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 16V4M7 9l5-5 5 5"/><path d="M4 16v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></symbol>
+ <symbol id="i-dl" viewBox="0 0 24 24"><path d="M12 4v12M7 11l5 5 5-5"/><path d="M4 20h16"/></symbol>
+ <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="3"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></symbol>
+ <symbol id="i-text" viewBox="0 0 24 24"><path d="M5 6V4h14v2M12 4v16M9 20h6"/></symbol>
+ <symbol id="i-post" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="M8 9h8M8 13h5"/></symbol>
+ <symbol id="i-car" viewBox="0 0 24 24"><rect x="6" y="4" width="12" height="16" rx="3"/><path d="M3 7v10M21 7v10"/></symbol>
+ <symbol id="i-vid" viewBox="0 0 24 24"><rect x="3" y="6" width="13" height="12" rx="3"/><path d="m16 10 5-3v10l-5-3"/></symbol>
+ <symbol id="i-re" viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 14-5.3L20 9"/><path d="M20 4v5h-5"/><path d="M20 12a8 8 0 0 1-14 5.3L4 15"/><path d="M4 20v-5h5"/></symbol>
+ <symbol id="i-in" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></symbol>
+ <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17 7v.01"/></symbol>
+ <symbol id="i-fb" viewBox="0 0 24 24"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"/></symbol>
+ <symbol id="i-tt" viewBox="0 0 24 24"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 3c.5 2.5 2.5 4.5 5 4.5"/></symbol>
+ <symbol id="i-yt" viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="4"/><path d="m10 9 5 3-5 3z"/></symbol>
+ <symbol id="i-x" viewBox="0 0 24 24"><path d="M4 4l16 16M20 4 4 20"/></symbol>
+ <symbol id="flag-nl" viewBox="0 0 9 6"><rect width="9" height="2" fill="#AE1C28"/><rect y="2" width="9" height="2" fill="#fff"/><rect y="4" width="9" height="2" fill="#21468B"/></symbol>
+ <symbol id="flag-en" viewBox="0 0 60 30"><clipPath id="uk"><path d="M0 0v30h60V0z"/></clipPath><clipPath id="uk2"><path d="M30 15h30v15zv15H0zH0V0zV0h30z"/></clipPath><g clip-path="url(#uk)"><path d="M0 0v30h60V0z" fill="#012169"/><path d="M0 0l60 30m0-30L0 30" stroke="#fff" stroke-width="6"/><path d="M0 0l60 30m0-30L0 30" clip-path="url(#uk2)" stroke="#C8102E" stroke-width="4"/><path d="M30 0v30M0 15h60" stroke="#fff" stroke-width="10"/><path d="M30 0v30M0 15h60" stroke="#C8102E" stroke-width="6"/></g></symbol>
+ <symbol id="logo" viewBox="0 0 40 40"><path d="M11 10v20M11 20h10M21 10v20" stroke="#fff" stroke-width="3.4" stroke-linecap="round" fill="none"/><circle cx="29.5" cy="27.5" r="3" fill="#74de80"/></symbol>
+</svg>
+
+<div class="app" id="app">
+ <div class="scrim" id="scrim"></div>
+ <aside id="side" aria-label="Menu">
+  <div class="sidecard">
+   <a class="brand" href="#home"><span class="mark"><svg width="40" height="40"><use href="#logo"/></svg></span><span>Hey Sem<b>.AI</b></span></a>
+   <nav id="nav">
+    <a href="#home" data-v="home"><svg class="i"><use href="#i-home"/></svg><span class="lbl" data-t="nav.home"></span></a>
+    <a href="#power-bi" data-v="power-bi"><svg class="i"><use href="#i-bi"/></svg><span class="lbl" data-t="nav.bi"></span></a>
+    <a href="#market" data-v="market"><svg class="i"><use href="#i-mi"/></svg><span class="lbl" data-t="nav.mi"></span></a>
+    <a href="#social" data-v="social"><svg class="i"><use href="#i-sm"/></svg><span class="lbl" data-t="nav.sm"></span></a>
+   </nav>
+   <div class="side-foot">
+    <button class="toggle" id="collapse" aria-expanded="true"><svg class="i"><use href="#i-side"/></svg><span class="lbl" data-t="nav.collapse"></span></button>
+   </div>
+  </div>
+ </aside>
+
+ <main>
+  <header class="top">
+   <button class="menu-btn" id="menuBtn" aria-label="Menu"><svg class="i"><use href="#i-menu"/></svg></button>
+   <span class="crumb" id="crumb"></span>
+   <span class="spacer"></span>
+   <button class="axsw" id="axsw" role="switch" aria-checked="false"><img class="axicon" alt="" src="assets/axia-icon.svg"><span class="axt" data-t="ax.sw"></span><span class="tr"></span></button>
+   <div class="lang" id="lang">
+    <button id="langBtn" aria-haspopup="listbox" aria-expanded="false"><svg class="flag" id="langFlag"><use href="#flag-nl"/></svg><span class="code" id="langCode">NL</span><svg class="i chev"><use href="#i-down"/></svg></button>
+    <ul role="listbox" aria-label="Language">
+     <li><button role="option" data-l="nl"><svg class="flag"><use href="#flag-nl"/></svg>Nederlands<small>NL</small></button></li>
+     <li><button role="option" data-l="en"><svg class="flag"><use href="#flag-en"/></svg>English<small>EN</small></button></li>
+    </ul>
+   </div>
+  </header>
+
+  <!-- HOME -->
+  <section class="view" id="v-home">
+   <div class="hero">
+    <div class="greet">
+     <svg class="bgmark" viewBox="0 0 40 40" aria-hidden="true"><use href="#logo"/></svg>
+     <div class="clock"><span class="live"></span><span id="clock"></span></div>
+     <h1><span id="greet"></span><br><span data-t="home.let"></span> <b>Hey Sem.AI</b> <span data-t="home.help"></span></h1>
+     <p data-t="home.sub"></p>
+    </div>
+    <div class="quick">
+     <h2 data-t="home.quickT"></h2>
+     <p data-t="home.quickS"></p>
+     <div class="row">
+      <a class="pill" href="#social" data-go="post"><span data-t="tab.post"></span><span class="dot"><svg class="i"><use href="#i-arrow"/></svg></span></a>
+      <a class="pill" href="#social" data-go="car"><span data-t="tab.car"></span><span class="dot"><svg class="i"><use href="#i-arrow"/></svg></span></a>
+      <a class="pill" href="#social" data-go="re"><span data-t="tab.re"></span><span class="dot"><svg class="i"><use href="#i-arrow"/></svg></span></a>
+     </div>
+    </div>
+   </div>
+   <div class="mods" id="mods"></div>
+  </section>
+
+  <section class="view" id="v-power-bi">
+   <div class="phead"><h1><b>Power BI</b></h1><p data-t="bi.sub"></p></div>
+   <div class="ph" id="ph-bi"></div>
+  </section>
+
+  <section class="view" id="v-market">
+   <div class="phead"><h1><b>Market</b> Intelligence</h1><p data-t="mi.sub"></p></div>
+   <div class="ph" id="ph-mi"></div>
+  </section>
+
+  <!-- SOCIAL -->
+  <section class="view" id="v-social">
+   <div class="phead"><h1><b>Social</b> Media</h1><p data-t="sm.sub"></p></div>
+
+   <div class="tabs" role="tablist" id="tabs">
+    <button role="tab" data-tab="post"><svg class="i"><use href="#i-post"/></svg><span data-t="tab.post"></span></button>
+    <button role="tab" data-tab="car"><svg class="i"><use href="#i-car"/></svg><span data-t="tab.car"></span></button>
+    <button role="tab" data-tab="vid"><svg class="i"><use href="#i-vid"/></svg><span data-t="tab.vid"></span></button>
+    <button role="tab" data-tab="re"><svg class="i"><use href="#i-re"/></svg><span data-t="tab.re"></span></button>
+   </div>
+
+   <div class="panel">
+    <div class="chbar"><span class="lab" data-t="sm.chT"></span><div class="chips" id="chips"></div></div>
+    <details class="adv-d" id="advD"><summary><span data-t="sm.adv"></span><svg class="i"><use href="#i-down"/></svg></summary><div class="advice" id="advice"></div></details>
+   </div>
+
+   <!-- POST -->
+   <div class="tab studio" data-pane="post">
+    <div class="panel ai">
+     <h2><svg class="i"><use href="#i-spark"/></svg><span data-t="ai.t"></span></h2>
+     <span class="axnote" data-axnote hidden><img class="axicon" alt="" src="assets/axia-icon.svg"><span data-t="ax.on"></span></span>
+     <div class="f"><span data-t="ai.theme"></span><div class="chips" data-themes></div></div>
+     <div class="grid2">
+      <label class="f"><span data-t="ai.kind"></span><select id="pKind"></select></label>
+      <label class="f"><span data-t="ai.hook"></span><select id="pHook"></select></label>
+     </div>
+     <div class="grid2">
+      <label class="f"><span data-t="ai.tone"></span><select data-tone></select></label>
+      <label class="f"><span data-t="ai.lang"></span><select data-olang><option value="nl">Nederlands</option><option value="en">English</option></select></label>
+     </div>
+     <label class="f"><span data-t="ai.topic"></span><textarea id="pTopic" rows="3" data-ph="ai.ph"></textarea></label>
+     <div class="row"><button class="pill" id="pGo"><span data-t="ai.go"></span><span class="dot"><svg class="i"><use href="#i-spark"/></svg></span></button><span class="err" id="pErr" role="status"></span></div>
+     <div id="pOut" aria-live="polite"></div>
+    </div>
+    <div class="col">
+     <div class="panel" id="maker">
+      <h2 data-t="mk.t"></h2>
+      <label class="drop" data-drop="img">
+       <span class="tile t-sm"><svg class="i"><use href="#i-upload"/></svg></span>
+       <span><b data-t="mk.dropP"></b><small data-t="mk.dropPS"></small></span>
+       <input type="file" accept="image/*" hidden>
+      </label>
+      <label class="f"><span data-t="mk.format"></span><select data-fmt></select></label>
+      <div class="stage"><div class="frame" data-frame><canvas id="cvP"></canvas></div></div>
+      <p class="meta" data-meta></p>
+      <div class="grid2">
+       <label class="f"><span data-t="mk.title"></span><input type="text" data-title></label>
+       <label class="f"><span data-t="mk.subt"></span><input type="text" data-sub></label>
+      </div>
+      <div class="f"><span data-t="mk.tpl"></span><div class="tpls" data-tpls></div></div>
+      <div class="row"><button class="pill" id="dlP"><span data-t="mk.dlP"></span><span class="dot"><svg class="i"><use href="#i-dl"/></svg></span></button><span class="note" data-dlnote role="status"></span></div>
+     </div>
+     <div class="panel" data-brandpanel></div>
+    </div>
+   </div>
+
+   <!-- CAROUSEL -->
+   <div class="tab studio" data-pane="car">
+    <div class="panel ai">
+     <h2><svg class="i"><use href="#i-spark"/></svg><span data-t="car.t"></span></h2>
+     <span class="axnote" data-axnote hidden><img class="axicon" alt="" src="assets/axia-icon.svg"><span data-t="ax.on"></span></span>
+     <div class="f"><span data-t="car.fw"></span><div class="fws" id="fws"></div></div>
+     <div class="f"><span data-t="ai.theme"></span><div class="chips" data-themes></div></div>
+     <div class="grid3">
+      <label class="f"><span data-t="car.n"></span><select id="cN"><option value="0" data-t="car.auto"></option><option>5</option><option>6</option><option>8</option><option>10</option></select></label>
+      <label class="f"><span data-t="ai.tone"></span><select data-tone></select></label>
+      <label class="f"><span data-t="ai.lang"></span><select data-olang><option value="nl">Nederlands</option><option value="en">English</option></select></label>
+     </div>
+     <label class="f"><span data-t="ai.topic"></span><textarea id="cTopic" rows="3" data-ph="car.ph"></textarea></label>
+     <div class="row"><button class="pill" id="cGo"><span data-t="car.go"></span><span class="dot"><svg class="i"><use href="#i-spark"/></svg></span></button><span class="err" id="cErr" role="status"></span></div>
+     <div id="cOut" aria-live="polite"></div>
+    </div>
+    <div class="col">
+     <div class="panel">
+      <h2 data-t="car.slides"></h2>
+      <label class="drop" data-drop="cover">
+       <span class="tile t-sm"><svg class="i"><use href="#i-upload"/></svg></span>
+       <span><b data-t="car.cover"></b><small data-t="car.coverS"></small></span>
+       <input type="file" accept="image/*" hidden>
+      </label>
+      <div class="slides" id="slides"></div>
+      <div class="row"><button class="pill" id="cDl" disabled><span data-t="car.dl"></span><span class="dot"><svg class="i"><use href="#i-dl"/></svg></span></button><span class="note" id="cNote" role="status"></span></div>
+     </div>
+    </div>
+   </div>
+
+   <!-- VIDEO -->
+   <div class="tab studio" data-pane="vid">
+    <div class="panel ai">
+     <h2><svg class="i"><use href="#i-spark"/></svg><span data-t="vid.t"></span></h2>
+     <span class="axnote" data-axnote hidden><img class="axicon" alt="" src="assets/axia-icon.svg"><span data-t="ax.on"></span></span>
+     <div class="f"><span data-t="ai.theme"></span><div class="chips" data-themes></div></div>
+     <div class="grid3">
+      <label class="f"><span data-t="vid.st"></span><select id="vSt"></select></label>
+      <label class="f"><span data-t="vid.len"></span><select id="vLen"><option>15</option><option selected>30</option><option>45</option><option>60</option></select></label>
+      <label class="f"><span data-t="ai.lang"></span><select data-olang><option value="nl">Nederlands</option><option value="en">English</option></select></label>
+     </div>
+     <label class="f"><span data-t="ai.topic"></span><textarea id="vTopic" rows="3" data-ph="vid.ph"></textarea></label>
+     <div class="row"><button class="pill" id="vGo"><span data-t="vid.go"></span><span class="dot"><svg class="i"><use href="#i-spark"/></svg></span></button><span class="err" id="vErr" role="status"></span></div>
+     <div id="vOut" aria-live="polite"></div>
+    </div>
+    <div class="col">
+     <div class="panel" id="vmaker">
+      <h2 data-t="vid.mk"></h2>
+      <label class="drop" data-drop="vid">
+       <span class="tile t-sm"><svg class="i"><use href="#i-upload"/></svg></span>
+       <span><b data-t="mk.dropV"></b><small data-t="mk.dropVS"></small></span>
+       <input type="file" accept="video/*" hidden>
+      </label>
+      <label class="f"><span data-t="mk.format"></span><select data-fmt></select></label>
+      <div class="stage"><div class="frame" data-frame><canvas id="cvV"></canvas></div></div>
+      <p class="meta" data-meta></p>
+      <div class="grid2">
+       <label class="f"><span data-t="mk.title"></span><input type="text" data-title></label>
+       <label class="f"><span data-t="mk.subt"></span><input type="text" data-sub></label>
+      </div>
+      <div class="f"><span data-t="mk.tpl"></span><div class="tpls" data-tpls></div></div>
+      <div class="row"><button class="pill" id="dlV"><span data-t="mk.dlV"></span><span class="dot"><svg class="i"><use href="#i-dl"/></svg></span></button><span class="note" data-dlnote role="status"></span></div>
+     </div>
+    </div>
+   </div>
+
+   <!-- REPURPOSE -->
+   <div class="tab studio" data-pane="re">
+    <div class="panel ai">
+     <h2><svg class="i"><use href="#i-re"/></svg><span data-t="re.t"></span></h2>
+     <p class="sub" data-t="re.s"></p>
+     <span class="axnote" data-axnote hidden><img class="axicon" alt="" src="assets/axia-icon.svg"><span data-t="ax.on"></span></span>
+     <label class="f"><span data-t="re.src"></span><textarea id="rSrc" rows="9" data-ph="re.ph"></textarea></label>
+     <div class="grid2">
+      <label class="f"><span data-t="ai.tone"></span><select data-tone></select></label>
+      <label class="f"><span data-t="ai.lang"></span><select data-olang><option value="nl">Nederlands</option><option value="en">English</option></select></label>
+     </div>
+     <div class="row"><button class="pill" id="rGo"><span data-t="re.go"></span><span class="dot"><svg class="i"><use href="#i-spark"/></svg></span></button><span class="err" id="rErr" role="status"></span></div>
+    </div>
+    <div class="panel ai">
+     <h2 data-t="re.out"></h2>
+     <div id="rOut" aria-live="polite"><p class="sub" data-t="re.empty"></p></div>
+    </div>
+   </div>
+  </section>
+ </main>
+</div>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+const AXIA_PATHS=/*AXIA_PATHS*/[];
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const store={get(k,d){try{const v=localStorage.getItem('hs.'+k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem('hs.'+k,JSON.stringify(v))}catch(e){}}};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+/* Axia logo as data URLs */
+const svgOf=(b,g,vb,idx)=>'data:image/svg+xml;charset=utf-8,'+encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="${vb}">${AXIA_PATHS.filter((p,i)=>!idx||idx.includes(i)).map(([f,d])=>`<path fill="${f==='B'?b:g}" d="${d}"/>`).join('')}</svg>`);
+const AX={blue:'#003da5',green:'#43b02a',
+ logo:svgOf('#003da5','#43b02a','12 12 258 87'),white:svgOf('#fff','#fff','12 12 258 87'),icon:svgOf('#003da5','#43b02a','11 12 42 57',[18,19])};
+const img=src=>{const i=new Image();i.src=src;return i};
+const AXI={logo:img(AX.logo),white:img(AX.white)};
+$$('img.axicon').forEach(i=>i.src=AX.icon);
+
+const T={
+nl:{'nav.home':'Home','nav.bi':'Power BI','nav.mi':'Market Intelligence','nav.sm':'Social Media','nav.collapse':'Inklappen',
+g:['Goedennacht','Goedemorgen','Goedemiddag','Goedenavond'],'home.let':'Laat','home.help':'je helpen.',
+'home.sub':'Dashboards, marktinzicht en social media. Alles op één plek.',
+'home.quickT':'Snel starten','home.quickS':'Direct aan de slag.',
+'soon':'Binnenkort','mod.bi':'Dashboards en rapportages.','mod.mi':'Markt, concurrenten en trends.','mod.sm':'Posts, carrousels en video’s.',
+'bi.sub':'Dashboards, datasets en handige kennis.','mi.sub':'Inzicht in markt, concurrenten en trends.',
+'ph.planT':'Wat hier komt','ph.planS':'We bepalen samen de inhoud.','ph.nextT':'Volgende stap','ph.nextS':'Kies wat eerst moet.',
+'ax.sw':'Axia-stijl','ax.on':'Axia-stijl staat aan','ax.toastOn':'Axia-stijl aan','ax.toastOff':'Axia-stijl uit',
+'sm.sub':'Kies een kanaal, schrijf met AI en maak je beeld.','sm.chT':'Kanalen','sm.adv':'Advies per kanaal','sm.none':'Kies een kanaal voor advies.',
+'tab.post':'Post','tab.car':'Carrousel','tab.vid':'Video','tab.re':'Hergebruiken',
+'a.fmt':'Formaat','a.vid':'Video','a.txt':'Tekst','a.max':'Max tekens','a.tag':'Hashtags','a.time':'Beste moment',
+'ai.t':'Tekst schrijven','ai.theme':'Thema','ai.kind':'Soort post','ai.hook':'Opening','ai.tone':'Toon','ai.lang':'Taal','ai.topic':'Onderwerp',
+'ai.go':'Schrijf tekst','ai.ph':'Bijv. nieuw tomatenras met hoge resistentie, beurs in Almería…','ai.none':'Geen','ai.add':'Thema','ai.addPh':'Nieuw thema',
+'ai.need':'Vul eerst een onderwerp in.','ai.off':'AI werkt alleen als je Hey Sem.AI in Claude opent.','ai.rate':'Even te druk. Probeer het zo opnieuw.','ai.fail':'Er ging iets mis. Probeer opnieuw.','ai.busy':'Bezig met schrijven…','ai.nochan':'Kies eerst een kanaal.',
+'ai.copy':'Kopieer','ai.useHead':'Kop op beeld','ai.head':'Kop voor beeld','ai.over':'Te lang',
+kinds:['Automatisch','Verhaal','Lijst','How-to','Mening','Nieuws / aankondiging'],
+hooks:['Automatisch','Nieuwsgierig','Verhaal','Waarde','Tegendraads'],
+tones:['Professioneel','Enthousiast','Informatief','Kort en krachtig'],
+'mk.t':'Beeld maken','mk.dropP':'Foto kiezen of slepen','mk.dropPS':'JPG, PNG, WebP','mk.dropV':'Video kiezen of slepen','mk.dropVS':'MP4, MOV, WebM','mk.format':'Formaat',
+'mk.title':'Kop','mk.subt':'Subtekst','mk.tpl':'Template','mk.dlP':'Download PNG','mk.dlV':'Exporteer video','mk.noch':'Kies eerst een kanaal',
+'mk.rec':'Video opnemen… ','mk.saved':'Opgeslagen','mk.nosave':'Downloaden werkt alleen als je Hey Sem.AI in Claude opent.','mk.cancel':'Geannuleerd','mk.needv':'Kies eerst een video.',
+tpl:['Basis','Nieuws','Event','Alleen logo'],
+'bk.t':'Eigen huisstijl','bk.s':'Voor posts buiten Axia.','bk.c1':'Hoofdkleur','bk.c2':'Accent','bk.logo':'Logo uploaden','bk.n':'Wordt in deze browser onthouden.',
+'bk.axT':'Axia-huisstijl','bk.axS':'Logo, kleuren en lettertype uit het huisstijlboek.','bk.ax1':'Axia-blauw','bk.ax2':'Axia-groen','bk.font':'Fira Sans',
+'car.t':'Carrousel schrijven','car.fw':'Opbouw','car.n':'Slides','car.auto':'Automatisch','car.ph':'Bijv. 5 tips om ToBRFV buiten de kas te houden','car.go':'Schrijf slides',
+'car.slides':'Slides','car.cover':'Coverfoto (optioneel)','car.coverS':'Voor slide 1','car.dl':'Download alle slides','car.empty':'Je slides verschijnen hier.','car.one':'Download',
+'car.caption':'Begeleidende tekst',
+fws:[['Waardestapel','Lijst met tips of middelen. Het aantal is de hook.'],['Probleem-bewijs','Resultaat, de aanpak erachter, bewijs.'],['Tips-reeks','Meerdere technieken rond één thema.'],['Mening','Een duidelijke stelling, eerlijk onderbouwd.'],['Stap voor stap','Laat een werkwijze of product zien.']],
+'vid.t':'Videoscript schrijven','vid.st':'Opbouw','vid.len':'Lengte (s)','vid.ph':'Bijv. een dag met onze teeltadviseur in de kas','vid.go':'Schrijf script','vid.mk':'Video met overlay',
+vsts:['Probleem → oplossing','Lijst','Tutorial'],
+'vid.scenes':'Scènes','vid.subs':'Ondertitels','vid.cap':'Begeleidende tekst','vid.visual':'Beeld','vid.voice':'Voice-over','vid.overlay':'Tekst in beeld','vid.useT':'Titel op video',
+'re.t':'Hergebruiken','re.s':'Plak een bestaande tekst. Je krijgt posts per kanaal, een carrousel en een video-idee.','re.src':'Bron','re.ph':'Persbericht, nieuwsbrief, artikel of notities…','re.go':'Maak content','re.out':'Resultaat','re.empty':'Hier verschijnt je content.',
+'re.posts':'Posts','re.car':'Carrousel','re.vid':'Video-idee','re.toCar':'Open in Carrousel','re.toVid':'Maak videoscript','re.need':'Plak eerst een tekst.',
+'copied':'Gekopieerd','defTitle':'Jouw kop hier','defSub':'Korte subtekst'},
+en:{'nav.home':'Home','nav.bi':'Power BI','nav.mi':'Market Intelligence','nav.sm':'Social Media','nav.collapse':'Collapse',
+g:['Good night','Good morning','Good afternoon','Good evening'],'home.let':'Let','home.help':'help you.',
+'home.sub':'Dashboards, market insight and social media. All in one place.',
+'home.quickT':'Quick start','home.quickS':'Get going right away.',
+'soon':'Coming soon','mod.bi':'Dashboards and reports.','mod.mi':'Market, competitors and trends.','mod.sm':'Posts, carousels and videos.',
+'bi.sub':'Dashboards, datasets and useful know-how.','mi.sub':'Insight into market, competitors and trends.',
+'ph.planT':'What’s coming','ph.planS':'We’ll define the content together.','ph.nextT':'Next step','ph.nextS':'Choose what comes first.',
+'ax.sw':'Axia style','ax.on':'Axia style is on','ax.toastOn':'Axia style on','ax.toastOff':'Axia style off',
+'sm.sub':'Pick a channel, write with AI and make your visual.','sm.chT':'Channels','sm.adv':'Advice per channel','sm.none':'Pick a channel for advice.',
+'tab.post':'Post','tab.car':'Carousel','tab.vid':'Video','tab.re':'Repurpose',
+'a.fmt':'Format','a.vid':'Video','a.txt':'Copy','a.max':'Max chars','a.tag':'Hashtags','a.time':'Best time',
+'ai.t':'Write copy','ai.theme':'Theme','ai.kind':'Post type','ai.hook':'Opening','ai.tone':'Tone','ai.lang':'Language','ai.topic':'Topic',
+'ai.go':'Write copy','ai.ph':'E.g. new tomato variety with high resistance, trade fair in Almería…','ai.none':'None','ai.add':'Theme','ai.addPh':'New theme',
+'ai.need':'Enter a topic first.','ai.off':'AI only works when you open Hey Sem.AI in Claude.','ai.rate':'Busy right now. Try again shortly.','ai.fail':'Something went wrong. Try again.','ai.busy':'Writing…','ai.nochan':'Pick a channel first.',
+'ai.copy':'Copy','ai.useHead':'Headline on visual','ai.head':'Headline for visual','ai.over':'Too long',
+kinds:['Automatic','Story','List','How-to','Opinion','News / announcement'],
+hooks:['Automatic','Curiosity','Story','Value','Contrarian'],
+tones:['Professional','Enthusiastic','Informative','Short and punchy'],
+'mk.t':'Make your visual','mk.dropP':'Choose or drop a photo','mk.dropPS':'JPG, PNG, WebP','mk.dropV':'Choose or drop a video','mk.dropVS':'MP4, MOV, WebM','mk.format':'Format',
+'mk.title':'Headline','mk.subt':'Subline','mk.tpl':'Template','mk.dlP':'Download PNG','mk.dlV':'Export video','mk.noch':'Pick a channel first',
+'mk.rec':'Recording video… ','mk.saved':'Saved','mk.nosave':'Downloading only works when you open Hey Sem.AI in Claude.','mk.cancel':'Cancelled','mk.needv':'Choose a video first.',
+tpl:['Basic','News','Event','Logo only'],
+'bk.t':'Own brand','bk.s':'For posts outside Axia.','bk.c1':'Main colour','bk.c2':'Accent','bk.logo':'Upload logo','bk.n':'Remembered in this browser.',
+'bk.axT':'Axia brand','bk.axS':'Logo, colours and font from the brand book.','bk.ax1':'Axia blue','bk.ax2':'Axia green','bk.font':'Fira Sans',
+'car.t':'Write a carousel','car.fw':'Structure','car.n':'Slides','car.auto':'Automatic','car.ph':'E.g. 5 tips to keep ToBRFV out of the greenhouse','car.go':'Write slides',
+'car.slides':'Slides','car.cover':'Cover photo (optional)','car.coverS':'For slide 1','car.dl':'Download all slides','car.empty':'Your slides appear here.','car.one':'Download',
+'car.caption':'Caption',
+fws:[['Value stack','A list of tips or resources. The count is the hook.'],['Problem-proof','A result, the approach behind it, proof.'],['Hack list','Several techniques on one theme.'],['Opinion','A clear stance, argued fairly.'],['Step by step','Show a workflow or product.']],
+'vid.t':'Write a video script','vid.st':'Structure','vid.len':'Length (s)','vid.ph':'E.g. a day with our growing advisor in the greenhouse','vid.go':'Write script','vid.mk':'Video with overlay',
+vsts:['Problem → solution','List','Tutorial'],
+'vid.scenes':'Scenes','vid.subs':'Subtitles','vid.cap':'Caption','vid.visual':'Visual','vid.voice':'Voice-over','vid.overlay':'On-screen text','vid.useT':'Title on video',
+'re.t':'Repurpose','re.s':'Paste an existing text. You get posts per channel, a carousel and a video idea.','re.src':'Source','re.ph':'Press release, newsletter, article or notes…','re.go':'Create content','re.out':'Result','re.empty':'Your content appears here.',
+'re.posts':'Posts','re.car':'Carousel','re.vid':'Video idea','re.toCar':'Open in Carousel','re.toVid':'Write video script','re.need':'Paste a text first.',
+'copied':'Copied','defTitle':'Your headline here','defSub':'Short subline'}
+};
+
+const PH={
+bi:{plan:{nl:['Dashboards','Datasets','DAX-snippets','Handleidingen','Templates','Verzoeken'],en:['Dashboards','Datasets','DAX snippets','Guides','Templates','Requests']},
+ next:{nl:['Dashboard-overzicht','Kennisbank','Aanvraagformulier'],en:['Dashboard overview','Knowledge base','Request form']}},
+mi:{plan:{nl:['Concurrenten','Marktrapporten','Prijzen','Trends','Nieuws','Bronnen'],en:['Competitors','Market reports','Prices','Trends','News','Sources']},
+ next:{nl:['Concurrentprofielen','Nieuwsfeed','AI-samenvatting'],en:['Competitor profiles','News feed','AI summary']}}
+};
+
+const CH=[
+{id:'li',name:'LinkedIn',icon:'i-in',max:3000,fmts:[['1:1',1200,1200],['4:5',1080,1350],['1.91:1',1200,627]],
+ vid:{nl:'1:1 of 4:5 · 30–90 s',en:'1:1 or 4:5 · 30–90 s'},txt:{nl:'Hook in de eerste 2 regels',en:'Hook in the first 2 lines'},tag:'3–5',time:{nl:'di–do · 8–10 u',en:'Tue–Thu · 8–10 am'},rule:'hook in first 2 lines (~210 chars visible), max 3000 chars, 3-5 hashtags at the end, no link in the body'},
+{id:'ig',name:'Instagram',icon:'i-ig',max:2200,fmts:[['4:5',1080,1350],['1:1',1080,1080],['9:16',1080,1920]],
+ vid:{nl:'Reel 9:16 · 15–30 s',en:'Reel 9:16 · 15–30 s'},txt:{nl:'Eerste 125 tekens zichtbaar',en:'First 125 chars visible'},tag:'3–5',time:{nl:'ma–vr · 11–13 u',en:'Mon–Fri · 11 am–1 pm'},rule:'first 125 chars must carry the point, max 2200 chars, 3-5 hashtags'},
+{id:'fb',name:'Facebook',icon:'i-fb',max:63206,ideal:80,fmts:[['4:5',1080,1350],['1:1',1080,1080],['1.91:1',1200,630]],
+ vid:{nl:'4:5 · 15–60 s',en:'4:5 · 15–60 s'},txt:{nl:'Kort werkt best: 40–80 tekens',en:'Short works best: 40–80 chars'},tag:'1–2',time:{nl:'wo–vr · 9–13 u',en:'Wed–Fri · 9 am–1 pm'},rule:'short, ideally 40-80 chars, 1-2 hashtags'},
+{id:'tt',name:'TikTok',icon:'i-tt',max:4000,fmts:[['9:16',1080,1920]],
+ vid:{nl:'9:16 · 15–60 s',en:'9:16 · 15–60 s'},txt:{nl:'1 zin + call-to-action',en:'1 line + call to action'},tag:'3–5',time:{nl:'di–do · 18–21 u',en:'Tue–Thu · 6–9 pm'},rule:'one short line plus call to action, 3-5 hashtags'},
+{id:'yt',name:'YouTube',icon:'i-yt',max:5000,fmts:[['16:9',1920,1080],['9:16',1080,1920]],
+ vid:{nl:'Shorts 9:16 · < 60 s',en:'Shorts 9:16 · < 60 s'},txt:{nl:'Titel < 70 tekens, zoekwoord voorin',en:'Title < 70 chars, keyword first'},tag:'2–3',time:{nl:'do–za · 15–18 u',en:'Thu–Sat · 3–6 pm'},rule:'start with a searchable title under 70 chars on its own line, then a short description, 2-3 hashtags'},
+{id:'x',name:'X',icon:'i-x',max:280,fmts:[['16:9',1600,900],['1:1',1080,1080]],
+ vid:{nl:'16:9 · < 45 s',en:'16:9 · < 45 s'},txt:{nl:'Max 280 tekens',en:'Max 280 chars'},tag:'1–2',time:{nl:'ma–vr · 8–10 u',en:'Mon–Fri · 8–10 am'},rule:'max 280 chars including hashtags, 1-2 hashtags'}
+];
+const chById=id=>CH.find(c=>c.id===id);
+const chByName=n=>CH.find(c=>c.name.toLowerCase()===String(n).toLowerCase().trim())||CH.find(c=>String(n).toLowerCase().includes(c.name.toLowerCase()));
+
+const AX_THEMES={nl:['Rassen & innovatie','Teler aan het woord','Achter de schermen','Beurzen & events','Teeltkennis','Werken bij Axia'],en:['Varieties & innovation','Grower stories','Behind the scenes','Trade fairs & events','Growing know-how','Working at Axia']};
+
+/* prompt building blocks */
+const AXIA_BRAND=`BRAND: Axia Vegetable Seeds (Axia Seeds), a Dutch tomato seed breeder, about fifteen years young and a frontrunner in the market.
+Personality: "the tomato dare devil". Calculated daring, not gambling. Speed to market thanks to short lines and kitchen-table decisions. Deep tomato mastery: rather master one crop than be average across many.
+Core promise: "We know exactly what a variety has to deliver, because we think like growers." A sparring partner for growers with a complete growing package, not just a seed supplier.
+A warm family company, close to the grower, with international ambition.
+Known for the XR varieties (ToBRFV resistant) and the Flavorax flavour range.
+Voice: confident, warm, direct, grower-focused, proud without hype. Write "we" for Axia.`;
+const OWN_BRAND=`Write for the user's own account or organisation. Neutral, clear, human.`;
+const RULES=`WRITING RULES (strict):
+- Use only facts from the input. Never invent figures, varieties, awards, customers or quotes.
+- No AI tells: no "it's not X, it's Y" or "not because X, because Y"; no "no X, no Y, no Z" lists; no self-answered questions or colon reveals ("The result? ..."); no stock phrases ("unlock", "take it to the next level", "game changer", "here's the thing", "say goodbye to").
+- No em dashes or en dashes in the post text. Use a period or a line break.
+- No broetry: write normal paragraphs, break lines only where a person would pause.
+- No engagement bait ("Agree?", "Thoughts?", "Read that again"). End on the point or one real question.
+- No emoji as bullets. At most one emoji per post, or none.
+- At most one list of three per post.
+- Hashtags only at the end.`;
+const KIND_EN=['','story post: hook, scene, challenge, turning point, result, lesson','list post: "N things..." with a short explanation per point and a wrap-up','how-to post: outcome promise, clear steps, result','opinion post: a clear stance, what changed the writer\'s mind, reasons, recommendation','news or announcement: what, why it matters for growers, what happens next'];
+const HOOK_EN=['','curiosity hook (a surprising cause or result, filled with a real fact from the input)','story hook (a specific moment in time)','value hook ("How to ..." or "N things that ...")','contrarian hook (challenge common advice, backed by a fact from the input)'];
+const TONE_EN=['professional','enthusiastic','informative','short and punchy'];
+const FW_EN=[
+ 'Value-Stack: slide 1 states an exact count and deliverable; one item per slide with 3-6 concrete sub-points; last slide is a call to action. No filler slides.',
+ 'Problem-Proof: slide 1 states a result or problem; next slides show the approach step by step; a proof slide; last slide summary plus call to action.',
+ 'Hack List: slide 1 promises N named techniques on one theme; one named technique per slide, each with why and how; last slide call to action.',
+ 'Rant Callout: slide 1 a bold but fair stance; what people do now; why it fails; what to do instead; last slide call to action.',
+ 'Demo Walkthrough: slide 1 shows the end result; one step per slide; final result; last slide call to action.'];
+const VST_EN=['Problem-Solution: hook stating the problem (0-3s), why it matters, the solution, call to action','List: hook "N things that ..." (0-3s), one item every 5-8 seconds, call to action','Tutorial: show the end result first (0-3s), short overview, quick steps, result and call to action'];
+
+/* state */
+let lang=store.get('lang',(navigator.language||'nl').toLowerCase().startsWith('nl')?'nl':'en');
+let axia=store.get('axia',true);
+let sel=new Set(store.get('ch',['li','ig']));
+let tab=store.get('tab','post');
+let tpl=store.get('tpl',0),fw=store.get('fw',0);
+let theme={axia:store.get('theme.axia',-1),own:store.get('theme.own',-1)};
+let customThemes={axia:store.get('ct.axia',[]),own:store.get('ct.own',[])};
+let photo=null,vid=null,cover=null,ownLogo=null,slides=[],slideCaption='';
+const t=k=>T[lang][k]??T.nl[k]??k;
+const toast=m=>{const e=$('#toast');e.textContent=m;e.classList.add('on');clearTimeout(toast.h);toast.h=setTimeout(()=>e.classList.remove('on'),1800)};
+const mode=()=>axia?'axia':'own';
+const themesList=()=>[...(axia?AX_THEMES[lang]:[]),...customThemes[mode()]];
+
+/* greeting */
+function greet(){
+ const d=new Date(),h=d.getHours(),i=h<6?0:h<12?1:h<18?2:3,loc=lang==='nl'?'nl-NL':'en-GB';
+ $('#greet').textContent=t('g')[i]+'!';
+ $('#clock').textContent=d.toLocaleDateString(loc,{weekday:'long',day:'numeric',month:'long'})+' · '+d.toLocaleTimeString(loc,{hour:'2-digit',minute:'2-digit'});
+}
+
+/* i18n + render all */
+const opts=(arr,sel)=>arr.map((x,i)=>`<option value="${i}"${i==sel?' selected':''}>${esc(x)}</option>`).join('');
+function apply(){
+ document.documentElement.lang=lang;
+ $$('[data-t]').forEach(e=>e.textContent=t(e.dataset.t));
+ $$('[data-ph]').forEach(e=>e.placeholder=t(e.dataset.ph));
+ $('#langFlag').innerHTML=`<use href="#flag-${lang}"/>`;
+ $('#langCode').textContent=lang.toUpperCase();
+ $$('#lang [data-l]').forEach(b=>b.setAttribute('aria-selected',b.dataset.l===lang));
+ $$('[data-tone]').forEach(s=>s.innerHTML=opts(t('tones'),s.value||0));
+ $$('[data-olang]').forEach(s=>s.value=lang);
+ $('#pKind').innerHTML=opts(t('kinds'),$('#pKind').value||0);
+ $('#pHook').innerHTML=opts(t('hooks'),$('#pHook').value||0);
+ $('#vSt').innerHTML=opts(t('vsts'),$('#vSt').value||0);
+ renderMods();renderPH();renderChips();renderAdvice();renderFmts();renderTpls();renderThemes();renderFws();renderBrand();renderAxia();renderTabs();greet();route();drawAll();renderSlides();
+}
+
+function renderMods(){
+ const m=[['power-bi','t-bi','i-bi','Power BI','mod.bi',PH.bi.plan],['market','t-mi','i-mi','Market Intelligence','mod.mi',PH.mi.plan],['social','t-sm','i-sm','Social Media','mod.sm',{nl:['Posts','Carrousels','Video’s','Hergebruiken'],en:['Posts','Carousels','Videos','Repurpose']}]];
+ $('#mods').innerHTML=m.map(([h,c,ic,n,d,tg],i)=>`<a class="mod" href="#${h}"><span class="tile ${c}"><svg class="i"><use href="#${ic}"/></svg></span><h3>${n}</h3><p>${esc(t(d))}</p><div class="tags">${tg[lang].slice(0,4).map(x=>`<span class="tag">${esc(x)}</span>`).join('')}</div>${i<2?`<span class="soon">${esc(t('soon'))}</span>`:''}</a>`).join('');
+}
+function renderPH(){
+ for(const k of ['bi','mi']){const p=PH[k];
+  $('#ph-'+k).innerHTML=`<div class="panel deep"><h2>${esc(t('ph.planT'))}</h2><p class="sub">${esc(t('ph.planS'))}</p><div class="tags">${p.plan[lang].map(x=>`<span class="tag">${esc(x)}</span>`).join('')}</div></div>
+  <div class="panel"><h2>${esc(t('ph.nextT'))}</h2><p class="sub">${esc(t('ph.nextS'))}</p><div class="tags">${p.next[lang].map(x=>`<span class="tag">${esc(x)}</span>`).join('')}</div><span class="soon">${esc(t('soon'))}</span></div>`;}
+}
+
+/* routing */
+const VIEWS=['home','power-bi','market','social'];
+function route(){
+ const v=VIEWS.includes(location.hash.slice(1))?location.hash.slice(1):'home';
+ $$('.view').forEach(s=>s.classList.toggle('on',s.id==='v-'+v));
+ $$('#nav a').forEach(a=>a.dataset.v===v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+ $('#crumb').textContent=t({home:'nav.home','power-bi':'nav.bi',market:'nav.mi',social:'nav.sm'}[v]);
+ $('#app').classList.remove('m');
+}
+addEventListener('hashchange',()=>{route();scrollTo({top:0})});
+
+/* sidebar, language */
+const app=$('#app');
+if(store.get('collapsed',false))app.classList.add('c');
+$('#collapse').onclick=()=>{const c=app.classList.toggle('c');store.set('collapsed',c);$('#collapse').setAttribute('aria-expanded',!c)};
+$('#menuBtn').onclick=()=>app.classList.add('m');
+$('#scrim').onclick=()=>app.classList.remove('m');
+const L=$('#lang');
+$('#langBtn').onclick=e=>{e.stopPropagation();const o=L.classList.toggle('open');$('#langBtn').setAttribute('aria-expanded',o)};
+$$('#lang [data-l]').forEach(b=>b.onclick=()=>{lang=b.dataset.l;store.set('lang',lang);L.classList.remove('open');apply()});
+document.addEventListener('click',e=>{if(!L.contains(e.target))L.classList.remove('open')});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){L.classList.remove('open');app.classList.remove('m')}});
+
+/* axia switch */
+function renderAxia(){
+ $('#axsw').setAttribute('aria-checked',axia);
+ $$('[data-axnote]').forEach(n=>n.hidden=!axia);
+}
+$('#axsw').onclick=()=>{axia=!axia;store.set('axia',axia);toast(t(axia?'ax.toastOn':'ax.toastOff'));renderAxia();renderThemes();renderBrand();drawAll();renderSlides()};
+
+/* tabs */
+function renderTabs(){
+ $$('#tabs [data-tab]').forEach(b=>b.setAttribute('aria-selected',b.dataset.tab===tab));
+ $$('[data-pane]').forEach(p=>p.classList.toggle('on',p.dataset.pane===tab));
+ setVideoLoop();
+}
+const setTab=n=>{tab=n;store.set('tab',n);renderTabs();drawAll()};
+$('#tabs').addEventListener('click',e=>{const b=e.target.closest('[data-tab]');if(b)setTab(b.dataset.tab)});
+document.addEventListener('click',e=>{const a=e.target.closest('[data-go]');if(a)setTab(a.dataset.go)});
+
+/* channels */
+function renderChips(){
+ $('#chips').innerHTML=CH.map(c=>`<button class="chip" data-c="${c.id}" aria-pressed="${sel.has(c.id)}"><span class="ck"><svg class="i"><use href="#i-check"/></svg></span><svg class="i" style="width:18px;height:18px"><use href="#${c.icon}"/></svg>${c.name}</button>`).join('');
+}
+$('#chips').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;const id=b.dataset.c;sel.has(id)?sel.delete(id):sel.add(id);store.set('ch',[...sel]);b.setAttribute('aria-pressed',sel.has(id));renderAdvice();renderFmts();drawAll()});
+const nf=n=>n.toLocaleString(lang==='nl'?'nl-NL':'en-GB');
+function renderAdvice(){
+ const list=CH.filter(c=>sel.has(c.id));
+ $('#advice').innerHTML=list.length?list.map(c=>`<div class="adv"><h3><svg class="i"><use href="#${c.icon}"/></svg>${c.name}</h3><dl>
+ <dt>${esc(t('a.fmt'))}</dt><dd>${c.fmts.map(f=>`${f[0]} · ${f[1]}×${f[2]}`).join('<br>')}</dd>
+ <dt>${esc(t('a.vid'))}</dt><dd>${esc(c.vid[lang])}</dd>
+ <dt>${esc(t('a.txt'))}</dt><dd>${esc(c.txt[lang])}</dd>
+ <dt>${esc(t('a.max'))}</dt><dd>${nf(c.max)}</dd>
+ <dt>${esc(t('a.tag'))}</dt><dd>${c.tag}</dd>
+ <dt>${esc(t('a.time'))}</dt><dd>${esc(c.time[lang])}</dd></dl></div>`).join(''):`<div class="empty">${esc(t('sm.none'))}</div>`;
+}
+
+/* themes */
+function renderThemes(){
+ const list=themesList(),cur=theme[mode()],base=axia?AX_THEMES[lang].length:0;
+ const html=`<button class="chip" data-th="-1" aria-pressed="${cur<0}"><span class="ck"><svg class="i"><use href="#i-check"/></svg></span>${esc(t('ai.none'))}</button>`+
+  list.map((x,i)=>`<span class="chip" role="button" tabindex="0" data-th="${i}" aria-pressed="${cur===i}"><span class="ck"><svg class="i"><use href="#i-check"/></svg></span>${esc(x)}${i>=base?`<button class="x" data-rm="${i-base}" aria-label="×">×</button>`:''}</span>`).join('')+
+  `<button class="chip add" data-addth>+ ${esc(t('ai.add'))}</button>`;
+ $$('[data-themes]').forEach(w=>w.innerHTML=html);
+}
+document.addEventListener('click',e=>{
+ const rm=e.target.closest('[data-rm]');
+ if(rm){e.stopPropagation();customThemes[mode()].splice(+rm.dataset.rm,1);store.set('ct.'+mode(),customThemes[mode()]);theme[mode()]=-1;store.set('theme.'+mode(),-1);renderThemes();return}
+ const add=e.target.closest('[data-addth]');
+ if(add){const inp=document.createElement('input');inp.type='text';inp.placeholder=t('ai.addPh');inp.style.cssText='width:180px;min-height:42px;padding:8px 14px;border-radius:999px';add.replaceWith(inp);inp.focus();
+  const done=()=>{const v=inp.value.trim();if(v){customThemes[mode()].push(v);store.set('ct.'+mode(),customThemes[mode()]);theme[mode()]=themesList().length-1;store.set('theme.'+mode(),theme[mode()])}renderThemes()};
+  inp.addEventListener('keydown',k=>{if(k.key==='Enter')done();if(k.key==='Escape')renderThemes()});inp.addEventListener('blur',done);return}
+ const th=e.target.closest('[data-th]');
+ if(th){theme[mode()]=+th.dataset.th;store.set('theme.'+mode(),theme[mode()]);renderThemes()}
+});
+document.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches?.('span[data-th]')){e.preventDefault();e.target.click()}});
+const curTheme=()=>{const i=theme[mode()];return i>=0?themesList()[i]:''};
+
+/* carousel frameworks */
+function renderFws(){
+ $('#fws').innerHTML=t('fws').map(([n,d],i)=>`<button class="fw" data-fw="${i}" aria-pressed="${i===fw}"><span class="ck"><svg class="i"><use href="#i-check"/></svg></span><span><b>${esc(n)}</b><small>${esc(d)}</small></span></button>`).join('');
+}
+$('#fws').addEventListener('click',e=>{const b=e.target.closest('[data-fw]');if(!b)return;fw=+b.dataset.fw;store.set('fw',fw);renderFws()});
+
+/* brand */
+const bk=store.get('bk',{m:'#03362b',a:'#74de80'});
+const savedLogo=store.get('logo',null);if(savedLogo){ownLogo=img(savedLogo);ownLogo.onload=()=>{drawAll();renderSlides()}}
+function renderBrand(){
+ const p=$('[data-brandpanel]');
+ if(axia){
+  p.innerHTML=`<h2>${esc(t('bk.axT'))}</h2><p class="sub">${esc(t('bk.axS'))}</p>
+  <img class="axlogo" src="${AX.logo}" alt="Axia Vegetable Seeds">
+  <div class="brandkit"><span class="sw"><span class="swatch" style="background:${AX.blue}"></span>${esc(t('bk.ax1'))}</span><span class="sw"><span class="swatch" style="background:${AX.green}"></span>${esc(t('bk.ax2'))}</span><span class="sw" style="font-family:'Fira Sans'">Aa · ${esc(t('bk.font'))}</span></div>`;
+ }else{
+  p.innerHTML=`<h2>${esc(t('bk.t'))}</h2><p class="sub">${esc(t('bk.s'))}</p>
+  <div class="brandkit"><label class="sw"><input type="color" id="cMain" value="${bk.m}">${esc(t('bk.c1'))}</label><label class="sw"><input type="color" id="cAcc" value="${bk.a}">${esc(t('bk.c2'))}</label>
+  <label class="pill ghost sm" style="cursor:pointer">${esc(t('bk.logo'))}<span class="dot"><svg class="i"><use href="#i-upload"/></svg></span><input type="file" id="logoFile" accept="image/png,image/svg+xml,image/jpeg,image/webp" hidden></label></div>
+  <p class="note">${esc(t('bk.n'))}</p>`;
+  const save=()=>{bk.m=$('#cMain').value;bk.a=$('#cAcc').value;store.set('bk',bk);drawAll();renderSlides()};
+  $('#cMain').oninput=save;$('#cAcc').oninput=save;
+  $('#logoFile').onchange=e=>{const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{ownLogo=img(r.result);ownLogo.onload=()=>{drawAll();renderSlides()};store.set('logo',r.result)};r.readAsDataURL(f)};
+ }
+}
+const brand=()=>axia?{main:AX.blue,acc:AX.green,font:'"Fira Sans"',logo:AXI.logo,ax:true}:{main:bk.m,acc:bk.a,font:'Outfit',logo:ownLogo,ax:false};
+
+/* formats per maker */
+let fmts=[];
+function renderFmts(){
+ const m=new Map();
+ for(const c of CH)if(sel.has(c.id))for(const f of c.fmts){const k=f[1]+'x'+f[2];if(!m.has(k))m.set(k,{r:f[0],w:f[1],h:f[2],ch:[]});m.get(k).ch.push(c.name)}
+ fmts=[...m.entries()];
+ $$('[data-fmt]').forEach((s,i)=>{const prev=s.value;
+  let list=fmts;if(i===1){const v=fmts.filter(([k,f])=>f.h>=f.w);if(v.length)list=v}
+  s.innerHTML=list.length?list.map(([k,f])=>`<option value="${k}">${f.r} · ${f.w}×${f.h} · ${esc(f.ch.join(', '))}</option>`).join(''):`<option value="">${esc(t('mk.noch'))}</option>`;
+  if(m.has(prev)&&list.some(([k])=>k===prev))s.value=prev});
+}
+const fmtOf=s=>{const f=fmts.find(([k])=>k===s.value);return f?f[1]:{r:'4:5',w:1080,h:1350}};
+function renderTpls(){$$('[data-tpls]').forEach(w=>w.innerHTML=t('tpl').map((n,i)=>`<button data-i="${i}" aria-pressed="${i===tpl}">${esc(n)}</button>`).join(''))}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-tpls] [data-i]');if(!b)return;tpl=+b.dataset.i;store.set('tpl',tpl);renderTpls();drawAll()});
+document.addEventListener('change',e=>{if(e.target.matches('[data-fmt]'))drawAll()});
+document.addEventListener('input',e=>{if(e.target.matches('[data-title],[data-sub]'))drawAll()});
+
+/* uploads */
+function bindDrop(el,fn){
+ const inp=$('input',el);inp.onchange=e=>fn(e.target.files[0]);
+ ['dragover','dragenter'].forEach(ev=>el.addEventListener(ev,e=>{e.preventDefault();el.classList.add('over')}));
+ ['dragleave','drop'].forEach(ev=>el.addEventListener(ev,e=>{e.preventDefault();el.classList.remove('over')}));
+ el.addEventListener('drop',e=>fn(e.dataTransfer.files[0]));
+}
+const loadImg=(f,cb)=>{if(!f||!f.type.startsWith('image/'))return;const i=new Image();i.onload=()=>cb(i);i.src=URL.createObjectURL(f)};
+bindDrop($('[data-drop=img]'),f=>loadImg(f,i=>{photo=i;drawAll()}));
+bindDrop($('[data-drop=cover]'),f=>loadImg(f,i=>{cover=i;renderSlides()}));
+bindDrop($('[data-drop=vid]'),f=>{if(!f||!f.type.startsWith('video/'))return;if(vid)URL.revokeObjectURL(vid.src);vid=document.createElement('video');vid.src=URL.createObjectURL(f);vid.muted=true;vid.loop=true;vid.playsInline=true;vid.onloadeddata=()=>{setVideoLoop();drawAll()};vid.play().catch(()=>{})});
+let raf=0;
+function setVideoLoop(){cancelAnimationFrame(raf);if(tab==='vid'&&vid){const loop=()=>{drawMaker($('#vmaker'));raf=requestAnimationFrame(loop)};loop()}}
+
+/* canvas helpers */
+function cover_(c,src,W,H,x=0,y=0){const sw=src.videoWidth||src.naturalWidth,sh=src.videoHeight||src.naturalHeight;if(!sw)return;const s=Math.max(W/sw,H/sh),w=sw*s,h=sh*s;c.save();c.beginPath();c.rect(x,y,W,H);c.clip();c.drawImage(src,x+(W-w)/2,y+(H-h)/2,w,h);c.restore()}
+function lines(c,txt,maxW,max){const out=[];for(const para of String(txt).split('\n')){let line='';for(const w of para.split(/\s+/).filter(Boolean)){const tst=line?line+' '+w:w;if(c.measureText(tst).width>maxW&&line){out.push(line);line=w}else line=tst}out.push(line)}return max?out.slice(0,max):out}
+function text(c,txt,x,y,maxW,lh,max){const ls=lines(c,txt,maxW,max);ls.forEach((l,i)=>c.fillText(l,x,y+i*lh));return ls.length*lh}
+function rr(c,x,y,w,h,r){c.beginPath();c.roundRect(x,y,w,h,r)}
+function logoAt(c,B,x,y,w,h,onDark,u){
+ const L=B.ax?(onDark?AXI.white:AXI.logo):B.logo;
+ if(L&&L.complete&&L.naturalWidth){const r=Math.min(w/L.naturalWidth,h/L.naturalHeight),lw=L.naturalWidth*r,lh=L.naturalHeight*r;c.drawImage(L,x,y+(h-lh)/2,lw,lh);return lw}
+ c.save();c.setLineDash([u,u]);c.strokeStyle=onDark?'rgba(255,255,255,.85)':'rgba(0,0,0,.4)';c.lineWidth=.35*u;rr(c,x,y,w*.6,h,1.6*u);c.stroke();c.fillStyle=c.strokeStyle;c.font=`600 ${2.4*u}px Outfit`;c.textAlign='center';c.textBaseline='middle';c.fillText('LOGO',x+w*.3,y+h/2);c.restore();return w*.6
+}
+function plate(c,B,x,y,u,right){ // white rounded plate with color logo
+ const w=B.ax?26*u:20*u,h=B.ax?11*u:8.5*u,px=right?x-w:x;
+ c.fillStyle='rgba(255,255,255,.96)';rr(c,px,y,w,h,2.6*u);c.fill();
+ logoAt(c,B,px+2.2*u,y+1.6*u,w-4.4*u,h-3.2*u,false,u);
+}
+function swoosh(c,W,u,y,endX){ // Axia double line from the brand book
+ c.save();c.lineCap='round';
+ c.strokeStyle=AX.blue;c.lineWidth=1.3*u;c.beginPath();c.moveTo(-u,y);c.lineTo(endX-6*u,y);c.quadraticCurveTo(endX-1*u,y,endX,y-3*u);c.stroke();
+ c.strokeStyle=AX.green;c.lineWidth=.7*u;c.beginPath();c.moveTo(-u,y+2.2*u);c.lineTo(endX-5*u,y+2.2*u);c.quadraticCurveTo(endX+1*u,y+2.2*u,endX+2*u,y-1.5*u);c.stroke();
+ c.restore();
+}
+
+/* post / video visual */
+function paint(c,W,H,media,title,sub){
+ const B=brand(),u=Math.min(W,H)/100,pad=6*u,F=B.font;
+ c.clearRect(0,0,W,H);
+ if(media)cover_(c,media,W,H);
+ else{const g=c.createLinearGradient(0,0,W,H);if(B.ax){g.addColorStop(0,'#e9f5e3');g.addColorStop(1,'#bfe2b0')}else{g.addColorStop(0,B.main);g.addColorStop(1,'#0b5a45')}c.fillStyle=g;c.fillRect(0,0,W,H)}
+ title=title||t('defTitle');sub=sub||t('defSub');
+ c.textAlign='left';c.textBaseline='alphabetic';
+ if(tpl===0){
+  const bh=Math.max(26*u,H*.24),y0=H-bh-pad*.6;
+  c.fillStyle=B.main;rr(c,pad*.6,y0,W-pad*1.2,bh,4*u);c.fill();
+  c.fillStyle=B.ax?'#fff':B.acc;c.font=`700 ${6.4*u}px ${F}`;const h=text(c,title,pad*1.4,y0+bh*.36,W-pad*2.8,7*u,2);
+  c.fillStyle=B.ax?'#bfe6b0':'#fff';c.font=`400 ${3.4*u}px ${F}`;text(c,sub,pad*1.4,y0+bh*.36+h+.6*u,W-pad*2.8,4.4*u,2);
+  if(B.ax){c.fillStyle=B.acc;c.fillRect(pad*1.4,y0+bh*.36-9*u,10*u,.8*u)}
+  plate(c,B,W-pad,pad,u,true);
+ }else if(tpl===1){
+  const g=c.createLinearGradient(0,H*.4,0,H);g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(1,'rgba(0,0,0,.75)');c.fillStyle=g;c.fillRect(0,0,W,H);
+  c.font=`600 ${3.2*u}px ${F}`;const lbl=lang==='nl'?'Nieuws':'News',tw=c.measureText(lbl).width;c.fillStyle=B.acc;rr(c,pad,pad,tw+5*u,7*u,3.5*u);c.fill();c.fillStyle=B.ax?'#fff':B.main;c.textBaseline='middle';c.fillText(lbl,pad+2.5*u,pad+3.6*u);c.textBaseline='alphabetic';
+  c.font=`700 ${7*u}px ${F}`;const n=lines(c,title,W-pad*2,2).length;c.fillStyle='#fff';text(c,title,pad,H-pad-6*u-(n-1)*7.6*u,W-pad*2,7.6*u,2);
+  c.font=`400 ${3.4*u}px ${F}`;c.fillStyle='rgba(255,255,255,.88)';text(c,sub,pad,H-pad,W-pad*2,4.4*u,1);
+  plate(c,B,W-pad,pad,u,true);
+ }else if(tpl===2){
+  c.strokeStyle=B.acc;c.lineWidth=2.4*u;rr(c,1.2*u,1.2*u,W-2.4*u,H-2.4*u,5*u);c.stroke();
+  const bw=Math.min(W*.8,72*u),bh=30*u;c.fillStyle=B.ax?B.main:B.acc;rr(c,pad,H-pad-bh,bw,bh,4*u);c.fill();
+  c.fillStyle=B.ax?'#fff':B.main;c.font=`700 ${6*u}px ${F}`;const h=text(c,title,pad+4*u,H-pad-bh+10*u,bw-8*u,6.6*u,2);
+  c.fillStyle=B.ax?'#bfe6b0':B.main;c.font=`500 ${3.4*u}px ${F}`;text(c,sub,pad+4*u,H-pad-bh+10*u+h+u,bw-8*u,4.4*u,1);
+  plate(c,B,pad+1.5*u,pad+1.5*u,u,false);
+ }else plate(c,B,W-pad,H-pad-(B.ax?11:8.5)*u,u,true);
+ if(B.ax&&tpl<3)swoosh(c,W,u,tpl===2?H-pad-30*u-4*u:3.2*u,tpl===2?W*.55:W-pad-28*u);
+}
+function drawMaker(root){
+ const s=$('[data-fmt]',root),f=fmtOf(s),frame=$('[data-frame]',root),cv=$('canvas',frame);
+ frame.style.aspectRatio=f.w+'/'+f.h;frame.style.maxWidth=f.h>f.w?'340px':'100%';
+ const sc=Math.min(1,900/Math.max(f.w,f.h)),W=Math.round(f.w*sc),H=Math.round(f.h*sc);
+ if(cv.width!==W||cv.height!==H){cv.width=W;cv.height=H}
+ paint(cv.getContext('2d'),W,H,root.id==='vmaker'?vid:photo,$('[data-title]',root).value,$('[data-sub]',root).value);
+ $('[data-meta]',root).textContent=`${f.r} · ${f.w}×${f.h}px`;
+}
+function drawAll(){drawMaker($('#maker'));drawMaker($('#vmaker'))}
+
+/* downloads */
+let dlApi=null;
+(async()=>{try{dlApi=await window.claude?.use?.('downloads')}catch(e){}})();
+async function save(blob,name,note){
+ if(!dlApi){note.textContent=t('mk.nosave');return false}
+ try{await dlApi.save({filename:name,data:blob});note.textContent=t('mk.saved');return true}catch(e){note.textContent=t('mk.cancel');return false}
+}
+const toBlob=c=>new Promise(r=>c.toBlob(r,'image/png'));
+$('#dlP').onclick=async()=>{
+ const root=$('#maker'),f=fmtOf($('[data-fmt]',root)),n=$('[data-dlnote]',root);n.textContent='';
+ const c=document.createElement('canvas');c.width=f.w;c.height=f.h;paint(c.getContext('2d'),f.w,f.h,photo,$('[data-title]',root).value,$('[data-sub]',root).value);
+ save(await toBlob(c),`${axia?'axia':'heysem'}-${f.w}x${f.h}.png`,n);
+};
+$('#dlV').onclick=async()=>{
+ const root=$('#vmaker'),f=fmtOf($('[data-fmt]',root)),n=$('[data-dlnote]',root);n.textContent='';
+ if(!vid){n.textContent=t('mk.needv');return}
+ const s=Math.min(1,1280/Math.max(f.w,f.h)),W=Math.round(f.w*s/2)*2,H=Math.round(f.h*s/2)*2;
+ const c=document.createElement('canvas');c.width=W;c.height=H;const x=c.getContext('2d');
+ const type=['video/mp4','video/webm;codecs=vp9','video/webm'].find(m=>window.MediaRecorder&&MediaRecorder.isTypeSupported(m));
+ if(!type){n.textContent=t('ai.fail');return}
+ const rec=new MediaRecorder(c.captureStream(30),{mimeType:type,videoBitsPerSecond:6e6}),parts=[];let l;
+ rec.ondataavailable=e=>e.data.size&&parts.push(e.data);
+ rec.onstop=()=>{cancelAnimationFrame(l);$('#dlV').disabled=false;save(new Blob(parts,{type}),`${axia?'axia':'heysem'}-video.${type.includes('mp4')?'mp4':'webm'}`,n)};
+ $('#dlV').disabled=true;vid.loop=false;vid.currentTime=0;await vid.play().catch(()=>{});
+ const ti=$('[data-title]',root).value,su=$('[data-sub]',root).value;
+ const loop=()=>{paint(x,W,H,vid,ti,su);n.textContent=t('mk.rec')+Math.round(vid.currentTime/vid.duration*100)+'%';l=requestAnimationFrame(loop)};loop();rec.start(250);
+ vid.onended=()=>{rec.stop();vid.loop=true;vid.play().catch(()=>{});vid.onended=null};
+};
+
+/* carousel rendering */
+function paintSlide(c,W,H,s,i,n){
+ const B=brand(),u=W/100,pad=8*u,F=B.font,last=i===n-1;
+ c.textAlign='left';c.textBaseline='alphabetic';
+ const coverPhoto=i===0&&cover;
+ if(coverPhoto){cover_(c,cover,W,H);const g=c.createLinearGradient(0,H*.35,0,H);g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(1,'rgba(0,0,0,.78)');c.fillStyle=g;c.fillRect(0,0,W,H)}
+ else if(B.ax){const g=c.createLinearGradient(0,0,W,H);g.addColorStop(0,'#f3faef');g.addColorStop(1,i===0||last?'#a9d99a':'#cdebc1');c.fillStyle=g;c.fillRect(0,0,W,H)}
+ else{c.fillStyle=i===0||last?B.main:'#ffffff';c.fillRect(0,0,W,H)}
+ const dark=coverPhoto||(!B.ax&&(i===0||last));
+ // header
+ if(B.ax){swoosh(c,W,u,9*u,W-36*u);logoAt(c,B,W-pad-26*u,4.5*u,26*u,10*u,dark,u)}
+ else logoAt(c,B,pad,6*u,22*u,8*u,dark,u);
+ const ink=dark?'#fff':(B.ax?B.main:'#13201b'),body=dark?'rgba(255,255,255,.9)':(B.ax?'#22324a':'#3b4a44'),accent=B.ax?B.acc:(dark?B.acc:B.main);
+ if(i===0){
+  c.fillStyle=ink;c.font=`700 ${10*u}px ${F}`;const ls=lines(c,s.title,W-pad*2,5),y=H-pad-(s.body?14*u:4*u)-(ls.length-1)*11*u;
+  ls.forEach((l,k)=>c.fillText(l,pad,y+k*11*u));
+  if(s.body){c.fillStyle=body;c.font=`400 ${4.4*u}px ${F}`;text(c,s.body,pad,H-pad-4*u,W-pad*2,5.8*u,2)}
+  c.fillStyle=accent;c.fillRect(pad,y-13*u,14*u,1.2*u);
+ }else{
+  c.fillStyle=accent;c.font=`700 ${5*u}px ${F}`;c.fillText(String(i).padStart(2,'0'),pad,30*u);
+  c.fillStyle=ink;c.font=`700 ${7.4*u}px ${F}`;const h=text(c,s.title,pad,42*u,W-pad*2,8.4*u,3);
+  c.fillStyle=body;c.font=`400 ${4.6*u}px ${F}`;text(c,s.body,pad,42*u+h+5*u,W-pad*2,6.6*u,Math.floor((H-(42*u+h+5*u)-18*u)/(6.6*u)));
+ }
+ c.fillStyle=dark?'rgba(255,255,255,.7)':'rgba(0,0,0,.45)';c.font=`500 ${3.2*u}px ${F}`;c.textAlign='right';c.fillText(`${i+1}/${n}`,W-pad,H-5*u);c.textAlign='left';
+ if(!last&&!coverPhoto){c.strokeStyle=accent;c.lineWidth=.8*u;c.lineCap='round';c.beginPath();c.moveTo(W-pad-14*u,H-6.2*u);c.lineTo(W-pad-8*u,H-6.2*u);c.moveTo(W-pad-10.5*u,H-8.5*u);c.lineTo(W-pad-8*u,H-6.2*u);c.lineTo(W-pad-10.5*u,H-3.9*u);c.stroke()}
+}
+function renderSlides(){
+ const w=$('#slides');
+ if(!slides.length){w.innerHTML=`<div class="empty" style="flex:1">${esc(t('car.empty'))}</div>`;$('#cDl').disabled=true;return}
+ w.innerHTML=slides.map((s,i)=>`<figure><canvas width="540" height="675" data-si="${i}"></canvas><figcaption><span>${i+1}/${slides.length}</span><button data-sdl="${i}"><svg class="i"><use href="#i-dl"/></svg>${esc(t('car.one'))}</button></figcaption></figure>`).join('');
+ $$('canvas[data-si]',w).forEach(cv=>paintSlide(cv.getContext('2d'),540,675,slides[+cv.dataset.si],+cv.dataset.si,slides.length));
+ $('#cDl').disabled=false;
+}
+const slideBlob=i=>{const c=document.createElement('canvas');c.width=1080;c.height=1350;paintSlide(c.getContext('2d'),1080,1350,slides[i],i,slides.length);return toBlob(c)};
+$('#slides').addEventListener('click',async e=>{const b=e.target.closest('[data-sdl]');if(!b)return;const i=+b.dataset.sdl;save(await slideBlob(i),`${axia?'axia':'heysem'}-slide-${i+1}.png`,$('#cNote'))});
+$('#cDl').onclick=async()=>{for(let i=0;i<slides.length;i++){const ok=await save(await slideBlob(i),`${axia?'axia':'heysem'}-slide-${i+1}.png`,$('#cNote'));if(!ok)break}};
+
+/* AI */
+let sample=null;
+(async()=>{try{sample=await window.claude?.use?.('sample')}catch(e){}})();
+const errMsg=e=>e?.code==='not_granted'||e?.code==='sampling_disabled'?t('ai.off'):e?.code==='rate_limited'?t('ai.rate'):t('ai.fail');
+const busy=el=>{el.innerHTML=`<div class="busy"><i></i>${esc(t('ai.busy'))}</div>`};
+const paneVal=(pane,sel)=>$(`[data-pane=${pane}] ${sel}`).value;
+function ctx(pane){
+ const ol=paneVal(pane,'[data-olang]'),tone=$(`[data-pane=${pane}] [data-tone]`);
+ const th=curTheme();
+ return `${axia?AXIA_BRAND:OWN_BRAND}
+LANGUAGE: write everything in ${ol==='nl'?'Dutch':'English'}.${tone?`\nTONE: ${TONE_EN[+tone.value]||TONE_EN[0]}.`:''}${th?`\nTHEME / content pillar: ${th}.`:''}
+${RULES}`;
+}
+async function ask(prompt,btn,out,err){
+ err.textContent='';
+ if(!sample){err.textContent=t('ai.off');return null}
+ btn.disabled=true;busy(out);
+ try{return await sample.json(prompt,{cache:false})}
+ catch(e){out.innerHTML='';if(e?.code!=='cancelled')err.textContent=errMsg(e);return null}
+ finally{btn.disabled=false}
+}
+function count(ch,txt){const c=chById(ch?.id)||ch;if(!c)return'';const n=[...txt].length,over=n>c.max;return `<span class="cnt${over?' over':''}">${over?esc(t('ai.over'))+' · ':''}${nf(n)} / ${nf(c.max)}</span>`}
+function postsHtml(posts){
+ return posts.map((p,i)=>{const c=chByName(p.channel)||{name:p.channel,icon:'i-post',max:3000};const tags=(p.hashtags||[]).map(h=>String(h).startsWith('#')?h:'#'+h).join(' ');const full=(p.text||'')+(tags?'\n\n'+tags:'');
+ return `<div class="it"><div class="hd"><svg class="i"><use href="#${c.icon}"/></svg>${esc(c.name)}${count(c,full)}</div><div class="tx">${esc(p.text)}${tags?`\n\n<span class="ht">${esc(tags)}</span>`:''}</div><div class="row"><button class="ibtn" data-copy="${esc(full)}"><svg class="i"><use href="#i-copy"/></svg>${esc(t('ai.copy'))}</button></div></div>`}).join('');
+}
+document.addEventListener('click',async e=>{const b=e.target.closest('[data-copy]');if(!b)return;try{await navigator.clipboard.writeText(b.dataset.copy);toast(t('copied'))}catch(x){}});
+const chanSpec=()=>CH.filter(c=>sel.has(c.id)).map(c=>`- ${c.name}: ${c.rule}`).join('\n');
+const POST_JSON=`{"headline":"max 6 words for on the image","posts":[{"channel":"LinkedIn","text":"post text without hashtags","hashtags":["#Example"]}]}`;
+
+/* post */
+$('#pGo').onclick=async()=>{
+ const topic=$('#pTopic').value.trim(),err=$('#pErr'),out=$('#pOut');
+ if(!topic){err.textContent=t('ai.need');$('#pTopic').focus();return}
+ if(!sel.size){err.textContent=t('ai.nochan');return}
+ const k=+$('#pKind').value,h=+$('#pHook').value;
+ const prompt=`You write organic social media posts.
+${ctx('post')}
+${k?`POST TYPE: ${KIND_EN[k]}.`:''}
+${h?`OPENING LINE: use a ${HOOK_EN[h]}.`:'OPENING LINE: the first line must make people stop scrolling, using a specific fact from the input.'}
+TOPIC / INPUT: ${topic}
+CHANNELS (one post each, adapted to the channel):
+${chanSpec()}
+Reply with only JSON in this shape: ${POST_JSON}`;
+ const r=await ask(prompt,$('#pGo'),out,err);if(!r)return;
+ const posts=Array.isArray(r.posts)?r.posts:[];
+ out.innerHTML=`${r.headline?`<div class="res"><div class="it"><div class="hd">${esc(t('ai.head'))}</div><div class="tx">${esc(r.headline)}</div><div class="row"><button class="ibtn" id="useHead"><svg class="i"><use href="#i-text"/></svg>${esc(t('ai.useHead'))}</button></div></div></div>`:''}<div class="res">${postsHtml(posts)}</div>`;
+ const u=$('#useHead');if(u)u.onclick=()=>{$('#maker [data-title]').value=r.headline;drawAll();$('#maker').scrollIntoView({behavior:'smooth',block:'start'})};
+};
+
+/* carousel */
+$('#cGo').onclick=async()=>{
+ const topic=$('#cTopic').value.trim(),err=$('#cErr'),out=$('#cOut');
+ if(!topic){err.textContent=t('ai.need');$('#cTopic').focus();return}
+ const n=+$('#cN').value;
+ const prompt=`You write an Instagram / LinkedIn carousel.
+${ctx('car')}
+STRUCTURE: ${FW_EN[fw]}
+${n?`Exactly ${n} slides.`:'Choose the slide count that fits (4-10). A tight 6 beats a padded 10.'}
+Slide 1 is the thumbnail: a scroll-stopper on its own, title max 8 words, optional subline max 12 words. Interior slides: title max 7 words, body max 30 words. Every slide one idea. Last slide: call to action.
+TOPIC / INPUT: ${topic}
+Also write a short caption to post with the carousel (with 3-5 hashtags at the end).
+Reply with only JSON: {"slides":[{"title":"...","body":"..."}],"caption":"..."}`;
+ const r=await ask(prompt,$('#cGo'),out,err);if(!r)return;
+ setSlides(r.slides,r.caption);
+};
+function setSlides(arr,caption){
+ slides=(Array.isArray(arr)?arr:[]).map(s=>({title:String(s.title||''),body:String(s.body||'')})).filter(s=>s.title);slideCaption=String(caption||'');
+ $('#cOut').innerHTML=slideCaption?`<div class="res"><div class="it"><div class="hd">${esc(t('car.caption'))}</div><div class="tx">${esc(slideCaption)}</div><div class="row"><button class="ibtn" data-copy="${esc(slideCaption)}"><svg class="i"><use href="#i-copy"/></svg>${esc(t('ai.copy'))}</button></div></div></div>`:'';
+ renderSlides();
+}
+
+/* video */
+$('#vGo').onclick=async()=>{
+ const topic=$('#vTopic').value.trim(),err=$('#vErr'),out=$('#vOut');
+ if(!topic){err.textContent=t('ai.need');$('#vTopic').focus();return}
+ const len=+$('#vLen').value,st=+$('#vSt').value;
+ const prompt=`You write a short-form vertical video script (Reels, TikTok, Shorts).
+${ctx('vid')}
+STRUCTURE: ${VST_EN[st]}. Total length: ${len} seconds.
+The first 3 seconds need a visual hook, a spoken hook and on-screen text at the same time.
+On-screen text: max 2 lines, 3-5 words per line. Subtitles: split the full voice-over into chunks of 3-5 words.
+Be practical: visuals must be things a small team can film in a greenhouse, office or field.
+TOPIC / INPUT: ${topic}
+Reply with only JSON: {"title":"max 6 words","scenes":[{"time":"0-3s","visual":"...","voice":"...","overlay":"..."}],"subtitles":["3-5 words"],"caption":"post caption","hashtags":["#Example"]}`;
+ const r=await ask(prompt,$('#vGo'),out,err);if(!r)return;
+ const sc=Array.isArray(r.scenes)?r.scenes:[],subs=Array.isArray(r.subtitles)?r.subtitles:[],tags=(r.hashtags||[]).join(' ');
+ const cap=(r.caption||'')+(tags?'\n\n'+tags:'');
+ out.innerHTML=`<div class="res">
+ <div class="it"><div class="hd">${esc(r.title||'')}</div><div class="row"><button class="ibtn" id="useVT"><svg class="i"><use href="#i-text"/></svg>${esc(t('vid.useT'))}</button></div></div>
+ <div class="it"><div class="hd">${esc(t('vid.scenes'))}</div><div class="scenes">${sc.map(s=>`<div class="scene"><span class="tm">${esc(s.time)}</span><div><small>${esc(t('vid.visual'))}</small>${esc(s.visual)}</div><div><small>${esc(t('vid.voice'))}</small>${esc(s.voice)}</div><div><small>${esc(t('vid.overlay'))}</small><b>${esc(s.overlay)}</b></div></div>`).join('')}</div></div>
+ <div class="it"><div class="hd">${esc(t('vid.subs'))}<button class="ibtn" style="margin-left:auto" data-copy="${esc(subs.join('\n'))}"><svg class="i"><use href="#i-copy"/></svg>${esc(t('ai.copy'))}</button></div><div class="subs">${subs.map(x=>`<span>${esc(x)}</span>`).join('')}</div></div>
+ <div class="it"><div class="hd">${esc(t('vid.cap'))}</div><div class="tx">${esc(cap)}</div><div class="row"><button class="ibtn" data-copy="${esc(cap)}"><svg class="i"><use href="#i-copy"/></svg>${esc(t('ai.copy'))}</button></div></div></div>`;
+ $('#useVT').onclick=()=>{$('#vmaker [data-title]').value=r.title||'';drawAll();$('#vmaker').scrollIntoView({behavior:'smooth',block:'start'})};
+};
+
+/* repurpose */
+$('#rGo').onclick=async()=>{
+ const src=$('#rSrc').value.trim(),err=$('#rErr'),out=$('#rOut');
+ if(!src){err.textContent=t('re.need');$('#rSrc').focus();return}
+ if(!sel.size){err.textContent=t('ai.nochan');return}
+ const prompt=`You repurpose one long text into social content. Extract the strongest self-contained "content atoms" (a quotable line, a story, a practical tip, a figure) and adapt them per channel. Each post must work without the source.
+${ctx('re')}
+CHANNELS (one post each):
+${chanSpec()}
+Also: a carousel of 5-8 slides (slide 1 title max 8 words; others title max 7 words and body max 30 words), and one video idea in one sentence.
+SOURCE TEXT:
+"""
+${src.slice(0,20000)}
+"""
+Reply with only JSON: {"posts":[{"channel":"LinkedIn","text":"...","hashtags":["#Example"]}],"slides":[{"title":"...","body":"..."}],"caption":"carousel caption","video":"one sentence"}`;
+ const r=await ask(prompt,$('#rGo'),out,err);if(!r)return;
+ const posts=Array.isArray(r.posts)?r.posts:[],sl=Array.isArray(r.slides)?r.slides:[];
+ out.innerHTML=`<div class="res">${postsHtml(posts)}
+ ${sl.length?`<div class="it"><div class="hd">${esc(t('re.car'))} · ${sl.length}</div><div class="tx">${sl.map((s,i)=>`${i+1}. ${esc(s.title)}`).join('\n')}</div><div class="row"><button class="ibtn" id="toCar"><svg class="i"><use href="#i-car"/></svg>${esc(t('re.toCar'))}</button></div></div>`:''}
+ ${r.video?`<div class="it"><div class="hd">${esc(t('re.vid'))}</div><div class="tx">${esc(r.video)}</div><div class="row"><button class="ibtn" id="toVid"><svg class="i"><use href="#i-vid"/></svg>${esc(t('re.toVid'))}</button></div></div>`:''}</div>`;
+ const tc=$('#toCar');if(tc)tc.onclick=()=>{setSlides(sl,r.caption);setTab('car');scrollTo({top:0,behavior:'smooth'})};
+ const tv=$('#toVid');if(tv)tv.onclick=()=>{$('#vTopic').value=r.video;setTab('vid');scrollTo({top:0,behavior:'smooth'})};
+};
+
+apply();
+if(document.fonts)Promise.all([document.fonts.load('700 20px Outfit'),document.fonts.load('700 20px "Fira Sans"'),document.fonts.load('400 20px "Fira Sans"')]).then(()=>{drawAll();renderSlides()}).catch(()=>{});
+AXI.logo.onload=AXI.white.onload=()=>{drawAll();renderSlides()};
+setInterval(greet,30000);
+}
+</script>
+</body>
+</html>
