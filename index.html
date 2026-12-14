@@ -133,8 +133,9 @@ header.top{position:sticky;top:12px;z-index:20;display:flex;align-items:center;g
 .chip[aria-pressed=true] .ck{background:#fff;border-color:#fff}
 .chip[aria-pressed=true] .ck svg{opacity:1}
 .chip:hover{border-color:var(--accent)}
-.advice{display:grid;gap:12px}
-.adv{border:1px solid var(--line);border-radius:var(--r-md);padding:16px 18px;display:grid;gap:10px;background:var(--surface)}
+.advice{display:grid;gap:0}
+.adv{border-top:1px solid var(--line);padding:16px 0;display:grid;gap:10px}
+.adv:last-child{padding-bottom:0}
 .adv h3{font-size:18px;font-weight:600;display:flex;align-items:center;gap:10px}
 .adv dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 16px;font-size:15px}
 .adv dt{color:var(--muted)}
