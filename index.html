@@ -215,13 +215,14 @@ select{appearance:none;padding-right:40px;background-image:url("data:image/svg+x
 .subs span{background:var(--deep-2);border-radius:10px;padding:4px 10px;font-size:14px}
 
 /* frameworks */
-.fws{display:grid;gap:8px}
-.fw{display:flex;gap:12px;align-items:flex-start;text-align:left;border:1px solid var(--deep-line);background:none;color:var(--on-deep);border-radius:var(--r-sm);padding:12px 14px}
+.fws{display:grid;gap:0;border-top:1px solid var(--deep-line)}
+.fw{display:flex;gap:12px;align-items:flex-start;text-align:left;border:0;border-bottom:1px solid var(--deep-line);background:none;color:var(--on-deep);border-radius:0;padding:12px 4px}
+.fw:hover{background:var(--deep-2)}
 .fw b{display:block;font-weight:600}
 .fw small{color:var(--on-deep-2);font-size:14px}
 .fw .ck{width:22px;height:22px;border-radius:50%;border:1.5px solid var(--deep-line);flex:none;margin-top:2px;display:grid;place-items:center}
 .fw .ck svg{width:14px;height:14px;opacity:0}
-.fw[aria-pressed=true]{border-color:var(--accent);background:var(--deep-2)}
+.fw[aria-pressed=true] b{color:var(--accent)}
 .fw[aria-pressed=true] .ck{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
 .fw[aria-pressed=true] .ck svg{opacity:1}
 
