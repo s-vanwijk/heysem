@@ -302,7 +302,7 @@ select{appearance:none;padding-right:40px;background-image:url("data:image/svg+x
 .seg2 button[aria-pressed=true]{background:var(--surface);color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.12)}
 .hubc{grid-column:span 2;background:var(--deep);color:var(--on-deep);border:0}
 .hubc p{color:var(--on-deep-2)}.hubc .tag{background:transparent;border-color:rgba(255,255,255,.18);color:var(--on-deep)}
-.hubc .go{margin-top:auto;align-self:flex-start}
+.hubc .go,.mod .go{margin-top:auto;align-self:flex-start}
 .rhead{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center}
 .rhead h1{font-size:clamp(34px,4.4vw,54px);font-weight:700}
 .rsub{color:var(--muted);font-size:17px}
@@ -995,7 +995,7 @@ function renderHub(){
  const soon=[['i-mi',{nl:'Marktrapporten',en:'Market reports'},{nl:'Rapporten en cijfers per markt.',en:'Reports and figures per market.'}]];
  const NA=NEWS?.articles||[],nNew=NA.filter(a=>a.fetched===NEWS.updated).length;
  $('#miHub').innerHTML=`<a class="mod hubc" href="#market/rassen"><span class="tile t-sm"><svg class="i"><use href="#i-mi"/></svg></span><h3>${esc(t('mi.rasT'))}</h3><p>${esc(t('mi.hubRas'))}</p>
-  <div class="tags"><span class="tag">${nf(V.length)} ${esc(t('mi.n'))}</span><span class="tag">${MI.competitors.filter(c=>V.some(v=>v.company===c.id)).length} ${esc(t('mi.sC'))}</span><span class="tag">${esc(t('mi.last'))}: ${esc(fmtD(MI.date))}</span>${L?`<span class="tag">${L.events.length} ${esc(t('mi.sCh'))}</span>`:''}</div>
+  <div class="tags"><span class="tag">${nf(V.filter(v=>!isOwn(v.company)).length)} ${esc(t('mi.sV'))}</span><span class="tag">${nf(V.filter(v=>isOwn(v.company)).length)} ${esc(t('mi.sAx'))}</span><span class="tag">${MI.competitors.filter(c=>!c.own&&V.some(v=>v.company===c.id)).length} ${esc(t('mi.sC'))}</span><span class="tag">${esc(t('mi.last'))}: ${esc(fmtD(MI.date))}</span>${L?`<span class="tag">${L.events.length} ${esc(t('mi.sCh'))}</span>`:''}</div>
   <span class="pill go"><span>${esc(t('mi.open'))}</span><span class="dot"><svg class="i"><use href="#i-arrow"/></svg></span></span></a>`+
   `<a class="mod" href="#market/nieuws"><span class="tile t-mi"><svg class="i"><use href="#i-spark"/></svg></span><h3>${esc(t('nw.t'))}</h3><p>${esc(t('nw.hub'))}</p>
   <div class="tags"><span class="tag">${nf(NA.length)} ${esc(t('nw.n'))}</span>${NEWS?`<span class="tag">${esc(t('mi.last'))}: ${esc(fmtD(NEWS.updated))}</span>`:''}</div>

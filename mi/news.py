@@ -42,7 +42,7 @@ K_GROWER = W("teler", "kweker", "kwekerij", "grower", "growers", "telers", "agro
              "looye", "royal pride", "redstar", "van gog", "a\\.?c\\.? de bruyn")
 K_COMP = W("rijk zwaan", "enza", "syngenta", "de ruiter", "bayer", "seminis", "nunhems", "basf", "hazera",
            "hm\\.?clause", "vilmorin", "takii", "sakata", "gautier", "limagrain", "axia")
-K_ORG = W("vestiging", "opent", "opening", "geopend", "overname", "acquisit", "uitbreid", "expansion", "expand",
+K_ORG = W("neemt .{2,40} over", "nieuwe ceo", "algemeen directeur", "vestiging", "opent", "opening", "geopend", "overname", "acquisit", "uitbreid", "expansion", "expand",
           "new location", "nieuwe locatie", "fusie", "merger", "ceo", "directeur", "investering", "invest",
           "headquarter", "hoofdkantoor", "joint venture", "partnership")
 K_MARKET = W("prijs", "prijzen", "price", "markt", "market", "export", "import", "consument", "retail", "supermarkt")
@@ -51,7 +51,8 @@ TAGS = [("comp", K_COMP), ("grow", K_GROWER), ("green", K_GREEN), ("breed", K_BR
 
 K_OTHER = W("cannabis", "amaryllis", "paprika", "komkommer", "\\bsla\\b", "bloem", "rozen", "chrysant", "orchidee",
             "aardbei", "blauwe bes", "bes(sen)?\\b", "druiv", "appel", "peren", "citrus", "avocado", "wijn", "thee", "tulp")
-BAD_TITLE = re.compile(r"^(promotional|advertorial|sponsored|uit de oude doos)", re.I)
+BAD_TITLE = re.compile(r"^(promotional|advertorial|sponsored|uit de oude doos|gespot:|de 10 van )", re.I)
+BAD_URL = re.compile(r"/(tuinbouwmarktplaats|video|luister-terug|hortibiz-newsradio|themapodcast|greenhouse-10)/")
 
 
 def relevant(title, text, src):
@@ -60,6 +61,11 @@ def relevant(title, text, src):
         return False
     if K_OTHER.search(t) and not K_TOMATO.search(t):
         return False
+    if src.get("kind") == "sector":        # vaksite voor tomatentelers: ruimer
+        return any(k.search(t) for k in (K_TOMATO, K_GREEN, K_GROWER, K_COMP, K_ORG, K_BREED)) or \
+            len(K_TOMATO.findall(b)) + len(K_GREEN.findall(b)) + len(K_GROWER.findall(b)) >= 3
+    if K_GROWER.search(t) and K_ORG.search(t):
+        return True
     tomato = bool(K_TOMATO.search(t)) or len(K_TOMATO.findall(b)) >= 2
     comp = bool(K_COMP.search(t + " " + b[:1500])) or src.get("kind") == "competitor"
     green = bool(K_GREEN.search(t)) or len(K_GREEN.findall(b)) >= 3
@@ -68,8 +74,10 @@ def relevant(title, text, src):
     return tomato or (green and grower) or (comp and org) or (green and org)
 
 
-def prefilter(title, src):
-    if not title:
+def prefilter(title, src, url=""):
+    if BAD_URL.search(url) or BAD_TITLE.search(title or ""):
+        return False
+    if not title or src.get("kind") == "sector":
         return True
     return src.get("kind") == "competitor" or src["id"] == "tn" or any(k.search(title) for k in
                                                                           (K_TOMATO, K_GREEN, K_GROWER, K_COMP, K_ORG, K_BREED))
@@ -125,8 +133,6 @@ def get_image(url):
     path = os.path.join(IMG, name)
     if os.path.exists(path):
         return "news/img/" + name
-    if track.USE_CACHE:
-        return None
     try:
         from PIL import Image
         req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; HeySemAI/1.0)"})
@@ -164,7 +170,7 @@ def list_links(src):
 # ---------------------------------------------------------------- bericht
 STOP = re.compile(r"^(## Gerelateerde|## Related|Deel artikel|Meer nieuws|Gerelateerde artikelen|Related articles|"
                   r"Voorpaginafoto:|Publicatiedatum:|- \[Share|Share$|\* \* \*|\[Terug naar|Lees ook|"
-                  r"Reacties|Tags$|Meer weten\?$)", re.I)
+                  r"Reacties|Meer weten\?$|_Bron:_\s*$)", re.I)
 SKIP = re.compile(r"^(- \[(Facebook|LinkedIn|WhatsApp|Email|Twitter|X)\]|\[.*Google-favoriet|Maak ons uw|"
                   r"\[<\s*Terug|Home$|Nieuws$|/ |Geplaatst op|Tags$|\[In the field|\[Science|\[[A-Z][a-z]+ ?[a-z]*\]\(https://tomatonews\.com/[a-z-]+/ \")")
 
@@ -199,7 +205,11 @@ def parse_article(md, src, url):
         if m:
             author = m.group(1).strip()
     blocks, imgs = [], []
-    for raw in lines[ti + 1:]:
+    start = ti + 1
+    share = [i for i in range(ti + 1, min(len(lines), ti + 40)) if re.match(r"^- \[(Facebook|LinkedIn|WhatsApp|Email|Twitter|X)\]", lines[i].strip())]
+    if share:                       # metadata (categorieën, regio) staat vóór de deelknoppen
+        start = share[-1] + 1
+    for raw in lines[start:]:
         l = raw.strip()
         if not l:
             continue
@@ -219,6 +229,11 @@ def parse_article(md, src, url):
             continue
         txt = md_inline(l)
         if not txt or len(txt) < 2:
+            continue
+        if txt.startswith("#"):
+            txt = txt.lstrip("# ").strip()
+            if txt:
+                blocks.append({"t": "h", "x": txt.strip("* ")})
             continue
         if re.match(r"^\*\*[^*]+\*\*$", txt) and len(txt) < 120:
             blocks.append({"t": "h", "x": txt.strip("* ")})
@@ -273,7 +288,7 @@ def main():
     for src in cfg["sources"]:
         print("·", src["name"])
         links = list_links(src)
-        cand = [(u, t) for u, t in links if u not in have and prefilter(t, src)][:cfg["max_new_per_source"]]
+        cand = [(u, t) for u, t in links if u not in have and prefilter(t, src, u)][:999 if track.USE_CACHE else cfg["max_new_per_source"]]
         print(f"   {len(links)} links, {len(cand)} nieuw om te lezen")
         for url, ltitle in cand:
             md = track.fetch(url, extra=["--full-page"] if src.get("full_page") else None)
@@ -290,7 +305,7 @@ def main():
                     art["imgs"] = art["imgs"] or full["imgs"]
                     art["author"] = art["author"] or full["author"]
                     text = " ".join(b.get("x", "") for b in art["blocks"])
-            if not relevant(art["title"], text, src):
+            if not relevant(art["title"], text, src) or re.search(r"promotional|advertorial|sponsored", art["author"] or "", re.I):
                 continue
             a = {"id": src["id"] + "-" + hashlib.sha1(url.encode()).hexdigest()[:10], "source": src["id"],
                  "source_name": src["name"], "url": url, "title": art["title"], "date": art["date"],
@@ -300,7 +315,7 @@ def main():
             have[url] = a
             added += 1
             print("   +", a["title"][:80])
-    for u in [u for u, a in have.items() if not relevant(a["title"], " ".join(x.get("x", "") for x in a["blocks"]),
+    for u in [u for u, a in have.items() if re.search(r"promotional|advertorial|sponsored", a.get("author") or "", re.I) or not relevant(a["title"], " ".join(x.get("x", "") for x in a["blocks"]),
                                                                next((x for x in cfg["sources"] if x["id"] == a["source"]), {"id": ""}))]:
         del have[u]
     arts = sorted(have.values(), key=lambda a: (a.get("date") or a["fetched"], a["fetched"]), reverse=True)[:cfg["keep"]]
