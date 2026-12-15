@@ -62,7 +62,9 @@
     "Mi",
     "Mj"
    ],
-   "tobrfv": "HR"
+   "tobrfv": "HR",
+   "description": "Perfect gevormde pruimcocktailtomaat met zeer regelmatige trossen en een mooi gebalanceerde groeiwijze.",
+   "fruit_weight": "40 - 45 gr"
   },
   {
    "id": "enza:bocas",
@@ -84,14 +86,16 @@
     "On",
     "Ss"
    ],
-   "tobrfv": "HR"
+   "tobrfv": "HR",
+   "tagline": "Mooie onderscheidende pruimvorm met een hoog opbrengstpotentieel en een goede kwaliteit.",
+   "fruit_weight": "105 - 120 gram"
   },
   {
    "id": "enza:bronski",
    "company": "enza",
    "name": "Bronski",
    "url": "https://www.enzazaden.com/nl/producten-en-diensten/onze-producten/tomaat/Bronski",
-   "type": "Tros",
+   "type": "Tros · Large cluster",
    "segment": "truss",
    "tagline": "Perfect uitgebalanceerd planttype",
    "hr": [
@@ -104,7 +108,9 @@
     "TSWV",
     "On"
    ],
-   "tobrfv": "HR"
+   "tobrfv": "HR",
+   "description": "Perfect uitgebalanceerd planttype met de hoogste zettingscapaciteit, arbeidsvriendelijk en zeer smaakvolle glanzend rode en stevige vruchten.",
+   "fruit_weight": "130 - 160 gr"
   },
   {
    "id": "enza:comoros",
@@ -129,7 +135,9 @@
     "Mi",
     "Mj"
    ],
-   "tobrfv": "HR"
+   "tobrfv": "HR",
+   "tagline": "Hoog smaakniveau met vruchten van 37-42 gram en een donkerrode kleur.",
+   "fruit_weight": "37 - 42 gram"
   },
   {
    "id": "enza:corcega",
@@ -155,14 +163,16 @@
     "Mi",
     "Mj"
    ],
-   "tobrfv": "HR"
+   "tobrfv": "HR",
+   "description": "Corcega is een bruine babypruim met een krachtige plant en een uitstekende smaak.",
+   "fruit_weight": "10 - 12 gr"
   },
   {
    "id": "enza:corsica",
    "company": "enza",
    "name": "Corsica",
    "url": "https://www.enzazaden.com/nl/producten-en-diensten/onze-producten/tomaat/Corsica",
-   "type": "Vleestomaat",
+   "type": "Vleestomaat · Pink Beef",
    "segment": "beef",
    "tagline": "Lekker smakende roze vleestomaat",
    "hr": [
@@ -177,14 +187,17 @@
     "On",
     "Ss"
    ],
-   "tobrfv": "HR"
+   "tobrfv": "HR",
+   "description": "Lekker smakende roze rundvleestomaat.",
+   "fruit_weight": "180 - 230 gr",
+   "color": "Paars"
   },
   {
    "id": "enza:dunk",
    "company": "enza",
    "name": "Dunk",
    "url": "https://www.enzazaden.com/nl/producten-en-diensten/onze-producten/tomaat/Dunk",
-   "type": "Tros",
+   "type": "Tros · Small cluster",
    "segment": "truss",
    "tagline": "Smakelijke, glanzende tomaat",
    "hr": [
@@ -199,14 +212,17 @@
    "ir": [
     "On"
    ],
-   "tobrfv": "HR"
+   "tobrfv": "HR",
+   "description": "Smakelijke, glanzende tomaat met kleine trossen, ideaal om voor te verpakken, met sterke groene delen.",
+   "fruit_weight": "90 - 105 gr",
+   "color": "Rood"
   },
   {
    "id": "enza:falkland",
    "company": "enza",
    "name": "Falkland",
    "url": "https://www.enzazaden.com/nl/producten-en-diensten/onze-producten/tomaat/Falkland",
-   "type": "Vleestomaat",
+   "type": "Vleestomaat · Beef",
    "segment": "beef",
    "tagline": "Mooi geribde platte donkerrode vruchten",
    "hr": [
@@ -225,7 +241,10 @@
     "Mi",
     "Mj"
    ],
-   "tobrfv": "HR"
+   "tobrfv": "HR",
+   "description": "Hoge (vroege) productie met mooi geribde platte donkerrode vruchten.",
+   "fruit_weight": "230 - 290 gr",
+   "color": "Rood"
   },
   {
    "id": "enza:fortitude",
@@ -243,7 +262,10 @@
     "Vd:0",
     "Fol:0,1"
    ],
-   "tobrfv": "HR"
+   "tobrfv": "HR",
+   "tagline": "**What makes Fortitude unique? Fortitude (E15A.43687) stands out due to:**",
+   "fruit_weight": "150 - 180",
+   "color": "Rood"
   },
   {
    "id": "enza:fraser-paradise",
@@ -263,7 +285,12 @@
    "ir": [
     "On"
    ],
-   "tobrfv": "HR"
+   "tobrfv": "HR",
+   "description": "Fraser Paradise is een tros cherrytomaat met een gemiddeld vruchtgewicht van 13-15 gram. Dit ras blinkt uit door zijn constante en hoge kwaliteit- en smaak niveau en goede bite. Van de eerste tot en met de laatste tros produceert. Fraser Paradise cherrytomaten met een zeer goede, zoete smaak. Brix-gehaltes van 9,5 en hoger zijn geen uitzondering!",
+   "fruit_weight": "13 - 15 gr",
+   "specs": {
+    "Raseigenschappen": "Vlotte trosontwikkeling"
+   }
   },
   {
    "id": "enza:goldstream",
@@ -289,7 +316,9 @@
     "Mi",
     "Mj"
    ],
-   "tobrfv": "HR"
+   "tobrfv": "HR",
+   "description": "Goldstream is een gele babypruim met een krachtige plant en een mooi stabiel vruchtgewicht.",
+   "fruit_weight": "11 - 13 gr"
   },
   {
    "id": "enza:icaria",
@@ -310,7 +339,15 @@
     "Mi",
     "Mj"
    ],
-   "tobrfv": "HR"
+   "tobrfv": "HR",
+   "description": "Icaria is een snoeptomaat die zich goed houdt met een sterke zomer d.m.v. zijn sterke zetting en is zeer sterk tegen neusrot. Het ras vindt zijn kracht in de zomer en naar het einde van de teelt door zijn uithoudingsvermogen. Daarnaast is het een arbeidsvriendelijk ras d.m.v. een hoog percentage compacte splittrossen waarvan de zetting tot aan de punt goed is.",
+   "fruit_weight": "11 - 13 gr",
+   "labels": [
+    "Biologisch"
+   ],
+   "specs": {
+    "Raseigenschappen": "Zeer stevige vruchten met een uitstekende houdbaarheid"
+   }
   },
   {
    "id": "enza:lady-elliot",
@@ -333,7 +370,8 @@
     "On",
     "Ss"
    ],
-   "tobrfv": "HR"
+   "tobrfv": "HR",
+   "tagline": "Lady Elliot is een nieuwe grote vleestomaat met een krachtige plant die tomaten van hoge kwaliteit produceert."
   },
   {
    "id": "enza:loviza",
@@ -357,14 +395,15 @@
     "On",
     "Ss"
    ],
-   "tobrfv": "HR"
+   "tobrfv": "HR",
+   "fruit_weight": "100 - 115 gram"
   },
   {
    "id": "enza:macapule",
    "company": "enza",
    "name": "Macapule",
    "url": "https://www.enzazaden.com/nl/producten-en-diensten/onze-producten/tomaat/Macapule",
-   "type": "Vleestomaat",
+   "type": "Vleestomaat · Vleestomaat",
    "segment": "beef",
    "tagline": "Grote vleestomaat met een sterk planttype",
    "hr": [
@@ -381,7 +420,9 @@
     "On",
     "Ss"
    ],
-   "tobrfv": "HR"
+   "tobrfv": "HR",
+   "description": "Grote vleestomaat met een sterk planttype.",
+   "fruit_weight": "300 - 360 gr"
   },
   {
    "id": "enza:manganaro",
@@ -403,7 +444,8 @@
     "On",
     "Ss"
    ],
-   "tobrfv": "HR"
+   "tobrfv": "HR",
+   "tagline": "Plant: Zeer goed opbrengstpotentieel, evenwichtig en veerkrachtig."
   },
   {
    "id": "enza:montague",
@@ -428,7 +470,8 @@
     "Mi",
     "Mj"
    ],
-   "tobrfv": "HR"
+   "tobrfv": "HR",
+   "tagline": "Smakelijke cocktailtomaat"
   },
   {
    "id": "enza:rhodium",
@@ -449,7 +492,11 @@
     "TSWV",
     "On"
    ],
-   "tobrfv": "HR"
+   "tobrfv": "HR",
+   "tagline": "- Krachtige maar perfect uitgebalanceerde plant.",
+   "labels": [
+    "Biologisch"
+   ]
   },
   {
    "id": "enza:saint-anna",
@@ -469,7 +516,9 @@
    "ir": [
     "On"
    ],
-   "tobrfv": "HR"
+   "tobrfv": "HR",
+   "description": "Sterk, makkelijk zettend ras met een zeer hoog productiepotentieel, mooi gespreide trossen en stevig vrucht.",
+   "fruit_weight": "43 - 48 gr"
   },
   {
    "id": "enza:san-blas",
@@ -491,7 +540,14 @@
     "On",
     "Ss"
    ],
-   "tobrfv": "HR"
+   "tobrfv": "HR",
+   "tagline": "Deze grootvruchtige pruimtomaat combineert een hoge en vroege opbrengst met stevige vruchten en een uitstekende resistentie (HREZ) tegen ToBRFV en On. De plant produceert meer bloemen per tros, wat bijdraagt aan een hoge productie. De vruchten zijn bovendien 10-15% groter dan die van vergelijkbare rassen zoals Romindo en Romatico.",
+   "fruit_weight": "100 – 120 gram tros, 90 – 110 gram los",
+   "color": "Rood",
+   "specs": {
+    "Vruchtvorm": "Pruim",
+    "Raseigenschappen": "Gebalanceerd (generatief/vegetatief), Krachtig"
+   }
   },
   {
    "id": "enza:serifos",
@@ -515,7 +571,9 @@
     "Mi",
     "Mj"
    ],
-   "tobrfv": "HR"
+   "tobrfv": "HR",
+   "description": "Serifos is een oranje mini-midi-pruim met een krachtige plant en een hoge vruchtproductie",
+   "fruit_weight": "10 - 12 gr"
   },
   {
    "id": "enza:shivious",
@@ -540,7 +598,13 @@
     "Mi",
     "Mj"
    ],
-   "tobrfv": "HR"
+   "tobrfv": "HR",
+   "description": "Shivious is een HREZ-ras van Enza Zaden, hoog resistent tegen ToBRFV. Dit ras heeft een vruchtgewicht van 43-48 gram en is ideaal voor het cocktailsegment. Shivious staat bekend om zijn sterke groeikracht en hoge productiepotentieel, met bijzonder sterke groene delen. De zetting is uitstekend, wat zorgt voor een stabiele oogst.",
+   "fruit_weight": "43 - 48 gram",
+   "color": "Groen",
+   "specs": {
+    "Raseigenschappen": "Sterke groene delen met een zeer groeikrachtig gewas"
+   }
   },
   {
    "id": "enza:sunstream-alon",
@@ -583,14 +647,25 @@
     "On",
     "Ss"
    ],
-   "tobrfv": "HR"
+   "tobrfv": "HR",
+   "description": "Arbeidsvriendelijk, hoogproductieve kleine vleestomaat met een hoge resistentie tegen ToBRFV en een goede houdbaarheid.",
+   "fruit_weight": "150 - 190 gr",
+   "color": "Rood",
+   "plant": "Groeikrachtig generatief",
+   "res": [
+    "Si"
+   ],
+   "specs": {
+    "Vruchtvorm": "Rond",
+    "Raseigenschappen": "Stevig, uniform, arbeidsvriendelijk en hoog productiepotentieel."
+   }
   },
   {
    "id": "enza:tomagino-seram",
    "company": "enza",
    "name": "Tomagino Seram",
    "url": "https://www.enzazaden.com/nl/producten-en-diensten/onze-producten/tomaat/Tomagino%20Seram",
-   "type": "Tros Cherry",
+   "type": "Tros Cherry · Cherry on the vine large",
    "segment": "snack",
    "tagline": "Knapperige tomaat aan de tros",
    "hr": [
@@ -605,14 +680,16 @@
    "ir": [
     "On"
    ],
-   "tobrfv": "HR"
+   "tobrfv": "HR",
+   "description": "Knapperige tomaat aan de tros, met HREZ-resistentie en een makkelijke plant om te telen dankzij het generatieve karakter",
+   "fruit_weight": "18 - 22 gr"
   },
   {
    "id": "enza:tomarange",
    "company": "enza",
    "name": "Tomarange",
    "url": "https://www.enzazaden.com/nl/producten-en-diensten/onze-producten/tomaat/Tomarange%20F1",
-   "type": "Cherry",
+   "type": "Cherry · Cherry on the vine large",
    "segment": "snack",
    "tagline": "Oranje Cherry aan de tros die gemakkelijk te kweken is",
    "hr": [
@@ -623,14 +700,16 @@
    ],
    "ir": [
     "On"
-   ]
+   ],
+   "description": "Tomagellow (gele cherry) en Tomarange (oranje cherry) vormen samen met Tomagino (rode cherry) het perfecte trio. Tomagellow- en Tomarange-planten hebben een vergelijkbare genetische achtergrond als Tomagino en zijn uniform, evenwichtig en gemakkelijk te beheren. De vruchten hebben een gelijkmatige grootte van 20-22 g en hebben de karakteristieke zoete smaak, glanzende kleur en uitstekende barstbestendigheid van Tomagino. De ziektebestendigheid varieert enigszins.",
+   "fruit_weight": "18 - 22 gr"
   },
   {
    "id": "enza:ustica",
    "company": "enza",
    "name": "Ustica",
    "url": "https://www.enzazaden.com/nl/producten-en-diensten/onze-producten/tomaat/Ustica",
-   "type": "Tros",
+   "type": "Tros · Medium cluster",
    "segment": "truss",
    "tagline": "Een hoog resistent (HR) ToBRFV-ras",
    "hr": [
@@ -648,7 +727,22 @@
     "Mi",
     "Mj"
    ],
-   "tobrfv": "HR"
+   "tobrfv": "HR",
+   "description": "Een hoog resistent (HR) ToBRFV-ras in het midden tros segment, maar is ook mogelijk als losse tomaat. Het ras heeft een zeer uniforme tros die mooi gestrekt is. Daarnaast heeft het een goede, vroege productie en een open (arbeidsvriendelijk) gewastype.",
+   "fruit_weight": "110 - 130 gr",
+   "color": "Rood",
+   "plant": "Gemiddeld groeikrachtig generatief",
+   "cultivation": "Belicht",
+   "res": [
+    "Si"
+   ],
+   "labels": [
+    "Biologisch"
+   ],
+   "specs": {
+    "Vruchtvorm": "Rond",
+    "Raseigenschappen": "Zeer uniforme gestrekte trostomaat (ook los). Vroeg in productie en arbeidsvriendelijk gewas."
+   }
   },
   {
    "id": "haz:orange-moon",
