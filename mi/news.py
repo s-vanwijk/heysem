@@ -49,8 +49,17 @@ K_MARKET = W("prijs", "prijzen", "price", "markt", "market", "export", "import",
 TAGS = [("comp", K_COMP), ("grow", K_GROWER), ("green", K_GREEN), ("breed", K_BREED), ("market", K_MARKET)]
 
 
+K_OTHER = W("cannabis", "amaryllis", "paprika", "komkommer", "\\bsla\\b", "bloem", "rozen", "chrysant", "orchidee",
+            "aardbei", "blauwe bes", "bes(sen)?\\b", "druiv", "appel", "peren", "citrus", "avocado", "wijn", "thee", "tulp")
+BAD_TITLE = re.compile(r"^(promotional|advertorial|sponsored|uit de oude doos)", re.I)
+
+
 def relevant(title, text, src):
     t, b = title or "", text or ""
+    if BAD_TITLE.search(t):
+        return False
+    if K_OTHER.search(t) and not K_TOMATO.search(t):
+        return False
     tomato = bool(K_TOMATO.search(t)) or len(K_TOMATO.findall(b)) >= 2
     comp = bool(K_COMP.search(t + " " + b[:1500])) or src.get("kind") == "competitor"
     green = bool(K_GREEN.search(t)) or len(K_GREEN.findall(b)) >= 3
@@ -291,6 +300,9 @@ def main():
             have[url] = a
             added += 1
             print("   +", a["title"][:80])
+    for u in [u for u, a in have.items() if not relevant(a["title"], " ".join(x.get("x", "") for x in a["blocks"]),
+                                                               next((x for x in cfg["sources"] if x["id"] == a["source"]), {"id": ""}))]:
+        del have[u]
     arts = sorted(have.values(), key=lambda a: (a.get("date") or a["fetched"], a["fetched"]), reverse=True)[:cfg["keep"]]
     json.dump({"updated": TODAY, "articles": arts}, open(store_p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     # opruimen: afbeeldingen die bij geen bericht meer horen
