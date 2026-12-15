@@ -204,9 +204,13 @@ select{appearance:none;padding-right:40px;background-image:url("data:image/svg+x
 @keyframes in{from{opacity:0;transform:translateY(8px)}}
 .scrim{display:none}
 /* home tiles with photo */
-.mod.photo{padding:0;overflow:hidden}
-.mod.photo img{width:100%;aspect-ratio:16/8;object-fit:cover;display:block}
-.mod.photo .mb{padding:22px 26px 26px;display:flex;flex-direction:column;gap:12px;flex:1}
+.mod.photo{position:relative;overflow:hidden;border:0;color:#fff;justify-content:flex-end;min-height:260px}
+.mod.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.mod.photo:hover img{transform:scale(1.04)}
+.mod.photo::after{content:"";position:absolute;inset:0;z-index:0;background:linear-gradient(180deg,rgba(3,26,20,0) 15%,rgba(3,26,20,.55) 55%,rgba(3,26,20,.88) 100%)}
+.mod.photo .mb{position:relative;z-index:1;display:flex;flex-direction:column;gap:12px}
+.mod.photo h3{color:#fff}.mod.photo p{color:rgba(255,255,255,.86)}
+.mod.photo .tag{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.28);color:#fff;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
 /* power bi */
 .ws{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
 .ws a{display:flex;flex-direction:column;gap:6px;padding:18px;border:1px solid var(--line);border-radius:var(--r-md);text-decoration:none;color:var(--ink);transition:.2s}
