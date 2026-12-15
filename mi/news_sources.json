@@ -1,0 +1,14 @@
+{
+  "max_new_per_source": 20,
+  "keep": 200,
+  "sources": [
+    {"id": "rz", "name": "Rijk Zwaan", "kind": "competitor", "list": "https://www.rijkzwaan.nl/news",
+     "link": "https://www\\.rijkzwaan\\.nl/news/[^)\\s\"#?]+"},
+    {"id": "gn", "name": "GroentenNieuws", "kind": "media", "list": "https://www.groentennieuws.nl/",
+     "link": "https://www\\.groentennieuws\\.nl/article/\\d+/[^)\\s\"#?]+", "full_page": true},
+    {"id": "tn", "name": "TomatoNews", "kind": "media", "list": "https://tomatonews.com/news/",
+     "link": "https://tomatonews\\.com/[a-z0-9-]{20,}/"},
+    {"id": "gmt", "name": "Goedemorgen Tomaat", "kind": "media", "list": "https://www.goedemorgentomaat.nl/",
+     "link": "https://www\\.goedemorgentomaat\\.nl/nieuws/[a-z0-9-]+/[^)\\s\"#?]+", "follow_more": true}
+  ]
+}

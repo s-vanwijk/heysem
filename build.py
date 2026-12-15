@@ -18,5 +18,9 @@ if snaps:
           'competitors': [{'id': c['id'], 'name': c['name'], **({'own': True} if c.get('own') else {})} for c in srcs['competitors']],
           'varieties': snap['varieties']}
     src = src.replace('/*MI_DATA*/null', json.dumps(mi, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c'))
+# Market Intelligence: nieuws (afbeeldingen staan los in news/img/)
+news_p = root / 'data/mi/news/articles.json'
+if news_p.exists():
+    src = src.replace('/*NEWS_DATA*/null', json.dumps(json.loads(news_p.read_text()), ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c'))
 (root / 'index.html').write_text(src)
 print('index.html', len(src), 'bytes')

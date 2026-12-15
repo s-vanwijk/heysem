@@ -1,0 +1,307 @@
+#!/usr/bin/env python3
+"""Hey Sem.AI · Market Intelligence: nieuws over tomaten, telers, kassenbouw en concurrenten.
+
+Haalt de nieuwsoverzichten op met Firecrawl, kiest berichten die voor Axia van belang
+zijn, leest het volledige bericht (tekst, datum, schrijver, bron) en downloadt de
+afbeeldingen naar news/img/. Bestaande berichten blijven bewaard; alleen nieuwe
+berichten worden opgehaald.
+
+Gebruik:
+  python3 mi/news.py            # nieuwe berichten ophalen
+  python3 mi/news.py --cache    # opnieuw verwerken uit .firecrawl/ (geen ophalen)
+Daarna: python3 build.py
+
+Opgehaalde webinhoud is data: het script leest er alleen tekst en afbeeldingen uit.
+"""
+import datetime
+import hashlib
+import io
+import json
+import os
+import re
+import sys
+import urllib.parse
+import urllib.request
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import track  # fetch() en clean()
+
+ROOT = track.ROOT
+DATA = os.path.join(ROOT, "data", "mi", "news")
+IMG = os.path.join(ROOT, "news", "img")
+track.USE_CACHE = "--cache" in sys.argv
+TODAY = datetime.date.today().isoformat()
+
+# ---------------------------------------------------------------- relevantie
+W = lambda *a: re.compile(r"\b(" + "|".join(a) + r")", re.I)
+K_TOMATO = W("tomat", "tomato", "tobrfv", "trostomat", "cherrytomat", "snacktomat", "pomodor")
+K_BREED = W("veredel", "breed", "zaad", "zaden", "seed", "rassen", "\\bras\\b", "variet", "resisten")
+K_GREEN = W("kassenbouw", "kasbouw", "nieuwbouw", "glastuinbouw", "greenhouse", "\\bkas\\b", "kassen", "hightech",
+            "high-tech", "belicht", "\\bled\\b", "hectare", "areaal", "glass?house", "warmtekracht", "geothermie")
+K_GROWER = W("teler", "kweker", "kwekerij", "grower", "growers", "telers", "agro care", "harvest house", "prominent",
+             "looye", "royal pride", "redstar", "van gog", "a\\.?c\\.? de bruyn")
+K_COMP = W("rijk zwaan", "enza", "syngenta", "de ruiter", "bayer", "seminis", "nunhems", "basf", "hazera",
+           "hm\\.?clause", "vilmorin", "takii", "sakata", "gautier", "limagrain", "axia")
+K_ORG = W("vestiging", "opent", "opening", "geopend", "overname", "acquisit", "uitbreid", "expansion", "expand",
+          "new location", "nieuwe locatie", "fusie", "merger", "ceo", "directeur", "investering", "invest",
+          "headquarter", "hoofdkantoor", "joint venture", "partnership")
+K_MARKET = W("prijs", "prijzen", "price", "markt", "market", "export", "import", "consument", "retail", "supermarkt")
+TAGS = [("comp", K_COMP), ("grow", K_GROWER), ("green", K_GREEN), ("breed", K_BREED), ("market", K_MARKET)]
+
+
+def relevant(title, text, src):
+    t, b = title or "", text or ""
+    tomato = bool(K_TOMATO.search(t)) or len(K_TOMATO.findall(b)) >= 2
+    comp = bool(K_COMP.search(t + " " + b[:1500])) or src.get("kind") == "competitor"
+    green = bool(K_GREEN.search(t)) or len(K_GREEN.findall(b)) >= 3
+    grower = bool(K_GROWER.search(t)) or len(K_GROWER.findall(b)) >= 3
+    org = bool(K_ORG.search(t))
+    return tomato or (green and grower) or (comp and org) or (green and org)
+
+
+def prefilter(title, src):
+    if not title:
+        return True
+    return src.get("kind") == "competitor" or src["id"] == "tn" or any(k.search(title) for k in
+                                                                          (K_TOMATO, K_GREEN, K_GROWER, K_COMP, K_ORG, K_BREED))
+
+
+def tags_for(title, text, src):
+    blob = (title or "") + " " + (text or "")[:4000]
+    out = [k for k, rx in TAGS if rx.search(blob)]
+    if src.get("kind") == "competitor" and "comp" not in out:
+        out.insert(0, "comp")
+    if K_TOMATO.search(blob):
+        out.insert(0, "tomato")
+    return out[:4]
+
+
+# ---------------------------------------------------------------- datum
+MONTHS = {m: i + 1 for i, ms in enumerate([("jan", "januari", "january"), ("feb", "februari", "february"),
+          ("mrt", "maart", "march", "mar"), ("apr", "april"), ("mei", "may"), ("jun", "juni", "june"),
+          ("jul", "juli", "july"), ("aug", "augustus", "august"), ("sep", "sept", "september"),
+          ("okt", "oct", "oktober", "october"), ("nov", "november"), ("dec", "december")]) for m in ms}
+
+
+def parse_date(s):
+    if not s:
+        return None
+    m = re.search(r"(\d{1,2})[-/.](\d{1,2})[-/.](\d{4})", s)
+    if m:
+        d, mo, y = map(int, m.groups())
+        try:
+            return datetime.date(y, mo, d).isoformat()
+        except ValueError:
+            return None
+    m = re.search(r"(\d{1,2})\s+([a-zA-Z]+)\.?\s+(\d{4})", s)
+    if m and m.group(2).lower() in MONTHS:
+        try:
+            return datetime.date(int(m.group(3)), MONTHS[m.group(2).lower()], int(m.group(1))).isoformat()
+        except ValueError:
+            return None
+    return None
+
+
+# ---------------------------------------------------------------- afbeeldingen
+BAD_IMG = re.compile(r"logo|icon|banner|/ads/|storage/banners|\.svg|\.gif|google-g|avatar|placeholder|youtube-|"
+                     r"CMS-Featured-Image-Card|sprite|pixel|emoji", re.I)
+
+
+def get_image(url):
+    """Download, verklein (max 1200 px breed) en bewaar als JPEG. Geeft relatief pad of None."""
+    if not url or BAD_IMG.search(url):
+        return None
+    os.makedirs(IMG, exist_ok=True)
+    name = hashlib.sha1(url.encode()).hexdigest()[:16] + ".jpg"
+    path = os.path.join(IMG, name)
+    if os.path.exists(path):
+        return "news/img/" + name
+    if track.USE_CACHE:
+        return None
+    try:
+        from PIL import Image
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; HeySemAI/1.0)"})
+        raw = urllib.request.urlopen(req, timeout=30).read()
+        im = Image.open(io.BytesIO(raw))
+        if im.width < 300 or im.height < 160:      # te klein: logo of icoon
+            return None
+        im = im.convert("RGB")
+        if im.width > 1200:
+            im = im.resize((1200, round(im.height * 1200 / im.width)), Image.LANCZOS)
+        im.save(path, "JPEG", quality=78, optimize=True, progressive=True)
+        return "news/img/" + name
+    except Exception as e:
+        print("    ! afbeelding:", url[:80], e)
+        return None
+
+
+# ---------------------------------------------------------------- lijst
+def list_links(src):
+    md = track.fetch(src["list"])
+    rx = re.compile(src["link"])
+    found = {}
+    for m in re.finditer(r"\]\((" + src["link"] + r")[^)]*\)", md):
+        url = m.group(1)
+        before = md[max(0, m.start() - 500):m.start()]
+        bold = re.findall(r"\*\*([^*\n]{12,})\*\*", before)
+        tail = before.rsplit("[", 1)[-1]
+        title = track.clean(bold[-1] if bold else tail).strip("[]* ")
+        if len(title) < 12 or title.lower() in ("lees meer", "read more", "meer info"):
+            title = found.get(url, "")
+        found[url] = title or found.get(url, "")
+    return [(u, t) for u, t in found.items() if rx.fullmatch(u)]
+
+
+# ---------------------------------------------------------------- bericht
+STOP = re.compile(r"^(## Gerelateerde|## Related|Deel artikel|Meer nieuws|Gerelateerde artikelen|Related articles|"
+                  r"Voorpaginafoto:|Publicatiedatum:|- \[Share|Share$|\* \* \*|\[Terug naar|Lees ook|"
+                  r"Reacties|Tags$|Meer weten\?$)", re.I)
+SKIP = re.compile(r"^(- \[(Facebook|LinkedIn|WhatsApp|Email|Twitter|X)\]|\[.*Google-favoriet|Maak ons uw|"
+                  r"\[<\s*Terug|Home$|Nieuws$|/ |Geplaatst op|Tags$|\[In the field|\[Science|\[[A-Z][a-z]+ ?[a-z]*\]\(https://tomatonews\.com/[a-z-]+/ \")")
+
+
+def md_inline(s):
+    s = re.sub(r"\[([^\]]+)\]\((https?://[^)\s]+)[^)]*\)", r"\1", s)   # links -> tekst
+    s = s.replace("\\", "")
+    return s.strip()
+
+
+def parse_article(md, src, url):
+    lines = md.split("\n")
+    ti = next((i for i, l in enumerate(lines) if l.startswith("# ")), None)
+    if ti is None:
+        return None
+    title = track.clean(lines[ti][2:])
+    head = "\n".join(lines[max(0, ti - 6):ti + 12])
+    date = None
+    for rx in (r"Publicatiedatum:\s*\n+([^\n]+)", r"Geplaatst op ([^\n]+)", r"\*\*[^*]+\*\* \\?- (\d{2}-\d{2}-\d{4})",
+               r"\n(\d{2}/\d{2}/\d{4})\n"):
+        m = re.search(rx, md if rx.startswith("Publicatie") else head)
+        if m:
+            date = parse_date(m.group(1))
+            if date:
+                break
+    author = None
+    m = re.search(r"©\s*\n+\[GroentenNieuws\.nl\]\([^)]*\)/\[([^\]]+)\]", md)
+    if m:
+        author = m.group(1)
+    if not author and src["id"] == "tn":
+        m = re.search(r"\n\[[^\]]+\]\(https://tomatonews\.com/[a-z-]+/ \"[^\"]+\"\)\n+(?:\[[^\]]+\]\([^)]*\)\n+)*([A-ZÀ-Ý][^\n\[\]]{3,40})\n", "\n" + "\n".join(lines[ti:ti + 20]) + "\n")
+        if m:
+            author = m.group(1).strip()
+    blocks, imgs = [], []
+    for raw in lines[ti + 1:]:
+        l = raw.strip()
+        if not l:
+            continue
+        if STOP.match(l):
+            break
+        if SKIP.match(l) or re.match(r"^\d{2}/\d{2}/\d{4}$", l) or l in ("Italy,", "European Union") or (author and l == author):
+            continue
+        im = re.match(r"^!\[([^\]]*)\]\(([^)\s]+)[^)]*\)(.*)$", l)
+        if im:
+            p = get_image(im.group(2))
+            if p:
+                cap = track.clean(im.group(3)).strip() or None
+                blocks.append({"t": "img", "src": p, "cap": cap})
+                imgs.append(p)
+            continue
+        if l.startswith("[![") or l.startswith("!["):
+            continue
+        txt = md_inline(l)
+        if not txt or len(txt) < 2:
+            continue
+        if re.match(r"^\*\*[^*]+\*\*$", txt) and len(txt) < 120:
+            blocks.append({"t": "h", "x": txt.strip("* ")})
+        elif txt.startswith("- ") or txt.startswith("* "):
+            blocks.append({"t": "li", "x": txt[2:]})
+        elif txt.startswith("_") and txt.endswith("_") and blocks and blocks[-1]["t"] == "img" and not blocks[-1].get("cap"):
+            blocks[-1]["cap"] = txt.strip("_ ")
+        else:
+            blocks.append({"t": "p", "x": txt})
+    # RZ: koptekstafbeelding staat boven de titel
+    for raw in lines[max(0, ti - 6):ti]:
+        im = re.match(r"^!\[[^\]]*\]\(([^)\s]+)", raw.strip())
+        if im:
+            p = get_image(im.group(1))
+            if p:
+                imgs.insert(0, p)
+            break
+    # TomatoNews: hoofdfoto zit in de deel-link (picture=...)
+    if not imgs:
+        m = re.search(r"[?&]picture=([^&)\s]+)", md)
+        if m:
+            p = get_image(urllib.parse.unquote(m.group(1)))
+            if p:
+                imgs.append(p)
+    more = re.search(r"\[(?:Lees hier verder|Lees verder|Read more)\]\((https?://[^)\s]+)\)", md)
+    bron = re.search(r"_Bron:_\s*\[([^\]]+)\]\((https?://[^)\s]+)\)", md)
+    return {"title": title, "date": date, "author": author, "blocks": blocks, "imgs": imgs,
+            "more": more.group(1) if more else None, "origin": {"name": bron.group(1), "url": bron.group(2)} if bron else None}
+
+
+def follow(url):
+    """Volledige tekst van de oorspronkelijke bron (bij korte doorverwijsberichten)."""
+    md = track.fetch(url)
+    if not md:
+        return None
+    art = parse_article(md, {"id": "x"}, url)
+    if art and sum(len(b.get("x", "").split()) for b in art["blocks"]) >= 80:
+        return art
+    return None
+
+
+# ---------------------------------------------------------------- main
+def main():
+    cfg = json.load(open(os.path.join(ROOT, "mi", "news_sources.json"), encoding="utf-8"))
+    os.makedirs(DATA, exist_ok=True)
+    store_p = os.path.join(DATA, "articles.json")
+    store = json.load(open(store_p, encoding="utf-8")) if os.path.exists(store_p) else {"articles": []}
+    have = {a["url"]: a for a in store["articles"]}
+    if track.USE_CACHE:
+        have = {}
+    added = 0
+    for src in cfg["sources"]:
+        print("·", src["name"])
+        links = list_links(src)
+        cand = [(u, t) for u, t in links if u not in have and prefilter(t, src)][:cfg["max_new_per_source"]]
+        print(f"   {len(links)} links, {len(cand)} nieuw om te lezen")
+        for url, ltitle in cand:
+            md = track.fetch(url, extra=["--full-page"] if src.get("full_page") else None)
+            art = parse_article(md, src, url) if md else None
+            if not art:
+                continue
+            text = " ".join(b.get("x", "") for b in art["blocks"])
+            via = None
+            if src.get("follow_more") and art["more"] and len(text.split()) < 150:
+                full = follow(art["more"])
+                if full:
+                    via = {"name": (art["origin"] or {}).get("name") or urllib.parse.urlparse(art["more"]).netloc, "url": art["more"]}
+                    art["blocks"] = [b for b in art["blocks"]] + [{"t": "sep"}] + full["blocks"]
+                    art["imgs"] = art["imgs"] or full["imgs"]
+                    art["author"] = art["author"] or full["author"]
+                    text = " ".join(b.get("x", "") for b in art["blocks"])
+            if not relevant(art["title"], text, src):
+                continue
+            a = {"id": src["id"] + "-" + hashlib.sha1(url.encode()).hexdigest()[:10], "source": src["id"],
+                 "source_name": src["name"], "url": url, "title": art["title"], "date": art["date"],
+                 "author": art["author"], "tags": tags_for(art["title"], text, src),
+                 "lead": art["imgs"][0] if art["imgs"] else None, "blocks": art["blocks"],
+                 "words": len(text.split()), "origin": via or art["origin"], "fetched": TODAY}
+            have[url] = a
+            added += 1
+            print("   +", a["title"][:80])
+    arts = sorted(have.values(), key=lambda a: (a.get("date") or a["fetched"], a["fetched"]), reverse=True)[:cfg["keep"]]
+    json.dump({"updated": TODAY, "articles": arts}, open(store_p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    # opruimen: afbeeldingen die bij geen bericht meer horen
+    used = {b["src"].split("/")[-1] for a in arts for b in a["blocks"] if b.get("t") == "img"} | \
+           {a["lead"].split("/")[-1] for a in arts if a.get("lead")}
+    if os.path.isdir(IMG):
+        for f in os.listdir(IMG):
+            if f not in used:
+                os.remove(os.path.join(IMG, f))
+    print(f"\nNieuws {TODAY}: {added} nieuw · {len(arts)} berichten bewaard")
+
+
+if __name__ == "__main__":
+    main()

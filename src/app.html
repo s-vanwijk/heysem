@@ -262,6 +262,29 @@ select{appearance:none;padding-right:40px;background-image:url("data:image/svg+x
 .scrim{display:none}
 
 /* market intelligence */
+.nwbar{gap:12px}
+.nwgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:22px}
+.nwc{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden;text-decoration:none;color:var(--ink);display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
+.nwc:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.nwc img,.nwc .noimg{width:100%;aspect-ratio:16/9;object-fit:cover;background:var(--surface-2);display:grid;place-items:center;color:var(--muted)}
+.nwb{padding:18px 22px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.nwb h3{font-size:19px;font-weight:600;line-height:1.25}
+.nwb p{color:var(--muted);font-size:15px}
+.nwb .tags{margin-top:auto}
+.nwm{display:flex;flex-wrap:wrap;gap:6px 14px;color:var(--muted);font-size:14px;align-items:center}
+.nwm span:first-child{font-weight:600;color:var(--ink)}
+.art{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);padding:clamp(22px,4vw,56px);max-width:860px;width:100%;align-self:center;display:flex;flex-direction:column;gap:16px}
+.art h1{font-size:clamp(28px,3.4vw,42px);font-weight:700}
+.art .by{color:var(--muted)}
+.art figure{margin:8px 0;display:grid;gap:6px}
+.art figure img{width:100%;height:auto;border-radius:var(--r-md);display:block}
+.art figcaption{font-size:14px;color:var(--muted)}
+.art .body{display:flex;flex-direction:column;gap:14px;font-size:17px;line-height:1.7}
+.art .body h3{font-size:20px;font-weight:600;margin-top:10px}
+.art .body ul{margin:0;padding-left:22px;display:grid;gap:6px}
+.art hr{border:0;border-top:1px solid var(--line);margin:10px 0;width:100%}
+.credit{border-top:1px solid var(--line);padding-top:18px;display:grid;gap:10px;font-size:15px}
+.credit span{color:var(--muted)}
 .mi-stats{grid-template-columns:repeat(5,minmax(0,1fr))!important}
 .stat.ax{border-color:var(--ax-blue);border-width:2px}.stat.ax b{color:var(--ax-blue)}
 .axm{width:12px;height:16px;vertical-align:-2px;margin-right:6px}
@@ -512,6 +535,18 @@ select{appearance:none;padding-right:40px;background-image:url("data:image/svg+x
    </div>
    </div>
    <div class="misub" data-mi="ras" id="miRas"></div>
+   <div class="misub" data-mi="nieuws">
+    <a class="back" href="#market"><svg class="i"><use href="#i-down"/></svg>Market Intelligence</a>
+    <div class="phead"><h1 data-t="nw.t"></h1><p data-t="nw.s"></p></div>
+    <div class="mi-meta" id="nwMeta"></div>
+    <div class="panel nwbar">
+     <div class="mi-f"><input type="search" id="nwQ" data-ph="nw.q" aria-label="Zoek"><select id="nwSrc" aria-label="Bron"></select></div>
+     <div class="chips" id="nwTags"></div>
+    </div>
+    <div class="nwgrid" id="nwList"></div>
+    <div class="row"><button class="pill ghost sm" id="nwMore"><span></span><span class="dot"><svg class="i"><use href="#i-down"/></svg></span></button></div>
+   </div>
+   <div class="misub" data-mi="bericht" id="nwArt"></div>
   </section>
 
   <!-- SOCIAL -->
@@ -844,7 +879,7 @@ function apply(){
  $('#pKind').innerHTML=opts(t('kinds'),$('#pKind').value||0);
  $('#pHook').innerHTML=opts(t('hooks'),$('#pHook').value||0);
  $('#vSt').innerHTML=opts(t('vsts'),$('#vSt').value||0);
- renderMods();renderPH();renderMI();renderHub();renderChips();renderAdvice();renderFmts();renderTpls();renderThemes();renderFws();renderBrand();renderAxia();renderTabs();renderVO();greet();route();drawAll();renderSlides();
+ renderMods();renderPH();renderMI();renderHub();if(location.hash.startsWith('#market/nieuws'))renderNews();renderChips();renderAdvice();renderFmts();renderTpls();renderThemes();renderFws();renderBrand();renderAxia();renderTabs();renderVO();greet();route();drawAll();renderSlides();
 }
 
 function renderMods(){
@@ -860,7 +895,9 @@ function renderPH(){
 
 /* ---------- Market Intelligence: concurrent tomatenaanbod ---------- */
 const MI=/*MI_DATA*/null;
-Object.assign(T.nl,{'mi.hubS':'Markt, concurrenten en trends op één plek.','mi.rasT':'Concurrentrassen','mi.hubRas':'Tomatenaanbod van concurrenten, met details en wijzigingen.','mi.open':'Openen','mi.vC':'Overzicht','mi.vX':'Details',
+Object.assign(T.nl,{'nw.t':'Nieuws','nw.s':'Tomaten, telers, kassenbouw en concurrenten. Volledige berichten met bron.','nw.hub':'Volledige berichten over tomaten, telers, kassenbouw en concurrenten.','nw.n':'berichten','nw.q':'Zoek in nieuws','nw.allSrc':'Alle bronnen','nw.all':'Alles','nw.by':'Door','nw.src':'Bron','nw.orig':'Lees bij de bron','nw.via':'Oorspronkelijk bericht','nw.more':'Meer berichten','nw.none':'Geen berichten gevonden.','nw.nf':'Bericht niet gevonden.','nw.min':'min lezen','nw.credit':'Overgenomen van','nw.new':'Nieuw',
+ntags:{tomato:'Tomaat',comp:'Concurrenten',grow:'Telers',green:'Kassenbouw',breed:'Veredeling & rassen',market:'Markt'},
+'mi.hubS':'Markt, concurrenten en trends op één plek.','mi.rasT':'Concurrentrassen','mi.hubRas':'Tomatenaanbod van concurrenten, met details en wijzigingen.','mi.open':'Openen','mi.vC':'Overzicht','mi.vX':'Details',
 'mi.c.color':'Kleur','mi.c.shape':'Vorm','mi.c.cult':'Teelt','mi.c.plant':'Groeikracht','mi.c.shelf':'Houdbaarheid','mi.c.harv':'Oogst',
 'mi.r.all':'Alle details','mi.r.res':'Resistenties','mi.r.tr':'Kenmerken','mi.r.props':'Eigenschappen','mi.r.cmp':'Vergelijkbare rassen','mi.r.cmpS':'Zelfde segment, gesorteerd op vergelijkbaar vruchtgewicht.','mi.r.hist':'Geschiedenis','mi.r.hist0':'Geen wijzigingen sinds de eerste meting.','mi.r.seen':'In beeld sinds','mi.r.nf':'Ras niet gevonden.','mi.r.w':'Vruchtgewicht','mi.hr':'Zeer resistent (HR)','mi.ir':'Gemiddeld resistent (IR)','mi.res':'Resistent',
 'mi.sub2':'Tomatenaanbod van concurrenten naast dat van Axia. Wat ze hebben en wat verandert.',
@@ -879,7 +916,9 @@ Object.assign(T.nl,{'mi.hubS':'Markt, concurrenten en trends op één plek.','mi
 'mi.noDetail':'Resistenties niet vermeld in de lijst.',
 segs:{snack:'Snack & cherry',cocktail:'Cocktail',truss:'Tros',plum:'Pruim',beef:'Vlees',round:'Rond los',rootstock:'Onderstam',other:'Overig'},
 fields:{segment:'segment',type:'type',harvest:'oogst',fruit_weight:'vruchtgewicht',color:'kleur',cultivation:'teelt',hr:'HR',ir:'IR',res:'resistenties',tobrfv:'ToBRFV',labels:'labels',new:'nieuw-label',tagline:'omschrijving',code:'code'}});
-Object.assign(T.en,{'mi.hubS':'Market, competitors and trends in one place.','mi.rasT':'Competitor varieties','mi.hubRas':'Competitors’ tomato offering, with details and changes.','mi.open':'Open','mi.vC':'Overview','mi.vX':'Details',
+Object.assign(T.en,{'nw.t':'News','nw.s':'Tomatoes, growers, greenhouse building and competitors. Full articles with source.','nw.hub':'Full articles on tomatoes, growers, greenhouse building and competitors.','nw.n':'articles','nw.q':'Search news','nw.allSrc':'All sources','nw.all':'All','nw.by':'By','nw.src':'Source','nw.orig':'Read at source','nw.via':'Original article','nw.more':'More articles','nw.none':'No articles found.','nw.nf':'Article not found.','nw.min':'min read','nw.credit':'Taken from','nw.new':'New',
+ntags:{tomato:'Tomato',comp:'Competitors',grow:'Growers',green:'Greenhouse building',breed:'Breeding & varieties',market:'Market'},
+'mi.hubS':'Market, competitors and trends in one place.','mi.rasT':'Competitor varieties','mi.hubRas':'Competitors’ tomato offering, with details and changes.','mi.open':'Open','mi.vC':'Overview','mi.vX':'Details',
 'mi.c.color':'Colour','mi.c.shape':'Shape','mi.c.cult':'Cultivation','mi.c.plant':'Vigour','mi.c.shelf':'Shelf life','mi.c.harv':'Harvest',
 'mi.r.all':'All details','mi.r.res':'Resistances','mi.r.tr':'Traits','mi.r.props':'Properties','mi.r.cmp':'Similar varieties','mi.r.cmpS':'Same segment, sorted by similar fruit weight.','mi.r.hist':'History','mi.r.hist0':'No changes since the first measurement.','mi.r.seen':'Tracked since','mi.r.nf':'Variety not found.','mi.r.w':'Fruit weight','mi.hr':'High resistance (HR)','mi.ir':'Intermediate (IR)','mi.res':'Resistant',
 'mi.sub2':'Competitors’ tomato offering next to Axia’s. What they have and what changes.',
@@ -945,16 +984,22 @@ function renderMI(){
 }
 
 function miRoute(p){
- const sub=p[0]==='rassen'?(p[1]?'ras':'rassen'):'hub';
+ const sub=p[0]==='rassen'?(p[1]?'ras':'rassen'):p[0]==='nieuws'?(p[1]?'bericht':'nieuws'):'hub';
  $$('#v-market [data-mi]').forEach(d=>d.classList.toggle('on',d.dataset.mi===sub));
  if(sub==='ras')renderRas(p.slice(1).join('/'));
+ if(sub==='nieuws')renderNews();
+ if(sub==='bericht')renderArt(p.slice(1).join('/'));
 }
 function renderHub(){
  if(!MI)return;const V=MI.varieties,L=lastLog();
- const soon=[['i-mi',{nl:'Marktrapporten',en:'Market reports'},{nl:'Rapporten en cijfers per markt.',en:'Reports and figures per market.'}],['i-spark',{nl:'Nieuws & trends',en:'News & trends'},{nl:'Wat er speelt in de sector.',en:'What is happening in the sector.'}]];
+ const soon=[['i-mi',{nl:'Marktrapporten',en:'Market reports'},{nl:'Rapporten en cijfers per markt.',en:'Reports and figures per market.'}]];
+ const NA=NEWS?.articles||[],nNew=NA.filter(a=>a.fetched===NEWS.updated).length;
  $('#miHub').innerHTML=`<a class="mod hubc" href="#market/rassen"><span class="tile t-sm"><svg class="i"><use href="#i-mi"/></svg></span><h3>${esc(t('mi.rasT'))}</h3><p>${esc(t('mi.hubRas'))}</p>
   <div class="tags"><span class="tag">${nf(V.length)} ${esc(t('mi.n'))}</span><span class="tag">${MI.competitors.filter(c=>V.some(v=>v.company===c.id)).length} ${esc(t('mi.sC'))}</span><span class="tag">${esc(t('mi.last'))}: ${esc(fmtD(MI.date))}</span>${L?`<span class="tag">${L.events.length} ${esc(t('mi.sCh'))}</span>`:''}</div>
   <span class="pill go"><span>${esc(t('mi.open'))}</span><span class="dot"><svg class="i"><use href="#i-arrow"/></svg></span></span></a>`+
+  `<a class="mod" href="#market/nieuws"><span class="tile t-mi"><svg class="i"><use href="#i-spark"/></svg></span><h3>${esc(t('nw.t'))}</h3><p>${esc(t('nw.hub'))}</p>
+  <div class="tags"><span class="tag">${nf(NA.length)} ${esc(t('nw.n'))}</span>${NEWS?`<span class="tag">${esc(t('mi.last'))}: ${esc(fmtD(NEWS.updated))}</span>`:''}</div>
+  <span class="pill ghost sm go"><span>${esc(t('mi.open'))}</span><span class="dot"><svg class="i"><use href="#i-arrow"/></svg></span></span></a>`+
   soon.map(([ic,n,d])=>`<div class="mod"><span class="tile t-mi"><svg class="i"><use href="#${ic}"/></svg></span><h3>${esc(n[lang])}</h3><p>${esc(d[lang])}</p><span class="soon">${esc(t('soon'))}</span></div>`).join('');
 }
 const resChips=a=>(a||[]).map(c=>`<span class="code${/^tobrfv/i.test(c)?' tb':''}">${esc(c)}</span>`).join('');
@@ -1030,6 +1075,65 @@ Return JSON: {"insights":[{"title":"...","text":"..."}]}`;
  const r=await ask(prompt,$('#miAi'),out,$('#miErr'));
  if(r)out.innerHTML=(r.insights||[]).map(i=>`<div><b>${esc(i.title)}</b><p>${esc(i.text)}</p></div>`).join('');
 };
+
+
+/* ---------- Market Intelligence: nieuws ---------- */
+const NEWS=/*NEWS_DATA*/null;
+const nf2={q:'',src:'',tag:''};let nwLim=12;
+const artDate=a=>a.date?fmtD(a.date):fmtD(a.fetched);
+const excerpt=a=>{const p=(a.blocks||[]).find(b=>b.t==='p'&&b.x.length>60);return p?p.x.replace(/\*\*|_/g,'').slice(0,200)+(p.x.length>200?'…':''):''};
+const mdx=s=>esc(s).replace(/\*\*([^*]+)\*\*/g,'<b>$1</b>').replace(/(^|\s)_([^_]+)_(?=\s|$|[.,;:])/g,'$1<i>$2</i>');
+function nwRows(){
+ const q=nf2.q.toLowerCase();
+ return (NEWS?.articles||[]).filter(a=>(!nf2.src||a.source===nf2.src)&&(!nf2.tag||(a.tags||[]).includes(nf2.tag))&&
+  (!q||(a.title+' '+(a.blocks||[]).map(b=>b.x||'').join(' ')).toLowerCase().includes(q)));
+}
+function renderNews(){
+ if(!NEWS){$('#nwList').innerHTML=`<div class="empty">${esc(t('nw.none'))}</div>`;return}
+ const A=NEWS.articles,srcs=[...new Map(A.map(a=>[a.source,a.source_name])).entries()];
+ $('#nwMeta').innerHTML=`<span><i class="live"></i>${esc(t('mi.last'))}: ${esc(fmtD(NEWS.updated))}</span><span>${nf(A.length)} ${esc(t('nw.n'))}</span>`;
+ $('#nwSrc').innerHTML=`<option value="">${esc(t('nw.allSrc'))}</option>`+srcs.map(([id,n])=>`<option value="${id}"${nf2.src===id?' selected':''}>${esc(n)}</option>`).join('');
+ const tg=Object.keys(t('ntags')).filter(k=>A.some(a=>(a.tags||[]).includes(k)));
+ $('#nwTags').innerHTML=[['',t('nw.all')],...tg.map(k=>[k,t('ntags')[k]])].map(([k,n])=>`<button class="chip" data-ntag="${k}" aria-pressed="${nf2.tag===k}">${esc(n)}</button>`).join('');
+ const R=nwRows();
+ $('#nwList').innerHTML=R.length?R.slice(0,nwLim).map(a=>`<a class="nwc" href="#market/nieuws/${encodeURIComponent(a.id)}">
+  ${a.lead?`<img src="${esc(a.lead)}" alt="" loading="lazy">`:`<div class="noimg"><svg class="i"><use href="#i-spark"/></svg></div>`}
+  <div class="nwb"><div class="nwm"><span>${esc(a.source_name)}</span><span>${esc(artDate(a))}</span>${a.fetched===NEWS.updated?`<span class="bd new">${esc(t('nw.new'))}</span>`:''}</div>
+  <h3>${esc(a.title)}</h3><p>${esc(excerpt(a))}</p>
+  <div class="tags">${(a.tags||[]).map(k=>`<span class="tag">${esc(t('ntags')[k]||k)}</span>`).join('')}</div></div></a>`).join(''):`<div class="empty">${esc(t('nw.none'))}</div>`;
+ $('#nwMore').hidden=R.length<=nwLim;$('#nwMore span').textContent=`${t('nw.more')} (${nf(R.length-nwLim)})`;
+}
+function renderArt(id){
+ const el=$('#nwArt'),back=`<a class="back" href="#market/nieuws"><svg class="i"><use href="#i-down"/></svg>${esc(t('nw.t'))}</a>`;
+ const a=NEWS?.articles.find(x=>x.id===id);
+ if(!a){el.innerHTML=back+`<div class="empty">${esc(t('nw.nf'))}</div>`;return}
+ const leadInBody=(a.blocks||[]).some(b=>b.t==='img'&&b.src===a.lead);
+ let html='',list=[];
+ const flush=()=>{if(list.length){html+=`<ul>${list.join('')}</ul>`;list=[]}};
+ for(const b of a.blocks||[]){
+  if(b.t==='li'){list.push(`<li>${mdx(b.x)}</li>`);continue}flush();
+  if(b.t==='p')html+=`<p>${mdx(b.x)}</p>`;
+  else if(b.t==='h')html+=`<h3>${esc(b.x)}</h3>`;
+  else if(b.t==='img')html+=`<figure><img src="${esc(b.src)}" alt="" loading="lazy">${b.cap?`<figcaption>${esc(b.cap)}</figcaption>`:''}</figure>`;
+  else if(b.t==='sep')html+=`<hr>`;
+ }
+ flush();
+ const mins=Math.max(1,Math.round((a.words||0)/220));
+ el.innerHTML=back+`<article class="art">
+  <div class="nwm"><span>${esc(a.source_name)}</span><span>${esc(artDate(a))}</span><span>${mins} ${esc(t('nw.min'))}</span></div>
+  <h1>${esc(a.title)}</h1>
+  ${a.author?`<p class="by">${esc(t('nw.by'))} ${esc(a.author)}</p>`:''}
+  <div class="tags">${(a.tags||[]).map(k=>`<span class="tag">${esc(t('ntags')[k]||k)}</span>`).join('')}</div>
+  ${a.lead&&!leadInBody?`<figure class="lead"><img src="${esc(a.lead)}" alt=""></figure>`:''}
+  <div class="body">${html}</div>
+  <div class="credit"><b>${esc(t('nw.src'))}</b><span>${esc(t('nw.credit'))} ${esc(a.source_name)}${a.author?` · ${esc(a.author)}`:''}${a.origin?` · ${esc(t('nw.via'))}: ${esc(a.origin.name)}`:''}</span>
+   <div class="row"><a class="pill sm" href="${esc(a.url)}" target="_blank" rel="noopener"><span>${esc(t('nw.orig'))}</span><span class="dot"><svg class="i"><use href="#i-arrow"/></svg></span></a>${a.origin?`<a class="pill ghost sm" href="${esc(a.origin.url)}" target="_blank" rel="noopener"><span>${esc(a.origin.name)}</span><span class="dot"><svg class="i"><use href="#i-arrow"/></svg></span></a>`:''}</div></div>
+ </article>`;
+}
+$('#nwQ').addEventListener('input',e=>{nf2.q=e.target.value;nwLim=12;renderNews()});
+$('#nwSrc').addEventListener('change',e=>{nf2.src=e.target.value;nwLim=12;renderNews()});
+$('#nwTags').addEventListener('click',e=>{const b=e.target.closest('[data-ntag]');if(!b)return;nf2.tag=b.dataset.ntag;nwLim=12;renderNews()});
+$('#nwMore').onclick=()=>{nwLim+=12;renderNews()};
 
 /* routing */
 const VIEWS=['home','power-bi','market','social'];
