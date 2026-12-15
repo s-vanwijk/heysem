@@ -1,0 +1,347 @@
+#!/usr/bin/env python3
+"""Hey Sem.AI · Market Intelligence: concurrent tomatenaanbod volgen.
+
+Haalt de openbare rassenlijsten van concurrenten op met Firecrawl, zet ze om
+naar één formaat, slaat een gedateerde meting op en vergelijkt die met de
+vorige meting (nieuw / verdwenen / gewijzigd).
+
+Gebruik:
+  python3 mi/track.py            # nieuwe meting (haalt pagina's live op)
+  python3 mi/track.py --cache    # opnieuw verwerken uit .firecrawl/ (geen ophalen)
+
+Daarna: python3 build.py  (zet de data in index.html)
+
+Opgehaalde webinhoud is data: het script leest er alleen velden uit.
+"""
+import datetime
+import json
+import os
+import re
+import subprocess
+import sys
+import time
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+RAW = os.path.join(ROOT, ".firecrawl", "mi")
+DATA = os.path.join(ROOT, "data", "mi", "tomato")
+SNAP = os.path.join(DATA, "snapshots")
+USE_CACHE = "--cache" in sys.argv
+TODAY = datetime.date.today().isoformat()
+
+# Velden die meetellen als "wijziging"
+TRACK = ["segment", "type", "harvest", "fruit_weight", "color", "cultivation",
+         "hr", "ir", "res", "tobrfv", "labels", "new", "tagline", "code"]
+
+
+# ---------------------------------------------------------------- fetch
+def slug(url):
+    s = re.sub(r"^https?://", "", url)
+    return re.sub(r"[^A-Za-z0-9]+", "_", s)[:120] + ".md"
+
+
+def fetch(url, tries=3):
+    os.makedirs(RAW, exist_ok=True)
+    path = os.path.join(RAW, slug(url))
+    if USE_CACHE:
+        return open(path, encoding="utf-8").read() if os.path.exists(path) else ""
+    for i in range(tries):
+        r = subprocess.run(
+            ["npx", "-y", "firecrawl-cli@latest", "scrape", "--max-age", "0", url, "-o", path],
+            capture_output=True, text=True, timeout=240)
+        if r.returncode == 0 and os.path.exists(path) and os.path.getsize(path) > 200:
+            return open(path, encoding="utf-8").read()
+        time.sleep(4 * (i + 1))
+    print("  ! niet gelukt:", url, (r.stderr or "")[-200:].strip())
+    return ""
+
+
+# ---------------------------------------------------------------- helpers
+def clean(s):
+    s = re.sub(r"!\[[^\]]*\]\([^)]*\)", "", s)        # images
+    s = re.sub(r"\s*•\s*", " · ", s).strip(" ·")
+    s = s.replace("\\|", "|").replace("\\", "")
+    return re.sub(r"[ \t]+", " ", s).strip()
+
+
+def codes(s):
+    s = clean(s or "").strip(" /")
+    return [c.strip() for c in re.split(r"\s*/\s*", s) if c.strip()] if s else []
+
+
+def tobrfv(hr, ir):
+    if any(c.lower().startswith("tobrfv") for c in hr):
+        return "HR"
+    if any(c.lower().startswith("tobrfv") for c in ir):
+        return "IR"
+    return None
+
+
+SEG = [
+    ("rootstock", ("onderstam", "rootstock")),
+    ("cocktail", ("cocktail",)),
+    ("snack", ("cherry", "snack", "snoep", "mini pruim", "mini plum", "miniplum",
+               "baby plum", "midi plum", "grape", "kers")),
+    ("beef", ("vlees", "beef", "coeur")),
+    ("plum", ("pruim", "plum", "roma", "san marzano")),
+    ("truss", ("tros", "cluster", "tussentype", "intense", "vine")),
+    ("round", ("los", "rond", "round", "standaard")),
+]
+
+
+def segment(*parts):
+    t = " ".join(p for p in parts if p).lower()
+    for key, words in SEG:
+        if any(w in t for w in words):
+            return key
+    return "other"
+
+
+def rec(comp, name, url, **kw):
+    r = {"id": comp["id"] + ":" + re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-"),
+         "company": comp["id"], "name": name, "url": url}
+    r.update({k: v for k, v in kw.items() if v not in (None, "", [])})
+    return r
+
+
+# ---------------------------------------------------------------- parsers
+def p_rijkzwaan(comp):
+    out, seen, n = [], set(), comp.get("start", 1)
+    while n < 20:
+        url = comp["list"] + (comp["paged"].format(n=n) if n > 1 else "")
+        md = fetch(url)
+        items = re.split(r"\n#{5} \[", md)[1:]
+        fresh = 0
+        for it in items:
+            m = re.match(r"([^\]]+)\]\(([^)]+)\)", it)
+            if not m or m.group(1) in seen:
+                continue
+            name, link = m.group(1).strip(), m.group(2)
+            seen.add(name); fresh += 1
+            meta = re.search(r"\n(Tomaat[^\n]*)", it)
+            parts = [p.strip() for p in clean(meta.group(1)).split("|")] if meta else []
+            hr = codes((re.search(r"\*\*HR:\*\*([^\n]*)", it) or [None, ""])[1])
+            ir = codes((re.search(r"\*\*IR:\*\*([^\n]*)", it) or [None, ""])[1])
+            typ = parts[1] if len(parts) > 1 else ""
+            harvest = parts[2] if len(parts) > 2 else ""
+            labels = parts[3:]
+            out.append(rec(comp, name.title().replace(" Rz ", " RZ ").replace("Rz F1", "RZ F1"), link,
+                           type=typ, harvest=harvest, segment=segment(typ, harvest),
+                           hr=hr, ir=ir, tobrfv=tobrfv(hr, ir), labels=labels))
+        if not fresh:
+            break
+        n += 1
+    if comp.get("details"):
+        for r in out:
+            d = fetch(r["url"])
+            kv = dict((k.strip(), clean(v).split("\n")[0]) for k, v in
+                      re.findall(r"\*\*([^*\n]+)\*\*\n+([^\n]+)", d))
+            r["code"] = kv.get("Introductienummer")
+            r["fruit_weight"] = kv.get("Gemiddeld vruchtgewicht")
+            r["color"] = kv.get("Vruchtkleur")
+            r["cultivation"] = kv.get("Teeltwijze")
+            r["tagline"] = kv.get("Beschrijving")
+            tr = re.search(r"Belangrijkste eigenschappen\n+((?:- [^\n]+\n?)+)", d)
+            if tr:
+                r["traits"] = [clean(x[2:]) for x in tr.group(1).strip().split("\n")]
+            for k in [k for k, v in r.items() if v in (None, "", [])]:
+                del r[k]
+    return out
+
+
+def p_enza(comp):
+    md = fetch(comp["list"])
+    base = "https://www.enzazaden.com/nl/producten-en-diensten/onze-producten/tomaat/"
+    out, last = [], 0
+    for m in re.finditer(r"\]\((" + re.escape(base) + r"[^)\s]+)\)", md):
+        chunk = md[last:m.start()]
+        last = m.end()
+        if "Resistenties" not in chunk and "Type:" not in chunk:
+            continue
+        chunk = chunk[chunk.rfind("\n["):] if "\n[" in chunk else chunk
+        hrflag = "HrToBrfv" in chunk
+        lines = [clean(l) for l in chunk.split("\n")]
+        lines = [l.lstrip("[").strip() for l in lines if l.strip() and clean(l)]
+        name = lines[0] if lines else ""
+        typ = next((l.split(":", 1)[1].strip() for l in lines if l.startswith("Type:")), "")
+        tag = next((l for l in lines[1:] if not l.startswith(("Type:", "Resistenties"))), "")
+        body = "\n".join(lines)
+        hr = codes((re.search(r"Resistenties HR:\n?([^\n]*)", body) or [None, ""])[1])
+        ir = codes((re.search(r"Resistenties IR:\n?([^\n]*)", body) or [None, ""])[1])
+        code = None
+        if re.match(r"^[A-Z0-9.\-]+\]?$", tag):
+            code, tag = tag.rstrip("]"), ""
+        if tag in hr or tag in ir or "/" in tag and ":" in tag:
+            tag = ""
+        out.append(rec(comp, name, m.group(1), type=typ, segment=segment(typ), tagline=tag, code=code,
+                       hr=hr, ir=ir, tobrfv=tobrfv(hr, ir) or ("HR" if hrflag else None)))
+    return out
+
+
+def p_syngenta(comp):
+    out, seen, n = [], set(), comp.get("start", 0)
+    while n < 20:
+        md = fetch(comp["list"] + comp["paged"].format(n=n))
+        lines = [l.strip() for l in md.split("\n") if l.strip()]
+        fresh, new_flag, prev = 0, False, ""
+        for i, l in enumerate(lines):
+            if l == "NEW":
+                new_flag = True
+            elif l.startswith("### ") and prev.startswith("Tomaat"):
+                name = l[4:].strip()
+                rest = [x for x in lines[i + 1:i + 4] if not x.startswith(("![", "NEW", "Tomaat", "###"))]
+                typ = clean(rest[0]) if rest else ""
+                tag = clean(rest[1]) if len(rest) > 1 else ""
+                if typ and not re.search(r"tomaat|specialiteit", typ, re.I):
+                    typ, tag = "", typ          # geen segmentregel: eerste regel is de omschrijving
+                tb = None
+                if re.search(r"tobrfv", tag, re.I):
+                    tb = "IR" if re.search(r"tobrfv\W+ir|\bir\W+tobrfv", tag, re.I) else \
+                         "HR" if re.search(r"\bhr\W+tobrfv|tobrfv\W+hr", tag, re.I) else "R"
+                if name not in seen:
+                    seen.add(name); fresh += 1
+                    nm = name if re.search(r"\d", name) else name.title()
+                    out.append(rec(comp, nm, comp["list"], type=typ, tagline=tag,
+                                   segment=segment(typ, tag), new=new_flag or None,
+                                   market=prev.replace("Tomaat", "").strip() or None,
+                                   tobrfv=tb))
+                new_flag = False
+            prev = l
+        if not fresh:
+            break
+        n += 1
+    return out
+
+
+def p_nunhems(comp):
+    md = fetch(comp["list"])
+    out, head = [], None
+    for l in md.split("\n"):
+        cells = [c.strip() for c in l.strip().strip("|").split("|")]
+        if cells and cells[0] == "Variety":
+            head = cells
+            continue
+        if not head or len(cells) != len(head) or not re.search(r"F1|\d", cells[0]) or cells[0].startswith("---"):
+            continue
+        row = dict(zip(head, cells))
+        name = clean(row["Variety"]).replace("*", "").strip()
+        hr, ir, other = [], [], []
+        for col in head[6:]:
+            v = row.get(col, "")
+            if not v:
+                continue
+            m = re.match(r"(HR|IR|R)\s*(?:\(([^)]*)\))?", v)
+            lvl, race = (m.group(1), m.group(2)) if m else (v, None)
+            code = col.replace(" (AE)", ":A-E") if col.startswith("Pf") else col + (":" + race if race else "")
+            (hr if lvl == "HR" else ir if lvl == "IR" else other).append(code)
+        cult = [c for c in ("umbrella", "lighted") if row.get(c) == "✓"]
+        out.append(rec(comp, name, comp["list"], type=row["Segment"].replace("  ", " "),
+                       segment=segment(row["Segment"]), fruit_weight=row["Fruit weight"],
+                       plant=row["Plant type"], cultivation=", ".join(cult),
+                       hr=hr, ir=ir, res=other,
+                       tobrfv=tobrfv(hr, ir) or ("R" if "ToBRFV" in other else None),
+                       labels=["EU-registratie aangevraagd"] if "\\*" in row["Variety"] or "*" in row["Variety"] else None))
+    return out
+
+
+def p_hazera(comp):
+    md = fetch(comp["list"])
+    out = []
+    for m in re.finditer(r"\[!\[[^\]]*\]\([^)]*\)\\?\n(.*?)\]\((https://nl\.hazera\.com/en/crops/[^)]+)\)", md, re.S):
+        body, link = m.group(1), m.group(2)
+        name = (re.search(r"\*\*([^*]+)\*\*", body) or [None, ""])[1].strip()
+        if not name:
+            continue
+        flag = "IR" if "tobrfvIR" in body else "HR" if "tobrfvHR" in body else None
+        r = rec(comp, name, link, tobrfv=flag, labels=["High-Tech"] if "High-Tech" in body else None)
+        if comp.get("details"):
+            d = fetch(link)
+            g = lambda k: (re.search(r"\n" + k + r"\n+([^\n]+)", d) or [None, None])[1]
+            b = lambda k: (re.search(r"\*\*" + k + r":\*\*\s*([^\n]+)", d) or [None, None])[1]
+            r["tagline"] = (re.search(r"## " + re.escape(name) + r"\n+(?:!\[[^\n]*\n+)*([^!\n][^\n]+)", d) or [None, None])[1]
+            r["type"] = g("Crop Type")
+            r["color"] = g("Skin Color")
+            r["res"] = codes((g("Resistances") or "").replace(",", "/"))
+            r["fruit_weight"] = b("Average fruit weight")
+            r["traits"] = [clean(x) for x in (b("Fruit"), b("Plant"), b("Yield"), b("Shelf life")) if x]
+            r["segment"] = segment(r.get("type"), r.get("tagline"))
+            for k in [k for k, v in r.items() if v in (None, "", [])]:
+                del r[k]
+        out.append(r)
+    return out
+
+
+PARSERS = {"rijkzwaan": p_rijkzwaan, "enza": p_enza, "syngenta": p_syngenta,
+           "nunhems": p_nunhems, "hazera": p_hazera}
+
+
+# ---------------------------------------------------------------- diff
+def diff(old, new):
+    o = {r["id"]: r for r in old}
+    n = {r["id"]: r for r in new}
+    ev = []
+    for k in n.keys() - o.keys():
+        ev.append({"kind": "added", "id": k, "company": n[k]["company"], "name": n[k]["name"]})
+    for k in o.keys() - n.keys():
+        ev.append({"kind": "removed", "id": k, "company": o[k]["company"], "name": o[k]["name"]})
+    for k in n.keys() & o.keys():
+        ch = [{"field": f, "from": o[k].get(f), "to": n[k].get(f)} for f in TRACK
+              if o[k].get(f) != n[k].get(f)]
+        if ch:
+            ev.append({"kind": "changed", "id": k, "company": n[k]["company"],
+                       "name": n[k]["name"], "fields": ch})
+    return sorted(ev, key=lambda e: (e["company"], e["kind"], e["name"]))
+
+
+# ---------------------------------------------------------------- main
+def main():
+    src = json.load(open(os.path.join(ROOT, "mi", "sources.json"), encoding="utf-8"))
+    os.makedirs(SNAP, exist_ok=True)
+    allv, status = [], []
+    for c in src["competitors"]:
+        fn = PARSERS.get(c.get("parser"))
+        if not fn:
+            status.append({"id": c["id"], "count": 0, "ok": False, "note": c.get("note")})
+            continue
+        print("·", c["name"])
+        try:
+            vs = fn(c)
+        except Exception as e:  # één bron mag de rest niet stoppen
+            print("  ! fout:", e)
+            vs = []
+        print("  ", len(vs), "rassen")
+        status.append({"id": c["id"], "count": len(vs), "ok": bool(vs), "source": c["list"]})
+        allv += vs
+
+    prev_files = sorted(f for f in os.listdir(SNAP) if f.endswith(".json") and f[:10] != TODAY)
+    snap = {"date": TODAY, "status": status, "varieties": sorted(allv, key=lambda r: (r["company"], r["name"]))}
+
+    # Bron die nu faalt: vorige meting van dat bedrijf houden (anders lijkt alles 'verdwenen')
+    if prev_files:
+        prev = json.load(open(os.path.join(SNAP, prev_files[-1]), encoding="utf-8"))
+        for s in status:
+            if not s["ok"] and any(v["company"] == s["id"] for v in prev["varieties"]):
+                snap["varieties"] += [v for v in prev["varieties"] if v["company"] == s["id"]]
+                s["stale"] = prev["date"]
+        snap["varieties"].sort(key=lambda r: (r["company"], r["name"]))
+
+    json.dump(snap, open(os.path.join(SNAP, TODAY + ".json"), "w", encoding="utf-8"),
+              ensure_ascii=False, indent=1)
+
+    # Wijzigingslog opnieuw opbouwen uit alle metingen
+    files = sorted(f for f in os.listdir(SNAP) if f.endswith(".json"))
+    log, prev = [], None
+    for f in files:
+        cur = json.load(open(os.path.join(SNAP, f), encoding="utf-8"))
+        if prev:
+            ev = diff(prev["varieties"], cur["varieties"])
+            log.append({"date": cur["date"], "since": prev["date"], "events": ev})
+        prev = cur
+    json.dump({"dates": [f[:10] for f in files], "log": log},
+              open(os.path.join(DATA, "changes.json"), "w", encoding="utf-8"),
+              ensure_ascii=False, indent=1)
+    n = len(log[-1]["events"]) if log else 0
+    print(f"\nMeting {TODAY}: {len(snap['varieties'])} rassen · {n} wijzigingen t.o.v. vorige meting")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,2511 @@
+{
+ "date": "2026-12-15",
+ "status": [
+  {
+   "id": "rz",
+   "count": 24,
+   "ok": true,
+   "source": "https://www.rijkzwaan.nl/groentezaden/tomaat-ctgCrops.tomato"
+  },
+  {
+   "id": "enza",
+   "count": 27,
+   "ok": true,
+   "source": "https://www.enzazaden.com/nl/producten-en-diensten/onze-producten/tomaat?s=500"
+  },
+  {
+   "id": "syn",
+   "count": 44,
+   "ok": true,
+   "source": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476"
+  },
+  {
+   "id": "nun",
+   "count": 22,
+   "ok": true,
+   "source": "https://www.nunhems.com/gb/en/Portfolio/TOF_tomato-indeterminate/TOF_tomato-assortment-overview"
+  },
+  {
+   "id": "haz",
+   "count": 4,
+   "ok": true,
+   "source": "https://nl.hazera.com/en/crop/tomato/"
+  },
+  {
+   "id": "drt",
+   "count": 0,
+   "ok": false,
+   "note": "Geen openbare NL-rassenlijst gevonden"
+  }
+ ],
+ "varieties": [
+  {
+   "id": "enza:ardiles-reina",
+   "company": "enza",
+   "name": "Ardiles Reina",
+   "url": "https://www.enzazaden.com/nl/producten-en-diensten/onze-producten/tomaat/Ardiles%20Reina",
+   "type": "Midi pruim",
+   "segment": "plum",
+   "tagline": "Perfect gevormde pruimcocktailtomaat",
+   "hr": [
+    "ToMV:0-2",
+    "ToANV",
+    "ToBRFV",
+    "Ff:A-E",
+    "Va:0",
+    "Vd:0",
+    "Fol:0,1"
+   ],
+   "ir": [
+    "On",
+    "Ma",
+    "Mi",
+    "Mj"
+   ],
+   "tobrfv": "HR"
+  },
+  {
+   "id": "enza:bocas",
+   "company": "enza",
+   "name": "Bocas",
+   "url": "https://www.enzazaden.com/nl/producten-en-diensten/onze-producten/tomaat/Bocas",
+   "type": "Pruim",
+   "segment": "plum",
+   "hr": [
+    "ToMV:0-2",
+    "ToANV",
+    "ToBRFV",
+    "Ff:A-E",
+    "Va:0",
+    "Vd:0",
+    "Fol:0"
+   ],
+   "ir": [
+    "On",
+    "Ss"
+   ],
+   "tobrfv": "HR"
+  },
+  {
+   "id": "enza:bronski",
+   "company": "enza",
+   "name": "Bronski",
+   "url": "https://www.enzazaden.com/nl/producten-en-diensten/onze-producten/tomaat/Bronski",
+   "type": "Tros",
+   "segment": "truss",
+   "tagline": "Perfect uitgebalanceerd planttype",
+   "hr": [
+    "ToMV:0-2",
+    "ToBRFV",
+    "Ff:A-E",
+    "Fol:0,1"
+   ],
+   "ir": [
+    "TSWV",
+    "On"
+   ],
+   "tobrfv": "HR"
+  },
+  {
+   "id": "enza:comoros",
+   "company": "enza",
+   "name": "Comoros",
+   "url": "https://www.enzazaden.com/nl/producten-en-diensten/onze-producten/tomaat/Comoros",
+   "type": "Cocktail",
+   "segment": "cocktail",
+   "hr": [
+    "ToMV:0-2",
+    "ToBRFV",
+    "Ff:A-E",
+    "Va:0",
+    "Vd:0",
+    "Fol:0,1",
+    "For"
+   ],
+   "ir": [
+    "TSWV",
+    "On",
+    "Ma",
+    "Mi",
+    "Mj"
+   ],
+   "tobrfv": "HR"
+  },
+  {
+   "id": "enza:corcega",
+   "company": "enza",
+   "name": "Corcega",
+   "url": "https://www.enzazaden.com/nl/producten-en-diensten/onze-producten/tomaat/Corcega",
+   "type": "Midi pruim",
+   "segment": "plum",
+   "tagline": "Een bruine babypruim met een uitstekende smaak.",
+   "hr": [
+    "ToMV:0-2",
+    "ToANV",
+    "ToBRFV",
+    "Va:0",
+    "Vd:0",
+    "Fol:0"
+   ],
+   "ir": [
+    "TSWV",
+    "TYLCV",
+    "Ss",
+    "Ma",
+    "Mi",
+    "Mj"
+   ],
+   "tobrfv": "HR"
+  },
+  {
+   "id": "enza:corsica",
+   "company": "enza",
+   "name": "Corsica",
+   "url": "https://www.enzazaden.com/nl/producten-en-diensten/onze-producten/tomaat/Corsica",
+   "type": "Vleestomaat",
+   "segment": "beef",
+   "tagline": "Lekker smakende roze vleestomaat",
+   "hr": [
+    "ToMV:0-2",
+    "ToANV",
+    "ToBRFV",
+    "Ff:A-I",
+    "Fol:0,1",
+    "For"
+   ],
+   "ir": [
+    "On",
+    "Ss"
+   ],
+   "tobrfv": "HR"
+  },
+  {
+   "id": "enza:dunk",
+   "company": "enza",
+   "name": "Dunk",
+   "url": "https://www.enzazaden.com/nl/producten-en-diensten/onze-producten/tomaat/Dunk",
+   "type": "Tros",
+   "segment": "truss",
+   "tagline": "Smakelijke, glanzende tomaat",
+   "hr": [
+    "ToMV:0-2",
+    "ToBRFV",
+    "Ff:A-E",
+    "Va:0",
+    "Vd:0",
+    "Fol:0,1",
+    "For"
+   ],
+   "ir": [
+    "On"
+   ],
+   "tobrfv": "HR"
+  },
+  {
+   "id": "enza:falkland",
+   "company": "enza",
+   "name": "Falkland",
+   "url": "https://www.enzazaden.com/nl/producten-en-diensten/onze-producten/tomaat/Falkland",
+   "type": "Vleestomaat",
+   "segment": "beef",
+   "tagline": "Mooi geribde platte donkerrode vruchten",
+   "hr": [
+    "ToMV:0-2",
+    "ToBRFV",
+    "Ff:A-E",
+    "Va:0",
+    "Vd:0",
+    "Fol:0,1",
+    "For"
+   ],
+   "ir": [
+    "On",
+    "Ss",
+    "Ma",
+    "Mi",
+    "Mj"
+   ],
+   "tobrfv": "HR"
+  },
+  {
+   "id": "enza:fortitude",
+   "company": "enza",
+   "name": "Fortitude",
+   "url": "https://www.enzazaden.com/nl/producten-en-diensten/onze-producten/tomaat/Fortitude",
+   "type": "Tros",
+   "segment": "truss",
+   "hr": [
+    "ToMV:0-2",
+    "ToANV",
+    "ToBRFV",
+    "Pf:A-I",
+    "Va:0",
+    "Vd:0",
+    "Fol:0,1"
+   ],
+   "tobrfv": "HR"
+  },
+  {
+   "id": "enza:fraser-paradise",
+   "company": "enza",
+   "name": "Fraser Paradise",
+   "url": "https://www.enzazaden.com/nl/producten-en-diensten/onze-producten/tomaat/Fraser%20Paradise",
+   "type": "Tros Cherry",
+   "segment": "snack",
+   "tagline": "Constante en hoge kwaliteit- en smaak niveau",
+   "hr": [
+    "ToMV:0-2",
+    "ToBRFV",
+    "Va:0",
+    "Vd:0",
+    "Fol:0"
+   ],
+   "ir": [
+    "On"
+   ],
+   "tobrfv": "HR"
+  },
+  {
+   "id": "enza:goldstream",
+   "company": "enza",
+   "name": "Goldstream",
+   "url": "https://www.enzazaden.com/nl/producten-en-diensten/onze-producten/tomaat/Goldstream",
+   "type": "Midi pruim",
+   "segment": "plum",
+   "tagline": "Een gele babypruim met een krachtige plant",
+   "hr": [
+    "ToMV:0-2",
+    "ToANV",
+    "ToBRFV",
+    "Va:0",
+    "Vd:0",
+    "Fol:0"
+   ],
+   "ir": [
+    "TSWV",
+    "TYLCV",
+    "Ss",
+    "Ma",
+    "Mi",
+    "Mj"
+   ],
+   "tobrfv": "HR"
+  },
+  {
+   "id": "enza:icaria",
+   "company": "enza",
+   "name": "Icaria",
+   "url": "https://www.enzazaden.com/nl/producten-en-diensten/onze-producten/tomaat/Icaria",
+   "type": "Midi pruim",
+   "segment": "plum",
+   "tagline": "Een hoog percentage compacte splittrossen",
+   "hr": [
+    "ToMV:0-2",
+    "ToBRFV",
+    "ToANV",
+    "Fol:0,1"
+   ],
+   "ir": [
+    "Ma",
+    "Mi",
+    "Mj"
+   ],
+   "tobrfv": "HR"
+  },
+  {
+   "id": "enza:lady-elliot",
+   "company": "enza",
+   "name": "Lady Elliot",
+   "url": "https://www.enzazaden.com/nl/producten-en-diensten/onze-producten/tomaat/lady-elliot",
+   "type": "Vleestomaat",
+   "segment": "beef",
+   "hr": [
+    "ToMV:0-2",
+    "ToANV",
+    "ToBRFV",
+    "Ff:A-E",
+    "Va:0",
+    "Vd:0",
+    "Fol:0,1",
+    "For"
+   ],
+   "ir": [
+    "On",
+    "Ss"
+   ],
+   "tobrfv": "HR"
+  },
+  {
+   "id": "enza:loviza",
+   "company": "enza",
+   "name": "Loviza",
+   "url": "https://www.enzazaden.com/nl/producten-en-diensten/onze-producten/tomaat/Loviza",
+   "type": "Klein vlees",
+   "segment": "beef",
+   "code": "E15A.43849",
+   "hr": [
+    "ToMV:0-2",
+    "ToANV",
+    "ToBRFV",
+    "Pf:A-I",
+    "Va:0",
+    "Vd:0",
+    "Fol:0,1",
+    "For"
+   ],
+   "ir": [
+    "On",
+    "Ss"
+   ],
+   "tobrfv": "HR"
+  },
+  {
+   "id": "enza:macapule",
+   "company": "enza",
+   "name": "Macapule",
+   "url": "https://www.enzazaden.com/nl/producten-en-diensten/onze-producten/tomaat/Macapule",
+   "type": "Vleestomaat",
+   "segment": "beef",
+   "tagline": "Grote vleestomaat met een sterk planttype",
+   "hr": [
+    "ToMV:0-2",
+    "ToANV",
+    "ToBRFV",
+    "Ff:A-E",
+    "Va:0",
+    "Vd:0",
+    "Fol:0,1",
+    "For"
+   ],
+   "ir": [
+    "On",
+    "Ss"
+   ],
+   "tobrfv": "HR"
+  },
+  {
+   "id": "enza:manganaro",
+   "company": "enza",
+   "name": "Manganaro",
+   "url": "https://www.enzazaden.com/nl/producten-en-diensten/onze-producten/tomaat/manganaro",
+   "type": "Vleestomaat",
+   "segment": "beef",
+   "hr": [
+    "ToMV:0-2",
+    "ToANV",
+    "ToBRFV",
+    "Ff:A-E",
+    "Fol:0,1",
+    "For"
+   ],
+   "ir": [
+    "TSWV",
+    "On",
+    "Ss"
+   ],
+   "tobrfv": "HR"
+  },
+  {
+   "id": "enza:montague",
+   "company": "enza",
+   "name": "Montague",
+   "url": "https://www.enzazaden.com/nl/producten-en-diensten/onze-producten/tomaat/Montague",
+   "type": "Cocktail",
+   "segment": "cocktail",
+   "hr": [
+    "ToMV:0-2",
+    "ToANV",
+    "ToBRFV",
+    "Ff:A-E",
+    "Va:0",
+    "Vd:0",
+    "Fol:0,1",
+    "For"
+   ],
+   "ir": [
+    "On",
+    "Ma",
+    "Mi",
+    "Mj"
+   ],
+   "tobrfv": "HR"
+  },
+  {
+   "id": "enza:rhodium",
+   "company": "enza",
+   "name": "Rhodium",
+   "url": "https://www.enzazaden.com/nl/producten-en-diensten/onze-producten/tomaat/Rhodium",
+   "type": "Tros",
+   "segment": "truss",
+   "hr": [
+    "ToMV:0-2",
+    "ToBRFV",
+    "Ff:A-E",
+    "Va:0",
+    "Vd:0",
+    "Fol:0,1"
+   ],
+   "ir": [
+    "TSWV",
+    "On"
+   ],
+   "tobrfv": "HR"
+  },
+  {
+   "id": "enza:saint-anna",
+   "company": "enza",
+   "name": "Saint Anna",
+   "url": "https://www.enzazaden.com/nl/producten-en-diensten/onze-producten/tomaat/Saint%20Anna",
+   "type": "Cocktail",
+   "segment": "cocktail",
+   "tagline": "Zeer hoog productiepotentieel",
+   "hr": [
+    "ToMV:0-2",
+    "TANV",
+    "ToBRFV",
+    "Ff:A-E",
+    "Fol:0,1"
+   ],
+   "ir": [
+    "On"
+   ],
+   "tobrfv": "HR"
+  },
+  {
+   "id": "enza:san-blas",
+   "company": "enza",
+   "name": "San Blas",
+   "url": "https://www.enzazaden.com/nl/producten-en-diensten/onze-producten/tomaat/San%20Blas",
+   "type": "Pruim",
+   "segment": "plum",
+   "hr": [
+    "ToMV:0-2",
+    "ToBRFV",
+    "Ff:A-E",
+    "Va:0",
+    "Vd:0",
+    "Fol:0"
+   ],
+   "ir": [
+    "TSWV",
+    "On",
+    "Ss"
+   ],
+   "tobrfv": "HR"
+  },
+  {
+   "id": "enza:serifos",
+   "company": "enza",
+   "name": "Serifos",
+   "url": "https://www.enzazaden.com/nl/producten-en-diensten/onze-producten/tomaat/Serifos",
+   "type": "Midi pruim",
+   "segment": "plum",
+   "tagline": "Een oranje babypruim met een hoge vruchtproductie",
+   "hr": [
+    "ToMV:0-2",
+    "ToANV",
+    "ToBRFV",
+    "Fol:0"
+   ],
+   "ir": [
+    "TSWV",
+    "TYLCV",
+    "Ss",
+    "Ma",
+    "Mi",
+    "Mj"
+   ],
+   "tobrfv": "HR"
+  },
+  {
+   "id": "enza:shivious",
+   "company": "enza",
+   "name": "Shivious",
+   "url": "https://www.enzazaden.com/nl/producten-en-diensten/onze-producten/tomaat/Shivious",
+   "type": "Cocktail",
+   "segment": "cocktail",
+   "tagline": "Sterke groeikracht en hoge productiepotentieel",
+   "hr": [
+    "ToMV:0-2",
+    "ToBRFV",
+    "Ff:A-E",
+    "Va:0",
+    "Vd:0",
+    "Fol:0,1",
+    "For"
+   ],
+   "ir": [
+    "On",
+    "Ma",
+    "Mi",
+    "Mj"
+   ],
+   "tobrfv": "HR"
+  },
+  {
+   "id": "enza:sunstream-alon",
+   "company": "enza",
+   "name": "Sunstream Alon",
+   "url": "https://www.enzazaden.com/nl/producten-en-diensten/onze-producten/tomaat/Sunstream%20Alon",
+   "type": "Midi pruim",
+   "segment": "plum",
+   "hr": [
+    "ToMV:0-2",
+    "ToBRFV",
+    "Fol:0,1"
+   ],
+   "ir": [
+    "Ma",
+    "Mi",
+    "Mj"
+   ],
+   "tobrfv": "HR"
+  },
+  {
+   "id": "enza:tobinaro",
+   "company": "enza",
+   "name": "Tobinaro",
+   "url": "https://www.enzazaden.com/nl/producten-en-diensten/onze-producten/tomaat/Tobinaro",
+   "type": "Tros",
+   "segment": "truss",
+   "tagline": "Hoge resistentie tegen ToBRFV",
+   "hr": [
+    "ToMV:0-2",
+    "ToANV",
+    "ToBRFV",
+    "Ff:A-E",
+    "Va:0",
+    "Vd:0",
+    "Fol:0,1",
+    "For"
+   ],
+   "ir": [
+    "On",
+    "Ss"
+   ],
+   "tobrfv": "HR"
+  },
+  {
+   "id": "enza:tomagino-seram",
+   "company": "enza",
+   "name": "Tomagino Seram",
+   "url": "https://www.enzazaden.com/nl/producten-en-diensten/onze-producten/tomaat/Tomagino%20Seram",
+   "type": "Tros Cherry",
+   "segment": "snack",
+   "tagline": "Knapperige tomaat aan de tros",
+   "hr": [
+    "ToMV:0-2",
+    "ToBRFV",
+    "ToANV",
+    "Va:0",
+    "Vd:0",
+    "Fol:0",
+    "For"
+   ],
+   "ir": [
+    "On"
+   ],
+   "tobrfv": "HR"
+  },
+  {
+   "id": "enza:tomarange",
+   "company": "enza",
+   "name": "Tomarange",
+   "url": "https://www.enzazaden.com/nl/producten-en-diensten/onze-producten/tomaat/Tomarange%20F1",
+   "type": "Cherry",
+   "segment": "snack",
+   "tagline": "Oranje Cherry aan de tros die gemakkelijk te kweken is",
+   "hr": [
+    "ToMV:0-2",
+    "ToANV",
+    "Fol:0",
+    "For"
+   ],
+   "ir": [
+    "On"
+   ]
+  },
+  {
+   "id": "enza:ustica",
+   "company": "enza",
+   "name": "Ustica",
+   "url": "https://www.enzazaden.com/nl/producten-en-diensten/onze-producten/tomaat/Ustica",
+   "type": "Tros",
+   "segment": "truss",
+   "tagline": "Een hoog resistent (HR) ToBRFV-ras",
+   "hr": [
+    "ToMV:0-2",
+    "ToBRFV",
+    "Pf:A-E",
+    "Va:0",
+    "Vd:0",
+    "Fol:0,1",
+    "For"
+   ],
+   "ir": [
+    "On",
+    "Ma",
+    "Mi",
+    "Mj"
+   ],
+   "tobrfv": "HR"
+  },
+  {
+   "id": "haz:orange-moon",
+   "company": "haz",
+   "name": "Orange Moon",
+   "url": "https://nl.hazera.com/en/crops/orange-moon/",
+   "tobrfv": "IR",
+   "labels": [
+    "High-Tech"
+   ],
+   "tagline": "Orange miniplum for loose harvest",
+   "type": "Cherry, HighTech",
+   "color": "Orange",
+   "res": [
+    "ToBRFV",
+    "ToMV",
+    "TYLCV",
+    "Mi"
+   ],
+   "fruit_weight": "12-14 gram",
+   "traits": [
+    "Santa type with deep orange color. Uniform fruit size whithin the cluster and over the season. Brix 8-9o.",
+    "Very generative crop (especially in summer). No pruning needed. Limited number of split trusses but high number of total trusses. Short",
+    "High early production",
+    "Long shelf life with high firmness and good crunch"
+   ],
+   "segment": "snack"
+  },
+  {
+   "id": "haz:summer-soul",
+   "company": "haz",
+   "name": "Summer Soul",
+   "url": "https://nl.hazera.com/en/crops/summer-soul-2/",
+   "tobrfv": "IR",
+   "labels": [
+    "High-Tech"
+   ],
+   "tagline": "Yellow cherry for loose harvest",
+   "type": "Loose, Cherry",
+   "res": [
+    "ToBRFV",
+    "SI"
+   ],
+   "fruit_weight": "10,5 – 12,5 grams.",
+   "traits": [
+    "Consistent and stable quality. Brix 9,5 – 10,5o. Excellent flavor profile. High tolerance to cracking.",
+    "Excellent plant vigor supports high fruitload due to high number of branches per cluster. Maintains strength in Summer.",
+    "High production potential due to high number of fruits set per m2.",
+    "On average 18 days."
+   ],
+   "segment": "snack"
+  },
+  {
+   "id": "haz:summer-sun",
+   "company": "haz",
+   "name": "Summer Sun",
+   "url": "https://nl.hazera.com/en/crops/summersun/",
+   "tagline": "The best tasting yellow cherry tomato on the market!",
+   "type": "Cherry",
+   "res": [
+    "ToMV",
+    "Fol",
+    "Vd"
+   ],
+   "segment": "snack"
+  },
+  {
+   "id": "haz:tentadero",
+   "company": "haz",
+   "name": "Tentadero",
+   "url": "https://nl.hazera.com/en/crops/tentadero-2/",
+   "labels": [
+    "High-Tech"
+   ],
+   "tagline": "Green miniplum for loose harvest",
+   "res": [
+    "ToBRFV",
+    "SI",
+    "Pf"
+   ],
+   "segment": "snack"
+  },
+  {
+   "id": "nun:adorion-f1",
+   "company": "nun",
+   "name": "Adorion F1",
+   "url": "https://www.nunhems.com/gb/en/Portfolio/TOF_tomato-indeterminate/TOF_tomato-assortment-overview",
+   "type": "Cherry Cluster",
+   "segment": "snack",
+   "fruit_weight": "10-12 g",
+   "plant": "Strong, generative",
+   "cultivation": "umbrella, lighted",
+   "hr": [
+    "Pf:A-E",
+    "ToMV:0-2"
+   ]
+  },
+  {
+   "id": "nun:competition-f1",
+   "company": "nun",
+   "name": "Competition F1",
+   "url": "https://www.nunhems.com/gb/en/Portfolio/TOF_tomato-indeterminate/TOF_tomato-assortment-overview",
+   "type": "Cherry Cluster",
+   "segment": "snack",
+   "fruit_weight": "10-12 g",
+   "plant": "Open, generative",
+   "cultivation": "umbrella, lighted",
+   "hr": [
+    "Pf:A-E",
+    "ToMV:0-2",
+    "Fol:0-1"
+   ]
+  },
+  {
+   "id": "nun:culturion-f1",
+   "company": "nun",
+   "name": "Culturion F1",
+   "url": "https://www.nunhems.com/gb/en/Portfolio/TOF_tomato-indeterminate/TOF_tomato-assortment-overview",
+   "type": "Cherry Cluster",
+   "segment": "snack",
+   "fruit_weight": "16-19 g",
+   "plant": "Compact",
+   "cultivation": "umbrella, lighted",
+   "hr": [
+    "Pf:A-E",
+    "ToMV:0-2",
+    "Fol:0-1",
+    "For"
+   ],
+   "res": [
+    "ToBRFV"
+   ],
+   "tobrfv": "R",
+   "labels": [
+    "EU-registratie aangevraagd"
+   ]
+  },
+  {
+   "id": "nun:dreamvine-f1",
+   "company": "nun",
+   "name": "Dreamvine F1",
+   "url": "https://www.nunhems.com/gb/en/Portfolio/TOF_tomato-indeterminate/TOF_tomato-assortment-overview",
+   "type": "Cluster Middle",
+   "segment": "truss",
+   "fruit_weight": "60-70 g",
+   "plant": "Strong, vigorous, open",
+   "cultivation": "umbrella, lighted",
+   "hr": [
+    "Pf:A-E",
+    "ToMV:0-2",
+    "Fol:0-1",
+    "For",
+    "Va",
+    "Vd"
+   ],
+   "ir": [
+    "On"
+   ]
+  },
+  {
+   "id": "nun:extension-f1",
+   "company": "nun",
+   "name": "Extension F1",
+   "url": "https://www.nunhems.com/gb/en/Portfolio/TOF_tomato-indeterminate/TOF_tomato-assortment-overview",
+   "type": "Cluster Middle",
+   "segment": "truss",
+   "fruit_weight": "110-120 g",
+   "plant": "Strong, generative",
+   "cultivation": "umbrella, lighted",
+   "hr": [
+    "Pf:A-E",
+    "ToMV:0-2",
+    "Fol:0-1",
+    "For",
+    "Va",
+    "Vd"
+   ],
+   "ir": [
+    "On"
+   ]
+  },
+  {
+   "id": "nun:foundation-f1",
+   "company": "nun",
+   "name": "Foundation F1",
+   "url": "https://www.nunhems.com/gb/en/Portfolio/TOF_tomato-indeterminate/TOF_tomato-assortment-overview",
+   "type": "Cluster big",
+   "segment": "truss",
+   "fruit_weight": "130-150 g",
+   "plant": "Strong, generative",
+   "cultivation": "umbrella, lighted",
+   "hr": [
+    "Pf:A-E",
+    "ToMV:0-2",
+    "Fol:0-1",
+    "For",
+    "Va",
+    "Vd"
+   ]
+  },
+  {
+   "id": "nun:luvion-f1",
+   "company": "nun",
+   "name": "Luvion F1",
+   "url": "https://www.nunhems.com/gb/en/Portfolio/TOF_tomato-indeterminate/TOF_tomato-assortment-overview",
+   "type": "Snack  loose",
+   "segment": "snack",
+   "fruit_weight": "8-10 g",
+   "plant": "Open, generative",
+   "cultivation": "umbrella, lighted",
+   "hr": [
+    "ToMV:0-2"
+   ],
+   "ir": [
+    "On"
+   ]
+  },
+  {
+   "id": "nun:marvellion-f1",
+   "company": "nun",
+   "name": "Marvellion F1",
+   "url": "https://www.nunhems.com/gb/en/Portfolio/TOF_tomato-indeterminate/TOF_tomato-assortment-overview",
+   "type": "Cocktail Cluster",
+   "segment": "cocktail",
+   "fruit_weight": "35-40 g",
+   "plant": "Strong, vegative, compact",
+   "cultivation": "umbrella, lighted",
+   "hr": [
+    "Pf:A-E",
+    "ToMV:0-2",
+    "Fol:0-1",
+    "For",
+    "Va"
+   ],
+   "ir": [
+    "On"
+   ],
+   "res": [
+    "ToBRFV"
+   ],
+   "tobrfv": "R",
+   "labels": [
+    "EU-registratie aangevraagd"
+   ]
+  },
+  {
+   "id": "nun:nun-09015-f1",
+   "company": "nun",
+   "name": "Nun 09015 F1",
+   "url": "https://www.nunhems.com/gb/en/Portfolio/TOF_tomato-indeterminate/TOF_tomato-assortment-overview",
+   "type": "Intense",
+   "segment": "truss",
+   "fruit_weight": "100-110 g",
+   "plant": "Generative, short",
+   "cultivation": "umbrella, lighted",
+   "hr": [
+    "Pf:A-E",
+    "ToMV:0-2",
+    "Fol:0-1",
+    "Va",
+    "Vd"
+   ]
+  },
+  {
+   "id": "nun:nun-09085-f1",
+   "company": "nun",
+   "name": "Nun 09085 F1",
+   "url": "https://www.nunhems.com/gb/en/Portfolio/TOF_tomato-indeterminate/TOF_tomato-assortment-overview",
+   "type": "Intense",
+   "segment": "truss",
+   "fruit_weight": "90-95 g",
+   "plant": "Generative, open",
+   "cultivation": "umbrella, lighted",
+   "hr": [
+    "Pf:A-E",
+    "ToMV:0-2",
+    "Fol:0-1",
+    "Va",
+    "Vd"
+   ]
+  },
+  {
+   "id": "nun:provine-f1",
+   "company": "nun",
+   "name": "Provine F1",
+   "url": "https://www.nunhems.com/gb/en/Portfolio/TOF_tomato-indeterminate/TOF_tomato-assortment-overview",
+   "type": "Cluster big",
+   "segment": "truss",
+   "fruit_weight": "130-150 g",
+   "plant": "Strong, generative, open",
+   "cultivation": "umbrella, lighted",
+   "hr": [
+    "Pf:A-E",
+    "ToMV:0-2",
+    "Fol:0-1",
+    "For",
+    "Va",
+    "Vd"
+   ],
+   "ir": [
+    "On"
+   ]
+  },
+  {
+   "id": "nun:pulsion-f1",
+   "company": "nun",
+   "name": "Pulsion F1",
+   "url": "https://www.nunhems.com/gb/en/Portfolio/TOF_tomato-indeterminate/TOF_tomato-assortment-overview",
+   "type": "Snack  loose",
+   "segment": "snack",
+   "fruit_weight": "10-14 g",
+   "plant": "Strong, generative, open",
+   "cultivation": "umbrella, lighted",
+   "hr": [
+    "Pf:A-E",
+    "ToMV:0-2"
+   ]
+  },
+  {
+   "id": "nun:ronvine-f1",
+   "company": "nun",
+   "name": "Ronvine F1",
+   "url": "https://www.nunhems.com/gb/en/Portfolio/TOF_tomato-indeterminate/TOF_tomato-assortment-overview",
+   "type": "Cluster big",
+   "segment": "truss",
+   "fruit_weight": "135-145 g",
+   "plant": "Strong",
+   "cultivation": "umbrella, lighted",
+   "hr": [
+    "Pf:A-E",
+    "ToMV:0-2",
+    "Fol:0-1",
+    "For",
+    "Va"
+   ],
+   "ir": [
+    "On"
+   ],
+   "res": [
+    "ToBRFV"
+   ],
+   "tobrfv": "R"
+  },
+  {
+   "id": "nun:showvine-f1",
+   "company": "nun",
+   "name": "Showvine F1",
+   "url": "https://www.nunhems.com/gb/en/Portfolio/TOF_tomato-indeterminate/TOF_tomato-assortment-overview",
+   "type": "Cluster Middle",
+   "segment": "truss",
+   "fruit_weight": "120-130 g",
+   "plant": "Strong, generative",
+   "cultivation": "umbrella, lighted",
+   "hr": [
+    "Pf:A-E",
+    "ToMV:0-2",
+    "Fol:0-1",
+    "For",
+    "Va"
+   ],
+   "ir": [
+    "On"
+   ],
+   "res": [
+    "ToBRFV"
+   ],
+   "tobrfv": "R",
+   "labels": [
+    "EU-registratie aangevraagd"
+   ]
+  },
+  {
+   "id": "nun:snackion-f1",
+   "company": "nun",
+   "name": "Snackion F1",
+   "url": "https://www.nunhems.com/gb/en/Portfolio/TOF_tomato-indeterminate/TOF_tomato-assortment-overview",
+   "type": "Snack  loose",
+   "segment": "snack",
+   "fruit_weight": "10-13 g",
+   "plant": "Strong, generative, open",
+   "cultivation": "umbrella, lighted",
+   "hr": [
+    "Pf:A-E",
+    "ToMV:0-2",
+    "Fol:0-1",
+    "Va",
+    "Vd"
+   ]
+  },
+  {
+   "id": "nun:solaboll-f1",
+   "company": "nun",
+   "name": "Solaboll F1",
+   "url": "https://www.nunhems.com/gb/en/Portfolio/TOF_tomato-indeterminate/TOF_tomato-assortment-overview",
+   "type": "Beef tomato",
+   "segment": "beef",
+   "fruit_weight": "150-170 g",
+   "plant": "Strong, vigorous",
+   "cultivation": "umbrella, lighted",
+   "hr": [
+    "Pf:A-E",
+    "Va",
+    "Vd"
+   ],
+   "ir": [
+    "On"
+   ]
+  },
+  {
+   "id": "nun:starvine-f1",
+   "company": "nun",
+   "name": "Starvine F1",
+   "url": "https://www.nunhems.com/gb/en/Portfolio/TOF_tomato-indeterminate/TOF_tomato-assortment-overview",
+   "type": "Cluster Middle",
+   "segment": "truss",
+   "fruit_weight": "110-120 g",
+   "plant": "Strong, open",
+   "cultivation": "umbrella, lighted",
+   "hr": [
+    "Pf:A-E",
+    "ToMV:0-2",
+    "Fol:0-1",
+    "For",
+    "Va"
+   ],
+   "ir": [
+    "On"
+   ],
+   "res": [
+    "ToBRFV"
+   ],
+   "tobrfv": "R",
+   "labels": [
+    "EU-registratie aangevraagd"
+   ]
+  },
+  {
+   "id": "nun:sunvine-f1",
+   "company": "nun",
+   "name": "Sunvine F1",
+   "url": "https://www.nunhems.com/gb/en/Portfolio/TOF_tomato-indeterminate/TOF_tomato-assortment-overview",
+   "type": "Cluster Middle",
+   "segment": "truss",
+   "fruit_weight": "120-130 g",
+   "plant": "Strong",
+   "cultivation": "umbrella, lighted",
+   "hr": [
+    "Pf:A-E",
+    "ToMV:0-2",
+    "Fol:0-1",
+    "For",
+    "Va",
+    "Vd",
+    "On"
+   ]
+  },
+  {
+   "id": "nun:trevine-f1",
+   "company": "nun",
+   "name": "Trevine F1",
+   "url": "https://www.nunhems.com/gb/en/Portfolio/TOF_tomato-indeterminate/TOF_tomato-assortment-overview",
+   "type": "Cluster big",
+   "segment": "truss",
+   "fruit_weight": "130-150 g",
+   "plant": "Strong, vigorous, open",
+   "cultivation": "umbrella, lighted",
+   "hr": [
+    "Pf:A-E",
+    "For",
+    "Va",
+    "Vd"
+   ],
+   "ir": [
+    "On"
+   ]
+  },
+  {
+   "id": "nun:vertion-f1",
+   "company": "nun",
+   "name": "Vertion F1",
+   "url": "https://www.nunhems.com/gb/en/Portfolio/TOF_tomato-indeterminate/TOF_tomato-assortment-overview",
+   "type": "Cocktail Cluster",
+   "segment": "cocktail",
+   "fruit_weight": "38-42 g",
+   "plant": "Strong, generative, short",
+   "cultivation": "umbrella, lighted",
+   "hr": [
+    "Pf:A-E",
+    "ToMV:0-2",
+    "Fol:0",
+    "For"
+   ]
+  },
+  {
+   "id": "nun:vitalion-f1",
+   "company": "nun",
+   "name": "Vitalion F1",
+   "url": "https://www.nunhems.com/gb/en/Portfolio/TOF_tomato-indeterminate/TOF_tomato-assortment-overview",
+   "type": "Cherry Cluster",
+   "segment": "snack",
+   "fruit_weight": "10-12 g",
+   "plant": "Strong, generative",
+   "cultivation": "umbrella, lighted",
+   "hr": [
+    "Pf:A-E",
+    "ToMV:0-2"
+   ],
+   "res": [
+    "ToBRFV"
+   ],
+   "tobrfv": "R"
+  },
+  {
+   "id": "nun:yverdion-f1",
+   "company": "nun",
+   "name": "Yverdion F1",
+   "url": "https://www.nunhems.com/gb/en/Portfolio/TOF_tomato-indeterminate/TOF_tomato-assortment-overview",
+   "type": "Cherry Cluster",
+   "segment": "snack",
+   "fruit_weight": "14-17 g",
+   "plant": "Strong, generative, short",
+   "cultivation": "umbrella, lighted",
+   "hr": [
+    "Pf:A-E",
+    "ToMV:0-2",
+    "For",
+    "On"
+   ]
+  },
+  {
+   "id": "rz:anizalla-rz-f1",
+   "company": "rz",
+   "name": "Anizalla RZ F1",
+   "url": "https://www.rijkzwaan.nl/groentezaden/tomaat/anizalla-rz-f1-prdSL13013-ctgCrops.tomato",
+   "type": "Mini pruim",
+   "harvest": "Tros",
+   "segment": "snack",
+   "hr": [
+    "ToBRFV",
+    "ToMV:0-2",
+    "Fol:0"
+   ],
+   "tobrfv": "HR",
+   "labels": [
+    "Rugose Defense™"
+   ],
+   "code": "72-MP0043 RZ F1",
+   "fruit_weight": "18-20 gram",
+   "color": "Rood",
+   "cultivation": "Substraat - belicht, Substraat - onbelicht",
+   "tagline": "Mini-pruimtomaat met uitstekende smaak en uniforme trossen",
+   "traits": [
+    "Vlakke en gelijkmatige trossen",
+    "Goede balans in het gewas",
+    "Scoort uitstekend op smaak",
+    "Geblokte vorm en mooie kleur"
+   ]
+  },
+  {
+   "id": "rz:calchetto-rz-f1",
+   "company": "rz",
+   "name": "Calchetto RZ F1",
+   "url": "https://www.rijkzwaan.nl/groentezaden/tomaat/calchetto-rz-f1-prdSL14094-ctgCrops.tomato",
+   "type": "Pruim",
+   "harvest": "Los",
+   "segment": "plum",
+   "hr": [
+    "ToBRFV",
+    "ToMV:0-2",
+    "Fol:0",
+    "Pf:A-E"
+   ],
+   "ir": [
+    "Ma",
+    "Mi",
+    "Mj"
+   ],
+   "tobrfv": "HR",
+   "labels": [
+    "Rugose Defense™"
+   ],
+   "code": "72-MP0047 RZ F1",
+   "fruit_weight": "10-13 gram",
+   "color": "Rood",
+   "cultivation": "Substraat - belicht, Substraat - onbelicht",
+   "tagline": "Een betrouwbare keuze met een onderscheidend smaakprofiel",
+   "traits": [
+    "Uitstekend smaakprofiel",
+    "Goede productiepotentie",
+    "Sterk en gemakkelijk te telen gewas",
+    "Licht geribde vruchten met een onderscheidende uitstraling",
+    "ToBRFV-resistentie voor extra teeltzekerheid"
+   ]
+  },
+  {
+   "id": "rz:cappricia-rz-f1",
+   "company": "rz",
+   "name": "Cappricia RZ F1",
+   "url": "https://www.rijkzwaan.nl/groentezaden/tomaat/cappricia-rz-f1-prdSL11051-ctgCrops.tomato",
+   "type": "Tussentype",
+   "harvest": "Tros/los",
+   "segment": "truss",
+   "hr": [
+    "ToMV:0-2",
+    "Fol:0,1",
+    "For",
+    "Pf:A-E",
+    "Sbl",
+    "Va:0",
+    "Vd:0",
+    "Si"
+   ],
+   "ir": [
+    "TSWV"
+   ],
+   "labels": [
+    "Biologisch verkrijgbaar"
+   ],
+   "code": "72-466 RZ F1",
+   "fruit_weight": "110-120 gram",
+   "color": "Rood",
+   "cultivation": "Substraat - onbelicht, Grondteelt onder glas",
+   "tagline": "Constante kwaliteit en perfecte presentatie",
+   "traits": [
+    "Uniforme trossen met aantrekkelijke rode kleur",
+    "Constante kwaliteit en marktbekendheid",
+    "Vruchtgewicht 110–120 g voor het trossegment midden",
+    "Sterk generatief gewas met korte, open structuur"
+   ]
+  },
+  {
+   "id": "rz:curzio-rz-f1",
+   "company": "rz",
+   "name": "Curzio RZ F1",
+   "url": "https://www.rijkzwaan.nl/groentezaden/tomaat/curzio-rz-f1-prdSL13144-ctgCrops.tomato",
+   "type": "Tussentype",
+   "harvest": "Tros",
+   "segment": "truss",
+   "hr": [
+    "ToBRFV",
+    "ToMV:0-2",
+    "Fol:0,1",
+    "For",
+    "Pf:A-F,H",
+    "Va:0",
+    "Vd:0",
+    "Si"
+   ],
+   "ir": [
+    "TSWV",
+    "Pn"
+   ],
+   "tobrfv": "HR",
+   "labels": [
+    "Rugose Defense™",
+    "Biologisch verkrijgbaar"
+   ],
+   "code": "72-IM6756 RZ F1",
+   "fruit_weight": "105-135 gram",
+   "color": "Rood",
+   "cultivation": "Substraat - onbelicht, Grondteelt onder glas",
+   "tagline": "Mooie vruchten en hoge smaakwaardering",
+   "traits": [
+    "Stevige, ronde vruchten met mooi rode kleur",
+    "Hoge Brix voor uitstekende smaak",
+    "Ook voor biologische teelten"
+   ]
+  },
+  {
+   "id": "rz:cygnary-rz-f1",
+   "company": "rz",
+   "name": "Cygnary RZ F1",
+   "url": "https://www.rijkzwaan.nl/groentezaden/tomaat/cygnary-rz-f1-prdSL12671-ctgCrops.tomato",
+   "type": "Cherry",
+   "harvest": "Los",
+   "segment": "snack",
+   "hr": [
+    "ToBRFV",
+    "ToMV:0-2",
+    "Fol:0,1",
+    "Pf:A-E",
+    "Va:0",
+    "Vd:0",
+    "Si"
+   ],
+   "tobrfv": "HR",
+   "labels": [
+    "Rugose Defense™"
+   ],
+   "code": "72-CH0372 RZ F1",
+   "fruit_weight": "12-18 gram",
+   "color": "Rood",
+   "cultivation": "Substraat - onbelicht",
+   "tagline": "Compacte plant en betrouwbare resistentie",
+   "traits": [
+    "Cherrytomaat voor losse oogst, ca. 12-18 gr",
+    "Dieprode vruchten met aromatische smaak",
+    "Hoge opbrengst en goede vroegheid",
+    "Compacte plant, arbeidsvriendelijk gewas",
+    "Hoge resistentie tegen ToBRFV"
+   ]
+  },
+  {
+   "id": "rz:daltary-rz-f1",
+   "company": "rz",
+   "name": "Daltary RZ F1",
+   "url": "https://www.rijkzwaan.nl/groentezaden/tomaat/daltary-rz-f1-prdSL11017-ctgCrops.tomato",
+   "type": "Cherry",
+   "harvest": "Los",
+   "segment": "snack",
+   "hr": [
+    "ToMV:0-2",
+    "Fol:0,1",
+    "Pf:A-E",
+    "Va:0",
+    "Vd:0",
+    "Si"
+   ],
+   "code": "72-142 RZ F1",
+   "fruit_weight": "14-18 gram",
+   "color": "Rood",
+   "cultivation": "Substraat - onbelicht",
+   "tagline": "Productief en arbeidsbesparend gewas",
+   "traits": [
+    "Hoge opbrengst en uniforme vruchten",
+    "Arbeidsbesparing tot 20% bij oogst",
+    "Sterk, compact gewas met korte internodiën"
+   ]
+  },
+  {
+   "id": "rz:eventide-rz-f1",
+   "company": "rz",
+   "name": "Eventide RZ F1",
+   "url": "https://www.rijkzwaan.nl/groentezaden/tomaat/eventide-rz-f1-prdSL13174-ctgCrops.tomato",
+   "type": "Cherry",
+   "harvest": "Tros",
+   "segment": "snack",
+   "hr": [
+    "ToBRFV",
+    "ToMV:0-2",
+    "Fol:0,1",
+    "Pf:A-E"
+   ],
+   "ir": [
+    "Ma",
+    "Mi",
+    "Mj"
+   ],
+   "tobrfv": "HR",
+   "labels": [
+    "Rugose Defense™"
+   ],
+   "code": "72-CH0377 RZ F1",
+   "fruit_weight": "11-14 gram",
+   "color": "Rood",
+   "cultivation": "Substraat - belicht, Substraat - onbelicht",
+   "tagline": "Premium smaak en aantrekkelijke presentatie",
+   "traits": [
+    "Premium smaakprofiel",
+    "Uniforme trossen met aantrekkelijke rode vruchten",
+    "Hoge resistentie tegen ToBRFV (Rugose Defense™)",
+    "Generatieve, goed gebalanceerde plant"
+   ]
+  },
+  {
+   "id": "rz:garrioso-rz-f1",
+   "company": "rz",
+   "name": "Garrioso RZ F1",
+   "url": "https://www.rijkzwaan.nl/groentezaden/tomaat/garrioso-rz-f1-prdSL12687-ctgCrops.tomato",
+   "type": "Cocktail",
+   "harvest": "Tros",
+   "segment": "cocktail",
+   "hr": [
+    "ToBRFV",
+    "ToMV:0-2",
+    "Fol:0,1",
+    "For",
+    "Pf:A-F",
+    "Va:0",
+    "Vd:0",
+    "Si"
+   ],
+   "ir": [
+    "TSWV",
+    "Pn"
+   ],
+   "tobrfv": "HR",
+   "labels": [
+    "Rugose Defense™"
+   ],
+   "code": "72-CK0627 RZ F1",
+   "fruit_weight": "45-55 gram",
+   "color": "Rood",
+   "cultivation": "Substraat - belicht, Substraat - onbelicht",
+   "tagline": "Betrouwbare productie met grotere cocktailvruchten en een eenvoudig te sturen gewas",
+   "traits": [
+    "Cocktailtomaat met grotere vruchtmaat",
+    "Hoog en stabiel productiepotentieel",
+    "Eenvoudig te sturen gewas met beperkte bladverwijdering",
+    "Geschikt voor commodityprogramma’s",
+    "Resistentie tegen ToBRFV"
+   ]
+  },
+  {
+   "id": "rz:gerdicia-rz-f1",
+   "company": "rz",
+   "name": "Gerdicia RZ F1",
+   "url": "https://www.rijkzwaan.nl/groentezaden/tomaat/gerdicia-rz-f1-prdSL11421-ctgCrops.tomato",
+   "type": "Tussentype",
+   "harvest": "Tros",
+   "segment": "truss",
+   "hr": [
+    "ToMV:0-2",
+    "Fol:0,1",
+    "For",
+    "Pf:A-F,H",
+    "Va:0",
+    "Vd:0"
+   ],
+   "ir": [
+    "Pn"
+   ],
+   "labels": [
+    "Biologisch verkrijgbaar"
+   ],
+   "code": "72-738 RZ F1",
+   "fruit_weight": "115-130 gram",
+   "color": "Rood",
+   "cultivation": "Substraat - belicht, Substraat - onbelicht",
+   "tagline": "Hoge opbrengst en sterke presentatie",
+   "traits": [
+    "Hoge opbrengst en uniforme, vlakke trossen",
+    "Diep rode kleur en goede smaak",
+    "Extra resistenties tegen valse meeldauw",
+    "Jointless voor efficiënte verpakking",
+    "Geschikt voor belichte teelt"
+   ]
+  },
+  {
+   "id": "rz:hyrule-rz-f1",
+   "company": "rz",
+   "name": "Hyrule RZ F1",
+   "url": "https://www.rijkzwaan.nl/groentezaden/tomaat/hyrule-rz-f1-prdSL11895-ctgCrops.tomato",
+   "type": "Cherry",
+   "harvest": "Tros",
+   "segment": "snack",
+   "hr": [
+    "ToBRFV",
+    "ToMV:0-2",
+    "Fol:0,1",
+    "Pf:A-E"
+   ],
+   "ir": [
+    "Ma",
+    "Mi",
+    "Mj"
+   ],
+   "tobrfv": "HR",
+   "labels": [
+    "Rugose Defense™",
+    "Biologisch verkrijgbaar"
+   ],
+   "code": "72-CH0359 RZ F1",
+   "fruit_weight": "10-12 gram",
+   "color": "Rood",
+   "cultivation": "Substraat - onbelicht",
+   "tagline": "Indrukwekkende balans tussen opbrengst en smaak",
+   "traits": [
+    "Hoog resistent tegen ToBRFV",
+    "Perfecte balans tussen opbrengst en smaak",
+    "Vlakke, uniforme visgraat-trossen",
+    "Niet gevoelig voor gescheurde vruchten",
+    "Geschikt om zowel los als tros te oogsten"
+   ]
+  },
+  {
+   "id": "rz:julioso-rz-f1",
+   "company": "rz",
+   "name": "Julioso RZ F1",
+   "url": "https://www.rijkzwaan.nl/groentezaden/tomaat/julioso-rz-f1-prdSL13026-ctgCrops.tomato",
+   "type": "Cocktail",
+   "harvest": "Tros",
+   "segment": "cocktail",
+   "hr": [
+    "ToBRFV",
+    "ToMV:0-2",
+    "Fol:0,1",
+    "For",
+    "Pf:A-F,H",
+    "Va:0",
+    "Vd:0",
+    "Si"
+   ],
+   "ir": [
+    "Pn"
+   ],
+   "tobrfv": "HR",
+   "labels": [
+    "Rugose Defense™"
+   ],
+   "code": "72-CK0624 RZ F1",
+   "fruit_weight": "40-45 gram",
+   "color": "Rood",
+   "cultivation": "Substraat - belicht, Substraat - onbelicht",
+   "tagline": "Sterke uitstraling gecombineerd met een zoet smaakprofiel",
+   "traits": [
+    "Premium cocktailtomaat met sterke uitstraling en zoete smaak",
+    "Dieprode, zeer ronde vruchten op uniforme, vlakke trossen",
+    "Goede zetting met gebalanceerde groeikracht",
+    "Geschikt voor langere teeltcycli",
+    "Resistentie tegen ToBRFV"
+   ]
+  },
+  {
+   "id": "rz:livento-rz-f1",
+   "company": "rz",
+   "name": "Livento RZ F1",
+   "url": "https://www.rijkzwaan.nl/groentezaden/tomaat/livento-rz-f1-prdSL11241-ctgCrops.tomato",
+   "type": "Tussentype",
+   "harvest": "Los",
+   "segment": "truss",
+   "hr": [
+    "ToMV:0-2",
+    "Fol:0,1",
+    "For",
+    "Pf:A-E",
+    "Va:0",
+    "Vd:0",
+    "Si"
+   ],
+   "ir": [
+    "Pn"
+   ],
+   "code": "72-397 RZ F1",
+   "fruit_weight": "95-105 gram",
+   "color": "Rood",
+   "cultivation": "Substraat - belicht, Substraat - onbelicht",
+   "tagline": "Voorsprong in productie en kwaliteit",
+   "traits": [
+    "Vroege productie en hoge totale opbrengst",
+    "Arbeidsvriendelijk door compacte plant",
+    "Uitstekende houdbaarheid",
+    "Zeer goede smaak (Brix 5)",
+    "Geschikt voor belichte teelt"
+   ]
+  },
+  {
+   "id": "rz:lucioso-rz-f1",
+   "company": "rz",
+   "name": "Lucioso RZ F1",
+   "url": "https://www.rijkzwaan.nl/groentezaden/tomaat/lucioso-rz-f1-prdSL12164-ctgCrops.tomato",
+   "segment": "other",
+   "hr": [
+    "ToBRFV",
+    "ToMV:0-2",
+    "Fol:0,1",
+    "For",
+    "Pf:A-F,H",
+    "Va:0",
+    "Vd:0"
+   ],
+   "ir": [
+    "Pn"
+   ],
+   "tobrfv": "HR",
+   "code": "72-CK0620 RZ F1",
+   "fruit_weight": "36-44 gram",
+   "color": "Rood",
+   "cultivation": "Substraat - belicht",
+   "tagline": "Perfecte vervanger voor ToBRFV-vatbare rassen",
+   "traits": [
+    "Hoog resistent tegen ToBRFV",
+    "Hoog productiepotentieel",
+    "Dieprode vruchten",
+    "Goede smaak",
+    "Mooie trospresentatie"
+   ]
+  },
+  {
+   "id": "rz:mondicia-rz-f1",
+   "company": "rz",
+   "name": "Mondicia RZ F1",
+   "url": "https://www.rijkzwaan.nl/groentezaden/tomaat/mondicia-rz-f1-prdSL13137-ctgCrops.tomato",
+   "type": "Tussentype",
+   "harvest": "Tros",
+   "segment": "truss",
+   "hr": [
+    "ToBRFV",
+    "ToMV:0-2",
+    "Fol:0,1",
+    "For",
+    "Pf:A-E",
+    "Va:0",
+    "Vd:0",
+    "Si"
+   ],
+   "ir": [
+    "TSWV",
+    "Pn"
+   ],
+   "tobrfv": "HR",
+   "labels": [
+    "Rugose Defense™",
+    "Biologisch verkrijgbaar"
+   ],
+   "code": "72-IM6752 RZ F1",
+   "fruit_weight": "120-140 gram",
+   "color": "Rood",
+   "cultivation": "Substraat - belicht, Substraat - onbelicht, Grondteelt onder glas",
+   "tagline": "Gebalanceerde trostomaat met hoge opbrengst en uitstekende smaak",
+   "traits": [
+    "Hoge opbrengst",
+    "Goede smaak en stevige vruchten",
+    "Rustig, gebalanceerd gewas",
+    "Geschikt voor belichte en onbelichte teelten",
+    "Ook voor biologische teelten"
+   ]
+  },
+  {
+   "id": "rz:nimbola-rz-f1",
+   "company": "rz",
+   "name": "Nimbola RZ F1",
+   "url": "https://www.rijkzwaan.nl/groentezaden/tomaat/nimbola-rz-f1-prdSL13014-ctgCrops.tomato",
+   "type": "Pruim",
+   "harvest": "Tros/Los",
+   "segment": "plum",
+   "hr": [
+    "ToBRFV",
+    "ToMV:0-2",
+    "Fol:0,1",
+    "For",
+    "Pf:A-F,H",
+    "Va:0",
+    "Vd:0"
+   ],
+   "ir": [
+    "Pn"
+   ],
+   "tobrfv": "HR",
+   "labels": [
+    "Rugose Defense™"
+   ],
+   "code": "72-PL0502 RZ F1",
+   "fruit_weight": "100-110 gram",
+   "color": "Rood",
+   "cultivation": "Substraat - belicht, Substraat - onbelicht",
+   "tagline": "Dieprode kleur met betrouwbare prestaties in het premium pruimtomaatsegment",
+   "traits": [
+    "Dieprode kleur, zowel inwendig als uitwendig",
+    "Grote, uniforme pruimtomaten tot circa 110 gram",
+    "Open en gemakkelijk te sturen gewas",
+    "Minder gevoelig voor neusrot dan vergelijkbare pruimtomatentypen",
+    "Resistent tegen ToBRFV voor extra teeltzekerheid"
+   ]
+  },
+  {
+   "id": "rz:onoricia-rz-f1",
+   "company": "rz",
+   "name": "Onoricia RZ F1",
+   "url": "https://www.rijkzwaan.nl/groentezaden/tomaat/onoricia-rz-f1-prdSL13195-ctgCrops.tomato",
+   "type": "Tussentype",
+   "harvest": "Tros/los",
+   "segment": "truss",
+   "hr": [
+    "ToBRFV",
+    "ToMV:0-2",
+    "Fol:0,1",
+    "For",
+    "Pf:A-E",
+    "Va:0",
+    "Vd:0",
+    "Si"
+   ],
+   "ir": [
+    "TSWV",
+    "Pn"
+   ],
+   "tobrfv": "HR",
+   "labels": [
+    "Rugose Defense™"
+   ],
+   "code": "72-IM6753 RZ F1",
+   "fruit_weight": "95-105 gram (los), 115-130 gram (tros)",
+   "color": "Rood",
+   "cultivation": "Substraat - belicht, Substraat - onbelicht",
+   "tagline": "Flexibiliteit en betrouwbare kwaliteit",
+   "traits": [
+    "Geschikt voor tros- en losse oogst",
+    "Jointless voor eenvoudige kroonloze oogst",
+    "Hoge opbrengst en uniforme trossen",
+    "Resistent tegen ToBRFV en TSWV",
+    "Stevige vruchten met lange houdbaarheid Geschikt voor belichte teelten"
+   ]
+  },
+  {
+   "id": "rz:prospano-rz-f1",
+   "company": "rz",
+   "name": "Prospano RZ F1",
+   "url": "https://www.rijkzwaan.nl/groentezaden/tomaat/prospano-rz-f1-prdSL11918-ctgCrops.tomato",
+   "type": "Tussentype",
+   "harvest": "Tros",
+   "segment": "truss",
+   "hr": [
+    "ToBRFV",
+    "ToMV:0-2",
+    "Fol:0,1",
+    "For",
+    "Pf:A-E",
+    "Va:0",
+    "Vd:0",
+    "Si"
+   ],
+   "ir": [
+    "TSWV",
+    "Pn"
+   ],
+   "tobrfv": "HR",
+   "labels": [
+    "Rugose Defense™",
+    "Biologisch verkrijgbaar"
+   ],
+   "code": "72-IM6744 RZ F1",
+   "fruit_weight": "90-110 gram (gem. 10-15 gram lager bij belichte teelt)",
+   "color": "Rood",
+   "cultivation": "Substraat - belicht, Substraat - onbelicht, Grondteelt onder glas",
+   "tagline": "Uitzonderlijke smaak en betrouwbare resistenties",
+   "traits": [
+    "Uitzonderlijke smaak (brix 4,8–5,5)",
+    "Vlakke trossen met dieprode vruchten",
+    "Resistent tegen ToBRFV en TSWV",
+    "Groeikrachtig, kort gewas",
+    "Geschikt voor belichte en onbelichte teelten"
+   ]
+  },
+  {
+   "id": "rz:rexoso-rz-f1",
+   "company": "rz",
+   "name": "Rexoso RZ F1",
+   "url": "https://www.rijkzwaan.nl/groentezaden/tomaat/rexoso-rz-f1-prdSL12167-ctgCrops.tomato",
+   "type": "Cocktail",
+   "harvest": "Tros",
+   "segment": "cocktail",
+   "hr": [
+    "ToBRFV",
+    "ToMV:0-2",
+    "Fol:0,1",
+    "For",
+    "Pf:A-F,H",
+    "Va:0",
+    "Vd:0",
+    "Si"
+   ],
+   "ir": [
+    "Pn"
+   ],
+   "tobrfv": "HR",
+   "labels": [
+    "Rugose Defense™",
+    "Internal Red™"
+   ],
+   "code": "72-CK0622 RZ F1",
+   "fruit_weight": "36-44 gram",
+   "color": "Rood",
+   "cultivation": "Substraat - onbelicht",
+   "tagline": "Premium uitstraling en perfecte smaakbalans",
+   "traits": [
+    "Uitzonderlijke smaak met premium uitstraling",
+    "Dieprode interne en externe vruchtkleur",
+    "Hoge resistentie tegen ToBRFV en Oidium",
+    "Goed opbrengstpotentieel",
+    "Perfecte balans tussen zoetheid en zuurgraad"
+   ]
+  },
+  {
+   "id": "rz:romietto-rz-f1",
+   "company": "rz",
+   "name": "Romietto RZ F1",
+   "url": "https://www.rijkzwaan.nl/groentezaden/tomaat/romietto-rz-f1-prdSL12230-ctgCrops.tomato?page=2",
+   "type": "Mini pruim",
+   "harvest": "Los",
+   "segment": "snack",
+   "hr": [
+    "ToBRFV",
+    "ToMV:0-2",
+    "Fol:0",
+    "Pf:A-E"
+   ],
+   "ir": [
+    "Ma",
+    "Mi",
+    "Mj"
+   ],
+   "tobrfv": "HR",
+   "labels": [
+    "Rugose Defense™"
+   ],
+   "code": "72-MP0031 RZ F1",
+   "fruit_weight": "9-12 gram",
+   "color": "Rood",
+   "cultivation": "Substraat - onbelicht",
+   "tagline": "Productief en arbeidsvriendelijk snacktomatenras",
+   "traits": [
+    "Hoge resistentie tegen ToBRFV",
+    "Stevige, dieprode vruchten met goede smaak",
+    "Hoge productie en snelle afrijping",
+    "Arbeidsvriendelijk door minder trossen tegelijk",
+    "Compacte, krachtige plant"
+   ]
+  },
+  {
+   "id": "rz:roterno-rz-f1",
+   "company": "rz",
+   "name": "Roterno RZ F1",
+   "url": "https://www.rijkzwaan.nl/groentezaden/tomaat/roterno-rz-f1-prdSL11042-ctgCrops.tomato?page=2",
+   "type": "Rond",
+   "harvest": "Tros",
+   "segment": "truss",
+   "hr": [
+    "ToMV:0-2",
+    "Fol:0,1",
+    "For",
+    "Pf:A-F,H",
+    "Va:0",
+    "Vd:0",
+    "Si"
+   ],
+   "ir": [
+    "TSWV",
+    "Pn",
+    "Ma",
+    "Mi",
+    "Mj"
+   ],
+   "labels": [
+    "Biologisch verkrijgbaar"
+   ],
+   "code": "72-230 RZ F1",
+   "fruit_weight": "90–100 gram (80–90 gram in belichte teelt)",
+   "color": "Rood",
+   "cultivation": "Substraat - belicht, Substraat - onbelicht, Grondteelt onder glas",
+   "tagline": "Uitstekende smaak en perfecte trospresentatie",
+   "traits": [
+    "Uitstekende smaak (brix 5–5,5)",
+    "Vlakke, uniforme trossen met ideaal trosgewicht",
+    "Diep rode vruchten van constante kwaliteit",
+    "Generatief gewas met open structuur",
+    "Geschikt voor belichte en onbelichte teelt"
+   ]
+  },
+  {
+   "id": "rz:sanpavel-rz-f1",
+   "company": "rz",
+   "name": "Sanpavel RZ F1",
+   "url": "https://www.rijkzwaan.nl/groentezaden/tomaat/sanpavel-rz-f1-prdSL13627-ctgCrops.tomato?page=2",
+   "type": "Tussentype",
+   "harvest": "Tros",
+   "segment": "truss",
+   "hr": [
+    "ToBRFV",
+    "ToMV:0-2",
+    "Fol:0,1",
+    "For",
+    "Pf:A-E",
+    "Va:0",
+    "Vd:0"
+   ],
+   "ir": [
+    "Pn",
+    "Ma",
+    "Mi",
+    "Mj"
+   ],
+   "tobrfv": "HR",
+   "labels": [
+    "Rugose Defense™"
+   ],
+   "code": "72-IM6773 RZ F1",
+   "fruit_weight": "140-170 gram",
+   "color": "Rood",
+   "cultivation": "Substraat - belicht, Substraat - onbelicht",
+   "tagline": "Tros grof met productiepotentieel!",
+   "traits": [
+    "Grove trostomaat",
+    "Mooie rode vruchten van constante kwaliteit",
+    "Gebalanceerde groei en open plantstructuur",
+    "Hoog productiepotentieel",
+    "Hoge resistentie tegen ToBRFV"
+   ]
+  },
+  {
+   "id": "rz:santiana-rz-f1",
+   "company": "rz",
+   "name": "Santiana RZ F1",
+   "url": "https://www.rijkzwaan.nl/groentezaden/tomaat/santiana-rz-f1-prdSL11333-ctgCrops.tomato?page=2",
+   "type": "Tussentype",
+   "harvest": "Tros",
+   "segment": "truss",
+   "hr": [
+    "ToMV:0-2",
+    "Fol:0,1",
+    "For",
+    "Pf:A-E,H",
+    "Va:0",
+    "Vd:0",
+    "Si"
+   ],
+   "ir": [
+    "Pn"
+   ],
+   "code": "72-763 RZ F1",
+   "fruit_weight": "140-170 gram",
+   "color": "Rood",
+   "cultivation": "Substraat - belicht, Substraat - onbelicht",
+   "tagline": "Zeer hoge productie en uitstekende houdbaarheid",
+   "traits": [
+    "Zeer hoge productie met sterk eindschot",
+    "Uitstekende houdbaarheid en prima kleur",
+    "Arbeidsvriendelijk door open, generatief gewas",
+    "Geschikt voor belichte en onbelichte teelt"
+   ]
+  },
+  {
+   "id": "rz:tomicia-rz-f1",
+   "company": "rz",
+   "name": "Tomicia RZ F1",
+   "url": "https://www.rijkzwaan.nl/groentezaden/tomaat/tomicia-rz-f1-prdSL11189-ctgCrops.tomato?page=2",
+   "type": "Tussentype",
+   "harvest": "Tros",
+   "segment": "truss",
+   "hr": [
+    "ToMV:0-2",
+    "Fol:0,1",
+    "For",
+    "Pf:A-E",
+    "Va:0",
+    "Vd:0",
+    "Si"
+   ],
+   "ir": [
+    "Pn"
+   ],
+   "code": "72-724 RZ F1",
+   "fruit_weight": "125-140 gram",
+   "color": "Rood",
+   "cultivation": "Substraat - belicht, Substraat - onbelicht, Grondteelt onder glas",
+   "tagline": "Arbeidsvriendelijk en zeer productief",
+   "traits": [
+    "Zeer hoge en vroege opbrengst",
+    "Uniforme vruchten met mooie rode kleur",
+    "Uitstekende houdbaarheid",
+    "Arbeidsvriendelijk door open, generatief gewas",
+    "Geschikt voor belichte en onbelichte teelt"
+   ]
+  },
+  {
+   "id": "rz:vannetto-rz-f1",
+   "company": "rz",
+   "name": "Vannetto RZ F1",
+   "url": "https://www.rijkzwaan.nl/groentezaden/tomaat/vannetto-rz-f1-prdSL13209-ctgCrops.tomato?page=2",
+   "type": "Mini pruim",
+   "harvest": "Los",
+   "segment": "snack",
+   "hr": [
+    "ToBRFV",
+    "ToMV:0-2",
+    "Fol:0",
+    "Pf:A-E"
+   ],
+   "ir": [
+    "Pn",
+    "Ma",
+    "Mi",
+    "Mj"
+   ],
+   "tobrfv": "HR",
+   "labels": [
+    "Rugose Defense™"
+   ],
+   "code": "72-MP0053 RZ F1",
+   "fruit_weight": "12-15 gram",
+   "color": "Rood",
+   "cultivation": "Substraat - onbelicht, Grondteelt onder glas",
+   "tagline": "Smaakvolle minipruimtomaat met hoge productiepotentie.",
+   "traits": [
+    "Snacktomaat 12-15 gram",
+    "Mooie rode kleur met een goede smaak.",
+    "Goede houdbaarheid",
+    "Hoog opbrengstpotentieel"
+   ]
+  },
+  {
+   "id": "syn:altadena",
+   "company": "syn",
+   "name": "Altadena",
+   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "type": "Vlees -en standaardtomaat",
+   "tagline": "Open gewas dat gemakkelijk weggroeit, goede zetting",
+   "segment": "beef",
+   "market": "Verse Markt"
+  },
+  {
+   "id": "syn:baldomero",
+   "company": "syn",
+   "name": "Baldomero",
+   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "type": "Snoeptomaat specialiteit",
+   "tagline": "orange baby plum from 11 gr with premium flavor and consistent quality",
+   "segment": "snack",
+   "new": true,
+   "market": "Verse Markt"
+  },
+  {
+   "id": "syn:bamano",
+   "company": "syn",
+   "name": "Bamano",
+   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "type": "Snoeptomaat specialiteit",
+   "tagline": "Aantrekkelijke oranje snoeptomaat met vergelijkbaar vruchtgewicht als Sweetelle & Angelle",
+   "segment": "snack",
+   "market": "Verse Markt"
+  },
+  {
+   "id": "syn:bambelo",
+   "company": "syn",
+   "name": "Bambelo",
+   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "type": "Snoeptomaat specialiteit",
+   "tagline": "Stevige vruchten met goede houdbaarheid",
+   "segment": "snack",
+   "market": "Verse Markt"
+  },
+  {
+   "id": "syn:bomfun",
+   "company": "syn",
+   "name": "Bomfun",
+   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "type": "Snoeptomaat specialiteit",
+   "tagline": "Prachtig gekleurde vruchten met een zeer aantrekkelijke frisse smaak · Mooie “perzik”-kleur van binnen · Krachtige plantensoort met een goed generatief vermogen · Dubbel gebruik: kan zowel voor trossenoogst als voor losse vruchten worden gebruikt",
+   "segment": "snack",
+   "new": true,
+   "market": "Verse Markt"
+  },
+  {
+   "id": "syn:bonelle",
+   "company": "syn",
+   "name": "Bonelle",
+   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "type": "Snoeptomaat specialiteit",
+   "tagline": "Premium tasting snack tomato in the line of Sweetelle",
+   "segment": "snack",
+   "market": "Verse Markt"
+  },
+  {
+   "id": "syn:clatrello",
+   "company": "syn",
+   "name": "Clatrello",
+   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "type": "Trostomaat",
+   "tagline": "Great taste, deep red colour, internal red as well, best in the segment",
+   "segment": "truss",
+   "new": true,
+   "market": "Verse Markt"
+  },
+  {
+   "id": "syn:climundo",
+   "company": "syn",
+   "name": "Climundo",
+   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "type": "Trostomaat",
+   "tagline": "De beste houdbaarheid in tros grof met resistentie!",
+   "segment": "truss",
+   "new": true,
+   "market": "Verse Markt"
+  },
+  {
+   "id": "syn:clobella",
+   "company": "syn",
+   "name": "Clobella",
+   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "type": "Trostomaat",
+   "tagline": "Very high yielding, nice red CLU MB; improved development speed and taste compared to Climundo",
+   "segment": "truss",
+   "new": true,
+   "market": "Verse Markt"
+  },
+  {
+   "id": "syn:clolargo",
+   "company": "syn",
+   "name": "Clolargo",
+   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "type": "Trostomaat",
+   "tagline": "Attractive cluster middle big with cluster big yield",
+   "segment": "truss",
+   "new": true,
+   "market": "Verse Markt"
+  },
+  {
+   "id": "syn:clomaxo",
+   "company": "syn",
+   "name": "Clomaxo",
+   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "type": "Trostomaat",
+   "tagline": "High yielding cluster big with ToBRFV resistance and better cluster presentation than market standard",
+   "segment": "truss",
+   "new": true,
+   "market": "Verse Markt",
+   "tobrfv": "R"
+  },
+  {
+   "id": "syn:delistar",
+   "company": "syn",
+   "name": "Delistar",
+   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "type": "Snoeptomaat specialiteit",
+   "tagline": "Taste, good yield and attractive presentation",
+   "segment": "snack",
+   "new": true,
+   "market": "Verse Markt"
+  },
+  {
+   "id": "syn:demerselle",
+   "company": "syn",
+   "name": "Demerselle",
+   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "type": "Stamtomaat, mini-trostomaat / specialiteiten",
+   "tagline": "New premium cherry elongated with great taste for loose harvest and IR to ToBRFV.",
+   "segment": "snack",
+   "new": true,
+   "market": "Verse Markt",
+   "tobrfv": "R"
+  },
+  {
+   "id": "syn:dubbo",
+   "company": "syn",
+   "name": "Dubbo",
+   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "type": "Snoeptomaat specialiteit",
+   "tagline": "Topper in de kas, prachtig in het schap!",
+   "segment": "snack",
+   "market": "Verse Markt"
+  },
+  {
+   "id": "syn:duelle",
+   "company": "syn",
+   "name": "Duelle",
+   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "type": "Snoeptomaat specialiteit",
+   "tagline": "Groeikrachtig planttype met zeer goede zetting, ook onder lage lichtomstandigheden",
+   "segment": "snack",
+   "market": "Verse Markt"
+  },
+  {
+   "id": "syn:dunistar",
+   "company": "syn",
+   "name": "Dunistar",
+   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "type": "Snoeptomaat specialiteit",
+   "tagline": "Uniform in kleur, vorm en smaak door het hele teeltseizoen!",
+   "segment": "snack",
+   "market": "Verse Markt"
+  },
+  {
+   "id": "syn:gigawak",
+   "company": "syn",
+   "name": "Gigawak",
+   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "tagline": "Constante geribde vruchtvorm",
+   "segment": "other",
+   "market": "Verse Markt"
+  },
+  {
+   "id": "syn:gustellar",
+   "company": "syn",
+   "name": "Gustellar",
+   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "tagline": "Good and distinctive taste and very good yield, backed with ToBRFV resistance",
+   "segment": "other",
+   "market": "Verse Markt",
+   "tobrfv": "R"
+  },
+  {
+   "id": "syn:gustelle",
+   "company": "syn",
+   "name": "Gustelle",
+   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "tagline": "Mini kumato, in het assortiment van grote babypruimen van 16-17 gram, met een goede bloemontwikkeling en plantgedrag en een hoge sucrosesmaak.",
+   "segment": "plum",
+   "market": "Verse Markt"
+  },
+  {
+   "id": "syn:gustodona",
+   "company": "syn",
+   "name": "Gustodona",
+   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "type": "Snoeptomaat specialiteit",
+   "tagline": "Cocktail with benchmarked yield and better taste",
+   "segment": "cocktail",
+   "new": true,
+   "market": "Verse Markt"
+  },
+  {
+   "id": "syn:hn5003",
+   "company": "syn",
+   "name": "HN5003",
+   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "type": "Stamtomaat, mini-trostomaat / specialiteiten",
+   "tagline": "Gezonde en smakelijke 2bite snack",
+   "segment": "snack",
+   "market": "Verse Markt"
+  },
+  {
+   "id": "syn:ivorino",
+   "company": "syn",
+   "name": "Ivorino",
+   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "type": "Snoeptomaat specialiteit",
+   "tagline": "Door zijn onderscheidende ivoorkleur en zijn typische langwerpige babyplum vorm, een perfecte toevoeging in mixverpakkingen van snoeptomaat",
+   "segment": "snack",
+   "market": "Verse Markt"
+  },
+  {
+   "id": "syn:magnesor",
+   "company": "syn",
+   "name": "Magnesor",
+   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "type": "Roze vleestomaat",
+   "tagline": "Resistance to ToBRFV, Big size",
+   "segment": "beef",
+   "new": true,
+   "market": "Verse Markt",
+   "tobrfv": "R"
+  },
+  {
+   "id": "syn:malistar",
+   "company": "syn",
+   "name": "Malistar",
+   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "type": "Roze vleestomaat",
+   "tagline": "resistance to ToBRFV, premium quality",
+   "segment": "beef",
+   "new": true,
+   "market": "Verse Markt",
+   "tobrfv": "R"
+  },
+  {
+   "id": "syn:maluno",
+   "company": "syn",
+   "name": "Maluno",
+   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "type": "Roze vleestomaat",
+   "tagline": "Onze productieve roze vleestomaat",
+   "segment": "beef",
+   "market": "Verse Markt"
+  },
+  {
+   "id": "syn:marzubo",
+   "company": "syn",
+   "name": "Marzubo",
+   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "type": "Snoeptomaat specialiteit",
+   "tagline": "Yield and ToBRFV resistance",
+   "segment": "snack",
+   "new": true,
+   "market": "Verse Markt",
+   "tobrfv": "R"
+  },
+  {
+   "id": "syn:mona-mahi",
+   "company": "syn",
+   "name": "Mona Mahi",
+   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "type": "Snoeptomaat specialiteit",
+   "tagline": "Gewaseigenschappen · Generatief planttype · Sterke zetting · Snelle trosontwikkelingVruchteigenschappen · Ongevoelig voor neusrot · Goede houdbaarheid · Ongevoelig voor scheuren",
+   "segment": "snack",
+   "market": "Verse Markt"
+  },
+  {
+   "id": "syn:monile",
+   "company": "syn",
+   "name": "Monile",
+   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "type": "Snoeptomaat specialiteit",
+   "tagline": "De eerste roze snoeptomaat",
+   "segment": "snack",
+   "market": "Verse Markt"
+  },
+  {
+   "id": "syn:olmeca",
+   "company": "syn",
+   "name": "Olmeca",
+   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "tagline": "Onderscheidend uiterlijk door groenbruine vruchtkleur",
+   "segment": "other",
+   "market": "Verse Markt"
+  },
+  {
+   "id": "syn:onuba",
+   "company": "syn",
+   "name": "Onuba",
+   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "type": "Stamtomaat, mini-trostomaat / specialiteiten",
+   "tagline": "Zeer crunchy vruchten, goede bite, uitzonderlijke hoge smaakcijfers",
+   "segment": "truss",
+   "market": "Verse Markt"
+  },
+  {
+   "id": "syn:prodelle",
+   "company": "syn",
+   "name": "Prodelle",
+   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "type": "Snoeptomaat specialiteit",
+   "tagline": "Hoge productie, goede smaak en een breed resistentiepakket",
+   "segment": "snack",
+   "new": true,
+   "market": "Verse Markt"
+  },
+  {
+   "id": "syn:romanella",
+   "company": "syn",
+   "name": "Romanella",
+   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "type": "Pruimtomaat",
+   "tagline": "Goede groeikracht, snel in balans",
+   "segment": "plum",
+   "market": "Verse Markt"
+  },
+  {
+   "id": "syn:romanto",
+   "company": "syn",
+   "name": "Romanto",
+   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "type": "Pruimtomaat",
+   "tagline": "Gewaseigenschappen · Sterk, gebalanceerd planttype · Consistente zetting, ook bij hitte en minder licht · Hoog productief en breed resistentiepakketVruchteigenschappen · Goede vorm en stevige vruchten · Geschikt voor trosoogst of los · Vruchtgewicht ca. 110-120g",
+   "segment": "plum",
+   "new": true,
+   "market": "Verse Markt"
+  },
+  {
+   "id": "syn:romatico",
+   "company": "syn",
+   "name": "Romatico",
+   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "type": "Pruimtomaat",
+   "tagline": "Geschikt voor oogst als tros of los, voor belichte én onbelichte teelt",
+   "segment": "plum",
+   "market": "Verse Markt"
+  },
+  {
+   "id": "syn:romidoro",
+   "company": "syn",
+   "name": "Romidoro",
+   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "type": "Pruimtomaat",
+   "tagline": "ToBRFV IR saladette for AGH",
+   "segment": "plum",
+   "new": true,
+   "market": "Verse Markt",
+   "tobrfv": "IR"
+  },
+  {
+   "id": "syn:romindo",
+   "company": "syn",
+   "name": "Romindo",
+   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "type": "Pruimtomaat",
+   "tagline": "Opener planttype met goede zetting en snelle groei",
+   "segment": "plum",
+   "market": "Verse Markt"
+  },
+  {
+   "id": "syn:saveurelle",
+   "company": "syn",
+   "name": "Saveurelle",
+   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "type": "Snoeptomaat specialiteit",
+   "tagline": "Premium snackkwaliteit met smaak, productie en ToBRFV-zekerheid.Vruchteigenschappen · Goede smaak en Brix · Dieprode kleur · Gladde, ovale vormGewaseigenschappen · Hoog productiepotentieel · Gebalanceerd planttype · Arbeidsvriendelijk",
+   "segment": "snack",
+   "market": "Verse Markt",
+   "tobrfv": "R"
+  },
+  {
+   "id": "syn:sweetelle",
+   "company": "syn",
+   "name": "Sweetelle",
+   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "type": "Snoeptomaat specialiteit",
+   "tagline": "Generatief en open planttype dat belicht en onbelicht kan geteeld worden",
+   "segment": "snack",
+   "market": "Verse Markt"
+  },
+  {
+   "id": "syn:tiac24-0338",
+   "company": "syn",
+   "name": "TIAC24-0338",
+   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "type": "Pruimtomaat",
+   "tagline": "Hoge productie, kwaliteit én ideaal vruchtgewicht voor kleinverpakking.Vruchteigenschappen · Zeer goede kwaliteit en houdbaarheid · Zeer sterk tegen neusrot · Goede vruchtvormGewaseigenschappen · Zeer hoge productie · Arbeidsvriendelijk · ToBRFV resistent",
+   "segment": "plum",
+   "market": "Verse Markt",
+   "tobrfv": "R"
+  },
+  {
+   "id": "syn:tiac25-0741",
+   "company": "syn",
+   "name": "TIAC25-0741",
+   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "type": "Pruimtomaat",
+   "tagline": "ToBRFV resistant Plum tomato with high yield potential",
+   "segment": "plum",
+   "market": "Verse Markt",
+   "tobrfv": "R"
+  },
+  {
+   "id": "syn:tiam25-5021",
+   "company": "syn",
+   "name": "TIAM25-5021",
+   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "type": "Snoeptomaat specialiteit",
+   "tagline": "High value for money red baby plum with extra ToBRFV resistance",
+   "segment": "snack",
+   "new": true,
+   "market": "Verse Markt",
+   "tobrfv": "R"
+  },
+  {
+   "id": "syn:tiam25-5025",
+   "company": "syn",
+   "name": "TIAM25-5025",
+   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "type": "Snoeptomaat specialiteit",
+   "tagline": "HR ToBRFV protection in orange baby plum",
+   "segment": "snack",
+   "new": true,
+   "market": "Verse Markt",
+   "tobrfv": "HR"
+  },
+  {
+   "id": "syn:tipl24-u301",
+   "company": "syn",
+   "name": "TIPL24-U301",
+   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "tagline": "Very nice Coeur de Boeuf variety with ToBRFV resistance",
+   "segment": "beef",
+   "new": true,
+   "market": "Verse Markt",
+   "tobrfv": "R"
+  },
+  {
+   "id": "syn:tatoo",
+   "company": "syn",
+   "name": "Tatoo",
+   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "type": "Stamtomaat, mini-trostomaat / specialiteiten",
+   "tagline": "MInicluster oval orange color with TYLCV and ToBRFV resistance.",
+   "segment": "truss",
+   "market": "Verse Markt",
+   "tobrfv": "R"
+  }
+ ]
+}

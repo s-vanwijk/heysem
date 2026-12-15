@@ -7,5 +7,16 @@ icon = (root / 'assets/axia-icon.svg').read_text()
 icon_uri = 'data:image/svg+xml;charset=utf-8,' + urllib.parse.quote(icon)
 src = src.replace('/*AXIA_PATHS*/[]', json.dumps(paths, separators=(',', ':')).replace('<', '\\u003c'))
 src = src.replace('src="assets/axia-icon.svg"', f'src="{icon_uri}"')
+# Market Intelligence: laatste meting + wijzigingslog
+mi_dir = root / 'data/mi/tomato'
+snaps = sorted((mi_dir / 'snapshots').glob('*.json'))
+if snaps:
+    snap = json.loads(snaps[-1].read_text())
+    ch = json.loads((mi_dir / 'changes.json').read_text())
+    srcs = json.loads((root / 'mi/sources.json').read_text())
+    mi = {'date': snap['date'], 'dates': ch['dates'], 'log': ch['log'], 'status': snap['status'],
+          'competitors': [{'id': c['id'], 'name': c['name']} for c in srcs['competitors']],
+          'varieties': snap['varieties']}
+    src = src.replace('/*MI_DATA*/null', json.dumps(mi, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c'))
 (root / 'index.html').write_text(src)
 print('index.html', len(src), 'bytes')

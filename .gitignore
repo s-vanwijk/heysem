@@ -1,3 +1,4 @@
 .claude/settings.local.json
 .impeccable/config.local.json
 node_modules/
+.firecrawl/

@@ -37,3 +37,8 @@ Werkplatform voor Sem (Axia Vegetable Seeds) en collega's. Eén plek om werk te 
 - Eindbeeld (2,2 s) met logo en optionele tekst.
 - Export met origineel geluid.
 - Videoscript-AI kreeg tempo-, hook- en ondertitelregels.
+
+## Update · Market Intelligence: concurrenten tomaat
+- Pagina Market Intelligence toont het tomatenaanbod van Rijk Zwaan, Enza Zaden, Syngenta, BASF Nunhems en Hazera (De Ruiter: geen openbare lijst).
+- Kerncijfers, segmentmatrix (klikbaar), wijzigingen per meting, doorzoekbare rassentabel met details, CSV-export, Claude-analyse.
+- Data komt uit gedateerde metingen in `data/mi/tomato/`; wijzigingen worden per veld bijgehouden.
