@@ -657,6 +657,8 @@ select{appearance:none;padding-right:40px;background-image:url("data:image/svg+x
      <div class="panel" id="rasCanva">
       <h2><svg class="i"><use href="#i-post"/></svg><span data-t="ras.cvT"></span></h2>
       <p class="sub" data-t="ras.cvS"></p>
+      <label class="f"><span data-t="ras.desc"></span><textarea id="rasDesc" rows="3" data-ph="ras.descPh"></textarea></label>
+      <div class="f"><span data-t="ras.scene"></span><div class="chips" id="rasScenes"></div></div>
       <div class="f"><span data-t="ras.cvFmt"></span><div class="chips" id="rasFmts"></div></div>
       <div class="grid2">
        <label class="f"><span data-t="mk.title"></span><input type="text" id="rasHead"></label>
@@ -959,7 +961,7 @@ function apply(){
  $('#pKind').innerHTML=opts(t('kinds'),$('#pKind').value||0);
  $('#pHook').innerHTML=opts(t('hooks'),$('#pHook').value||0);
  $('#vSt').innerHTML=opts(t('vsts'),$('#vSt').value||0);
- renderMods();renderPH();renderMI();renderHub();renderChat();renderRasPane();if(location.hash.startsWith('#market/nieuws'))renderNews();renderChips();renderAdvice();renderFmts();renderTpls();renderThemes();renderFws();renderBrand();renderAxia();renderTabs();renderVO();greet();route();drawAll();renderSlides();
+ renderMods();renderPH();renderMI();renderHub();renderChat();renderRasPane();renderScenes();if(location.hash.startsWith('#market/nieuws'))renderNews();renderChips();renderAdvice();renderFmts();renderTpls();renderThemes();renderFws();renderBrand();renderAxia();renderTabs();renderVO();greet();route();drawAll();renderSlides();
 }
 
 function renderMods(){
@@ -1009,7 +1011,7 @@ function rerenderMI(){
 }
 /* ---------- Market Intelligence: concurrent tomatenaanbod ---------- */
 const MI=/*MI_DATA*/null;
-Object.assign(T.nl,{'rv.t':'Video van dit ras','rv.s':'Omschrijf wat je wilt. Claude maakt de scènes, Hey Sem.AI animeert ze met de rasfoto en muziek.','rv.prompt':'Wat wil je in de video?','rv.ph':'Bijv. 15 sec voor Reels: laat de smaak en het XR-label zien, eindig met een uitnodiging voor onze beursstand.','rv.len':'Lengte','rv.music':'Achtergrondmuziek','rv.go':'Maak videoscript','rv.play':'Bekijk','rv.dl':'Download video','tab.ras':'Ras','ras.t':'Post over een Axia-ras','ras.s':'Kies een ras. Claude schrijft een voorstel met alleen de feiten van dat ras.','ras.pick':'Ras','ras.angle':'Invalshoek','ras.extra':'Extra (optioneel)','ras.extraPh':'Bijv. aankondiging beursstand, ervaring van een teler…','ras.go':'Maak voorstel','ras.headNote':'Kop en subregel staan ook klaar voor Canva en de Post-maker.','ras.noPhoto':'Geen foto beschikbaar voor dit ras.','ras.cvT':'Maak in Canva','ras.cvS':'Rasfoto, kop en subregel in een bewerkbaar Canva-ontwerp in Axia-kleuren.','ras.cvFmt':'Formaten (uit je gekozen kanalen)','ras.cvGo':'Maak in Canva','ras.toMaker':'Naar Post-maker','ras.cvBusy':'Canva maakt het ontwerp…','ras.cvOpen':'Open in Canva','ras.cvFail':'Canva-ontwerp maken lukte niet. Probeer het opnieuw.','ras.cvOff':'Canva werkt alleen als je Hey Sem.AI in Claude opent en de Canva-koppeling toestaat.',
+Object.assign(T.nl,{'ras.desc':'Omschrijf je post','ras.descPh':'Bijv. de tros aan de plant in een moderne kas bij ochtendlicht, strak en premium, met veel rust voor tekst.','ras.scene':'Sfeer','ras.st1':'Rasfoto naar Canva…','ras.st2':'Canva AI maakt het sfeerbeeld…','ras.st3':'Canva maakt het ontwerp…','rv.t':'Video van dit ras','rv.s':'Omschrijf wat je wilt. Claude maakt de scènes, Hey Sem.AI animeert ze met de rasfoto en muziek.','rv.prompt':'Wat wil je in de video?','rv.ph':'Bijv. 15 sec voor Reels: laat de smaak en het XR-label zien, eindig met een uitnodiging voor onze beursstand.','rv.len':'Lengte','rv.music':'Achtergrondmuziek','rv.go':'Maak videoscript','rv.play':'Bekijk','rv.dl':'Download video','tab.ras':'Ras','ras.t':'Post over een Axia-ras','ras.s':'Kies een ras. Claude schrijft een voorstel met alleen de feiten van dat ras.','ras.pick':'Ras','ras.angle':'Invalshoek','ras.extra':'Extra (optioneel)','ras.extraPh':'Bijv. aankondiging beursstand, ervaring van een teler…','ras.go':'Maak voorstel','ras.headNote':'Kop en subregel staan ook klaar voor Canva en de Post-maker.','ras.noPhoto':'Geen foto beschikbaar voor dit ras.','ras.cvT':'Maak in Canva','ras.cvS':'Omschrijf je post. Canva AI zet het ras in een sfeerbeeld en maakt er een modern, bewerkbaar ontwerp van.','ras.cvFmt':'Formaten (uit je gekozen kanalen)','ras.cvGo':'Maak in Canva','ras.toMaker':'Naar Post-maker','ras.cvBusy':'Canva maakt het ontwerp…','ras.cvOpen':'Open in Canva','ras.cvFail':'Canva-ontwerp maken lukte niet. Probeer het opnieuw.','ras.cvOff':'Canva werkt alleen als je Hey Sem.AI in Claude opent en de Canva-koppeling toestaat.',
 'mi.qT':'Vraag het aan Claude','mi.qS':'Stel een vraag over alle rassen van Axia en concurrenten. Cijfers worden exact berekend; een grafiek verschijnt alleen als die helpt.','mi.qPh':'Bijv. Hoeveel concurrenten hebben HR tegen Fol?','mi.qGo':'Vraag','mi.qClear':'Wis gesprek','mi.qTable':'Toon cijfers','mi.r.na2':'Niet vermeld',
 'mi.qSugg':['Hoeveel rassen per bedrijf hebben HR tegen ToBRFV?','Welke Axia-rassen hebben geen ToBRFV-resistentie?','Hoe verdeelt het snack- en cherrysegment zich over de bedrijven?','Welke concurrentrassen lijken op Macxize XR?'],
 'nw.trd':'Automatisch vertaald door Claude','nw.showO':'Toon origineel','nw.showT':'Toon vertaling','nw.origL':'Originele taal','nw.trBusy':'Bezig met vertalen…','nw.trErr':'Vertalen lukte niet. Je ziet de originele tekst.','nw.trOff':'Vertalen werkt alleen als je Hey Sem.AI in Claude opent. Je ziet de originele tekst.','nw.t':'Nieuws','nw.s':'Tomaten, telers, kassenbouw en concurrenten. Volledige berichten met bron.','nw.hub':'Volledige berichten over tomaten, telers, kassenbouw en concurrenten.','nw.n':'berichten','nw.q':'Zoek in nieuws','nw.allSrc':'Alle bronnen','nw.all':'Alles','nw.by':'Door','nw.src':'Bron','nw.orig':'Lees bij de bron','nw.via':'Oorspronkelijk bericht','nw.more':'Meer berichten','nw.none':'Geen berichten gevonden.','nw.nf':'Bericht niet gevonden.','nw.min':'min lezen','nw.credit':'Overgenomen van','nw.new':'Nieuw',
@@ -1033,7 +1035,7 @@ ntags:{tomato:'Tomaat',comp:'Concurrenten',grow:'Telers',green:'Kassenbouw',bree
 'mi.noDetail':'Resistenties niet vermeld in de lijst.',
 segs:{snack:'Snack & cherry',cocktail:'Cocktail',truss:'Tros',plum:'Pruim',beef:'Vlees',round:'Rond los',rootstock:'Onderstam',other:'Overig'},
 fields:{segment:'segment',type:'type',harvest:'oogst',fruit_weight:'vruchtgewicht',color:'kleur',cultivation:'teelt',hr:'HR',ir:'IR',res:'resistenties',tobrfv:'ToBRFV',labels:'labels',new:'nieuw-label',tagline:'omschrijving',code:'code'}});
-Object.assign(T.en,{'rv.t':'Video of this variety','rv.s':'Describe what you want. Claude writes the scenes, Hey Sem.AI animates them with the variety photo and music.','rv.prompt':'What do you want in the video?','rv.ph':'E.g. 15 s for Reels: show the taste and the XR label, end with an invitation to our trade fair stand.','rv.len':'Length','rv.music':'Background music','rv.go':'Write video script','rv.play':'Preview','rv.dl':'Download video','tab.ras':'Variety','ras.t':'Post about an Axia variety','ras.s':'Pick a variety. Claude writes a proposal using only that variety\'s facts.','ras.pick':'Variety','ras.angle':'Angle','ras.extra':'Extra (optional)','ras.extraPh':'E.g. trade fair announcement, a grower\'s experience…','ras.go':'Write proposal','ras.headNote':'Headline and subline are also ready for Canva and the Post maker.','ras.noPhoto':'No photo available for this variety.','ras.cvT':'Make in Canva','ras.cvS':'Variety photo, headline and subline in an editable Canva design in Axia colours.','ras.cvFmt':'Formats (from your chosen channels)','ras.cvGo':'Make in Canva','ras.toMaker':'To Post maker','ras.cvBusy':'Canva is creating the design…','ras.cvOpen':'Open in Canva','ras.cvFail':'Creating the Canva design failed. Please try again.','ras.cvOff':'Canva only works when you open Hey Sem.AI in Claude and allow the Canva connector.',
+Object.assign(T.en,{'ras.desc':'Describe your post','ras.descPh':'E.g. the truss on the plant in a modern greenhouse at morning light, clean and premium, with calm space for text.','ras.scene':'Setting','ras.st1':'Sending variety photo to Canva…','ras.st2':'Canva AI is creating the scene…','ras.st3':'Canva is creating the design…','rv.t':'Video of this variety','rv.s':'Describe what you want. Claude writes the scenes, Hey Sem.AI animates them with the variety photo and music.','rv.prompt':'What do you want in the video?','rv.ph':'E.g. 15 s for Reels: show the taste and the XR label, end with an invitation to our trade fair stand.','rv.len':'Length','rv.music':'Background music','rv.go':'Write video script','rv.play':'Preview','rv.dl':'Download video','tab.ras':'Variety','ras.t':'Post about an Axia variety','ras.s':'Pick a variety. Claude writes a proposal using only that variety\'s facts.','ras.pick':'Variety','ras.angle':'Angle','ras.extra':'Extra (optional)','ras.extraPh':'E.g. trade fair announcement, a grower\'s experience…','ras.go':'Write proposal','ras.headNote':'Headline and subline are also ready for Canva and the Post maker.','ras.noPhoto':'No photo available for this variety.','ras.cvT':'Make in Canva','ras.cvS':'Describe your post. Canva AI places the variety in a scene and turns it into a modern, editable design.','ras.cvFmt':'Formats (from your chosen channels)','ras.cvGo':'Make in Canva','ras.toMaker':'To Post maker','ras.cvBusy':'Canva is creating the design…','ras.cvOpen':'Open in Canva','ras.cvFail':'Creating the Canva design failed. Please try again.','ras.cvOff':'Canva only works when you open Hey Sem.AI in Claude and allow the Canva connector.',
 'mi.qT':'Ask Claude','mi.qS':'Ask anything about all Axia and competitor varieties. Numbers are computed exactly; a chart appears only when it helps.','mi.qPh':'E.g. How many competitors have HR to Fol?','mi.qGo':'Ask','mi.qClear':'Clear chat','mi.qTable':'Show numbers','mi.r.na2':'Not stated',
 'mi.qSugg':['How many varieties per company have HR to ToBRFV?','Which Axia varieties have no ToBRFV resistance?','How is the snack and cherry segment split across companies?','Which competitor varieties are similar to Macxize XR?'],
 'nw.trd':'Automatically translated by Claude','nw.showO':'Show original','nw.showT':'Show translation','nw.origL':'Original language','nw.trBusy':'Translating…','nw.trErr':'Translation failed. You are seeing the original text.','nw.trOff':'Translation only works when you open Hey Sem.AI in Claude. You are seeing the original text.','nw.t':'News','nw.s':'Tomatoes, growers, greenhouse building and competitors. Full articles with source.','nw.hub':'Full articles on tomatoes, growers, greenhouse building and competitors.','nw.n':'articles','nw.q':'Search news','nw.allSrc':'All sources','nw.all':'All','nw.by':'By','nw.src':'Source','nw.orig':'Read at source','nw.via':'Original article','nw.more':'More articles','nw.none':'No articles found.','nw.nf':'Article not found.','nw.min':'min read','nw.credit':'Taken from','nw.new':'New',
@@ -1556,10 +1558,10 @@ function logoAt(c,B,x,y,w,h,onDark,u){
  if(L&&L.complete&&L.naturalWidth){const r=Math.min(w/L.naturalWidth,h/L.naturalHeight),lw=L.naturalWidth*r,lh=L.naturalHeight*r;c.drawImage(L,x,y+(h-lh)/2,lw,lh);return lw}
  c.save();c.setLineDash([u,u]);c.strokeStyle=onDark?'rgba(255,255,255,.85)':'rgba(0,0,0,.4)';c.lineWidth=.35*u;rr(c,x,y,w*.6,h,1.6*u);c.stroke();c.fillStyle=c.strokeStyle;c.font=`600 ${2.4*u}px Outfit`;c.textAlign='center';c.textBaseline='middle';c.fillText('LOGO',x+w*.3,y+h/2);c.restore();return w*.6
 }
-function plate(c,B,x,y,u,right){ // white rounded plate with color logo
+function plate(c,B,x,y,u,right){ // alleen het logo (geen wit vlak), met een zachte schaduw voor leesbaarheid op foto's
  const w=B.ax?26*u:20*u,h=B.ax?11*u:8.5*u,px=right?x-w:x;
- c.fillStyle='rgba(255,255,255,.96)';rr(c,px,y,w,h,2.6*u);c.fill();
- logoAt(c,B,px+2.2*u,y+1.6*u,w-4.4*u,h-3.2*u,false,u);
+ c.save();c.shadowColor='rgba(0,0,0,.28)';c.shadowBlur=2.2*u;c.shadowOffsetY=.3*u;
+ logoAt(c,B,px+1*u,y+1*u,w-2*u,h-2*u,false,u);c.restore();
 }
 function swoosh(c,W,u,y,endX){ // Axia double line from the brand book
  c.save();c.lineCap='round';
@@ -1989,46 +1991,73 @@ $('#rvDl').onclick=async()=>{if(!rv)return;const n=$('#rvNote');$('#rvDl').disab
 
 /* Canva via de koppeling van de gebruiker */
 let mcpApi=null;(async()=>{try{mcpApi=await window.claude?.use?.('mcp')}catch(e){}})();
-const payload=r=>{let x=r?.payload??r;if(x?.content?.[0]?.text){try{x=JSON.parse(x.content[0].text)}catch(e){x=x.content[0].text}}if(typeof x==='string'){try{x=JSON.parse(x)}catch(e){}}return x};
+const payload=r=>{let x=r?.payload??r;if(Array.isArray(x?.content)){const objs=x.content.map(c=>{try{return JSON.parse(c.text)}catch(e){return null}}).filter(Boolean);x=objs.length?Object.assign({},...objs):x}if(typeof x==='string'){try{x=JSON.parse(x)}catch(e){}}return x};
 async function canvaCall(tool,input){
  const fn=mcpApi.server?(await mcpApi.server('Canva'))[tool]:null;
  const r=fn?await fn(input):await mcpApi.callTool('Canva',tool,input);
  return payload(r);
 }
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
-async function canvaDesign(v,fmt,mediaId){
+const SCENES={kas:['In de kas','In the greenhouse','hanging on the plant inside a modern Dutch high-tech glass greenhouse, rows of tall tomato plants, warm morning light through the glass roof, shallow depth of field, soft green and golden bokeh'],
+ food:['Food-styling','Food styling','styled on a modern kitchen table with natural daylight, fresh herbs and a simple ceramic plate, premium food photography, soft shadows'],
+ studio:['Donkere studio','Dark studio','on a dark slate surface with dramatic side light and deep shadows, premium studio product photography, glossy highlights'],
+ org:['Originele foto','Original photo',null]};
+let rasScene=store.get('ras.scene','kas');
+function renderScenes(){$('#rasScenes').innerHTML=Object.entries(SCENES).map(([k,v])=>`<button class="chip" type="button" data-scene="${k}" aria-pressed="${rasScene===k}"><span class="ck"><svg class="i"><use href="#i-check"/></svg></span>${esc(lang==='nl'?v[0]:v[1])}</button>`).join('')}
+$('#rasScenes').addEventListener('click',e=>{const b=e.target.closest('[data-scene]');if(!b)return;rasScene=b.dataset.scene;store.set('ras.scene',rasScene);renderScenes()});
+const IMG_AR={'1:1':'SQUARE_1_1','4:5':'PORTRAIT_4_5','9:16':'PORTRAIT_9_16','1.91:1':'LANDSCAPE_16_9','16:9':'LANDSCAPE_16_9'};
+const findIn=(x,pred)=>{if(!x||typeof x!=='object')return null;if(pred(x))return x;for(const v of Object.values(x)){const r=findIn(v,pred);if(r)return r}return null};
+async function poll(fn,ok,fail,maxTries=60){let wait=3000;for(let i=0;i<maxTries;i++){await sleep(wait);const st=await fn();const r=ok(st);if(r)return r;if(fail(st))throw new Error('failed');wait=Math.min(10000,(st?.polling_policy?.wait_seconds||4)*1000)}throw new Error('timeout')}
+async function rasPlan(v){ // Claude: omschrijving -> beeldprompt + ontwerpstijl
+ const desc=$('#rasDesc').value.trim(),sc=SCENES[rasScene];
+ const base={image:sc[2]?`Photorealistic image: the exact tomatoes from the reference photo (keep the same shape, colour, size and green calyxes) ${sc[2]}. Tomatoes sharp in the foreground, free calm space for text. Editorial, premium, modern. No people, no text, no logos.`:null,
+  style:'ultra-modern premium editorial look, bold minimal typography, generous margins, subtle gradient behind text for contrast'};
+ if(!sample||(!desc&&rasScene!=='org'))return base;
+ try{const r=await sample.json(`You art-direct a social media visual for Axia Vegetable Seeds (Dutch tomato breeder) about the variety ${v.name}.
+VARIETY FACTS: ${rasFacts(v).replace(/\n/g,'; ')}
+USER'S DESCRIPTION OF THE POST: ${desc||'(none)'}
+CHOSEN SETTING: ${sc[2]||'keep the original product photo on white'}
+Write (1) image_prompt: an English prompt for an image model that edits the reference product photo of these tomatoes into the setting; it must keep the exact tomatoes (shape, colour, calyx), describe light, setting, composition with calm space for text, photorealistic, no people unless the user asked, no text, no logos. Write null if the setting is the original photo. (2) style: one English sentence describing the modern graphic design style for the post layout (typography, mood, colour use with Axia blue #003DA5 and green #43B02A).
+Return JSON {"image_prompt":"...","style":"..."}`,{cache:false});
+  return {image:rasScene==='org'?null:(r?.image_prompt||base.image),style:r?.style||base.style}}catch(e){return base}
+}
+async function canvaScene(mediaId,prompt,fmt){
+ const ui='Create a modern scene of an Axia tomato variety for a social post';
+ const job=await canvaCall('generate-image',{prompt,imageReferences:[{type:'MEDIA',id:mediaId}],aspectRatio:IMG_AR[fmt]||'PORTRAIT_4_5',user_intent:ui});
+ const jobId=job?.jobId||findIn(job,o=>typeof o.jobId==='string')?.jobId;if(!jobId)throw new Error('gen');
+ return poll(()=>canvaCall('get-generate-image-job',{jobId,user_intent:ui}),st=>{const ok=findIn(st,o=>o.status==='SUCCESS');return ok?findIn(ok,o=>o.type==='MEDIA'&&o.id)?.id:null},st=>!!findIn(st,o=>o.status==='FAILURE'));
+}
+async function canvaDesign(v,fmt,refId,plan,isScene){
  const [fname,fdesc]=CV_FMT[fmt];
- const brief=`Social media image for Axia Vegetable Seeds (Dutch tomato seed breeder) about the tomato variety ${v.name}. Use the supplied product photo as the main image, uncropped tomatoes on white. Headline: "${$('#rasHead').value}". Subline: "${$('#rasSub').value}". Layout: ${fdesc}. Brand colours: Axia blue #003DA5 and Axia green #43B02A on white; clean, modern, lots of white space; font Fira Sans; a thin blue and green line as accent; small text "axiaseeds.com". No other text, no invented claims, no stock photos.`;
- const ui='Create an on-brand Axia social post image for a tomato variety';
+ const brief=`Ultra-modern, premium social media post for Axia Vegetable Seeds (Dutch tomato seed breeder) about the tomato variety ${v.name}. ${isScene?'Use the supplied photo full-bleed as the background.':'Use the supplied product photo large and uncropped.'} Headline: "${$('#rasHead').value}". Subline: "${$('#rasSub').value}".${(v.labels||[]).includes('XR')?' Small pill label "XR · ToBRFV".':''} Layout: ${fdesc}. Style: ${plan.style}. Brand colours Axia blue #003DA5 and green #43B02A, white text where it sits on the photo, font Fira Sans. Small Axia logo in a corner, without any white box or plate behind it. No other text, no invented claims, no clutter, no stock graphics.`;
+ const ui='Create an ultra-modern on-brand Axia social post for a tomato variety';
  let job;
- try{job=await canvaCall('create-design',{brief,format:fname,references:[mediaId],user_intent:ui})}
- catch(e){job=await canvaCall('create-design',{brief,references:[mediaId],user_intent:ui})}
- let tok=job?.continuation_token,id=job?.job_id,wait=(job?.polling_policy?.wait_seconds||3)*1000;
- for(let i=0;i<40&&id;i++){
-  await sleep(wait);
-  const st=await canvaCall('get-create-design-async-job',{job_id:id,continuation_token:tok,user_intent:ui});
-  if(st?.status==='completed'&&st.design)return st.design;
-  if(st?.status==='failed')throw new Error('failed');
-  tok=st?.continuation_token||tok;wait=(st?.polling_policy?.wait_seconds||5)*1000;
- }
- throw new Error('timeout');
+ try{job=await canvaCall('create-design',{brief,format:fname,references:[refId],user_intent:ui})}
+ catch(e){job=await canvaCall('create-design',{brief,references:[refId],user_intent:ui})}
+ let tok=job?.continuation_token;const id=job?.job_id;if(!id)throw new Error('design');
+ return poll(async()=>{const st=await canvaCall('get-create-design-async-job',{job_id:id,continuation_token:tok,user_intent:ui});tok=st?.continuation_token||tok;return st},st=>st?.status==='completed'&&st.design?st.design:null,st=>st?.status==='failed');
 }
 $('#rasCv').onclick=async()=>{
  const v=rasCur(),err=$('#rasCvErr'),out=$('#rasCvOut');err.textContent='';
  if(!v)return;
  if(!mcpApi){err.textContent=t('ras.cvOff');return}
  if(!v.photo){err.textContent=t('ras.noPhoto');return}
- const fmts=[...rasFmt].slice(0,3);
- out.innerHTML=fmts.map(f=>`<div data-cvrow="${f}"><b>${esc(f)} · ${esc(CV_FMT[f][0])}</b><span class="busy"><i></i>${esc(t('ras.cvBusy'))}</span></div>`).join('');
+ const fmts=[...rasFmt].slice(0,3),row=(f,html)=>{const r=$(`[data-cvrow="${f}"]`);if(r)r.innerHTML=`<b>${esc(f)} · ${esc(CV_FMT[f][0])}</b>${html}`};
+ const step=k=>`<span class="busy"><i></i>${esc(t(k))}</span>`;
+ out.innerHTML=fmts.map(f=>`<div data-cvrow="${f}"></div>`).join('');fmts.forEach(f=>row(f,step('ras.st1')));
  $('#rasCv').disabled=true;
  try{
   const mkey='cv.media.'+v.id;let mediaId=store.get(mkey,null);
-  if(!mediaId){const up=await canvaCall('upload-asset-from-url',{url:v.photo,name:'Axia '+v.name,user_intent:'Upload the Axia variety photo for a social post'});mediaId=up?.job?.asset?.id||up?.asset?.id;if(mediaId)store.set(mkey,mediaId)}
+  if(!mediaId){const up=await canvaCall('upload-asset-from-url',{url:v.photo,name:'Axia '+v.name,user_intent:'Upload the Axia variety photo for a social post'});mediaId=findIn(up,o=>o.type==='image'&&o.id)?.id||up?.job?.asset?.id;if(mediaId)store.set(mkey,mediaId)}
   if(!mediaId)throw new Error('upload');
-  await Promise.all(fmts.map(async f=>{const row=$(`[data-cvrow="${f}"]`);
-   try{const d=await canvaDesign(v,f,mediaId);const u=d.edit_url||d.url;
-    row.innerHTML=`<b>${esc(f)} · ${esc(CV_FMT[f][0])}</b>${/^https:\/\//.test(u)?`<a class="pill sm" href="${esc(u)}" target="_blank" rel="noopener"><span>${esc(t('ras.cvOpen'))}</span><span class="dot"><svg class="i"><use href="#i-arrow"/></svg></span></a>`:''}`}
-   catch(e){row.innerHTML=`<b>${esc(f)}</b><span class="err">${esc(t('ras.cvFail'))}</span>`}}));
+  const plan=await rasPlan(v);
+  await Promise.all(fmts.map(async f=>{
+   try{let ref=mediaId;
+    if(plan.image){row(f,step('ras.st2'));ref=await canvaScene(mediaId,plan.image,f)}
+    row(f,step('ras.st3'));
+    const d=await canvaDesign(v,f,ref,plan,!!plan.image);const u=d.edit_url||d.url;
+    row(f,/^https:\/\//.test(u)?`<a class="pill sm" href="${esc(u)}" target="_blank" rel="noopener"><span>${esc(t('ras.cvOpen'))}</span><span class="dot"><svg class="i"><use href="#i-arrow"/></svg></span></a>`:'')}
+   catch(e){row(f,`<span class="err">${esc(t('ras.cvFail'))}</span>`)}}));
  }catch(e){err.textContent=e?.code==='not_granted'||e?.code==='server_not_connected'?t('ras.cvOff'):t('ras.cvFail');out.innerHTML=''}
  $('#rasCv').disabled=false;
 };
