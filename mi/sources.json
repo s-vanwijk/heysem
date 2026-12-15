@@ -9,11 +9,12 @@
     },
     {
       "id": "enza", "name": "Enza Zaden", "parser": "enza",
-      "list": "https://www.enzazaden.com/nl/producten-en-diensten/onze-producten/tomaat?s=500"
+      "list": "https://www.enzazaden.com/nl/producten-en-diensten/onze-producten/tomaat?s=500", "details": true
     },
     {
       "id": "syn", "name": "Syngenta", "parser": "syngenta",
-      "list": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476", "paged": "?page={n}", "start": 0
+      "list": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476", "paged": "?page={n}", "start": 0,
+      "details": true, "detail": "https://www.syngentavegetables.com/nl-nl/product/seed/tomaat/{slug}"
     },
     {
       "id": "nun", "name": "BASF Nunhems", "parser": "nunhems",

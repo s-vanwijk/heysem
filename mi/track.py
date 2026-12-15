@@ -29,7 +29,7 @@ USE_CACHE = "--cache" in sys.argv
 TODAY = datetime.date.today().isoformat()
 
 # Velden die meetellen als "wijziging"
-TRACK = ["segment", "type", "harvest", "fruit_weight", "color", "cultivation",
+TRACK = ["specs", "plant", "segment", "type", "harvest", "fruit_weight", "color", "cultivation",
          "hr", "ir", "res", "tobrfv", "labels", "new", "tagline", "code"]
 
 
@@ -174,6 +174,41 @@ def p_enza(comp):
             tag = ""
         out.append(rec(comp, name, m.group(1), type=typ, segment=segment(typ), tagline=tag, code=code,
                        hr=hr, ir=ir, tobrfv=tobrfv(hr, ir) or ("HR" if hrflag else None)))
+    if comp.get("details"):
+        KEYS = ["Gewas", "Type", "Subtype", "Resistenties HR", "Resistenties IR", "Tolerantie",
+                "Artificial Lighting", "Raseigenschappen", "Vorm", "Gewicht", "Kleur", "Plant type",
+                "Biologisch", "HR ToBRFV", "Teeltwijze", "Oogst", "Segment"]
+        for r in out:
+            d = fetch(r["url"])
+            if "\nDetails\n" not in d:
+                continue
+            head = d.split("\nDetails\n")[0]
+            desc = re.search(r"\n# [^\n]+\n+([^!\[\n][^\n]{20,})", head)
+            block = [l.strip() for l in d.split("\nDetails\n", 1)[1].split("\n") if l.strip()]
+            kv, i = {}, 0
+            while i < len(block) - 1 and not block[i].startswith(("[", "**", "Ras met")):
+                if block[i] in KEYS:
+                    kv[block[i]] = clean(block[i + 1]); i += 2
+                else:
+                    i += 1
+            r["tagline"] = r.get("tagline") or (clean(desc.group(1)) if desc else None)
+            if desc and r.get("tagline") != clean(desc.group(1)):
+                r["description"] = clean(desc.group(1))
+            r["fruit_weight"] = kv.get("Gewicht")
+            r["color"] = kv.get("Kleur")
+            r["plant"] = kv.get("Plant type")
+            if kv.get("Subtype"):
+                r["type"] = (r.get("type") or "") + " · " + kv["Subtype"]
+            cult = [x for x in ("Belicht" if kv.get("Artificial Lighting") == "Ja" else None, kv.get("Teeltwijze")) if x]
+            r["cultivation"] = ", ".join(cult) or None
+            if kv.get("Tolerantie"):
+                r["res"] = codes(kv["Tolerantie"])
+            labels = (r.get("labels") or []) + (["Biologisch"] if kv.get("Biologisch") == "Ja" or "vitalis_logo" in head else [])
+            r["labels"] = labels or None
+            specs = {k: v for k, v in (("Vruchtvorm", kv.get("Vorm")), ("Raseigenschappen", kv.get("Raseigenschappen"))) if v}
+            r["specs"] = specs or None
+            for k in [k for k, v in r.items() if v in (None, "", [])]:
+                del r[k]
     return out
 
 
@@ -209,6 +244,31 @@ def p_syngenta(comp):
         if not fresh:
             break
         n += 1
+    if comp.get("details"):
+        for r in out:
+            url = comp["detail"].format(slug=re.sub(r"[^a-z0-9]+", "-", r["name"].lower()).strip("-"))
+            d = fetch(url)
+            if "# " not in d:
+                continue
+            d = d.split("## Gerelateerde producten")[0]
+            r["url"] = url
+            head = dict(re.findall(r"\n([A-Z][a-z]+):\n+([^\n]+)", d))
+            specs = {k.strip(): clean(v) for k, v in re.findall(r"^\| ([^|#\n]+?) \| ([^|\n]+?) \|$", d, re.M)
+                     if k.strip() not in ("---", "")}
+            hr = codes((re.search(r"Zeer resistent \| ([^|\n]+)", d) or [None, ""])[1].replace(": ", ":"))
+            ir = codes((re.search(r"Gemiddeld resistent \| ([^|\n]+)", d) or [None, ""])[1].replace(": ", ":"))
+            grow = re.search(r"#### Voor telers[^\n]*\n+((?:[^#\n][^\n]*\n+)+)", d)
+            w = specs.pop("Gemiddeld gewicht in trial", None)
+            r.update({"hr": hr, "ir": ir, "tobrfv": tobrfv(hr, ir) or r.get("tobrfv"),
+                      "new": True if re.search(r"^# [^\n]+\n+NEW\n", d, re.M) else None,
+                      "fruit_weight": (w + " g") if w and re.match(r"^[\d.,\- ]+$", w) else w,
+                      "color": specs.pop("Vruchtkleur", None),
+                      "cultivation": ", ".join(x for x in (head.get("Ecologie"), specs.pop("Type", None), head.get("Teeltcyclus")) if x),
+                      "plant": specs.pop("Groeikracht", None),
+                      "traits": [clean(x) for x in grow.group(1).strip().split("\n") if x.strip()] if grow else None,
+                      "specs": specs or None})
+            for k in [k for k, v in r.items() if v in (None, "", [])]:
+                del r[k]
     return out
 
 
@@ -285,7 +345,10 @@ def diff(old, new):
         ev.append({"kind": "removed", "id": k, "company": o[k]["company"], "name": o[k]["name"]})
     for k in n.keys() & o.keys():
         ch = [{"field": f, "from": o[k].get(f), "to": n[k].get(f)} for f in TRACK
-              if o[k].get(f) != n[k].get(f)]
+              if f != "specs" and o[k].get(f) != n[k].get(f)]
+        so, sn = o[k].get("specs") or {}, n[k].get("specs") or {}
+        ch += [{"field": s, "from": so.get(s), "to": sn.get(s)} for s in sorted(set(so) | set(sn))
+               if so.get(s) != sn.get(s)]
         if ch:
             ev.append({"kind": "changed", "id": k, "company": n[k]["company"],
                        "name": n[k]["name"], "fields": ch})

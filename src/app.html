@@ -262,6 +262,33 @@ select{appearance:none;padding-right:40px;background-image:url("data:image/svg+x
 .scrim{display:none}
 
 /* market intelligence */
+.misub{display:none;flex-direction:column;gap:22px}.misub.on{display:flex}
+.back{display:inline-flex;align-items:center;gap:6px;color:var(--muted);text-decoration:none;font-weight:500;align-self:flex-start;min-height:36px;padding:0 6px}
+.back svg{width:18px;height:18px;transform:rotate(90deg)}.back:hover{color:var(--ink)}
+.seg2{display:flex;gap:4px;background:var(--surface-2);border-radius:999px;padding:4px}
+.seg2 button{border:0;background:none;border-radius:999px;padding:6px 14px;min-height:36px;font-weight:500;color:var(--muted)}
+.seg2 button[aria-pressed=true]{background:var(--surface);color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.12)}
+.hubc{grid-column:span 2;background:var(--deep);color:var(--on-deep);border:0}
+.hubc p{color:var(--on-deep-2)}.hubc .tag{background:transparent;border-color:rgba(255,255,255,.18);color:var(--on-deep)}
+.hubc .go{margin-top:auto}
+.rhead{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center}
+.rhead h1{font-size:clamp(34px,4.4vw,54px);font-weight:700}
+.rsub{color:var(--muted);font-size:17px}
+.rfacts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
+.rfacts .stat b{font-size:clamp(24px,2.4vw,32px)}
+.rgrid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:22px;align-items:start}
+.resl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 18px;margin:0}
+.resl dt{font-weight:600}.resl dd{margin:0;display:flex;flex-wrap:wrap;gap:6px}
+.code{border:1px solid var(--line);border-radius:8px;padding:2px 8px;font-size:14px;font-variant-numeric:tabular-nums}
+.code.tb{background:var(--accent);border-color:var(--accent);color:var(--on-accent);font-weight:600}
+.kv{display:grid;grid-template-columns:minmax(120px,auto) minmax(0,1fr);margin:0}
+.kv dt,.kv dd{border-top:1px solid var(--line);padding:9px 0;margin:0}.kv dt{color:var(--muted);padding-right:16px}
+.trl{margin:0;padding-left:20px;display:grid;gap:6px}
+.cmp{width:100%;border-collapse:collapse;font-size:15px}
+.cmp td,.cmp th{border-top:1px solid var(--line);padding:9px 6px;text-align:left}.cmp th{font-size:13px;color:var(--muted);font-weight:500;border:0}
+.cmp a{color:var(--ink);font-weight:600}
+.lnk{color:var(--ink);font-weight:600}
+
 .mi-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
 .stat{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);padding:22px 24px;display:grid;gap:4px;align-content:start}
 .stat b{font-size:clamp(34px,3.6vw,46px);font-weight:600;letter-spacing:-.03em;line-height:1;font-variant-numeric:tabular-nums}
@@ -317,8 +344,9 @@ select{appearance:none;padding-right:40px;background-image:url("data:image/svg+x
 .ins{display:grid;gap:0}
 .ins>div{border-top:1px solid var(--deep-line);padding:14px 0;display:grid;gap:4px}
 .ins b{font-weight:600}.ins p{color:var(--on-deep-2)}
-@media (max-width:1100px){.studio,.hero,.mi2{grid-template-columns:minmax(0,1fr)}.mi-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.mods{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media (max-width:1100px){.studio,.hero,.mi2,.rgrid{grid-template-columns:minmax(0,1fr)}.mi-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.mods{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
 @media (max-width:860px){
+ .rfacts{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.hubc{grid-column:auto}
  .dtl{grid-template-columns:minmax(0,1fr)}.mi-stats{gap:12px}.stat{padding:18px}
  .app,.app.c{grid-template-columns:minmax(0,1fr)}
  aside{position:fixed;z-index:40;left:0;top:0;width:280px;transform:translateX(-105%);transition:transform .3s cubic-bezier(.2,.8,.2,1)}
@@ -427,7 +455,13 @@ select{appearance:none;padding-right:40px;background-image:url("data:image/svg+x
   </section>
 
   <section class="view" id="v-market">
-   <div class="phead"><h1><b>Market</b> Intelligence</h1><p data-t="mi.sub2"></p></div>
+   <div class="misub" data-mi="hub">
+    <div class="phead"><h1><b>Market</b> Intelligence</h1><p data-t="mi.hubS"></p></div>
+    <div class="mods" id="miHub"></div>
+   </div>
+   <div class="misub" data-mi="rassen">
+    <a class="back" href="#market"><svg class="i"><use href="#i-down"/></svg>Market Intelligence</a>
+    <div class="phead"><h1 data-t="mi.rasT"></h1><p data-t="mi.sub2"></p></div>
    <div class="mi-meta" id="miMeta"></div>
    <div class="mi-stats" id="miStats"></div>
    <div class="mi2">
@@ -441,7 +475,8 @@ select{appearance:none;padding-right:40px;background-image:url("data:image/svg+x
     </div>
    </div>
    <div class="panel">
-    <div class="row" style="justify-content:space-between"><h2 data-t="mi.listT"></h2>
+    <div class="row" style="justify-content:space-between"><h2 data-t="mi.listT"></h2><span class="spacer"></span>
+     <div class="seg2" role="group" id="miView"><button data-mv="c" data-t="mi.vC"></button><button data-mv="x" data-t="mi.vX"></button></div>
      <button class="pill ghost sm" id="miCsv"><span data-t="mi.csv"></span><span class="dot"><svg class="i"><use href="#i-down"/></svg></span></button></div>
     <div class="mi-f">
      <input type="search" id="miQ" data-ph="mi.q" aria-label="Zoek">
@@ -466,6 +501,8 @@ select{appearance:none;padding-right:40px;background-image:url("data:image/svg+x
      <div class="src" id="miSrc"></div>
     </div>
    </div>
+   </div>
+   <div class="misub" data-mi="ras" id="miRas"></div>
   </section>
 
   <!-- SOCIAL -->
@@ -798,7 +835,7 @@ function apply(){
  $('#pKind').innerHTML=opts(t('kinds'),$('#pKind').value||0);
  $('#pHook').innerHTML=opts(t('hooks'),$('#pHook').value||0);
  $('#vSt').innerHTML=opts(t('vsts'),$('#vSt').value||0);
- renderMods();renderPH();renderMI();renderChips();renderAdvice();renderFmts();renderTpls();renderThemes();renderFws();renderBrand();renderAxia();renderTabs();renderVO();greet();route();drawAll();renderSlides();
+ renderMods();renderPH();renderMI();renderHub();renderChips();renderAdvice();renderFmts();renderTpls();renderThemes();renderFws();renderBrand();renderAxia();renderTabs();renderVO();greet();route();drawAll();renderSlides();
 }
 
 function renderMods(){
@@ -814,7 +851,10 @@ function renderPH(){
 
 /* ---------- Market Intelligence: concurrent tomatenaanbod ---------- */
 const MI=/*MI_DATA*/null;
-Object.assign(T.nl,{'mi.sub2':'Tomatenaanbod van concurrenten. Wat ze hebben en wat verandert.',
+Object.assign(T.nl,{'mi.hubS':'Markt, concurrenten en trends op één plek.','mi.rasT':'Concurrentrassen','mi.hubRas':'Tomatenaanbod van concurrenten, met details en wijzigingen.','mi.open':'Openen','mi.vC':'Overzicht','mi.vX':'Details',
+'mi.c.color':'Kleur','mi.c.shape':'Vorm','mi.c.cult':'Teelt','mi.c.plant':'Groeikracht','mi.c.shelf':'Houdbaarheid','mi.c.harv':'Oogst',
+'mi.r.all':'Alle details','mi.r.res':'Resistenties','mi.r.tr':'Kenmerken','mi.r.props':'Eigenschappen','mi.r.cmp':'Vergelijkbare rassen','mi.r.cmpS':'Zelfde segment, andere bedrijven.','mi.r.hist':'Geschiedenis','mi.r.hist0':'Geen wijzigingen sinds de eerste meting.','mi.r.seen':'In beeld sinds','mi.r.nf':'Ras niet gevonden.','mi.r.w':'Vruchtgewicht','mi.hr':'Zeer resistent (HR)','mi.ir':'Gemiddeld resistent (IR)','mi.res':'Resistent',
+'mi.sub2':'Tomatenaanbod van concurrenten. Wat ze hebben en wat verandert.',
 'mi.last':'Laatste meting','mi.meas':'metingen','mi.meas1':'meting','mi.more':'meer','mi.less':'Minder tonen','mi.showAll':'Toon alle rassen','mi.next':'Wekelijks bij te werken',
 'mi.sV':'rassen in beeld','mi.sC':'concurrenten','mi.sHR':'met ToBRFV-resistentie','mi.sCh':'wijzigingen sinds vorige meting','mi.sNew':'gemarkeerd als nieuw',
 'mi.segT':'Aanbod per segment','mi.segS':'Klik op een getal om de rassen te zien.',
@@ -830,7 +870,10 @@ Object.assign(T.nl,{'mi.sub2':'Tomatenaanbod van concurrenten. Wat ze hebben en 
 'mi.noDetail':'Resistenties niet vermeld in de lijst.',
 segs:{snack:'Snack & cherry',cocktail:'Cocktail',truss:'Tros',plum:'Pruim',beef:'Vlees',round:'Rond los',rootstock:'Onderstam',other:'Overig'},
 fields:{segment:'segment',type:'type',harvest:'oogst',fruit_weight:'vruchtgewicht',color:'kleur',cultivation:'teelt',hr:'HR',ir:'IR',res:'resistenties',tobrfv:'ToBRFV',labels:'labels',new:'nieuw-label',tagline:'omschrijving',code:'code'}});
-Object.assign(T.en,{'mi.sub2':'Competitors’ tomato offering. What they have and what changes.',
+Object.assign(T.en,{'mi.hubS':'Market, competitors and trends in one place.','mi.rasT':'Competitor varieties','mi.hubRas':'Competitors’ tomato offering, with details and changes.','mi.open':'Open','mi.vC':'Overview','mi.vX':'Details',
+'mi.c.color':'Colour','mi.c.shape':'Shape','mi.c.cult':'Cultivation','mi.c.plant':'Vigour','mi.c.shelf':'Shelf life','mi.c.harv':'Harvest',
+'mi.r.all':'All details','mi.r.res':'Resistances','mi.r.tr':'Traits','mi.r.props':'Properties','mi.r.cmp':'Similar varieties','mi.r.cmpS':'Same segment, other companies.','mi.r.hist':'History','mi.r.hist0':'No changes since the first measurement.','mi.r.seen':'Tracked since','mi.r.nf':'Variety not found.','mi.r.w':'Fruit weight','mi.hr':'High resistance (HR)','mi.ir':'Intermediate (IR)','mi.res':'Resistant',
+'mi.sub2':'Competitors’ tomato offering. What they have and what changes.',
 'mi.last':'Last measured','mi.meas':'measurements','mi.meas1':'measurement','mi.more':'more','mi.less':'Show less','mi.showAll':'Show all varieties','mi.next':'Update weekly',
 'mi.sV':'varieties tracked','mi.sC':'competitors','mi.sHR':'with ToBRFV resistance','mi.sCh':'changes since last measurement','mi.sNew':'flagged as new',
 'mi.segT':'Offering per segment','mi.segS':'Click a number to see the varieties.',
@@ -847,7 +890,7 @@ Object.assign(T.en,{'mi.sub2':'Competitors’ tomato offering. What they have an
 segs:{snack:'Snack & cherry',cocktail:'Cocktail',truss:'Truss',plum:'Plum',beef:'Beef',round:'Round loose',rootstock:'Rootstock',other:'Other'},
 fields:{segment:'segment',type:'type',harvest:'harvest',fruit_weight:'fruit weight',color:'colour',cultivation:'cultivation',hr:'HR',ir:'IR',res:'resistances',tobrfv:'ToBRFV',labels:'labels',new:'new flag',tagline:'description',code:'code'}});
 const SEG_ORDER=['snack','cocktail','truss','plum','beef','round','rootstock','other'];
-const mf={co:'',seg:'',tb:'',q:''};let miOpen=null,miLim=25,miEvAll=false;
+const mf={co:'',seg:'',tb:'',q:''};let miOpen=null,miLim=25,miEvAll=false,miView=store.get('miView','c');
 const coName=id=>(MI?.competitors.find(c=>c.id===id)||{}).name||id;
 const segName=k=>t('segs')[k]||k;
 const fmtD=d=>new Date(d+'T12:00').toLocaleDateString(lang==='nl'?'nl-NL':'en-GB',{day:'numeric',month:'short',year:'numeric'});
@@ -857,7 +900,7 @@ function miRows(){
  const q=mf.q.toLowerCase();
  return MI.varieties.filter(v=>(!mf.co||v.company===mf.co)&&(!mf.seg||v.segment===mf.seg)&&
   (!mf.tb||(mf.tb==='HR'?v.tobrfv==='HR':mf.tb==='IR'?(v.tobrfv==='IR'||v.tobrfv==='R'):!v.tobrfv))&&
-  (!q||[v.name,v.type,v.tagline,coName(v.company),(v.hr||[]).join(' '),(v.ir||[]).join(' '),(v.res||[]).join(' '),(v.traits||[]).join(' '),(v.labels||[]).join(' ')].join(' ').toLowerCase().includes(q)));
+  (!q||[v.name,v.type,v.tagline,v.description,v.color,v.plant,coName(v.company),(v.hr||[]).join(' '),(v.ir||[]).join(' '),(v.res||[]).join(' '),(v.traits||[]).join(' '),(v.labels||[]).join(' ')].join(' ').toLowerCase().includes(q)));
 }
 function renderMI(){
  if(!MI){$('#miStats').innerHTML=`<div class="empty">–</div>`;return}
@@ -886,26 +929,68 @@ function renderMI(){
   return `<div><b>${esc(c.name||s.id)}</b><span>${s.ok||s.count?`${s.count} ${esc(t('mi.n'))}`:esc(t('mi.none'))}${s.stale?` · ${esc(t('mi.stale'))}`:''}</span>${s.source?`<a href="${esc(s.source)}" target="_blank" rel="noopener">${esc(new URL(s.source).hostname.replace('www.',''))}</a>`:''}</div>`}).join('');
  renderMITable();
 }
+
+function miRoute(p){
+ const sub=p[0]==='rassen'?(p[1]?'ras':'rassen'):'hub';
+ $$('#v-market [data-mi]').forEach(d=>d.classList.toggle('on',d.dataset.mi===sub));
+ if(sub==='ras')renderRas(p.slice(1).join('/'));
+}
+function renderHub(){
+ if(!MI)return;const V=MI.varieties,L=lastLog();
+ const soon=[['i-mi',{nl:'Marktrapporten',en:'Market reports'},{nl:'Rapporten en cijfers per markt.',en:'Reports and figures per market.'}],['i-spark',{nl:'Nieuws & trends',en:'News & trends'},{nl:'Wat er speelt in de sector.',en:'What is happening in the sector.'}]];
+ $('#miHub').innerHTML=`<a class="mod hubc" href="#market/rassen"><span class="tile t-sm"><svg class="i"><use href="#i-mi"/></svg></span><h3>${esc(t('mi.rasT'))}</h3><p>${esc(t('mi.hubRas'))}</p>
+  <div class="tags"><span class="tag">${nf(V.length)} ${esc(t('mi.n'))}</span><span class="tag">${MI.competitors.filter(c=>V.some(v=>v.company===c.id)).length} ${esc(t('mi.sC'))}</span><span class="tag">${esc(t('mi.last'))}: ${esc(fmtD(MI.date))}</span>${L?`<span class="tag">${L.events.length} ${esc(t('mi.sCh'))}</span>`:''}</div>
+  <span class="pill go"><span>${esc(t('mi.open'))}</span><span class="dot"><svg class="i"><use href="#i-arrow"/></svg></span></span></a>`+
+  soon.map(([ic,n,d])=>`<div class="mod"><span class="tile t-mi"><svg class="i"><use href="#${ic}"/></svg></span><h3>${esc(n[lang])}</h3><p>${esc(d[lang])}</p><span class="soon">${esc(t('soon'))}</span></div>`).join('');
+}
+const resChips=a=>(a||[]).map(c=>`<span class="code${/^tobrfv/i.test(c)?' tb':''}">${esc(c)}</span>`).join('');
+function renderRas(id){
+ const el=$('#miRas'),back=`<a class="back" href="#market/rassen"><svg class="i"><use href="#i-down"/></svg>${esc(t('mi.rasT'))}</a>`;
+ const v=MI?.varieties.find(x=>x.id===id);
+ if(!v){el.innerHTML=back+`<div class="empty">${esc(t('mi.r.nf'))}</div>`;return}
+ const sp=v.specs||{};
+ const facts=[[v.fruit_weight,'mi.r.w'],[v.color,'mi.c.color'],[v.tobrfv?'ToBRFV '+v.tobrfv:null,'mi.c.tb'],v.harvest?[v.harvest,'mi.c.harv']:[sp['Vruchtvorm'],'mi.c.shape']];
+ const props=[['mi.d.type',v.type],['mi.c.seg',segName(v.segment)],['mi.d.harvest',v.harvest],['mi.d.cult',v.cultivation],['mi.c.plant',v.plant],['mi.d.code',v.code],['mi.d.labels',(v.labels||[]).join(', ')],...Object.entries(sp)].filter(x=>x[1]);
+ const cmp=MI.varieties.filter(x=>x.segment===v.segment&&x.company!==v.company).sort((a,b)=>(b.tobrfv?1:0)-(a.tobrfv?1:0)||a.name.localeCompare(b.name)).slice(0,12);
+ const hist=(MI.log||[]).flatMap(l=>l.events.filter(e=>e.id===v.id).map(e=>({...e,date:l.date})));
+ const hasR=v.hr?.length||v.ir?.length||v.res?.length;
+ const res=hasR?`<dl class="resl">${v.hr?.length?`<dt>${esc(t('mi.hr'))}</dt><dd>${resChips(v.hr)}</dd>`:''}${v.ir?.length?`<dt>${esc(t('mi.ir'))}</dt><dd>${resChips(v.ir)}</dd>`:''}${v.res?.length?`<dt>${esc(t('mi.res'))}</dt><dd>${resChips(v.res)}</dd>`:''}</dl>`:`<p class="sub">${esc(t('mi.noDetail'))}</p>`;
+ const kind=e=>t(e.kind==='added'?'mi.add':e.kind==='removed'?'mi.rem':'mi.mod');
+ el.innerHTML=back+`<div class="rhead"><h1>${esc(v.name)}</h1>${v.new?'<span class="bd new">NEW</span>':''}${tbBadge(v.tobrfv)}</div>
+ <p class="rsub">${esc(coName(v.company))} · ${esc(segName(v.segment))}${v.tagline?` · ${esc(v.tagline)}`:''}</p>
+ <div class="rfacts">${facts.map(([x,k],i)=>`<div class="stat${i?'':' deep'}"><b>${x?esc(x):'–'}</b><span>${esc(t(k))}</span></div>`).join('')}</div>
+ <div class="rgrid"><div class="panel">${v.description?`<p>${esc(v.description)}</p>`:''}<h2>${esc(t('mi.r.res'))}</h2>${res}
+  ${v.traits?.length?`<h2>${esc(t('mi.r.tr'))}</h2><ul class="trl">${v.traits.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}</div>
+  <div class="panel"><h2>${esc(t('mi.r.props'))}</h2><dl class="kv">${props.map(([k,x])=>`<dt>${esc(k.startsWith('mi.')?t(k):k[0].toUpperCase()+k.slice(1))}</dt><dd>${esc(x)}</dd>`).join('')}<dt>${esc(t('mi.r.seen'))}</dt><dd>${esc(fmtD(MI.dates[0]))}</dd></dl>
+  <div class="row"><a class="pill ghost sm" href="${esc(v.url)}" target="_blank" rel="noopener"><span>${esc(t('mi.d.open'))}</span><span class="dot"><svg class="i"><use href="#i-arrow"/></svg></span></a></div></div></div>
+ <div class="rgrid"><div class="panel"><h2>${esc(t('mi.r.cmp'))}</h2><p class="sub">${esc(t('mi.r.cmpS'))}</p>
+  ${cmp.length?`<div class="vt-wrap"><table class="cmp"><thead><tr><th>${esc(t('mi.c.name'))}</th><th>${esc(t('mi.c.co'))}</th><th>${esc(t('mi.c.w'))}</th><th>${esc(t('mi.c.tb'))}</th></tr></thead><tbody>${cmp.map(x=>`<tr><td><a href="#market/rassen/${encodeURIComponent(x.id)}">${esc(x.name)}</a></td><td>${esc(coName(x.company))}</td><td class="num">${esc(x.fruit_weight||'–')}</td><td>${tbBadge(x.tobrfv)}</td></tr>`).join('')}</tbody></table></div>`:`<div class="empty">–</div>`}</div>
+  <div class="panel"><h2>${esc(t('mi.r.hist'))}</h2>${hist.length?`<div class="ev">${hist.map(e=>`<div class="d">${esc(fmtD(e.date))}</div><div class="e"><i aria-hidden="true">${e.kind==='added'?'+':e.kind==='removed'?'−':'~'}</i><div>${esc(kind(e))}${e.fields?`<small>${e.fields.map(f=>`${esc(t('fields')[f.field]||f.field)}: ${esc(fmtV(f.from))} → ${esc(fmtV(f.to))}`).join(' · ')}</small>`:''}</div></div>`).join('')}</div>`:`<div class="empty">${esc(t('mi.r.hist0'))}</div>`}</div></div>`;
+}
 const fmtV=v=>v==null||v===''?'–':Array.isArray(v)?v.join('/')||'–':v===true?'✓':String(v);
 function renderMITable(){
  const R=miRows();
  $('#miCnt').textContent=`${nf(R.length)} ${t('mi.n')}`;
- const H=['name','co','seg','w','tb','hr','ir'].map(k=>`<th>${esc(t('mi.c.'+k))}</th>`).join('');
+ const X=miView==='x',sp=(v,k)=>v.specs?.[k];
+ const C=X?['name','co','seg','w','color','shape','cult','plant','shelf','tb']:['name','co','seg','w','tb','hr','ir'];
+ const H=C.map(k=>`<th>${esc(t('mi.c.'+k))}</th>`).join('');
+ $$('#miView [data-mv]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.mv===miView));
  $('#miTbl').innerHTML=`<thead><tr>${H}</tr></thead><tbody>${R.slice(0,miLim).map(v=>{const o=miOpen===v.id;
   const hr=v.hr?.length?v.hr.join(' / '):v.res?.length?v.res.join(' / '):'';
-  return `<tr class="r${o?' open':''}" data-vid="${esc(v.id)}"><td><button class="nm" aria-expanded="${o}">${esc(v.name)}${v.new?' <span class="bd new">NEW</span>':''}<svg class="i"><use href="#i-down"/></svg></button></td><td>${esc(coName(v.company))}</td><td>${esc(segName(v.segment))}${v.type&&v.type.toLowerCase()!==segName(v.segment).toLowerCase()?`<div class="cd">${esc(v.type)}</div>`:''}</td><td class="num">${esc(v.fruit_weight||'–')}</td><td>${tbBadge(v.tobrfv)}</td><td class="cd">${esc(hr||'–')}</td><td class="cd">${esc(v.ir?.join(' / ')||'–')}</td></tr>${o?`<tr class="dt"><td colspan="7">${miDetail(v)}</td></tr>`:''}`}).join('')}</tbody>`;
+  return `<tr class="r${o?' open':''}" data-vid="${esc(v.id)}"><td><button class="nm" aria-expanded="${o}">${esc(v.name)}${v.new?' <span class="bd new">NEW</span>':''}<svg class="i"><use href="#i-down"/></svg></button></td><td>${esc(coName(v.company))}</td><td>${esc(segName(v.segment))}${v.type&&v.type.toLowerCase()!==segName(v.segment).toLowerCase()?`<div class="cd">${esc(v.type)}</div>`:''}</td><td class="num">${esc(v.fruit_weight||'–')}</td>${X?[v.color,sp(v,'Vruchtvorm'),v.cultivation,v.plant,sp(v,'Bewaarbaarheid')].map(x=>`<td class="cd">${esc(x||'–')}</td>`).join('')+`<td>${tbBadge(v.tobrfv)}</td>`:`<td>${tbBadge(v.tobrfv)}</td><td class="cd">${esc(hr||'–')}</td><td class="cd">${esc(v.ir?.join(' / ')||'–')}</td>`}</tr>${o?`<tr class="dt"><td colspan="${C.length}">${miDetail(v)}</td></tr>`:''}`}).join('')}</tbody>`;
  $('#miMore').hidden=R.length<=miLim;$('#miMore span').textContent=`${t('mi.showAll')} (${nf(R.length)})`;
 }
 function miDetail(v){
  const kv=[['mi.d.type',v.type],['mi.d.harvest',v.harvest],['mi.d.color',v.color],['mi.d.cult',v.cultivation],['mi.d.plant',v.plant],['mi.d.code',v.code],['mi.d.labels',(v.labels||[]).join(', ')],['mi.d.res',(v.res||[]).join(' / ')]].filter(x=>x[1]);
  const tr=v.traits?.length?`<ul>${v.traits.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:'';
  const note=!v.hr&&!v.res&&!v.ir?`<p class="sub">${esc(t('mi.noDetail'))}</p>`:'';
- return `<div class="dtl"><div>${v.tagline?`<p><b>${esc(v.tagline)}</b></p>`:''}${tr}${note}</div><dl>${kv.map(([k,x])=>`<dt>${esc(t(k))}</dt><dd>${esc(x)}</dd>`).join('')}<dt>${esc(t('mi.d.src'))}</dt><dd><a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(t('mi.d.open'))}</a></dd></dl></div>`;
+ return `<div class="dtl"><div>${v.tagline?`<p><b>${esc(v.tagline)}</b></p>`:''}${tr}${note}</div><dl>${kv.map(([k,x])=>`<dt>${esc(t(k))}</dt><dd>${esc(x)}</dd>`).join('')}<dt>${esc(t('mi.d.src'))}</dt><dd><a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(t('mi.d.open'))}</a></dd></dl></div><div class="row" style="margin-top:14px"><a class="pill sm" href="#market/rassen/${encodeURIComponent(v.id)}"><span>${esc(t('mi.r.all'))}</span><span class="dot"><svg class="i"><use href="#i-arrow"/></svg></span></a></div>`;
 }
 $('#miMtx').addEventListener('click',e=>{const b=e.target.closest('[data-mco]');if(!b)return;mf.co=b.dataset.mco;mf.seg=b.dataset.mseg;miLim=25;mf.tb='';mf.q='';$('#miQ').value='';renderMI();$('#miTbl').closest('.panel').scrollIntoView({behavior:'smooth',block:'start'})});
 $('#miTbl').addEventListener('click',e=>{const r=e.target.closest('tr.r');if(!r||e.target.closest('a'))return;miOpen=miOpen===r.dataset.vid?null:r.dataset.vid;renderMITable()});
 $('#miQ').addEventListener('input',e=>{mf.q=e.target.value;miLim=25;renderMITable()});
 $('#miMore').onclick=()=>{miLim=1e4;renderMITable()};
+$('#miView').onclick=e=>{const b=e.target.closest('[data-mv]');if(!b)return;miView=b.dataset.mv;store.set('miView',miView);renderMITable()};
 $('#miEv').addEventListener('click',e=>{if(e.target.closest('#miEvMore')){miEvAll=!miEvAll;renderMI()}});
 for(const [id,k] of [['#miCo','co'],['#miSeg','seg'],['#miTb','tb']])$(id).addEventListener('change',e=>{mf[k]=e.target.value;miLim=25;renderMITable()});
 $('#miCsv').onclick=async()=>{
@@ -931,7 +1016,8 @@ Return JSON: {"insights":[{"title":"...","text":"..."}]}`;
 /* routing */
 const VIEWS=['home','power-bi','market','social'];
 function route(){
- const v=VIEWS.includes(location.hash.slice(1))?location.hash.slice(1):'home';
+ const parts=decodeURIComponent(location.hash.slice(1)).split('/'),v=VIEWS.includes(parts[0])?parts[0]:'home';
+ if(v==='market')miRoute(parts.slice(1));
  $$('.view').forEach(s=>s.classList.toggle('on',s.id==='v-'+v));
  $$('#nav a').forEach(a=>a.dataset.v===v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
  $('#crumb').textContent=t({home:'nav.home','power-bi':'nav.bi',market:'nav.mi',social:'nav.sm'}[v]);

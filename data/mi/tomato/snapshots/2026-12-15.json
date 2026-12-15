@@ -2043,469 +2043,1591 @@
    "id": "syn:altadena",
    "company": "syn",
    "name": "Altadena",
-   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "url": "https://www.syngentavegetables.com/nl-nl/product/seed/tomaat/altadena",
    "type": "Vlees -en standaardtomaat",
    "tagline": "Open gewas dat gemakkelijk weggroeit, goede zetting",
    "segment": "beef",
-   "market": "Verse Markt"
+   "market": "Verse Markt",
+   "hr": [
+    "ToMV:0-2",
+    "TMV:0",
+    "Fol:0-1 (US1-2)",
+    "Vd",
+    "Va",
+    "Ff:A-E"
+   ],
+   "cultivation": "Stookteelt, Standaard teelt"
   },
   {
    "id": "syn:baldomero",
    "company": "syn",
    "name": "Baldomero",
-   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "url": "https://www.syngentavegetables.com/nl-nl/product/seed/tomaat/baldomero",
    "type": "Snoeptomaat specialiteit",
    "tagline": "orange baby plum from 11 gr with premium flavor and consistent quality",
    "segment": "snack",
    "new": true,
-   "market": "Verse Markt"
+   "market": "Verse Markt",
+   "hr": [
+    "ToMV:0-2",
+    "TMV:0",
+    "Fol:0 (US1)"
+   ],
+   "ir": [
+    "ToBRFV",
+    "Mi",
+    "Ma",
+    "Mj"
+   ],
+   "tobrfv": "IR",
+   "fruit_weight": "11 g",
+   "color": "Oranje",
+   "cultivation": "Stookteelt, High-tech kas, Standaard teelt",
+   "plant": "Gemiddeld tot sterk",
+   "traits": [
+    "orange baby plum fruits from 11gr",
+    "consistent size, consistent self live and fruits quality, consistent flavor",
+    "Tobrfv resistant, lower risk of crop failures"
+   ],
+   "specs": {
+    "Afscheidingslaag steel": "Aanwezig (jointed)",
+    "Bewaarbaarheid": "15",
+    "Dichtheid blad": "Gemiddeld",
+    "Gemiddeld rijpheidsstadium": "Zeer vroeg",
+    "Overige vruchtkenmerken": "Uniform orange fruits with good taste",
+    "Stevigheid vrucht": "Gemiddeld tot stevig",
+    "Vruchtvorm": "Cylindrisch",
+    "maat": "Klein"
+   }
   },
   {
    "id": "syn:bamano",
    "company": "syn",
    "name": "Bamano",
-   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "url": "https://www.syngentavegetables.com/nl-nl/product/seed/tomaat/bamano",
    "type": "Snoeptomaat specialiteit",
    "tagline": "Aantrekkelijke oranje snoeptomaat met vergelijkbaar vruchtgewicht als Sweetelle & Angelle",
    "segment": "snack",
-   "market": "Verse Markt"
+   "market": "Verse Markt",
+   "hr": [
+    "ToMV:0-2",
+    "Fol:0 (US1)"
+   ],
+   "ir": [
+    "Mi",
+    "Ma",
+    "Mj"
+   ],
+   "cultivation": "Stookteelt, Standaard teelt"
   },
   {
    "id": "syn:bambelo",
    "company": "syn",
    "name": "Bambelo",
-   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "url": "https://www.syngentavegetables.com/nl-nl/product/seed/tomaat/bambelo",
    "type": "Snoeptomaat specialiteit",
    "tagline": "Stevige vruchten met goede houdbaarheid",
    "segment": "snack",
-   "market": "Verse Markt"
+   "market": "Verse Markt",
+   "hr": [
+    "Fol:0 (US1)",
+    "Mi",
+    "Ma",
+    "Mj"
+   ],
+   "fruit_weight": "0.012 g",
+   "color": "Oranje",
+   "cultivation": "Stookteelt, Kas, Standaard teelt",
+   "plant": "Gemiddeld",
+   "specs": {
+    "Afscheidingslaag steel": "Aanwezig (jointed)",
+    "Bewaarbaarheid": "14",
+    "Determinaat / Indeterminaat": "Onbepaalend",
+    "Gemiddeld rijpheidsstadium": "Gemiddeld",
+    "Overige vruchtkenmerken": "Orange colour",
+    "Stevigheid vrucht": "Zacht tot gemiddeld",
+    "Vruchtvorm": "Ellips-vormig",
+    "maat": "Zeer klein tot klein"
+   }
   },
   {
    "id": "syn:bomfun",
    "company": "syn",
    "name": "Bomfun",
-   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "url": "https://www.syngentavegetables.com/nl-nl/product/seed/tomaat/bomfun",
    "type": "Snoeptomaat specialiteit",
    "tagline": "Prachtig gekleurde vruchten met een zeer aantrekkelijke frisse smaak · Mooie “perzik”-kleur van binnen · Krachtige plantensoort met een goed generatief vermogen · Dubbel gebruik: kan zowel voor trossenoogst als voor losse vruchten worden gebruikt",
    "segment": "snack",
    "new": true,
-   "market": "Verse Markt"
+   "market": "Verse Markt",
+   "hr": [
+    "For",
+    "ToMV:0-2",
+    "TMV:0",
+    "Fol:0-1 (US1-2)",
+    "Vd",
+    "Va",
+    "Ff:A-E"
+   ],
+   "fruit_weight": "0.018 g",
+   "color": "Geel",
+   "cultivation": "Stookteelt, High-tech kas, Standaard teelt",
+   "plant": "Gemiddeld",
+   "specs": {
+    "Afscheidingslaag steel": "Aanwezig (jointed)",
+    "Bewaarbaarheid": "14",
+    "Determinaat / Indeterminaat": "Onbepaalend",
+    "Gemiddeld rijpheidsstadium": "Gemiddeld",
+    "Overige vruchtkenmerken": "Dark yellow fruits on the vine",
+    "Stevigheid vrucht": "Stevig",
+    "Vruchtvorm": "Rond",
+    "maat": "Klein"
+   }
   },
   {
    "id": "syn:bonelle",
    "company": "syn",
    "name": "Bonelle",
-   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "url": "https://www.syngentavegetables.com/nl-nl/product/seed/tomaat/bonelle",
    "type": "Snoeptomaat specialiteit",
    "tagline": "Premium tasting snack tomato in the line of Sweetelle",
    "segment": "snack",
-   "market": "Verse Markt"
+   "market": "Verse Markt",
+   "hr": [
+    "ToMV:0-2",
+    "TMV:0",
+    "Ff:A-E"
+   ],
+   "ir": [
+    "ToBRFV",
+    "Mi",
+    "Ma",
+    "Mj"
+   ],
+   "tobrfv": "IR",
+   "fruit_weight": "10 g",
+   "color": "Rood",
+   "cultivation": "Stookteelt, Kas, Standaard teelt",
+   "plant": "Gemiddeld",
+   "traits": [
+    "High number of fruits",
+    "Generative",
+    "Great taste",
+    "Protection against ToBRFV",
+    "No compromis on taste",
+    "Secured cultivation"
+   ],
+   "specs": {
+    "Afscheidingslaag steel": "Aanwezig (jointed)",
+    "Bewaarbaarheid": "14",
+    "Chemische verbindingen tomaat": "Hoger dan 2/Hoger dan 5",
+    "Dichtheid blad": "Gemiddeld",
+    "Gemiddeld rijpheidsstadium": "Gemiddeld",
+    "Overige vruchtkenmerken": "Small size, 10 grams, 2 locules, for single harvest, snacking usage",
+    "Stevigheid vrucht": "Stevig",
+    "Vruchtvorm": "Omgekeerd ei-vormig",
+    "maat": "Zeer klein tot klein"
+   }
   },
   {
    "id": "syn:clatrello",
    "company": "syn",
    "name": "Clatrello",
-   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "url": "https://www.syngentavegetables.com/nl-nl/product/seed/tomaat/clatrello",
    "type": "Trostomaat",
    "tagline": "Great taste, deep red colour, internal red as well, best in the segment",
    "segment": "truss",
    "new": true,
-   "market": "Verse Markt"
+   "market": "Verse Markt",
+   "hr": [
+    "For",
+    "ToMV:0-2",
+    "TMV:0",
+    "Fol:0-1 (US1-2)",
+    "Vd",
+    "Va",
+    "Ff:A-E"
+   ],
+   "ir": [
+    "On",
+    "ToBRFV"
+   ],
+   "tobrfv": "IR",
+   "fruit_weight": "135 g",
+   "color": "Rood",
+   "cultivation": "Stookteelt, High-tech kas, Standaard teelt",
+   "traits": [
+    "Beautiful fruit colour",
+    "Good Brix",
+    "Distinctive fruit shape",
+    "Good yield",
+    "High quality cluster middle (big) with taste",
+    "Offering a good quality product with nice presentation and good taste"
+   ],
+   "specs": {
+    "Afscheidingslaag steel": "Aanwezig (jointed)",
+    "Bewaarbaarheid": "12",
+    "Gemiddeld rijpheidsstadium": "Vroeg tot gemiddeld",
+    "Overige vruchtkenmerken": "Deep red, slightly flattened fruits with high brix",
+    "Stevigheid vrucht": "Gemiddeld",
+    "Vruchtvorm": "Enigszins plat",
+    "maat": "Gemiddeld"
+   }
   },
   {
    "id": "syn:climundo",
    "company": "syn",
    "name": "Climundo",
-   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "url": "https://www.syngentavegetables.com/nl-nl/product/seed/tomaat/climundo",
    "type": "Trostomaat",
    "tagline": "De beste houdbaarheid in tros grof met resistentie!",
    "segment": "truss",
    "new": true,
-   "market": "Verse Markt"
+   "market": "Verse Markt",
+   "hr": [
+    "For",
+    "ToMV:0-2",
+    "TMV:0",
+    "Fol:0-1 (US1-2)",
+    "Vd",
+    "Va",
+    "Ff:A-E"
+   ],
+   "ir": [
+    "On",
+    "ToBRFV"
+   ],
+   "tobrfv": "IR",
+   "fruit_weight": "150 g",
+   "color": "Rood",
+   "cultivation": "Stookteelt, High-tech kas, Standaard teelt",
+   "plant": "Sterk",
+   "specs": {
+    "Afscheidingslaag steel": "Aanwezig (jointed)",
+    "Bewaarbaarheid": "15",
+    "Bewaring van de tomaat in de praktijk": "No",
+    "Chemische verbindingen tomaat": "Hoger dan 2/Lager dan 5",
+    "Determinaat / Indeterminaat": "Onbepaalend",
+    "Dichtheid blad": "Gemiddeld",
+    "Gemiddeld rijpheidsstadium": "Gemiddeld",
+    "Overige vruchtkenmerken": "Highround smooth fruit",
+    "Stevigheid vrucht": "Stevig",
+    "Vruchtvorm": "Rond",
+    "maat": "Gemiddeld"
+   }
   },
   {
    "id": "syn:clobella",
    "company": "syn",
    "name": "Clobella",
-   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "url": "https://www.syngentavegetables.com/nl-nl/product/seed/tomaat/clobella",
    "type": "Trostomaat",
    "tagline": "Very high yielding, nice red CLU MB; improved development speed and taste compared to Climundo",
    "segment": "truss",
    "new": true,
-   "market": "Verse Markt"
+   "market": "Verse Markt",
+   "hr": [
+    "For",
+    "ToMV:0-2",
+    "TMV:0",
+    "Fol:0-1 (US1-2)",
+    "Vd",
+    "Va",
+    "Ff:A-E"
+   ],
+   "ir": [
+    "On",
+    "ToBRFV"
+   ],
+   "tobrfv": "IR",
+   "fruit_weight": "135 g",
+   "color": "Rood",
+   "cultivation": "Stookteelt, High-tech kas, Standaard teelt",
+   "plant": "Sterk",
+   "traits": [
+    "Nice red colour",
+    "Middle big fruits",
+    "Nice cluster presentation",
+    "More red than Climundo",
+    "Good flowering and setting",
+    "High yield",
+    "Good shelf life"
+   ],
+   "specs": {
+    "Afscheidingslaag steel": "Aanwezig (jointed)",
+    "Bewaarbaarheid": "14",
+    "Gemiddeld rijpheidsstadium": "Vroeg tot gemiddeld",
+    "Overige vruchtkenmerken": "Deep red, high round fruits",
+    "Stevigheid vrucht": "Stevig",
+    "Vruchtvorm": "Rond",
+    "maat": "Gemiddeld tot groot"
+   }
   },
   {
    "id": "syn:clolargo",
    "company": "syn",
    "name": "Clolargo",
-   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "url": "https://www.syngentavegetables.com/nl-nl/product/seed/tomaat/clolargo",
    "type": "Trostomaat",
    "tagline": "Attractive cluster middle big with cluster big yield",
    "segment": "truss",
    "new": true,
-   "market": "Verse Markt"
+   "market": "Verse Markt",
+   "hr": [
+    "For",
+    "ToMV:0-2",
+    "TMV:0",
+    "Fol:0-1 (US1-2)",
+    "Vd",
+    "Va",
+    "Ff:A-E"
+   ],
+   "ir": [
+    "On",
+    "ToBRFV"
+   ],
+   "tobrfv": "IR",
+   "fruit_weight": "130-150 g",
+   "color": "Rood",
+   "cultivation": "Stookteelt, High-tech kas, Standaard teelt",
+   "traits": [
+    "Very high yield",
+    "Good cluster development",
+    "Good average fruit weight",
+    "ToBRFV resistance",
+    "High yield already in an early stage",
+    "Nice cluster presentation",
+    "ToBRFV resistance",
+    "Offering profitability with quality product that's appreciated by the market"
+   ],
+   "specs": {
+    "Afscheidingslaag steel": "Aanwezig (jointed)",
+    "Bewaarbaarheid": "14",
+    "Gemiddeld rijpheidsstadium": "Vroeg tot gemiddeld",
+    "Overige vruchtkenmerken": "Large sized, round uniform fruit, good red color",
+    "Stevigheid vrucht": "Stevig",
+    "Vruchtvorm": "Rond",
+    "maat": "Gemiddeld tot groot"
+   }
   },
   {
    "id": "syn:clomaxo",
    "company": "syn",
    "name": "Clomaxo",
-   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "url": "https://www.syngentavegetables.com/nl-nl/product/seed/tomaat/clomaxo",
    "type": "Trostomaat",
    "tagline": "High yielding cluster big with ToBRFV resistance and better cluster presentation than market standard",
    "segment": "truss",
    "new": true,
    "market": "Verse Markt",
-   "tobrfv": "R"
+   "tobrfv": "IR",
+   "hr": [
+    "For",
+    "ToMV:0-2",
+    "TMV:0",
+    "Fol:0-1 (US1-2)",
+    "Vd",
+    "Va",
+    "Ff:A-E"
+   ],
+   "ir": [
+    "On",
+    "ToBRFV"
+   ],
+   "fruit_weight": "160 g",
+   "color": "Rood",
+   "cultivation": "Stookteelt, High-tech kas, Standaard teelt",
+   "traits": [
+    "High average fruit and cluster weight, especially when pruned to five fruits per cluster",
+    "Good early yield potential",
+    "Generative plant habit with a lower tendency to become overly vegetative, combined with large fruit, nice cluster shape and good shelf life.",
+    "Provides clear differentiation in the large-fruit cluster segment through fruit and cluster weight",
+    "Supports an early-market positioning for growers targeting earlier commercial harvests",
+    "Offers a generative crop profile suited to active greenhouse production, where controlling excessive vegetative growth is important",
+    "When managed at five fruits per cluster, growers can target high fruit weight and strong cluster weight",
+    "Growers can pursue earlier marketable production during the start of the crop cycle",
+    "The generative plant habit supports more controlled crop steering, while a stronger rootstock is recommended to maintain plant strength"
+   ],
+   "specs": {
+    "Afscheidingslaag steel": "Aanwezig (jointed)",
+    "Bewaarbaarheid": "14",
+    "Gemiddeld rijpheidsstadium": "Vroeg tot gemiddeld",
+    "Overige vruchtkenmerken": "Big sized, slightly flattened fruits",
+    "Stevigheid vrucht": "Gemiddeld tot stevig",
+    "Vruchtvorm": "Enigszins plat",
+    "maat": "Groot"
+   }
   },
   {
    "id": "syn:delistar",
    "company": "syn",
    "name": "Delistar",
-   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "url": "https://www.syngentavegetables.com/nl-nl/product/seed/tomaat/delistar",
    "type": "Snoeptomaat specialiteit",
    "tagline": "Taste, good yield and attractive presentation",
    "segment": "snack",
    "new": true,
-   "market": "Verse Markt"
+   "market": "Verse Markt",
+   "hr": [
+    "ToMV:0-2",
+    "TMV:0",
+    "Vd",
+    "Va",
+    "Ff:A-E",
+    "Mi"
+   ],
+   "ir": [
+    "On",
+    "ToBRFV",
+    "Ma",
+    "Mj"
+   ],
+   "tobrfv": "IR",
+   "fruit_weight": "22 g",
+   "color": "Rood",
+   "cultivation": "Stookteelt, High-tech kas, Standaard teelt",
+   "traits": [
+    "Good yield",
+    "Great taste",
+    "Versatile in harvest (cluster and loose)",
+    "Reliable in fruit shape, setting and production",
+    "ToBRFV resistance",
+    "Secured cultivation thanks to resistance",
+    "Good yield without compromis on taste and yield"
+   ],
+   "specs": {
+    "Afscheidingslaag steel": "Aanwezig (jointed)",
+    "Bewaarbaarheid": "10",
+    "Gemiddeld rijpheidsstadium": "Gemiddeld",
+    "Overige vruchtkenmerken": "Uniform shiny red, blocky fruits with good taste",
+    "Stevigheid vrucht": "Gemiddeld",
+    "Vruchtvorm": "Hart-vormig",
+    "maat": "Klein"
+   }
   },
   {
    "id": "syn:demerselle",
    "company": "syn",
    "name": "Demerselle",
-   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "url": "https://www.syngentavegetables.com/nl-nl/product/seed/tomaat/demerselle",
    "type": "Stamtomaat, mini-trostomaat / specialiteiten",
    "tagline": "New premium cherry elongated with great taste for loose harvest and IR to ToBRFV.",
    "segment": "snack",
    "new": true,
    "market": "Verse Markt",
-   "tobrfv": "R"
+   "tobrfv": "IR",
+   "hr": [
+    "ToMV:0-2",
+    "TYLCV",
+    "TMV:0",
+    "Fol:0-1 (US1-2)"
+   ],
+   "ir": [
+    "ToBRFV",
+    "Mi",
+    "Ma",
+    "Mj"
+   ],
+   "fruit_weight": "11 g",
+   "color": "Rood",
+   "cultivation": "Koude kasteelt, Passieve kas, Van warm naar koud",
+   "traits": [
+    "Shape, color, taste, resistences",
+    "IR to ToBRFV with better taste and color than competitors",
+    "Market access, profitability"
+   ],
+   "specs": {
+    "Afscheidingslaag steel": "Aanwezig (jointed)",
+    "Bewaarbaarheid": "20",
+    "Determinaat / Indeterminaat": "Onbepaalend",
+    "Dichtheid blad": "Zwak tot gemiddeld",
+    "Gemiddeld rijpheidsstadium": "Gemiddeld",
+    "Overige vruchtkenmerken": "Shiny red uniform fruits",
+    "Stevigheid vrucht": "Stevig",
+    "Vruchtvorm": "Cylindrisch",
+    "maat": "Zeer klein tot klein"
+   }
   },
   {
    "id": "syn:dubbo",
    "company": "syn",
    "name": "Dubbo",
-   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "url": "https://www.syngentavegetables.com/nl-nl/product/seed/tomaat/dubbo",
    "type": "Snoeptomaat specialiteit",
    "tagline": "Topper in de kas, prachtig in het schap!",
    "segment": "snack",
-   "market": "Verse Markt"
+   "market": "Verse Markt",
+   "hr": [
+    "ToMV:0-2",
+    "TMV:0",
+    "Fol:0-1 (US1-2)",
+    "Vd",
+    "Va"
+   ],
+   "ir": [
+    "Mi",
+    "Ma",
+    "Mj"
+   ],
+   "cultivation": "Stookteelt, Standaard teelt",
+   "traits": [
+    "High production",
+    "Good quality",
+    "Good clusters",
+    "Good shelf life results",
+    "Nice presentation",
+    "High yield",
+    "Good quality"
+   ]
   },
   {
    "id": "syn:duelle",
    "company": "syn",
    "name": "Duelle",
-   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "url": "https://www.syngentavegetables.com/nl-nl/product/seed/tomaat/duelle",
    "type": "Snoeptomaat specialiteit",
    "tagline": "Groeikrachtig planttype met zeer goede zetting, ook onder lage lichtomstandigheden",
    "segment": "snack",
-   "market": "Verse Markt"
+   "market": "Verse Markt",
+   "hr": [
+    "ToMV:0-2",
+    "TMV:0",
+    "Ff:A-E",
+    "Fol:0 (US1)"
+   ],
+   "ir": [
+    "On"
+   ],
+   "cultivation": "Stookteelt, Standaard teelt"
   },
   {
    "id": "syn:dunistar",
    "company": "syn",
    "name": "Dunistar",
-   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "url": "https://www.syngentavegetables.com/nl-nl/product/seed/tomaat/dunistar",
    "type": "Snoeptomaat specialiteit",
    "tagline": "Uniform in kleur, vorm en smaak door het hele teeltseizoen!",
    "segment": "snack",
-   "market": "Verse Markt"
+   "market": "Verse Markt",
+   "hr": [
+    "ToMV:0-2",
+    "TMV:0",
+    "Vd",
+    "Va",
+    "Ff:A-E",
+    "Mi"
+   ],
+   "ir": [
+    "On",
+    "Ma",
+    "Mj"
+   ],
+   "cultivation": "Stookteelt, Standaard teelt"
   },
   {
    "id": "syn:gigawak",
    "company": "syn",
    "name": "Gigawak",
-   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "url": "https://www.syngentavegetables.com/nl-nl/product/seed/tomaat/gigawak",
    "tagline": "Constante geribde vruchtvorm",
    "segment": "other",
-   "market": "Verse Markt"
+   "market": "Verse Markt",
+   "hr": [
+    "ToMV:0-2",
+    "V",
+    "TMV:0",
+    "Fol:0-2 (US1-3)",
+    "Vd",
+    "Va",
+    "TSWV 0"
+   ],
+   "cultivation": "Bedekte teelt, Standaard teelt"
   },
   {
    "id": "syn:gustellar",
    "company": "syn",
    "name": "Gustellar",
-   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "url": "https://www.syngentavegetables.com/nl-nl/product/seed/tomaat/gustellar",
    "tagline": "Good and distinctive taste and very good yield, backed with ToBRFV resistance",
    "segment": "other",
    "market": "Verse Markt",
-   "tobrfv": "R"
+   "tobrfv": "IR",
+   "hr": [
+    "ToMV:0-2",
+    "TMV:0",
+    "Vd",
+    "Va"
+   ],
+   "ir": [
+    "ToBRFV",
+    "Mi",
+    "Ma",
+    "Mj"
+   ],
+   "fruit_weight": "0.02 g",
+   "color": "Bruin-achtig",
+   "cultivation": "Bedekte teelt, High-tech kas, Standaard teelt",
+   "plant": "Gemiddeld tot sterk",
+   "specs": {
+    "Afscheidingslaag steel": "Afwezig (jointless)",
+    "Bewaarbaarheid": "15",
+    "Chemische verbindingen tomaat": "/Hoger dan 5",
+    "Determinaat / Indeterminaat": "Onbepaalend",
+    "Dichtheid blad": "Zwak",
+    "Gemiddeld rijpheidsstadium": "Vroeg",
+    "Overige vruchtkenmerken": "Deep round shape, jointless, kumato color",
+    "Stevigheid vrucht": "Stevig",
+    "Vruchtvorm": "Ellips-vormig",
+    "maat": "Klein"
+   }
   },
   {
    "id": "syn:gustelle",
    "company": "syn",
    "name": "Gustelle",
-   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "url": "https://www.syngentavegetables.com/nl-nl/product/seed/tomaat/gustelle",
    "tagline": "Mini kumato, in het assortiment van grote babypruimen van 16-17 gram, met een goede bloemontwikkeling en plantgedrag en een hoge sucrosesmaak.",
    "segment": "plum",
-   "market": "Verse Markt"
+   "market": "Verse Markt",
+   "hr": [
+    "ToMV:0-2",
+    "TMV:0",
+    "Vd",
+    "Va",
+    "Fol:0 (US1)"
+   ],
+   "ir": [
+    "Mi",
+    "Ma",
+    "Mj"
+   ],
+   "fruit_weight": "0.02 g",
+   "color": "Bruin-achtig",
+   "cultivation": "Bedekte teelt, High-tech kas, Standaard teelt",
+   "plant": "Gemiddeld tot sterk",
+   "traits": [
+    "good plant performance, easy to keep plant balance; good yield performance in this baby plum types",
+    "good color, good presentation in this color, consistent shape",
+    "very consistent shape, size, yield by week;"
+   ],
+   "specs": {
+    "Afscheidingslaag steel": "Afwezig (jointless)",
+    "Bewaarbaarheid": "15",
+    "Chemische verbindingen tomaat": "/Hoger dan 5",
+    "Determinaat / Indeterminaat": "Onbepaalend",
+    "Dichtheid blad": "Zwak",
+    "Gemiddeld rijpheidsstadium": "Vroeg",
+    "Overige vruchtkenmerken": "Deep round shape, jointless, kumato color",
+    "Stevigheid vrucht": "Stevig",
+    "Vruchtvorm": "Ellips-vormig",
+    "maat": "Klein"
+   }
   },
   {
    "id": "syn:gustodona",
    "company": "syn",
    "name": "Gustodona",
-   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "url": "https://www.syngentavegetables.com/nl-nl/product/seed/tomaat/gustodona",
    "type": "Snoeptomaat specialiteit",
    "tagline": "Cocktail with benchmarked yield and better taste",
    "segment": "cocktail",
    "new": true,
-   "market": "Verse Markt"
+   "market": "Verse Markt",
+   "hr": [
+    "For",
+    "ToMV:0-2",
+    "TMV:0",
+    "Fol:0-1 (US1-2)",
+    "Ff:A-E"
+   ],
+   "ir": [
+    "On",
+    "ToBRFV",
+    "Mi",
+    "Ma",
+    "Mj"
+   ],
+   "tobrfv": "IR",
+   "fruit_weight": "0.042 g",
+   "color": "Rood",
+   "cultivation": "Stookteelt, High-tech kas, Standaard teelt",
+   "traits": [
+    "Good yield & good quality",
+    "ToBRFV resistance",
+    "Versatile for wholesale and consumer packs",
+    "Protection against ToBRFV; secured cultivation",
+    "Great combo of yield and taste",
+    "Secured cultivation",
+    "Good taste matches consumers preferences"
+   ],
+   "specs": {
+    "Afscheidingslaag steel": "Aanwezig (jointed)",
+    "Bewaarbaarheid": "12",
+    "Determinaat / Indeterminaat": "Onbepaalend",
+    "Gemiddeld rijpheidsstadium": "Vroeg tot gemiddeld",
+    "Overige vruchtkenmerken": "Shiny red tomato on the vine",
+    "Stevigheid vrucht": "Gemiddeld",
+    "Vruchtvorm": "Rond",
+    "maat": "Klein"
+   }
   },
   {
    "id": "syn:hn5003",
    "company": "syn",
    "name": "HN5003",
-   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "url": "https://www.syngentavegetables.com/nl-nl/product/seed/tomaat/hn5003",
    "type": "Stamtomaat, mini-trostomaat / specialiteiten",
    "tagline": "Gezonde en smakelijke 2bite snack",
    "segment": "snack",
-   "market": "Verse Markt"
+   "market": "Verse Markt",
+   "hr": [
+    "For",
+    "ToMV:0-2",
+    "TMV:0",
+    "Vd",
+    "Fol:0 (US1)"
+   ],
+   "ir": [
+    "Mi",
+    "Ma",
+    "Mj"
+   ],
+   "cultivation": "Koude kasteelt, Standaard teelt"
   },
   {
    "id": "syn:ivorino",
    "company": "syn",
    "name": "Ivorino",
-   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "url": "https://www.syngentavegetables.com/nl-nl/product/seed/tomaat/ivorino",
    "type": "Snoeptomaat specialiteit",
    "tagline": "Door zijn onderscheidende ivoorkleur en zijn typische langwerpige babyplum vorm, een perfecte toevoeging in mixverpakkingen van snoeptomaat",
    "segment": "snack",
-   "market": "Verse Markt"
+   "market": "Verse Markt",
+   "hr": [
+    "ToMV:0-2",
+    "TMV:0",
+    "Fol:0 (US1)"
+   ],
+   "ir": [
+    "Mi",
+    "Ma",
+    "Mj"
+   ],
+   "cultivation": "Stookteelt, Standaard teelt"
   },
   {
    "id": "syn:magnesor",
    "company": "syn",
    "name": "Magnesor",
-   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "url": "https://www.syngentavegetables.com/nl-nl/product/seed/tomaat/magnesor",
    "type": "Roze vleestomaat",
    "tagline": "Resistance to ToBRFV, Big size",
    "segment": "beef",
    "new": true,
    "market": "Verse Markt",
-   "tobrfv": "R"
+   "tobrfv": "IR",
+   "hr": [
+    "ToMV:0-2",
+    "TMV:0",
+    "Fol:0-1 (US1-2)",
+    "Vd",
+    "Va"
+   ],
+   "ir": [
+    "TYLCV",
+    "ToBRFV"
+   ],
+   "fruit_weight": "250 g",
+   "color": "Roze",
+   "cultivation": "Stookteelt, High-tech kas, Standaard teelt",
+   "plant": "Gemiddeld tot sterk",
+   "traits": [
+    "Fruits: flat, ribbed shape , 180-210 g , BB/BBB",
+    "No or very limited BER and yellow shoulders",
+    "Good shelf life",
+    "good size, shape, color",
+    "Good yield , comparable to other var. like Maluno"
+   ],
+   "specs": {
+    "Afscheidingslaag steel": "Aanwezig (jointed)",
+    "Bewaarbaarheid": "15",
+    "Determinaat / Indeterminaat": "Onbepaalend",
+    "Gemiddeld rijpheidsstadium": "Gemiddeld",
+    "Overige vruchtkenmerken": "Pink fruit, large size flat",
+    "Stevigheid vrucht": "Stevig",
+    "Vruchtvorm": "Enigszins plat",
+    "maat": "Groot"
+   }
   },
   {
    "id": "syn:malistar",
    "company": "syn",
    "name": "Malistar",
-   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "url": "https://www.syngentavegetables.com/nl-nl/product/seed/tomaat/malistar",
    "type": "Roze vleestomaat",
    "tagline": "resistance to ToBRFV, premium quality",
    "segment": "beef",
    "new": true,
    "market": "Verse Markt",
-   "tobrfv": "R"
+   "tobrfv": "IR",
+   "hr": [
+    "For",
+    "ToMV:0-2",
+    "TMV:0",
+    "Fol:0-1 (US1-2)",
+    "Vd",
+    "Va",
+    "Ff:A-E"
+   ],
+   "ir": [
+    "On",
+    "TYLCV",
+    "ToBRFV"
+   ],
+   "fruit_weight": "210 g",
+   "color": "Roze",
+   "cultivation": "Stookteelt, High-tech kas, Standaard teelt",
+   "plant": "Sterk",
+   "specs": {
+    "Afscheidingslaag steel": "Aanwezig (jointed)",
+    "Bewaarbaarheid": "12",
+    "Determinaat / Indeterminaat": "Onbepaalend",
+    "Gemiddeld rijpheidsstadium": "Gemiddeld",
+    "Overige vruchtkenmerken": "Uniform fruits, nice pink color,",
+    "Stevigheid vrucht": "Stevig",
+    "Vruchtvorm": "Enigszins plat",
+    "maat": "Groot"
+   }
   },
   {
    "id": "syn:maluno",
    "company": "syn",
    "name": "Maluno",
-   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "url": "https://www.syngentavegetables.com/nl-nl/product/seed/tomaat/maluno",
    "type": "Roze vleestomaat",
    "tagline": "Onze productieve roze vleestomaat",
    "segment": "beef",
-   "market": "Verse Markt"
+   "market": "Verse Markt",
+   "hr": [
+    "For",
+    "ToMV:0-2",
+    "TMV:0",
+    "Fol:0-1 (US1-2)",
+    "Vd",
+    "Va",
+    "Ff:A-E",
+    "TSWV"
+   ],
+   "ir": [
+    "TYLCV"
+   ],
+   "cultivation": "Stookteelt, Standaard teelt"
   },
   {
    "id": "syn:marzubo",
    "company": "syn",
    "name": "Marzubo",
-   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "url": "https://www.syngentavegetables.com/nl-nl/product/seed/tomaat/marzubo",
    "type": "Snoeptomaat specialiteit",
    "tagline": "Yield and ToBRFV resistance",
    "segment": "snack",
    "new": true,
    "market": "Verse Markt",
-   "tobrfv": "R"
+   "tobrfv": "IR",
+   "hr": [
+    "ToMV:0-2",
+    "TMV:0",
+    "Vd",
+    "Va",
+    "Ff:A-E"
+   ],
+   "ir": [
+    "ToBRFV"
+   ],
+   "fruit_weight": "0.025 g",
+   "color": "Rood",
+   "cultivation": "Stookteelt, High-tech kas, Standaard teelt",
+   "plant": "Gemiddeld",
+   "traits": [
+    "Distinctive shape",
+    "Nice fruit arrangement on the cluster",
+    "ToBRFV resistance",
+    "Distinctive presentation",
+    "Protection against ToBRFV",
+    "Distinctive market positioning",
+    "Secured cultivation"
+   ],
+   "specs": {
+    "Afscheidingslaag steel": "Aanwezig (jointed)",
+    "Bewaarbaarheid": "12",
+    "Gemiddeld rijpheidsstadium": "Vroeg",
+    "Overige vruchtkenmerken": "Mini San Marzano fruit (around 25g) with a good shelf life, strong against Blossom End Rot",
+    "Stevigheid vrucht": "Zacht",
+    "Vruchtvorm": "Omgekeerd ei-vormig",
+    "maat": "Zeer klein tot klein"
+   }
   },
   {
    "id": "syn:mona-mahi",
    "company": "syn",
    "name": "Mona Mahi",
-   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "url": "https://www.syngentavegetables.com/nl-nl/product/seed/tomaat/mona-mahi",
    "type": "Snoeptomaat specialiteit",
    "tagline": "Gewaseigenschappen · Generatief planttype · Sterke zetting · Snelle trosontwikkelingVruchteigenschappen · Ongevoelig voor neusrot · Goede houdbaarheid · Ongevoelig voor scheuren",
    "segment": "snack",
-   "market": "Verse Markt"
+   "market": "Verse Markt",
+   "hr": [
+    "ToMV:0-2",
+    "TMV:0",
+    "Fol:0-1 (US1-2)",
+    "Ff:A-E"
+   ],
+   "ir": [
+    "On",
+    "Mi",
+    "Ma",
+    "Mj"
+   ],
+   "fruit_weight": "30-40 g",
+   "color": "Rood",
+   "cultivation": "Stookteelt, Kas, Standaard teelt",
+   "plant": "Gemiddeld",
+   "traits": [
+    "40 gr elongated fruits for cluster harvest, with consistent shape, quality",
+    "fruit shape, dark red, can differentiate in the coctail market with comparable yield- cost price, via fruit shape; keep good flavor",
+    "Easy plant to keep balance and consistent growth, easy crop management"
+   ],
+   "specs": {
+    "Afscheidingslaag steel": "Aanwezig (jointed)",
+    "Bewaarbaarheid": "20",
+    "Gemiddeld rijpheidsstadium": "Zeer vroeg",
+    "Overige vruchtkenmerken": "Shiny red fruits on th-e vine with good shelf life and taste",
+    "Stevigheid vrucht": "Gemiddeld",
+    "Vruchtvorm": "Ovaal",
+    "maat": "Klein"
+   }
   },
   {
    "id": "syn:monile",
    "company": "syn",
    "name": "Monile",
-   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "url": "https://www.syngentavegetables.com/nl-nl/product/seed/tomaat/monile",
    "type": "Snoeptomaat specialiteit",
    "tagline": "De eerste roze snoeptomaat",
    "segment": "snack",
-   "market": "Verse Markt"
+   "market": "Verse Markt",
+   "hr": [
+    "ToMV:0-2",
+    "TMV:0",
+    "Fol:0 (US1)"
+   ],
+   "ir": [
+    "For",
+    "On",
+    "Mi",
+    "Ma",
+    "Mj"
+   ],
+   "cultivation": "Stookteelt, Standaard teelt"
   },
   {
    "id": "syn:olmeca",
    "company": "syn",
    "name": "Olmeca",
-   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "url": "https://www.syngentavegetables.com/nl-nl/product/seed/tomaat/olmeca",
    "tagline": "Onderscheidend uiterlijk door groenbruine vruchtkleur",
    "segment": "other",
-   "market": "Verse Markt"
+   "market": "Verse Markt",
+   "hr": [
+    "ToMV:0-2",
+    "V",
+    "TMV:0",
+    "Fol:0-1 (US1-2)",
+    "Vd",
+    "Va"
+   ],
+   "ir": [
+    "For",
+    "Mi",
+    "Ma",
+    "Mj"
+   ],
+   "cultivation": "Bedekte teelt, Standaard teelt"
   },
   {
    "id": "syn:onuba",
    "company": "syn",
    "name": "Onuba",
-   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "url": "https://www.syngentavegetables.com/nl-nl/product/seed/tomaat/onuba",
    "type": "Stamtomaat, mini-trostomaat / specialiteiten",
    "tagline": "Zeer crunchy vruchten, goede bite, uitzonderlijke hoge smaakcijfers",
    "segment": "truss",
-   "market": "Verse Markt"
+   "market": "Verse Markt",
+   "hr": [
+    "For",
+    "ToMV:0-2",
+    "Fol:0-1 (US1-2)",
+    "Vd",
+    "Va",
+    "Ff:A-E"
+   ],
+   "ir": [
+    "Mi",
+    "Ma",
+    "Mj"
+   ],
+   "fruit_weight": "24 g",
+   "color": "Rood",
+   "cultivation": "Koude kasteelt, Passieve kas, Van warm naar koud",
+   "plant": "Gemiddeld tot sterk",
+   "specs": {
+    "Afscheidingslaag steel": "Aanwezig (jointed)",
+    "Bewaarbaarheid": "12",
+    "Determinaat / Indeterminaat": "Onbepaalend",
+    "Dichtheid blad": "Gemiddeld",
+    "Gemiddeld rijpheidsstadium": "Laat",
+    "Overige vruchtkenmerken": "FLAVOR, BRIX, CRUNCHINESS",
+    "Stevigheid vrucht": "Stevig tot zeer stevig",
+    "Vruchtvorm": "Rond",
+    "maat": "Klein"
+   }
   },
   {
    "id": "syn:prodelle",
    "company": "syn",
    "name": "Prodelle",
-   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "url": "https://www.syngentavegetables.com/nl-nl/product/seed/tomaat/prodelle",
    "type": "Snoeptomaat specialiteit",
    "tagline": "Hoge productie, goede smaak en een breed resistentiepakket",
    "segment": "snack",
    "new": true,
-   "market": "Verse Markt"
+   "market": "Verse Markt",
+   "hr": [
+    "ToMV:0-2",
+    "TMV:0",
+    "Ff:A-E",
+    "Fol:0 (US1)"
+   ],
+   "ir": [
+    "On",
+    "ToBRFV"
+   ],
+   "tobrfv": "IR",
+   "fruit_weight": "13 g",
+   "color": "Rood",
+   "cultivation": "Stookteelt, High-tech kas, Standaard teelt",
+   "plant": "Gemiddeld",
+   "traits": [
+    "Stabiel en hoog vruchtgewicht, ook in het najaar",
+    "Dieprode vruchten met een goede houdbaarheid",
+    "Uniforme vruchtvorm",
+    "Groeikrachtig planttype met zeer goede bloemaanleg en zetting",
+    "Hoge, vroege én totale productie met hoog percentage splijttrossen",
+    "Kort vruchtbehang en hoog vruchtgewicht zorgen voor een arbeidsvriendelijk gewas",
+    "Hoge productie, goede smaak en een breed resistentiepakket"
+   ],
+   "specs": {
+    "Afscheidingslaag steel": "Aanwezig (jointed)",
+    "Bewaarbaarheid": "14",
+    "Chemische verbindingen tomaat": "Hoger dan 2/Hoger dan 5",
+    "Dichtheid blad": "Zwak tot gemiddeld",
+    "Gemiddeld rijpheidsstadium": "Vroeg tot gemiddeld",
+    "Overige vruchtkenmerken": "Shiny, red, uniform fruits with good taste",
+    "Stevigheid vrucht": "Gemiddeld tot stevig",
+    "Vruchtvorm": "Cylindrisch",
+    "maat": "Zeer klein tot klein"
+   }
   },
   {
    "id": "syn:romanella",
    "company": "syn",
    "name": "Romanella",
-   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "url": "https://www.syngentavegetables.com/nl-nl/product/seed/tomaat/romanella",
    "type": "Pruimtomaat",
    "tagline": "Goede groeikracht, snel in balans",
    "segment": "plum",
-   "market": "Verse Markt"
+   "market": "Verse Markt",
+   "hr": [
+    "ToMV:0-2",
+    "V",
+    "TMV:0",
+    "Fol:0-1 (US1-2)",
+    "Vd",
+    "Va",
+    "Ff:A-E"
+   ],
+   "ir": [
+    "Mi",
+    "Ma",
+    "Mj"
+   ],
+   "fruit_weight": "0.11 g",
+   "color": "Rood",
+   "cultivation": "Stookteelt, Kas, Standaard teelt",
+   "plant": "Gemiddeld tot sterk",
+   "specs": {
+    "Afscheidingslaag steel": "Aanwezig (jointed)",
+    "Bewaarbaarheid": "14",
+    "Determinaat / Indeterminaat": "Onbepaalend",
+    "Gemiddeld rijpheidsstadium": "Gemiddeld tot laat",
+    "Overige vruchtkenmerken": "Large plum",
+    "Stevigheid vrucht": "Gemiddeld tot stevig",
+    "Vruchtvorm": "Omgekeerd ei-vormig",
+    "maat": "Gemiddeld tot groot"
+   }
   },
   {
    "id": "syn:romanto",
    "company": "syn",
    "name": "Romanto",
-   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "url": "https://www.syngentavegetables.com/nl-nl/product/seed/tomaat/romanto",
    "type": "Pruimtomaat",
    "tagline": "Gewaseigenschappen · Sterk, gebalanceerd planttype · Consistente zetting, ook bij hitte en minder licht · Hoog productief en breed resistentiepakketVruchteigenschappen · Goede vorm en stevige vruchten · Geschikt voor trosoogst of los · Vruchtgewicht ca. 110-120g",
    "segment": "plum",
    "new": true,
-   "market": "Verse Markt"
+   "market": "Verse Markt",
+   "hr": [
+    "For",
+    "ToMV:0-2",
+    "TMV:0",
+    "Fol:0-1 (US1-2)",
+    "Ff:B, Ff:D",
+    "Vd",
+    "Va",
+    "TSWV 0"
+   ],
+   "ir": [
+    "On",
+    "ToBRFV",
+    "Mi",
+    "Ma",
+    "Mj"
+   ],
+   "tobrfv": "IR",
+   "fruit_weight": "120 g",
+   "color": "Rood",
+   "cultivation": "Stookteelt, High-tech kas, Standaard teelt",
+   "plant": "Sterk",
+   "specs": {
+    "Afscheidingslaag steel": "Aanwezig (jointed)",
+    "Bewaarbaarheid": "14",
+    "Determinaat / Indeterminaat": "Onbepaalend",
+    "Gemiddeld rijpheidsstadium": "Gemiddeld",
+    "Overige vruchtkenmerken": "Big size saladette",
+    "Stevigheid vrucht": "Gemiddeld tot stevig",
+    "Vruchtvorm": "Omgekeerd ei-vormig",
+    "maat": "Gemiddeld tot groot"
+   }
   },
   {
    "id": "syn:romatico",
    "company": "syn",
    "name": "Romatico",
-   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "url": "https://www.syngentavegetables.com/nl-nl/product/seed/tomaat/romatico",
    "type": "Pruimtomaat",
    "tagline": "Geschikt voor oogst als tros of los, voor belichte én onbelichte teelt",
    "segment": "plum",
-   "market": "Verse Markt"
+   "market": "Verse Markt",
+   "hr": [
+    "For",
+    "ToMV:0-2",
+    "TMV:0",
+    "Fol:0-1 (US1-2)",
+    "Vd",
+    "Va",
+    "Ff:A-E",
+    "TSWV 0"
+   ],
+   "ir": [
+    "On"
+   ],
+   "fruit_weight": "0.11 g",
+   "color": "Rood",
+   "cultivation": "Stookteelt, High-tech kas, Standaard teelt",
+   "plant": "Gemiddeld",
+   "specs": {
+    "Afscheidingslaag steel": "Afwezig (jointless)",
+    "Bewaarbaarheid": "13",
+    "Determinaat / Indeterminaat": "Onbepaalend",
+    "Gemiddeld rijpheidsstadium": "Gemiddeld tot laat",
+    "Overige vruchtkenmerken": "Elongated plum shape fruits, red and uniform",
+    "Stevigheid vrucht": "Stevig",
+    "Vruchtvorm": "Omgekeerd ei-vormig",
+    "maat": "Gemiddeld tot groot"
+   }
   },
   {
    "id": "syn:romidoro",
    "company": "syn",
    "name": "Romidoro",
-   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "url": "https://www.syngentavegetables.com/nl-nl/product/seed/tomaat/romidoro",
    "type": "Pruimtomaat",
    "tagline": "ToBRFV IR saladette for AGH",
    "segment": "plum",
    "new": true,
    "market": "Verse Markt",
-   "tobrfv": "IR"
+   "tobrfv": "IR",
+   "hr": [
+    "For",
+    "ToMV:0-2",
+    "TMV:0",
+    "Fol:0-1 (US1-2)",
+    "Ff:B, Ff:D",
+    "Vd",
+    "Va"
+   ],
+   "ir": [
+    "On",
+    "ToBRFV"
+   ],
+   "fruit_weight": "105 g",
+   "color": "Rood",
+   "cultivation": "Stookteelt, High-tech kas, Standaard teelt",
+   "plant": "Gemiddeld tot sterk",
+   "specs": {
+    "Afscheidingslaag steel": "Aanwezig (jointed)",
+    "Bewaarbaarheid": "14",
+    "Determinaat / Indeterminaat": "Onbepaalend",
+    "Gemiddeld rijpheidsstadium": "Gemiddeld",
+    "Overige vruchtkenmerken": "Saladette fruit, good red, uniform",
+    "Stevigheid vrucht": "Gemiddeld tot stevig",
+    "Vruchtvorm": "Omgekeerd ei-vormig",
+    "maat": "Gemiddeld tot groot"
+   }
   },
   {
    "id": "syn:romindo",
    "company": "syn",
    "name": "Romindo",
-   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "url": "https://www.syngentavegetables.com/nl-nl/product/seed/tomaat/romindo",
    "type": "Pruimtomaat",
    "tagline": "Opener planttype met goede zetting en snelle groei",
    "segment": "plum",
-   "market": "Verse Markt"
+   "market": "Verse Markt",
+   "hr": [
+    "For",
+    "ToMV:0-2",
+    "TMV:0",
+    "Fol:0-1 (US1-2)",
+    "Vd",
+    "Va",
+    "Ff:A-E"
+   ],
+   "ir": [
+    "On"
+   ],
+   "cultivation": "Stookteelt, Standaard teelt"
   },
   {
    "id": "syn:saveurelle",
    "company": "syn",
    "name": "Saveurelle",
-   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "url": "https://www.syngentavegetables.com/nl-nl/product/seed/tomaat/saveurelle",
    "type": "Snoeptomaat specialiteit",
    "tagline": "Premium snackkwaliteit met smaak, productie en ToBRFV-zekerheid.Vruchteigenschappen · Goede smaak en Brix · Dieprode kleur · Gladde, ovale vormGewaseigenschappen · Hoog productiepotentieel · Gebalanceerd planttype · Arbeidsvriendelijk",
    "segment": "snack",
    "market": "Verse Markt",
-   "tobrfv": "R"
+   "tobrfv": "IR",
+   "hr": [
+    "ToMV:0-2",
+    "TMV:0",
+    "Ff:A-E"
+   ],
+   "ir": [
+    "ToBRFV"
+   ],
+   "fruit_weight": "12.5 g",
+   "color": "Rood",
+   "cultivation": "Stookteelt, Kas, Standaard teelt",
+   "traits": [
+    "Good Brix with balanced sugar and acid",
+    "Deep red, smooth oval baby plum fruit",
+    "High yield potential from a balanced plant with shorter clusters",
+    "Enhanced fruit quality and market alignment",
+    "Yield reliability with efficient harvests",
+    "Consistent color and flavor year-round",
+    "Better flavor and color translates to easier meeting market requirements",
+    "Predictable harvests reduce labor variability and scheduling risk",
+    "Lower risk of postharvest losses and transport issues"
+   ],
+   "specs": {
+    "Afscheidingslaag steel": "Aanwezig (jointed)",
+    "Bewaarbaarheid": "14",
+    "Determinaat / Indeterminaat": "Onbepaalend",
+    "Gemiddeld rijpheidsstadium": "Vroeg",
+    "Overige vruchtkenmerken": "Shiny red uniform fruits",
+    "Stevigheid vrucht": "Gemiddeld tot stevig",
+    "Vruchtvorm": "Ellips-vormig",
+    "maat": "Zeer klein tot klein"
+   }
   },
   {
    "id": "syn:sweetelle",
    "company": "syn",
    "name": "Sweetelle",
-   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "url": "https://www.syngentavegetables.com/nl-nl/product/seed/tomaat/sweetelle",
    "type": "Snoeptomaat specialiteit",
    "tagline": "Generatief en open planttype dat belicht en onbelicht kan geteeld worden",
    "segment": "snack",
-   "market": "Verse Markt"
+   "market": "Verse Markt",
+   "hr": [
+    "ToMV:0-2",
+    "Ff:A-E",
+    "Fol:0 (US1)"
+   ],
+   "ir": [
+    "Mi",
+    "Ma",
+    "Mj"
+   ],
+   "cultivation": "Stookteelt, Standaard teelt"
   },
   {
    "id": "syn:tiac24-0338",
    "company": "syn",
    "name": "TIAC24-0338",
-   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "url": "https://www.syngentavegetables.com/nl-nl/product/seed/tomaat/tiac24-0338",
    "type": "Pruimtomaat",
    "tagline": "Hoge productie, kwaliteit én ideaal vruchtgewicht voor kleinverpakking.Vruchteigenschappen · Zeer goede kwaliteit en houdbaarheid · Zeer sterk tegen neusrot · Goede vruchtvormGewaseigenschappen · Zeer hoge productie · Arbeidsvriendelijk · ToBRFV resistent",
    "segment": "plum",
    "market": "Verse Markt",
-   "tobrfv": "R"
+   "tobrfv": "IR",
+   "hr": [
+    "For",
+    "ToMV:0-2",
+    "TMV:0",
+    "Fol:0-1 (US1-2)",
+    "Vd",
+    "Va",
+    "Ff:A-E"
+   ],
+   "ir": [
+    "On",
+    "ToBRFV"
+   ],
+   "fruit_weight": "0.11 g",
+   "color": "Rood",
+   "cultivation": "Stookteelt, High-tech kas, Standaard teelt",
+   "plant": "Gemiddeld tot sterk",
+   "traits": [
+    "ToBRFV resistance in a saladette tomato.",
+    "Romindo-like plant habit and yield potential.",
+    "Good fruit quality, with Blossom End Rot resistance similar to Romindo.",
+    "Combines ToBRFV resistance with a familiar Romindo-like agronomic profile.",
+    "Offers an alternative or complement to Romindo in protected production.",
+    "Supports market-grade fruit quality where Blossom End Rot is a concern.",
+    "Helps reduce production risk associated with ToBRFV.",
+    "Supports yield potential while staying with a familiar plant type.",
+    "Enables delivery of consistent, marketable fruit quality to stakeholders (packhouses/retail)."
+   ],
+   "specs": {
+    "Afscheidingslaag steel": "Aanwezig (jointed)",
+    "Bewaarbaarheid": "13",
+    "Determinaat / Indeterminaat": "Onbepaalend",
+    "Gemiddeld rijpheidsstadium": "Gemiddeld tot laat",
+    "Overige vruchtkenmerken": "Large plum (110g), firm uniform obovate fruits",
+    "Stevigheid vrucht": "Stevig",
+    "Vruchtvorm": "Omgekeerd ei-vormig",
+    "maat": "Gemiddeld tot groot"
+   }
   },
   {
    "id": "syn:tiac25-0741",
    "company": "syn",
    "name": "TIAC25-0741",
-   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "url": "https://www.syngentavegetables.com/nl-nl/product/seed/tomaat/tiac25-0741",
    "type": "Pruimtomaat",
    "tagline": "ToBRFV resistant Plum tomato with high yield potential",
    "segment": "plum",
    "market": "Verse Markt",
-   "tobrfv": "R"
+   "tobrfv": "IR",
+   "hr": [
+    "For",
+    "ToMV:0-2",
+    "TMV:0",
+    "Fol:0-1 (US1-2)",
+    "Vd",
+    "Va",
+    "Ff:A-E",
+    "TSWV 0"
+   ],
+   "ir": [
+    "On",
+    "ToBRFV"
+   ],
+   "fruit_weight": "110 g",
+   "color": "Rood",
+   "cultivation": "Stookteelt, High-tech kas, Standaard teelt",
+   "plant": "Gemiddeld",
+   "specs": {
+    "Afscheidingslaag steel": "Afwezig (jointless)",
+    "Bewaarbaarheid": "13",
+    "Determinaat / Indeterminaat": "Onbepaalend",
+    "Gemiddeld rijpheidsstadium": "Gemiddeld tot laat",
+    "Overige vruchtkenmerken": "Elongated plum shape fruits, red and uniform",
+    "Stevigheid vrucht": "Stevig",
+    "Vruchtvorm": "Omgekeerd ei-vormig",
+    "maat": "Gemiddeld tot groot"
+   }
   },
   {
    "id": "syn:tiam25-5021",
    "company": "syn",
    "name": "TIAM25-5021",
-   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "url": "https://www.syngentavegetables.com/nl-nl/product/seed/tomaat/tiam25-5021",
    "type": "Snoeptomaat specialiteit",
    "tagline": "High value for money red baby plum with extra ToBRFV resistance",
    "segment": "snack",
    "new": true,
    "market": "Verse Markt",
-   "tobrfv": "R"
+   "tobrfv": "HR",
+   "hr": [
+    "ToMV:0-2",
+    "TMV:0",
+    "Ff:A-E",
+    "Fol:0 (US1)",
+    "ToBRFV"
+   ],
+   "ir": [
+    "On"
+   ],
+   "fruit_weight": "0.013 g",
+   "color": "Rood",
+   "cultivation": "Stookteelt, High-tech kas, Standaard teelt",
+   "specs": {
+    "Afscheidingslaag steel": "Aanwezig (jointed)",
+    "Bewaarbaarheid": "14",
+    "Determinaat / Indeterminaat": "Onbepaalend",
+    "Gemiddeld rijpheidsstadium": "Vroeg tot gemiddeld",
+    "Overige vruchtkenmerken": "Shiny red uniform fruits",
+    "Stevigheid vrucht": "Gemiddeld tot stevig",
+    "Vruchtvorm": "Cylindrisch",
+    "maat": "Zeer klein tot klein"
+   }
   },
   {
    "id": "syn:tiam25-5025",
    "company": "syn",
    "name": "TIAM25-5025",
-   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "url": "https://www.syngentavegetables.com/nl-nl/product/seed/tomaat/tiam25-5025",
    "type": "Snoeptomaat specialiteit",
    "tagline": "HR ToBRFV protection in orange baby plum",
    "segment": "snack",
    "new": true,
    "market": "Verse Markt",
-   "tobrfv": "HR"
+   "tobrfv": "HR",
+   "hr": [
+    "ToMV:0-2",
+    "TMV:0",
+    "ToBRFV"
+   ],
+   "ir": [
+    "Mi",
+    "Ma",
+    "Mj"
+   ],
+   "fruit_weight": "0.01 g",
+   "color": "Oranje",
+   "cultivation": "Stookteelt, Kas, Standaard teelt",
+   "plant": "Zwak tot gemiddeld",
+   "traits": [
+    "Strong HR resistance to ToBRFV",
+    "Firm orange fruits with very good taste and Brix, plus good shelf life",
+    "Generative and vigorous plant type with good flowering and fruit setting",
+    "Provides a protection-led alternative to standard orange baby plum varieties when ToBRFV risk is a key concern.",
+    "Combines strong HR ToBRFV resistance with attractive fruit quality for the snack tomato segment.",
+    "Offers an attractive orange addition to snack tomato mixes, supported by firmness, taste, Brix and shelf life.",
+    "Helps growers manage ToBRFV-related production risk when combined with strict hygiene, biosecurity and clean plant material.",
+    "Supports marketable fruit quality through firm fruit, good taste, Brix and shelf life.",
+    "Fits heated, unlit greenhouse production through a generative and vigorous plant type with good flowering and fruit setting."
+   ],
+   "specs": {
+    "Afscheidingslaag steel": "Aanwezig (jointed)",
+    "Bewaarbaarheid": "20",
+    "Determinaat / Indeterminaat": "Onbepaalend",
+    "Dichtheid blad": "Zwak tot gemiddeld",
+    "Gemiddeld rijpheidsstadium": "Gemiddeld",
+    "Overige vruchtkenmerken": "Orange baby plum green back present",
+    "Stevigheid vrucht": "Stevig",
+    "Vruchtvorm": "Geblokt",
+    "maat": "Zeer klein tot klein"
+   }
   },
   {
    "id": "syn:tipl24-u301",
    "company": "syn",
    "name": "TIPL24-U301",
-   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "url": "https://www.syngentavegetables.com/nl-nl/product/seed/tomaat/tipl24-u301",
    "tagline": "Very nice Coeur de Boeuf variety with ToBRFV resistance",
    "segment": "beef",
    "new": true,
    "market": "Verse Markt",
-   "tobrfv": "R"
+   "tobrfv": "IR",
+   "hr": [
+    "ToMV:0-2",
+    "TMV:0",
+    "Fol:0-2 (US1-3)",
+    "Vd",
+    "Va",
+    "TSWV 0"
+   ],
+   "ir": [
+    "ToBRFV"
+   ],
+   "fruit_weight": "0.25 g",
+   "color": "Rood",
+   "cultivation": "Bedekte teelt, Passieve kas, Standaard teelt",
+   "specs": {
+    "Afscheidingslaag steel": "Aanwezig (jointed)",
+    "Bewaarbaarheid": "7",
+    "Determinaat / Indeterminaat": "Onbepaalend",
+    "Gemiddeld rijpheidsstadium": "Gemiddeld",
+    "Overige vruchtkenmerken": "Heart shape and ribbed",
+    "Stevigheid vrucht": "Gemiddeld",
+    "Vruchtvorm": "Hart-vormig",
+    "maat": "Gemiddeld"
+   }
   },
   {
    "id": "syn:tatoo",
    "company": "syn",
    "name": "Tatoo",
-   "url": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+   "url": "https://www.syngentavegetables.com/nl-nl/product/seed/tomaat/tatoo",
    "type": "Stamtomaat, mini-trostomaat / specialiteiten",
    "tagline": "MInicluster oval orange color with TYLCV and ToBRFV resistance.",
    "segment": "truss",
    "market": "Verse Markt",
-   "tobrfv": "R"
+   "tobrfv": "IR",
+   "hr": [
+    "ToMV:0-2",
+    "TMV:0"
+   ],
+   "ir": [
+    "TYLCV",
+    "ToBRFV",
+    "Mi",
+    "Ma",
+    "Mj"
+   ],
+   "fruit_weight": "10-11 g",
+   "color": "Oranje",
+   "cultivation": "Koude kasteelt, Kas, Van warm naar koud",
+   "plant": "Zwak tot gemiddeld",
+   "traits": [
+    "babyplum with orange and shinny color for loose harvest. Good flowering and setting. High level of Brix. IR to TYLCV and rugose",
+    "Good yield for this typology. High level of resistances with IR to TYLCV and ToBRFV. Continuity of the size and yield in warm and cold conditions when grafted.",
+    "Keep the expected potential yield and the level of quality in regular and under stress conditions by temperature and by pressure of TYLCV/ToBRFV"
+   ],
+   "specs": {
+    "Afscheidingslaag steel": "Aanwezig (jointed)",
+    "Bewaarbaarheid": "20",
+    "Dichtheid blad": "Zwak tot gemiddeld",
+    "Gemiddeld rijpheidsstadium": "Gemiddeld",
+    "Overige vruchtkenmerken": "Orange baby plum, good taste, ToBRFV resistant",
+    "Stevigheid vrucht": "Stevig",
+    "Vruchtvorm": "Geblokt",
+    "maat": "Zeer klein tot klein"
+   }
   }
  ]
 }
