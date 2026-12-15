@@ -8,6 +8,7 @@ vorige meting (nieuw / verdwenen / gewijzigd).
 Gebruik:
   python3 mi/track.py            # nieuwe meting (haalt pagina's live op)
   python3 mi/track.py --cache    # opnieuw verwerken uit .firecrawl/ (geen ophalen)
+  python3 mi/track.py --only axia  # alleen Axia live, de rest uit cache
 
 Daarna: python3 build.py  (zet de data in index.html)
 
@@ -27,6 +28,8 @@ DATA = os.path.join(ROOT, "data", "mi", "tomato")
 SNAP = os.path.join(DATA, "snapshots")
 USE_CACHE = "--cache" in sys.argv
 TODAY = datetime.date.today().isoformat()
+# --only id1,id2: alleen deze bronnen live ophalen, de rest uit cache
+ONLY = sys.argv[sys.argv.index("--only") + 1].split(",") if "--only" in sys.argv else []
 
 # Velden die meetellen als "wijziging"
 TRACK = ["specs", "plant", "segment", "type", "harvest", "fruit_weight", "color", "cultivation",
@@ -39,14 +42,14 @@ def slug(url):
     return re.sub(r"[^A-Za-z0-9]+", "_", s)[:120] + ".md"
 
 
-def fetch(url, tries=3):
+def fetch(url, tries=3, extra=None):
     os.makedirs(RAW, exist_ok=True)
-    path = os.path.join(RAW, slug(url))
+    path = os.path.join(RAW, slug(url + ("#full" if extra else "")))
     if USE_CACHE:
         return open(path, encoding="utf-8").read() if os.path.exists(path) else ""
     for i in range(tries):
         r = subprocess.run(
-            ["npx", "-y", "firecrawl-cli@latest", "scrape", "--max-age", "0", url, "-o", path],
+            ["npx", "-y", "firecrawl-cli@latest", "scrape", "--max-age", "0", *(extra or []), url, "-o", path],
             capture_output=True, text=True, timeout=240)
         if r.returncode == 0 and os.path.exists(path) and os.path.getsize(path) > 200:
             return open(path, encoding="utf-8").read()
@@ -80,7 +83,7 @@ SEG = [
     ("rootstock", ("onderstam", "rootstock")),
     ("cocktail", ("cocktail",)),
     ("snack", ("cherry", "snack", "snoep", "mini pruim", "mini plum", "miniplum",
-               "baby plum", "midi plum", "grape", "kers")),
+               "baby plum", "midi plum", "grape", "kers", "berry")),
     ("beef", ("vlees", "beef", "coeur")),
     ("plum", ("pruim", "plum", "roma", "san marzano")),
     ("truss", ("tros", "cluster", "tussentype", "intense", "vine")),
@@ -330,8 +333,38 @@ def p_hazera(comp):
     return out
 
 
+def p_axia(comp):
+    """Eigen Axia-rassen: segmentpagina's -> raspagina's (volledige pagina nodig)."""
+    links = {}
+    for cat in comp["cats"]:
+        md = fetch(comp["base"] + cat + "/")
+        for name, url in re.findall(r"\n([^\n\[\]]{2,40})\n+\[Bekijk\]\((https://www\.axiaseeds\.com/nl/segments-overview/[^)]+)\)", md):
+            links.setdefault(url, {"name": clean(name), "cats": []})["cats"].append(cat)
+    out = []
+    for url, info in links.items():
+        d = fetch(url, extra=["--full-page", "--wait-for", "3000"])
+        m = re.search(r"\n# ([^\n]+)\n(.*?)(?:\nAxia Vegetable Seeds\n|$)", d, re.S)
+        name = clean(m.group(1)) if m else info["name"]
+        body = m.group(2) if m else ""
+        kv = {k.strip(): clean(v) for k, v in re.findall(r"- \*\*([^*:]+):\*\*\s*([^\n]+)", body)}
+        trs = [clean(x) for x in re.findall(r"- \*\*✓\*\*\s*([^\n]+)", body)]
+        hr = codes(re.sub(r"[\[\]*]|\(http[^)]*\)", "", kv.pop("HR", "")).replace(": ", ":"))
+        ir = codes(re.sub(r"[\[\]*]|\(http[^)]*\)", "", kv.pop("IR", "")).replace(": ", ":"))
+        apps = re.findall(r"\.svg\)([A-Za-zÀ-ÿ ]+)\n", body)
+        cats = [c for c in info["cats"] if not c.startswith("xr")]
+        seg_txt = " ".join([kv.get("Segment", "")] + cats)
+        labels = ["XR"] if (" XR" in " " + name or any(c.startswith("xr") for c in info["cats"])) else []
+        specs = {k: v for k, v in (("Vruchtvorm", kv.get("Vruchtvorm")), ("Snoeiadvies", kv.get("Snoeiadvies")),
+                                   ("Toepassingen", ", ".join(a.strip() for a in apps) if apps else None)) if v}
+        r = rec(comp, name, url, type=kv.get("Segment"), segment=segment(seg_txt.replace("-nl", "").replace("-", " ")),
+                harvest=kv.get("Oogst"), color=kv.get("Kleur"), fruit_weight=kv.get("Weight") or kv.get("Gewicht"),
+                hr=hr, ir=ir, tobrfv=tobrfv(hr, ir), traits=trs, labels=labels, specs=specs or None)
+        out.append(r)
+    return out
+
+
 PARSERS = {"rijkzwaan": p_rijkzwaan, "enza": p_enza, "syngenta": p_syngenta,
-           "nunhems": p_nunhems, "hazera": p_hazera}
+           "nunhems": p_nunhems, "hazera": p_hazera, "axia": p_axia}
 
 
 # ---------------------------------------------------------------- diff
@@ -365,7 +398,9 @@ def main():
         if not fn:
             status.append({"id": c["id"], "count": 0, "ok": False, "note": c.get("note")})
             continue
-        print("·", c["name"])
+        global USE_CACHE
+        USE_CACHE = "--cache" in sys.argv or bool(ONLY and c["id"] not in ONLY)
+        print("·", c["name"], "(cache)" if USE_CACHE else "")
         try:
             vs = fn(c)
         except Exception as e:  # één bron mag de rest niet stoppen

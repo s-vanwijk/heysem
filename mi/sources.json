@@ -3,30 +3,71 @@
   "market": "NL / NW-Europa, glas",
   "competitors": [
     {
-      "id": "rz", "name": "Rijk Zwaan", "parser": "rijkzwaan",
-      "list": "https://www.rijkzwaan.nl/groentezaden/tomaat-ctgCrops.tomato", "paged": "?page={n}", "start": 1,
+      "id": "axia",
+      "name": "Axia",
+      "own": true,
+      "parser": "axia",
+      "list": "https://www.axiaseeds.com/nl/segments-overview/",
+      "base": "https://www.axiaseeds.com/nl/categorie-segment-overzicht/",
+      "cats": [
+        "berry-tomaten-nl",
+        "cocktail-tomaten-nl",
+        "mini-pruimtomaten",
+        "pruim-tomaten-nl",
+        "ronde-tomaten-nl",
+        "rozzevlees-coeurdeboeuf",
+        "san-marzano-nl",
+        "tros-cherry-nl",
+        "vleestomaten-nl",
+        "xr_tomatoes-nl",
+        "xr"
+      ]
+    },
+    {
+      "id": "rz",
+      "name": "Rijk Zwaan",
+      "parser": "rijkzwaan",
+      "list": "https://www.rijkzwaan.nl/groentezaden/tomaat-ctgCrops.tomato",
+      "paged": "?page={n}",
+      "start": 1,
       "details": true
     },
     {
-      "id": "enza", "name": "Enza Zaden", "parser": "enza",
-      "list": "https://www.enzazaden.com/nl/producten-en-diensten/onze-producten/tomaat?s=500", "details": true
+      "id": "enza",
+      "name": "Enza Zaden",
+      "parser": "enza",
+      "list": "https://www.enzazaden.com/nl/producten-en-diensten/onze-producten/tomaat?s=500",
+      "details": true
     },
     {
-      "id": "syn", "name": "Syngenta", "parser": "syngenta",
-      "list": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476", "paged": "?page={n}", "start": 0,
-      "details": true, "detail": "https://www.syngentavegetables.com/nl-nl/product/seed/tomaat/{slug}"
+      "id": "syn",
+      "name": "Syngenta",
+      "parser": "syngenta",
+      "list": "https://www.syngentavegetables.com/nl-nl/products/search/seed-vegetable/crop_type/tomaat-13476",
+      "paged": "?page={n}",
+      "start": 0,
+      "details": true,
+      "detail": "https://www.syngentavegetables.com/nl-nl/product/seed/tomaat/{slug}"
     },
     {
-      "id": "nun", "name": "BASF Nunhems", "parser": "nunhems",
+      "id": "nun",
+      "name": "BASF Nunhems",
+      "parser": "nunhems",
       "list": "https://www.nunhems.com/gb/en/Portfolio/TOF_tomato-indeterminate/TOF_tomato-assortment-overview"
     },
     {
-      "id": "haz", "name": "Hazera", "parser": "hazera",
-      "list": "https://nl.hazera.com/en/crop/tomato/", "details": true
+      "id": "haz",
+      "name": "Hazera",
+      "parser": "hazera",
+      "list": "https://nl.hazera.com/en/crop/tomato/",
+      "details": true
     },
     {
-      "id": "drt", "name": "De Ruiter (Bayer)", "parser": null,
-      "list": null, "note": "Geen openbare NL-rassenlijst gevonden"
+      "id": "drt",
+      "name": "De Ruiter (Bayer)",
+      "parser": null,
+      "list": null,
+      "note": "Geen openbare NL-rassenlijst gevonden"
     }
   ]
 }

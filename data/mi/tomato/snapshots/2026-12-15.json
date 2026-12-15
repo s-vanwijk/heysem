@@ -2,6 +2,12 @@
  "date": "2026-12-15",
  "status": [
   {
+   "id": "axia",
+   "count": 53,
+   "ok": true,
+   "source": "https://www.axiaseeds.com/nl/segments-overview/"
+  },
+  {
    "id": "rz",
    "count": 24,
    "ok": true,
@@ -39,6 +45,1885 @@
   }
  ],
  "varieties": [
+  {
+   "id": "axia:ax3011-xr",
+   "company": "axia",
+   "name": "AX3011 XR",
+   "url": "https://www.axiaseeds.com/nl/segments-overview/htr2533011/",
+   "type": "Berry pruim Tomaat",
+   "segment": "snack",
+   "harvest": "Losse oogst",
+   "color": "Rood",
+   "fruit_weight": "4 - 8 gram",
+   "hr": [
+    "TOBRFV",
+    "TOMV:0-2",
+    "FOL:0"
+   ],
+   "ir": [
+    "Ma",
+    "Mi",
+    "Mj"
+   ],
+   "tobrfv": "HR",
+   "traits": [
+    "Berry pruim tomaat",
+    "Mooie dieprode kleur",
+    "Vroege bloei",
+    "Sterke plant",
+    "Arbeidsvriendelijk",
+    "Zeer goede smaak"
+   ],
+   "labels": [
+    "XR"
+   ]
+  },
+  {
+   "id": "axia:ax4021",
+   "company": "axia",
+   "name": "AX4021",
+   "url": "https://www.axiaseeds.com/nl/segments-overview/htl1804021/",
+   "type": "Berry",
+   "segment": "snack",
+   "harvest": "Losse oogst",
+   "color": "Oranje",
+   "fruit_weight": "4 - 8 gram",
+   "hr": [
+    "TOMV:0-2",
+    "FOL:0"
+   ],
+   "ir": [
+    "Ma",
+    "Mi",
+    "Mj"
+   ],
+   "traits": [
+    "Sterke plant",
+    "Snelle bloei",
+    "Uniforme vruchtvorm en vruchtgrootte",
+    "Mooie oranje kleur",
+    "Zeer goede smaak"
+   ],
+   "specs": {
+    "Vruchtvorm": "Plum"
+   }
+  },
+  {
+   "id": "axia:axantia-xr",
+   "company": "axia",
+   "name": "Axantia XR",
+   "url": "https://www.axiaseeds.com/nl/segments-overview/axantiaxr/",
+   "type": "Tros cherry",
+   "segment": "snack",
+   "color": "Rood",
+   "fruit_weight": "12 - 14 gram",
+   "hr": [
+    "TOBRFV",
+    "TOMV:0-2",
+    "PF:A-E",
+    "FOL:0"
+   ],
+   "ir": [
+    "Ma",
+    "Mi",
+    "Mj"
+   ],
+   "tobrfv": "HR",
+   "traits": [
+    "Mooie visgraat",
+    "Vroege bloei en lange trossen",
+    "Sterke plant",
+    "Arbeidsvriendelijk",
+    "Knapperige bite",
+    "Goede smaak"
+   ],
+   "labels": [
+    "XR"
+   ],
+   "specs": {
+    "Snoeiadvies": "12 - 14 vruchten per tros",
+    "Toepassingen": "Oven, Pizza, Salad, Snacks"
+   }
+  },
+  {
+   "id": "axia:axirady-xr",
+   "company": "axia",
+   "name": "Axirady XR",
+   "url": "https://www.axiaseeds.com/nl/segments-overview/axirady-xr/",
+   "type": "Los rond",
+   "segment": "round",
+   "harvest": "Losse oogst",
+   "color": "Rood",
+   "fruit_weight": "80 - 90 gram",
+   "hr": [
+    "TOBRFV",
+    "TOMV:0-2",
+    "PF:A-E",
+    "FOL:0,1",
+    "FOR",
+    "VA:0",
+    "VD:0"
+   ],
+   "ir": [
+    "On"
+   ],
+   "tobrfv": "HR",
+   "traits": [
+    "Hoge vroege en totaalproductie",
+    "Sterke plant",
+    "Arbeidsvriendelijk",
+    "Goede kwaliteit"
+   ],
+   "labels": [
+    "XR"
+   ],
+   "specs": {
+    "Toepassingen": "Grill, Salad, Sandwich, Soup"
+   }
+  },
+  {
+   "id": "axia:danuxia",
+   "company": "axia",
+   "name": "Danuxia",
+   "url": "https://www.axiaseeds.com/nl/segments-overview/danuxia/",
+   "type": "Specialty > 100 g",
+   "segment": "beef",
+   "harvest": "Losse oogst",
+   "color": "Roze",
+   "fruit_weight": "180 - 250 gram",
+   "hr": [
+    "TOBRFV",
+    "TOMV:0-2",
+    "FOL:0",
+    "FOR",
+    "VA:0",
+    "VD:0"
+   ],
+   "tobrfv": "HR",
+   "traits": [
+    "Goede kwaliteit",
+    "Geen groenkraag",
+    "Aantrekkelijke roze kleur",
+    "Hoge totaalproductie",
+    "Sterke en makkelijk groeiende plant",
+    "Jointed",
+    "Goede smaak"
+   ],
+   "specs": {
+    "Vruchtvorm": "Rond",
+    "Snoeiadvies": "4 - 5 vruchten per tros",
+    "Toepassingen": "BBQ, Salad, Sandwich, Soup"
+   }
+  },
+  {
+   "id": "axia:ernexia",
+   "company": "axia",
+   "name": "Ernexia",
+   "url": "https://www.axiaseeds.com/nl/segments-overview/ernexia/",
+   "type": "Specialty > 100 g",
+   "segment": "beef",
+   "harvest": "Losse oogst",
+   "color": "Roze",
+   "fruit_weight": "180 - 250 gram",
+   "hr": [
+    "ToMV:0-2",
+    "Ff:A-E",
+    "Va:0",
+    "Vd:0",
+    "Fol:0,1",
+    "For"
+   ],
+   "ir": [
+    "TYLCV",
+    "On"
+   ],
+   "traits": [
+    "Zeer goede kwaliteit",
+    "Geen groenkraag",
+    "Aantrekkelijke roze kleur",
+    "Hoge totaalproductie",
+    "Sterke plant",
+    "Jointed"
+   ],
+   "specs": {
+    "Vruchtvorm": "Rond",
+    "Snoeiadvies": "4 - 5 vruchten per tros",
+    "Toepassingen": "Oven, Pasta, Sandwich, Soup"
+   }
+  },
+  {
+   "id": "axia:htl1606003",
+   "company": "axia",
+   "name": "HTL1606003",
+   "url": "https://www.axiaseeds.com/nl/segments-overview/htl1606003/",
+   "type": "Berry",
+   "segment": "snack",
+   "harvest": "Losse oogst",
+   "color": "Geel",
+   "fruit_weight": "4 - 8 gram",
+   "hr": [
+    "TOMV:0-2",
+    "FOL:0",
+    "VA:0",
+    "VD:0"
+   ],
+   "traits": [
+    "Sterke plant",
+    "Gelijkmatige vruchtvorm en vruchtgrootte",
+    "Mooie gele kleur",
+    "Snacktomaat met zeer goede smaak"
+   ],
+   "specs": {
+    "Toepassingen": "Grill, Pizza, Salad, Snacks"
+   }
+  },
+  {
+   "id": "axia:htl1606167",
+   "company": "axia",
+   "name": "HTL1606167",
+   "url": "https://www.axiaseeds.com/nl/segments-overview/htl1606167/",
+   "type": "Specialty ca 15 g",
+   "segment": "snack",
+   "harvest": "Losse oogst",
+   "color": "Bruin",
+   "fruit_weight": "9 - 12 gram",
+   "hr": [
+    "TOMV:0-2",
+    "PF:B,D",
+    "FOL:0"
+   ],
+   "ir": [
+    "Ma",
+    "Mi",
+    "Mj"
+   ],
+   "traits": [
+    "Sterke plant",
+    "Arbeidsvriendelijk",
+    "Uniforme vruchtgrootte en vruchtvorm",
+    "Snack tomaat met een zeer goede smaak"
+   ],
+   "specs": {
+    "Vruchtvorm": "Mini pruim",
+    "Toepassingen": "Oven, Pasta, Salad, Snacks"
+   }
+  },
+  {
+   "id": "axia:htl1608001",
+   "company": "axia",
+   "name": "HTL1608001",
+   "url": "https://www.axiaseeds.com/nl/segments-overview/htl1608001/",
+   "type": "Specialty ca 15 g",
+   "segment": "snack",
+   "harvest": "Losse oogst",
+   "color": "Oranje",
+   "fruit_weight": "9 - 12 gram",
+   "hr": [
+    "TOMV:0-2",
+    "PF:A-E",
+    "FOL:0,1",
+    "VA:0",
+    "VD:0"
+   ],
+   "ir": [
+    "Ma",
+    "Mi",
+    "Mj"
+   ],
+   "traits": [
+    "Sterke plant",
+    "Arbeidsvriendelijk",
+    "Uniforme vruchtgrootte en vruchtvorm",
+    "Snack tomaat met goede smaak"
+   ],
+   "specs": {
+    "Vruchtvorm": "Mini pruim",
+    "Toepassingen": "Oven, Pasta, Salad, Snacks"
+   }
+  },
+  {
+   "id": "axia:htl1804107",
+   "company": "axia",
+   "name": "HTL1804107",
+   "url": "https://www.axiaseeds.com/nl/segments-overview/htl1804107/",
+   "type": "Speciaal ca 15 g",
+   "segment": "snack",
+   "harvest": "Tros",
+   "color": "Ivoor - geel",
+   "fruit_weight": "14 - 16 gram",
+   "hr": [
+    "TOMV:0-2",
+    "FOL:0,1",
+    "VA:0",
+    "VD:0"
+   ],
+   "ir": [
+    "Ma",
+    "Mi",
+    "Mj"
+   ],
+   "traits": [
+    "Sterke plant",
+    "Arbeidsvriendelijk",
+    "Uniforme vruchtgrootte",
+    "Mooie ivoor-gele kleur",
+    "Knapperige vrucht",
+    "Zeer goede smaak"
+   ],
+   "specs": {
+    "Toepassingen": "Oven, Pasta, Salad, Snacks"
+   }
+  },
+  {
+   "id": "axia:htl1906432",
+   "company": "axia",
+   "name": "HTL1906432",
+   "url": "https://www.axiaseeds.com/nl/segments-overview/htl1906432/",
+   "type": "Tros cocktail",
+   "segment": "cocktail",
+   "harvest": "Tros oogst",
+   "color": "Paars - bruin",
+   "fruit_weight": "40 - 45 gram",
+   "hr": [
+    "TOMV:0-2",
+    "FOL:0,1",
+    "FOR"
+   ],
+   "traits": [
+    "Vroege en snelle bloei",
+    "Geen groenkraag",
+    "Mooie visgraat",
+    "Aantrekkelijke kleur",
+    "Zeer goede smaak"
+   ],
+   "specs": {
+    "Vruchtvorm": "Round",
+    "Snoeiadvies": "8 vruchten per tros",
+    "Toepassingen": "Oven, Pasta, Pizza, Sandwich"
+   }
+  },
+  {
+   "id": "axia:htl1907515",
+   "company": "axia",
+   "name": "HTL1907515",
+   "url": "https://www.axiaseeds.com/nl/segments-overview/htl1907515/",
+   "type": "Mini pruim",
+   "segment": "snack",
+   "harvest": "Tros oogst",
+   "color": "Oranje",
+   "fruit_weight": "18 - 24 gram",
+   "hr": [
+    "TOMV:0-2",
+    "FOL:0"
+   ],
+   "ir": [
+    "Ma",
+    "Mi",
+    "Mj"
+   ],
+   "traits": [
+    "Sterke plant",
+    "Arbeidsvriendelijk",
+    "Uniek geribde blocky vruchtvorm en vruchtgrootte",
+    "Glanzende oranje vruchten",
+    "Lichte groenkraag",
+    "Zeer goede smaak"
+   ],
+   "specs": {
+    "Vruchtvorm": "Geribd blocky",
+    "Snoeiadvies": "10 - 14 vruchten per tros",
+    "Toepassingen": "Grill, Oven, Salad, Snacks"
+   }
+  },
+  {
+   "id": "axia:htl2009112",
+   "company": "axia",
+   "name": "HTL2009112",
+   "url": "https://www.axiaseeds.com/nl/segments-overview/htl2009112/",
+   "type": "Mini Pruim",
+   "segment": "snack",
+   "harvest": "Tros oogst",
+   "color": "Geel",
+   "fruit_weight": "12 - 18 gram",
+   "hr": [
+    "TOMV:0-2",
+    "PF:B,D",
+    "FOL:0"
+   ],
+   "ir": [
+    "Ma",
+    "Mi",
+    "Mj"
+   ],
+   "traits": [
+    "Sterke plant",
+    "Arbeidsvriendelijk",
+    "Uniforme vruchtvorm en vruchtgrootte",
+    "Geen groenkraag",
+    "Snacktomaat met goede smaak"
+   ],
+   "specs": {
+    "Vruchtvorm": "pruim",
+    "Snoeiadvies": "12 - 14 fruits per tros",
+    "Toepassingen": "Oven, Pasta, Salad, Snacks"
+   }
+  },
+  {
+   "id": "axia:htl2104509",
+   "company": "axia",
+   "name": "HTL2104509",
+   "url": "https://www.axiaseeds.com/nl/segments-overview/htl2104509/",
+   "type": "Specialty circa 15 g",
+   "segment": "snack",
+   "harvest": "Los en tros oogst",
+   "color": "Roze",
+   "fruit_weight": "10 - 15 gram",
+   "hr": [
+    "TOMV:0-2",
+    "PF:A-E",
+    "FOL:0"
+   ],
+   "ir": [
+    "Ma",
+    "Mi",
+    "Mj"
+   ],
+   "traits": [
+    "Sterke plant",
+    "Uniforme vruchtgrootte en vruchtvorm",
+    "Glimmende roze kleur",
+    "Knapperige vrucht",
+    "Zeer goede smaak"
+   ],
+   "specs": {
+    "Snoeiadvies": "12 - 14 vruchten per tros",
+    "Toepassingen": "Oven, Pasta, Salad, Snacks"
+   }
+  },
+  {
+   "id": "axia:htr2432262",
+   "company": "axia",
+   "name": "HTR2432262",
+   "url": "https://www.axiaseeds.com/nl/segments-overview/htr2432262/",
+   "type": "Cluster cherry",
+   "segment": "snack",
+   "harvest": "Loose and cluster harvest",
+   "color": "Attractive brown fruit colour",
+   "fruit_weight": "14 - 18 gram",
+   "hr": [
+    "TOBRFV",
+    "TOMV:0-2",
+    "FOL:0"
+   ],
+   "ir": [
+    "SBL",
+    "Ma",
+    "Mi",
+    "Mj"
+   ],
+   "tobrfv": "HR",
+   "traits": [
+    "Nice fishbone cluster shape",
+    "Attractive brown fruit colour",
+    "Uniformity in size and shape",
+    "High quality fruit",
+    "Open, well balanced plant",
+    "High yielder",
+    "Great taste!"
+   ],
+   "labels": [
+    "XR"
+   ],
+   "specs": {
+    "Toepassingen": "Oven, Salad, Snacks"
+   }
+  },
+  {
+   "id": "axia:htt1652097",
+   "company": "axia",
+   "name": "HTT1652097",
+   "url": "https://www.axiaseeds.com/nl/segments-overview/htt1652097/",
+   "type": "Specialty ca 15 g",
+   "segment": "snack",
+   "harvest": "Tros en losse oogst",
+   "color": "Oranje",
+   "fruit_weight": "13 - 15 gram",
+   "hr": [
+    "TOMV:0-2",
+    "PF:A-E",
+    "FOL:0"
+   ],
+   "ir": [
+    "Ma",
+    "Mi",
+    "Mj"
+   ],
+   "traits": [
+    "Sterke plant",
+    "Arbeidvriendelijk",
+    "Uniforme vruchtgrootte",
+    "Mooie oranje kleur",
+    "Knapperige vrucht",
+    "Zeer goede smaak"
+   ],
+   "specs": {
+    "Vruchtvorm": "rond",
+    "Snoeiadvies": "12 - 14 vruchten per tros",
+    "Toepassingen": "Oven, Pasta, Salad, Snacks"
+   }
+  },
+  {
+   "id": "axia:htt2050266",
+   "company": "axia",
+   "name": "HTT2050266",
+   "url": "https://www.axiaseeds.com/nl/segments-overview/htt2050266/",
+   "type": "Tros cherry",
+   "segment": "snack",
+   "harvest": "Los en tros oogst",
+   "color": "Zalm",
+   "fruit_weight": "12 - 14 gram",
+   "hr": [
+    "TOMV:0-2",
+    "FOL:0,1",
+    "VA:0",
+    "VD:0"
+   ],
+   "ir": [
+    "TYLCV"
+   ],
+   "traits": [
+    "Ronde vruchtvorm",
+    "Sterke groene delen",
+    "Zoet en knapperig",
+    "Open plant",
+    "Goede houdbaarheid",
+    "Well balanced plant",
+    "Zeer goede smaak"
+   ],
+   "specs": {
+    "Toepassingen": "Oven, Pizza, Salad, Snacks"
+   }
+  },
+  {
+   "id": "axia:joannax-xr",
+   "company": "axia",
+   "name": "Joannax XR",
+   "url": "https://www.axiaseeds.com/nl/segments-overview/joannax-xr/",
+   "type": "Los en tros medium / large",
+   "segment": "truss",
+   "harvest": "Los en tros oogst",
+   "color": "Rood",
+   "fruit_weight": "120 - 140 gram",
+   "hr": [
+    "TOBRFV",
+    "TOMV:0-2",
+    "PF:A-E",
+    "FOL:0,1",
+    "FOR",
+    "VA:0",
+    "VD:0"
+   ],
+   "ir": [
+    "On"
+   ],
+   "tobrfv": "HR",
+   "traits": [
+    "Geschikt voor de herfstteelt",
+    "Goede kwaliteit",
+    "Hoge totaalproductie",
+    "Jointless",
+    "Sterke groene delen",
+    "Sterke en open plant",
+    "Lange houdbaarheid"
+   ],
+   "labels": [
+    "XR"
+   ],
+   "specs": {
+    "Vruchtvorm": "Rond",
+    "Snoeiadvies": "5 - 6 vruchten per tros",
+    "Toepassingen": "BBQ, Oven, Salad, Sandwich"
+   }
+  },
+  {
+   "id": "axia:lemonax-xr",
+   "company": "axia",
+   "name": "Lemonax XR",
+   "url": "https://www.axiaseeds.com/nl/segments-overview/lemonaxxr/",
+   "type": "Specialty ca 15 g",
+   "segment": "snack",
+   "harvest": "Losse oogst",
+   "color": "Ivoor - geel",
+   "fruit_weight": "14 - 16 gram",
+   "hr": [
+    "TOBRFV",
+    "TOMV:0-2",
+    "PF:B,D",
+    "FOL:0,1",
+    "FOR",
+    "VA:0",
+    "VD:0"
+   ],
+   "ir": [
+    "Ma",
+    "Mi",
+    "Mj"
+   ],
+   "tobrfv": "HR",
+   "traits": [
+    "Sterke plant",
+    "Arbeidsvriendelijk",
+    "Uniforme vruchtgrootte",
+    "Mooie ivoor-gele kleur",
+    "Zeer goede smaak",
+    "Knapperige vrucht"
+   ],
+   "labels": [
+    "XR"
+   ],
+   "specs": {
+    "Toepassingen": "Oven, Pasta, Salad, Snacks"
+   }
+  },
+  {
+   "id": "axia:macxize-xr",
+   "company": "axia",
+   "name": "Macxize XR",
+   "url": "https://www.axiaseeds.com/nl/segments-overview/macxize-xr/",
+   "type": "Tros middel - grof",
+   "segment": "truss",
+   "harvest": "Tros oogst",
+   "color": "Rood",
+   "fruit_weight": "150 - 170 gram",
+   "hr": [
+    "TOBRFV",
+    "TOMV:0-2",
+    "PF:A-E",
+    "FOL:0,1",
+    "FOR",
+    "VA:0",
+    "VD:0"
+   ],
+   "ir": [
+    "On"
+   ],
+   "tobrfv": "HR",
+   "traits": [
+    "ToBRFV resistentie",
+    "Zeer goede kwaliteit",
+    "Hoge totaalproductie",
+    "Sterke groene delen",
+    "Sterke plant en makkelijk te telen",
+    "Goede houdbaarheid"
+   ],
+   "labels": [
+    "XR"
+   ],
+   "specs": {
+    "Snoeiadvies": "5 vruchten per tros",
+    "Toepassingen": "Oven, Pasta, Sandwich, Soup"
+   }
+  },
+  {
+   "id": "axia:macxton-xr",
+   "company": "axia",
+   "name": "Macxton XR",
+   "url": "https://www.axiaseeds.com/nl/segments-overview/macxton-xr/",
+   "type": "Tros medium - large",
+   "segment": "truss",
+   "harvest": "Tros oogst",
+   "color": "Rood",
+   "fruit_weight": "150 gram",
+   "hr": [
+    "TOBRFV",
+    "TOMV:0-2",
+    "PF:B,D",
+    "FOL:0,1",
+    "FOR",
+    "VA:0",
+    "VD:0"
+   ],
+   "ir": [
+    "On",
+    "SBL"
+   ],
+   "tobrfv": "HR",
+   "traits": [
+    "ToBRFV resistent",
+    "Geleidelijke rijping",
+    "Mooie trosvorm",
+    "Hoge productie"
+   ],
+   "labels": [
+    "XR"
+   ],
+   "specs": {
+    "Vruchtvorm": "Ronde vruchtvorm",
+    "Snoeiadvies": "5 vruchten per tros"
+   }
+  },
+  {
+   "id": "axia:marlex-xr",
+   "company": "axia",
+   "name": "Marlex XR",
+   "url": "https://www.axiaseeds.com/nl/segments-overview/marlex-xr/",
+   "type": "Tros medium - large",
+   "segment": "truss",
+   "harvest": "Tros oogst",
+   "color": "Rood",
+   "fruit_weight": "145 gram",
+   "hr": [
+    "TOBRFV",
+    "TOMV:0-2",
+    "PF:B,D",
+    "FOL:0,1",
+    "FOR",
+    "VA:0",
+    "VD:0"
+   ],
+   "ir": [
+    "On",
+    "SBL"
+   ],
+   "tobrfv": "HR",
+   "traits": [
+    "ToBRFV resistent",
+    "Glimmende rode kleur",
+    "Groeikracht en vitaliteit",
+    "Excellente vruchtzetting",
+    "Advies voor een generatieve groeistrategie",
+    "Stevige vruchten en goede houdbaarheid",
+    "Hoge productie"
+   ],
+   "labels": [
+    "XR"
+   ],
+   "specs": {
+    "Vruchtvorm": "Ronde vruchtvorm",
+    "Snoeiadvies": "5-6 vruchten per tros"
+   }
+  },
+  {
+   "id": "axia:maxxiany-xr",
+   "company": "axia",
+   "name": "Maxxiany XR",
+   "url": "https://www.axiaseeds.com/nl/segments-overview/maxxiany-xr/",
+   "type": "Tros cherry",
+   "segment": "snack",
+   "harvest": "Tros oogst",
+   "color": "Rood",
+   "fruit_weight": "13 - 15 gram",
+   "hr": [
+    "TOBRFV",
+    "TOMV:0-2",
+    "FOL:0"
+   ],
+   "ir": [
+    "Ma",
+    "Mi",
+    "Mj"
+   ],
+   "tobrfv": "HR",
+   "traits": [
+    "Mooie visgraat",
+    "Mooie rode kleur",
+    "Vroege bloei",
+    "Sterke plant",
+    "Arbeidsvriendelijk",
+    "Goede smaak"
+   ],
+   "labels": [
+    "XR"
+   ],
+   "specs": {
+    "Snoeiadvies": "15 vruchten per tros",
+    "Toepassingen": "Oven, Pizza, Salad, Snacks"
+   }
+  },
+  {
+   "id": "axia:mediax-xr",
+   "company": "axia",
+   "name": "Mediax XR",
+   "url": "https://www.axiaseeds.com/nl/segments-overview/mediax-xr/",
+   "type": "Los rond",
+   "segment": "round",
+   "harvest": "For loose harvest",
+   "color": "Rood",
+   "fruit_weight": "78 - 85 gram",
+   "hr": [
+    "TOBRFV",
+    "TOMV:0-2",
+    "PF:A-E",
+    "FOL:0,1",
+    "FOR",
+    "VA:0",
+    "VD:0"
+   ],
+   "tobrfv": "HR",
+   "traits": [
+    "Zeer goede kwaliteit",
+    "Hoge totaalproductie",
+    "Sterke plant",
+    "Goede smaak"
+   ],
+   "labels": [
+    "XR"
+   ],
+   "specs": {
+    "Toepassingen": "BBQ, Pasta, Sandwich, Soup"
+   }
+  },
+  {
+   "id": "axia:oxxalana",
+   "company": "axia",
+   "name": "Oxxalana",
+   "url": "https://www.axiaseeds.com/nl/segments-overview/oxxalana/",
+   "type": "Specialty >100 gram",
+   "segment": "beef",
+   "harvest": "Losse oogst",
+   "color": "Roze",
+   "fruit_weight": "200 - 280 gram",
+   "hr": [
+    "TOMV:0-2",
+    "VA:0",
+    "VD:0"
+   ],
+   "traits": [
+    "Zeer goede kwaliteit",
+    "Lichte groenkraag",
+    "Mooie roze kleur",
+    "Sterke en makkelijk groeiende plant",
+    "Goede smaak"
+   ],
+   "specs": {
+    "Vruchtvorm": "Coeur de Boeuf",
+    "Snoeiadvies": "3 - 4 vruchten per tros",
+    "Toepassingen": "BBQ, Grill, Oven, Salad"
+   }
+  },
+  {
+   "id": "axia:prunaxx-xr",
+   "company": "axia",
+   "name": "Prunaxx XR",
+   "url": "https://www.axiaseeds.com/nl/segments-overview/prunaxx-xr/",
+   "type": "Pruim middel",
+   "segment": "plum",
+   "harvest": "Tros oogst",
+   "color": "Rood",
+   "fruit_weight": "100 - 120 gram",
+   "hr": [
+    "HR:TOBRFV",
+    "TOMV:0-2",
+    "PF:A-E",
+    "FOL:0,1",
+    "VA:0",
+    "VD:0"
+   ],
+   "ir": [
+    "TSWV",
+    "On"
+   ],
+   "traits": [
+    "Goede kleur en kwaliteit",
+    "Hoge totaalproductie",
+    "Sterke plant"
+   ],
+   "labels": [
+    "XR"
+   ],
+   "specs": {
+    "Vruchtvorm": "Pruim",
+    "Snoeiadvies": "5 - 6 vruchten per tros",
+    "Toepassingen": "Oven, Pasta, Salad, Soup"
+   }
+  },
+  {
+   "id": "axia:rosannax",
+   "company": "axia",
+   "name": "Rosannax",
+   "url": "https://www.axiaseeds.com/nl/segments-overview/htl1804281/",
+   "type": "Specialty 30 - 50 gram",
+   "segment": "cocktail",
+   "harvest": "Tros oogst",
+   "color": "Roze",
+   "fruit_weight": "35 - 45 gram",
+   "hr": [
+    "TOMV:0-2",
+    "PF:A-E",
+    "FOL:0,1",
+    "FOR"
+   ],
+   "ir": [
+    "ON",
+    "MA",
+    "MI",
+    "MJ"
+   ],
+   "traits": [
+    "Hoge en vroege totaalproductie",
+    "Mooie visgraat",
+    "Zeer goede smaak"
+   ],
+   "specs": {
+    "Vruchtvorm": "Rond",
+    "Snoeiadvies": "8 vruchten per tros",
+    "Toepassingen": "Oven, Pasta, Sandwich"
+   }
+  },
+  {
+   "id": "axia:sanmaxello-xr",
+   "company": "axia",
+   "name": "Sanmaxello XR",
+   "url": "https://www.axiaseeds.com/nl/segments-overview/sanmaxelloxr/",
+   "type": "San Marzano",
+   "segment": "plum",
+   "color": "Rood",
+   "fruit_weight": "105 - 120 grams",
+   "hr": [
+    "TOBRFV",
+    "TOMV:0-2",
+    "PF:A-F",
+    "FOL:0,1",
+    "FOR",
+    "VA:0",
+    "VD:0"
+   ],
+   "ir": [
+    "TSWV",
+    "ON",
+    "SBL"
+   ],
+   "tobrfv": "HR",
+   "traits": [
+    "Glanzende rode kleur",
+    "Uniforme vruchtvorm en vruchtgrootte",
+    "Sterk tegen neusrot",
+    "Plant in goede balans",
+    "Aromatisch en smaakvol",
+    "Zeer productief"
+   ],
+   "labels": [
+    "XR"
+   ],
+   "specs": {
+    "Vruchtvorm": "San Marzano type",
+    "Snoeiadvies": "6 fvruchten per tros",
+    "Toepassingen": "BBQ, Grill, Salad, Snacks"
+   }
+  },
+  {
+   "id": "axia:sanmaxim-xr",
+   "company": "axia",
+   "name": "Sanmaxim XR",
+   "url": "https://www.axiaseeds.com/nl/segments-overview/sanmaxim-xr/",
+   "type": "Specialty 50 - 100 G",
+   "segment": "plum",
+   "color": "Rood",
+   "fruit_weight": "90 - 110 grams",
+   "hr": [
+    "TOBRFV",
+    "TOMV:0-2",
+    "PF:A-F",
+    "FOL:0,1",
+    "FOR",
+    "VA:0",
+    "VD:0"
+   ],
+   "ir": [
+    "TSWV"
+   ],
+   "tobrfv": "HR",
+   "traits": [
+    "Goede kleur en kwaliteit",
+    "Sterk tegen neusrot",
+    "Plant met goede balans",
+    "Goede smaak"
+   ],
+   "labels": [
+    "XR"
+   ],
+   "specs": {
+    "Vruchtvorm": "San Marzano type",
+    "Snoeiadvies": "6 vruchten per tros",
+    "Toepassingen": "BBQ, Grill, Salad, Snacks"
+   }
+  },
+  {
+   "id": "axia:sunmaxx-xr",
+   "company": "axia",
+   "name": "Sunmaxx XR",
+   "url": "https://www.axiaseeds.com/nl/segments-overview/sunmaxx-xr/",
+   "type": "Loose round",
+   "segment": "round",
+   "harvest": "For loose picking",
+   "color": "Red",
+   "fruit_weight": "100 - 120 gram",
+   "hr": [
+    "ToMV:0,1,2",
+    "Va:0",
+    "Vd:0",
+    "Fol:0,1",
+    "For",
+    "ToBRFV"
+   ],
+   "ir": [
+    "On"
+   ],
+   "tobrfv": "HR",
+   "traits": [
+    "Goede kwaliteit",
+    "Hoge vroege en totale productie",
+    "Arbeidsvriendelijk",
+    "Sterke plant"
+   ],
+   "labels": [
+    "XR"
+   ],
+   "specs": {
+    "Toepassingen": "BBQ, Pasta, Sandwich, Soup"
+   }
+  },
+  {
+   "id": "axia:supranax-xr",
+   "company": "axia",
+   "name": "Supranax XR",
+   "url": "https://www.axiaseeds.com/nl/segments-overview/supranaxxr/",
+   "type": "Pruim middel",
+   "segment": "plum",
+   "harvest": "Tros oogst",
+   "color": "Rood",
+   "fruit_weight": "110 - 130 gram",
+   "hr": [
+    "TOBRFV",
+    "TOMV:0-2",
+    "PF:A-E",
+    "FOL:0",
+    "VA:0",
+    "VD:0"
+   ],
+   "ir": [
+    "TSWV",
+    "ON"
+   ],
+   "tobrfv": "HR",
+   "traits": [
+    "Mooie kleur",
+    "Goede kwaliteit en stevigheid",
+    "Hoge totaalproductie",
+    "Sterke plant"
+   ],
+   "labels": [
+    "XR"
+   ],
+   "specs": {
+    "Vruchtvorm": "Pruim",
+    "Snoeiadvies": "5 - 6 vruchten per tros",
+    "Toepassingen": "Oven, Pasta, Pizza, Salad"
+   }
+  },
+  {
+   "id": "axia:sweet-max-ine",
+   "company": "axia",
+   "name": "Sweet Max(ine)",
+   "url": "https://www.axiaseeds.com/nl/segments-overview/htl1410152/",
+   "type": "Specialty ca 15 g",
+   "segment": "snack",
+   "harvest": "Losse oogst",
+   "color": "Rood",
+   "fruit_weight": "8 - 12 gram",
+   "hr": [
+    "TOMV:0-2",
+    "FOL:0"
+   ],
+   "traits": [
+    "Sterke plant",
+    "Arbeidsvriendelijk",
+    "Uniforme vruchtvorm en vruchtgrootte",
+    "Snacktomaat met zeer goede smaak"
+   ],
+   "specs": {
+    "Vruchtvorm": "Mini pruim",
+    "Toepassingen": "Oven, Pasta, Snacks"
+   }
+  },
+  {
+   "id": "axia:verdalix",
+   "company": "axia",
+   "name": "Verdalix",
+   "url": "https://www.axiaseeds.com/nl/segments-overview/verdalix/",
+   "type": "Tros cherry",
+   "segment": "snack",
+   "harvest": "Tros oogst",
+   "color": "Groen",
+   "fruit_weight": "11 - 14 gram",
+   "hr": [
+    "TOMV:0-2",
+    "PF:A-E",
+    "FOL:0"
+   ],
+   "ir": [
+    "Ma",
+    "Mi",
+    "Mj"
+   ],
+   "traits": [
+    "Mooie visgraat",
+    "Uniforme vruchtvorming en vruchtgrootte",
+    "Goede smaak"
+   ],
+   "specs": {
+    "Snoeiadvies": "12 - 14 vruchten per tros",
+    "Toepassingen": "Oven, Pizza, Salad, Snacks"
+   }
+  },
+  {
+   "id": "axia:xacao",
+   "company": "axia",
+   "name": "Xacao",
+   "url": "https://www.axiaseeds.com/nl/segments-overview/htl1906192/",
+   "type": "Tros cherry",
+   "segment": "snack",
+   "harvest": "Tros oogst",
+   "color": "Bruin",
+   "fruit_weight": "12 - 15 gram",
+   "hr": [
+    "TOMV:0-2",
+    "PF:A-E",
+    "FOL:0,1",
+    "FOR"
+   ],
+   "ir": [
+    "On"
+   ],
+   "traits": [
+    "Sterke plant",
+    "Arbeidsvriendelijk",
+    "Uniforme vruchtvorm en vruchtgrootte",
+    "Mooie bruine kleur",
+    "Zeer goede smaak"
+   ],
+   "specs": {
+    "Snoeiadvies": "12 - 14 vruchten per tros",
+    "Toepassingen": "Oven, Pasta, Salad, Snacks"
+   }
+  },
+  {
+   "id": "axia:xanadu-xr",
+   "company": "axia",
+   "name": "Xanadu XR",
+   "url": "https://www.axiaseeds.com/nl/segments-overview/xanadu-xr/",
+   "type": "Tros cherry",
+   "segment": "snack",
+   "harvest": "Tros oogst",
+   "color": "Diep rode kleur",
+   "fruit_weight": "16 - 20 gram",
+   "hr": [
+    "TOBRFV",
+    "TOMV:0-2",
+    "PF:A-E",
+    "FOL:0,1",
+    "VA:0",
+    "VD:0"
+   ],
+   "ir": [
+    "On",
+    "Ma",
+    "Mi",
+    "Mj"
+   ],
+   "tobrfv": "HR",
+   "traits": [
+    "Mooie visgraat",
+    "Sterke plant",
+    "Arbeidsvriendelijk",
+    "Zeer goede smaak",
+    "Zeer sterke groene delen",
+    "Diep rode kleur",
+    "Hoge totaalproductie"
+   ],
+   "labels": [
+    "XR"
+   ],
+   "specs": {
+    "Snoeiadvies": "12 -14 vruchten per tros",
+    "Toepassingen": "BBQ, Pizza, Salad, Snacks"
+   }
+  },
+  {
+   "id": "axia:xandor-xr",
+   "company": "axia",
+   "name": "Xandor XR",
+   "url": "https://www.axiaseeds.com/nl/segments-overview/xandor-xr/",
+   "type": "Tros Middel / Grof",
+   "segment": "truss",
+   "harvest": "Voor los en tros oogst",
+   "color": "Diep rood",
+   "fruit_weight": "125 - 150 gram",
+   "hr": [
+    "TOBRFV",
+    "TOMV:0-2",
+    "PF:A-E",
+    "FOL:0,1",
+    "FOR",
+    "VA:0",
+    "VD:0"
+   ],
+   "ir": [
+    "ON",
+    "MA",
+    "MI",
+    "MJ"
+   ],
+   "tobrfv": "HR",
+   "traits": [
+    "Deep red colour",
+    "High quality",
+    "High total yield",
+    "Strong green parts",
+    "Very strong plant",
+    "Long shelf life",
+    "Good flavour"
+   ],
+   "labels": [
+    "XR"
+   ],
+   "specs": {
+    "Snoeiadvies": "5 - 6 vruchten per tros",
+    "Toepassingen": "Oven, Pasta, Sandwich, Soup"
+   }
+  },
+  {
+   "id": "axia:xandy-xr",
+   "company": "axia",
+   "name": "Xandy XR",
+   "url": "https://www.axiaseeds.com/nl/segments-overview/xandy-xr/",
+   "type": "Tros cherry",
+   "segment": "snack",
+   "harvest": "Tros oogst",
+   "color": "Glimmende diep rode kleur",
+   "fruit_weight": "14 -16 gram",
+   "hr": [
+    "TOBRFV",
+    "TOMV:0-2",
+    "PF:B,D",
+    "FOL:0"
+   ],
+   "ir": [
+    "On",
+    "Ma",
+    "Mi",
+    "Mj"
+   ],
+   "tobrfv": "HR",
+   "traits": [
+    "Mooie visgraat",
+    "Sterke plant",
+    "Arbeidsvriendelijk",
+    "Zeer sterke groene delen",
+    "Hoge totaalproductie",
+    "Goede smaak"
+   ],
+   "labels": [
+    "XR"
+   ],
+   "specs": {
+    "Snoeiadvies": "12 -14 vruchten per tros",
+    "Toepassingen": "Oven, Pasta, Salad, Snacks"
+   }
+  },
+  {
+   "id": "axia:xantara-xr",
+   "company": "axia",
+   "name": "Xantara XR",
+   "url": "https://www.axiaseeds.com/nl/segments-overview/xantara-xr/",
+   "type": "Los en tros middel grof",
+   "segment": "truss",
+   "harvest": "Tros en losse oogst",
+   "color": "Diep rode kleur",
+   "fruit_weight": "100 - 110 gram",
+   "hr": [
+    "TOBRFV",
+    "TOMV:0-2",
+    "PF:A-E",
+    "FOL:0,1",
+    "FOR",
+    "VA:0",
+    "VD:0"
+   ],
+   "ir": [
+    "On"
+   ],
+   "tobrfv": "HR",
+   "traits": [
+    "Diep rode kleur",
+    "Goede kwaliteit",
+    "Zeer goede smaak",
+    "Hoge totaalproductie",
+    "Zeer sterke groene delen",
+    "Sterke en open plant",
+    "Lange houdbaarheid"
+   ],
+   "labels": [
+    "XR"
+   ],
+   "specs": {
+    "Vruchtvorm": "Rond",
+    "Snoeiadvies": "6 - 7 vruchten per tros",
+    "Toepassingen": "BBQ, Salad, Sandwich, Soup"
+   }
+  },
+  {
+   "id": "axia:xantero",
+   "company": "axia",
+   "name": "Xantero",
+   "url": "https://www.axiaseeds.com/nl/segments-overview/xantero/",
+   "type": "Fijn vlees & vlees",
+   "segment": "beef",
+   "harvest": "Losse oogst",
+   "color": "Rood",
+   "fruit_weight": "200 – 260 gram",
+   "hr": [
+    "ToMV:0,1,2",
+    "Ff:A-E",
+    "Va:0",
+    "Vd:0",
+    "Fol:0,1",
+    "For"
+   ],
+   "ir": [
+    "On"
+   ],
+   "traits": [
+    "Goede balans tussen plant en vrucht"
+   ],
+   "specs": {
+    "Vruchtvorm": "rond",
+    "Snoeiadvies": "3 – 4 vruchten per tros",
+    "Toepassingen": "BBQ, Grill, Pasta, Pizza"
+   }
+  },
+  {
+   "id": "axia:xantero-xr",
+   "company": "axia",
+   "name": "Xantero XR",
+   "url": "https://www.axiaseeds.com/nl/segments-overview/xantero-xr/",
+   "type": "Fijn vlees & vlees",
+   "segment": "beef",
+   "harvest": "Losse oogst",
+   "color": "Rood",
+   "fruit_weight": "200 – 260 gram",
+   "hr": [
+    "TOBRFV",
+    "TOMV:0-2",
+    "PF:A-E",
+    "FOL:0,1",
+    "FOR",
+    "VA:0",
+    "VD:0"
+   ],
+   "ir": [
+    "On"
+   ],
+   "tobrfv": "HR",
+   "traits": [
+    "Goede balans tussen plant en vruchten",
+    "Vruchtvorm plat rond",
+    "Jointed",
+    "Zeer goede kwaliteit en kleur",
+    "Goede uniformiteit",
+    "Lange houdbaarheid",
+    "Hoge totaalproductie"
+   ],
+   "labels": [
+    "XR"
+   ],
+   "specs": {
+    "Vruchtvorm": "Plat rond",
+    "Snoeiadvies": "3 – 4 vruchten per tros",
+    "Toepassingen": "BBQ, Grill, Pasta, Pizza"
+   }
+  },
+  {
+   "id": "axia:xaribian",
+   "company": "axia",
+   "name": "Xaribian",
+   "url": "https://www.axiaseeds.com/nl/segments-overview/xaribian/",
+   "type": "Tros cherry",
+   "segment": "snack",
+   "harvest": "Tros oogst",
+   "color": "Oranje/Paars",
+   "fruit_weight": "10 - 15 gram",
+   "hr": [
+    "TOMV:0-2",
+    "PF:A-E",
+    "FOL:0",
+    "FOR",
+    "VA:0",
+    "VD:0"
+   ],
+   "traits": [
+    "Sterke Plant",
+    "Uniforme vruchtvorm en vruchtgrootte",
+    "Speciale kleur",
+    "Knapperige bite",
+    "Arbeidsvriendelijk",
+    "Goede smaak"
+   ],
+   "specs": {
+    "Snoeiadvies": "15 vruchten per tros",
+    "Toepassingen": "Oven, Pizza, Salad, Snacks"
+   }
+  },
+  {
+   "id": "axia:xarissa-xr",
+   "company": "axia",
+   "name": "Xarissa XR",
+   "url": "https://www.axiaseeds.com/nl/segments-overview/xarissa-xr/",
+   "type": "Tros cherry",
+   "segment": "snack",
+   "harvest": "Tros oogst",
+   "color": "Diep rode kleur",
+   "fruit_weight": "15 - 17 gram",
+   "hr": [
+    "TOBRFV",
+    "TOMV:0-2",
+    "PF:B,D",
+    "FOL:0"
+   ],
+   "ir": [
+    "ON",
+    "MA",
+    "MI",
+    "MJ"
+   ],
+   "tobrfv": "HR",
+   "traits": [
+    "Mooie visgraat",
+    "Sterke plant",
+    "Arbeidsvriendelijk",
+    "Zeer goede smaak",
+    "Diep rode kleur",
+    "Hoge totaalproductie"
+   ],
+   "labels": [
+    "XR"
+   ],
+   "specs": {
+    "Snoeiadvies": "12 -14 vruchten per tros",
+    "Toepassingen": "BBQ, Pizza, Salad, Snacks"
+   }
+  },
+  {
+   "id": "axia:xavento-xr",
+   "company": "axia",
+   "name": "Xavento XR",
+   "url": "https://www.axiaseeds.com/nl/segments-overview/xavento-xr/",
+   "type": "Vleestomaat voor losse oogst",
+   "segment": "beef",
+   "harvest": "Losse oogst",
+   "color": "Rood",
+   "fruit_weight": "200 – 260 grams",
+   "hr": [
+    "TOBRFV",
+    "TOMV:0-2",
+    "PF:A-F",
+    "FOL:0,1",
+    "FOR"
+   ],
+   "ir": [
+    "On"
+   ],
+   "tobrfv": "HR",
+   "traits": [
+    "Vurchtvorm plat-rond",
+    "Jointed",
+    "Goede balans tussen plant en vruchten",
+    "Goede uniformiteit en houdbaarheid",
+    "Zeer goede kwaliteit",
+    "Hoge totaalproductie"
+   ],
+   "labels": [
+    "XR"
+   ],
+   "specs": {
+    "Vruchtvorm": "Fruit with flat round shap",
+    "Snoeiadvies": "3 – 4 vruchten per tros"
+   }
+  },
+  {
+   "id": "axia:xaverius-xr",
+   "company": "axia",
+   "name": "Xaverius XR",
+   "url": "https://www.axiaseeds.com/nl/segments-overview/xaverius-xr/",
+   "type": "Tros Middel / Grof",
+   "segment": "truss",
+   "harvest": "Tros oogst",
+   "color": "Diep rood",
+   "fruit_weight": "130 - 160 gram",
+   "hr": [
+    "TOBRFV",
+    "TOMV:0-2",
+    "PF:A-E",
+    "FOL:0,1"
+   ],
+   "ir": [
+    "On"
+   ],
+   "tobrfv": "HR",
+   "traits": [
+    "Diep rode kleur",
+    "Goede kwaliteit",
+    "Hoge totaalproductie",
+    "Sterke groene delen",
+    "Sterke en open plant",
+    "Lange houdbaarheid"
+   ],
+   "labels": [
+    "XR"
+   ],
+   "specs": {
+    "Snoeiadvies": "5 vruchten per tros",
+    "Toepassingen": "Grill, Pasta, Sandwich, Soup"
+   }
+  },
+  {
+   "id": "axia:xavy-xr",
+   "company": "axia",
+   "name": "Xavy XR",
+   "url": "https://www.axiaseeds.com/nl/segments-overview/xavy-xr/",
+   "type": "Cluster cherry",
+   "segment": "snack",
+   "harvest": "Cluster harvest",
+   "color": "Deep red colour",
+   "fruit_weight": "16 - 20 gram",
+   "hr": [
+    "TOBRFV",
+    "TOMV:0-2",
+    "FOL:0,1"
+   ],
+   "ir": [
+    "On",
+    "Ma",
+    "Mi",
+    "Mj"
+   ],
+   "tobrfv": "HR",
+   "traits": [
+    "Mooie visgraat",
+    "Sterke plant",
+    "Arbeidsvriendelijk",
+    "Zeer goede smaak",
+    "Zeer sterke groene delen",
+    "Diep rode kleur",
+    "Hoge totaalproductie"
+   ],
+   "labels": [
+    "XR"
+   ],
+   "specs": {
+    "Snoeiadvies": "12 -14 fruits per cluster",
+    "Toepassingen": "BBQ, Pizza, Salad, Snacks"
+   }
+  },
+  {
+   "id": "axia:xenia-xr",
+   "company": "axia",
+   "name": "Xenia XR",
+   "url": "https://www.axiaseeds.com/nl/segments-overview/xenia_xr/",
+   "type": "Specialty ca 15 g",
+   "segment": "snack",
+   "harvest": "Losse oogst",
+   "color": "Geel",
+   "fruit_weight": "12 - 15 gram",
+   "hr": [
+    "TOBRFV",
+    "TOMV:0-2",
+    "PF:B,D",
+    "FOL:0",
+    "VA:0",
+    "VD:0"
+   ],
+   "ir": [
+    "Ma",
+    "Mi",
+    "Mj"
+   ],
+   "tobrfv": "HR",
+   "traits": [
+    "Sterke plant",
+    "Arbeidsvriendelijk",
+    "Uniform vruchtvorm en vruchtgrootte",
+    "Mooie gele kleur",
+    "Knapperige vrucht",
+    "Zeer goede smaak"
+   ],
+   "labels": [
+    "XR"
+   ],
+   "specs": {
+    "Snoeiadvies": "12 - 14 vruchten per tros",
+    "Toepassingen": "Oven, Pasta, Salad, Snacks"
+   }
+  },
+  {
+   "id": "axia:xerany",
+   "company": "axia",
+   "name": "Xerany",
+   "url": "https://www.axiaseeds.com/nl/segments-overview/xerany/",
+   "type": "Specialty ca 15 g",
+   "segment": "snack",
+   "harvest": "Los en tros oogst",
+   "color": "Ivoor",
+   "fruit_weight": "10 - 15 gram",
+   "hr": [
+    "TOMV:0-2",
+    "PF:A-E",
+    "FOL:0",
+    "VA:0",
+    "VD:0"
+   ],
+   "ir": [
+    "Ma",
+    "Mi",
+    "Mj"
+   ],
+   "traits": [
+    "Sterke plant",
+    "Arbeidsvriendelijk",
+    "Unieke vruchtvorm en vruchtgrootte",
+    "Mooie glimmende kleur",
+    "Knapperige vrucht",
+    "Groenkraag",
+    "Zeer goede smaak"
+   ],
+   "specs": {
+    "Snoeiadvies": "12 – 14 vruchten per tros",
+    "Toepassingen": "Oven, Pasta, Salad, Snacks"
+   }
+  },
+  {
+   "id": "axia:xiomara",
+   "company": "axia",
+   "name": "Xiomara",
+   "url": "https://www.axiaseeds.com/nl/segments-overview/xiomara/",
+   "type": "Specialty >100 g",
+   "segment": "round",
+   "harvest": "Tros oogst",
+   "color": "Oranje",
+   "fruit_weight": "100 - 120 gram",
+   "hr": [
+    "TOBRFV",
+    "TOMV:0-2",
+    "PF:A-E",
+    "FOL:0,1",
+    "FOR",
+    "VA:0",
+    "VD:0"
+   ],
+   "ir": [
+    "On"
+   ],
+   "tobrfv": "HR",
+   "traits": [
+    "Goede kwaliteit",
+    "Mooie oranje kleur",
+    "Hoge totaalproductie",
+    "Jointed",
+    "Sterke groene delen",
+    "Sterke en makkelijke groeiende plant",
+    "Goede houdbaarheid",
+    "Goede smaak"
+   ],
+   "specs": {
+    "Snoeiadvies": "5 - 6 vruchten per tros",
+    "Toepassingen": "BBQ, Grill, Salad, Soup"
+   }
+  },
+  {
+   "id": "axia:xolany-xr",
+   "company": "axia",
+   "name": "Xolany XR",
+   "url": "https://www.axiaseeds.com/nl/segments-overview/xolany-2/",
+   "type": "Specialty ca. 15 g",
+   "segment": "snack",
+   "harvest": "Los en tros oogst",
+   "color": "Bruin",
+   "fruit_weight": "12 - 15 gram",
+   "hr": [
+    "TOBRFV",
+    "TOMV:0-2",
+    "PF:A-E",
+    "FOL:0"
+   ],
+   "ir": [
+    "Ma",
+    "Mi",
+    "Mj"
+   ],
+   "tobrfv": "HR",
+   "traits": [
+    "Sterke plant",
+    "Arbeidsvriendelijk",
+    "Uniforme vruchtvorm en vruchtgrootte",
+    "Mooie bruine kleur",
+    "Knapperige vrucht",
+    "Zeer goede smaak"
+   ],
+   "labels": [
+    "XR"
+   ],
+   "specs": {
+    "Vruchtvorm": "Rond",
+    "Snoeiadvies": "12 - 14 vruchten per tros",
+    "Toepassingen": "Grill, Oven, Salad, Snacks"
+   }
+  },
+  {
+   "id": "axia:xolatyl-xr",
+   "company": "axia",
+   "name": "Xolatyl XR",
+   "url": "https://www.axiaseeds.com/nl/segments-overview/xolatylxr/",
+   "type": "Specialty ca 15 g",
+   "segment": "snack",
+   "harvest": "Losse oogst",
+   "color": "Bruin",
+   "fruit_weight": "15 - 18 gram",
+   "hr": [
+    "TOBRFV",
+    "TOMV:0-2",
+    "PF:B,D",
+    "FOL:0,1"
+   ],
+   "ir": [
+    "TYLCV",
+    "MA",
+    "MI",
+    "MJ"
+   ],
+   "tobrfv": "HR",
+   "traits": [
+    "Sterke plant",
+    "Arbeidsvriendelijk",
+    "Uniforme vruchtgrootte",
+    "Mooie bruine kleur",
+    "Zeer zoete smaak",
+    "Bij uitstek geschikt voor losse oogst met kroon"
+   ],
+   "labels": [
+    "XR"
+   ],
+   "specs": {
+    "Toepassingen": "Oven, Pasta, Salad, Snacks"
+   }
+  },
+  {
+   "id": "axia:xombra",
+   "company": "axia",
+   "name": "Xombra",
+   "url": "https://www.axiaseeds.com/nl/segments-overview/xombra/",
+   "type": "Tros cherry",
+   "segment": "snack",
+   "harvest": "Tros oogst",
+   "color": "Zwart",
+   "fruit_weight": "13 - 15 gram",
+   "hr": [
+    "TOMV:0-2",
+    "PF:A-E"
+   ],
+   "ir": [
+    "Ma",
+    "Mi",
+    "Mj"
+   ],
+   "traits": [
+    "Mooie groen-zwarte kleur",
+    "Mooie visgraat",
+    "Uniforme vruchtvorming en vruchtgrootte",
+    "Knapperige bite",
+    "Aromatisch, sappig en zoet"
+   ],
+   "specs": {
+    "Snoeiadvies": "12 - 14 vruchten per tros"
+   }
+  },
+  {
+   "id": "axia:xylia-xr",
+   "company": "axia",
+   "name": "Xylia XR",
+   "url": "https://www.axiaseeds.com/nl/segments-overview/xyliaxr/",
+   "type": "Specialty ca 15 g",
+   "segment": "snack",
+   "harvest": "Tros en losse oogst",
+   "color": "Geel",
+   "fruit_weight": "11 – 15 gram",
+   "hr": [
+    "TOBRFV",
+    "TOMV:0-2",
+    "PF:A-E",
+    "FOL:0"
+   ],
+   "ir": [
+    "Ma",
+    "Mi",
+    "Mj"
+   ],
+   "tobrfv": "HR",
+   "traits": [
+    "Sterke plant",
+    "Arbeidsvriendelijk",
+    "Uniforme vruchtvorm en vruchtgrootte",
+    "Mooie glimmende gele kleur",
+    "Lichte groenkraag",
+    "Knapperige vrucht",
+    "Zeer goede smaak"
+   ],
+   "labels": [
+    "XR"
+   ],
+   "specs": {
+    "Vruchtvorm": "Rond",
+    "Snoeiadvies": "12 – 14 vruchten per tros",
+    "Toepassingen": "Oven, Pasta, Salad, Snacks"
+   }
+  },
+  {
+   "id": "axia:xylora-xr",
+   "company": "axia",
+   "name": "Xylora XR",
+   "url": "https://www.axiaseeds.com/nl/segments-overview/xyloraxr/",
+   "type": "Specialty ca 15 g",
+   "segment": "snack",
+   "harvest": "Los en tros oogst",
+   "color": "Oranje",
+   "fruit_weight": "12 - 15 gram",
+   "hr": [
+    "TOBRFV",
+    "TOMV:0-2",
+    "PF:A-E",
+    "FOL:0"
+   ],
+   "ir": [
+    "Ma",
+    "Mi",
+    "Mj"
+   ],
+   "tobrfv": "HR",
+   "traits": [
+    "Arbeidsvriendelijke",
+    "Uniforme vruchtvorm en grootte",
+    "Mooie glimmende oranje kleur",
+    "Knapperige bite",
+    "Zeer goede smaak",
+    "Sterke plant"
+   ],
+   "labels": [
+    "XR"
+   ],
+   "specs": {
+    "Snoeiadvies": "12 - 14 vruchten per tros",
+    "Toepassingen": "Oven, Pasta, Salad, Snacks"
+   }
+  },
   {
    "id": "enza:ardiles-reina",
    "company": "enza",

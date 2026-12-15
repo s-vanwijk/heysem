@@ -262,6 +262,15 @@ select{appearance:none;padding-right:40px;background-image:url("data:image/svg+x
 .scrim{display:none}
 
 /* market intelligence */
+.mi-stats{grid-template-columns:repeat(5,minmax(0,1fr))!important}
+.stat.ax{border-color:var(--ax-blue);border-width:2px}.stat.ax b{color:var(--ax-blue)}
+.axm{width:12px;height:16px;vertical-align:-2px;margin-right:6px}
+.mtx tr.own td:first-child,.vt tr.own td:first-child .nm{color:var(--ax-blue)}
+.vt tr.own td{background:color-mix(in srgb,var(--ax-blue) 5%,var(--surface))}
+.cmp tr.own td{background:color-mix(in srgb,var(--ax-blue) 6%,var(--surface))}
+.bd.ax{background:#fff;color:var(--ax-blue);border:1.5px solid var(--ax-blue);display:inline-flex;align-items:center}
+.axalt{border:2px solid var(--ax-blue)}
+.axalt h2{color:var(--ax-blue)}.axalt h2 .axm{width:16px;height:22px}
 .misub{display:none;flex-direction:column;gap:22px}.misub.on{display:flex}
 .back{display:inline-flex;align-items:center;gap:6px;color:var(--muted);text-decoration:none;font-weight:500;align-self:flex-start;min-height:36px;padding:0 6px}
 .back svg{width:18px;height:18px;transform:rotate(90deg)}.back:hover{color:var(--ink)}
@@ -344,7 +353,7 @@ select{appearance:none;padding-right:40px;background-image:url("data:image/svg+x
 .ins{display:grid;gap:0}
 .ins>div{border-top:1px solid var(--deep-line);padding:14px 0;display:grid;gap:4px}
 .ins b{font-weight:600}.ins p{color:var(--on-deep-2)}
-@media (max-width:1100px){.studio,.hero,.mi2,.rgrid{grid-template-columns:minmax(0,1fr)}.mi-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.mods{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media (max-width:1100px){.studio,.hero,.mi2,.rgrid{grid-template-columns:minmax(0,1fr)}.mi-stats{grid-template-columns:repeat(2,minmax(0,1fr))!important}.mods{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
 @media (max-width:860px){
  .rfacts{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.hubc{grid-column:auto}
  .dtl{grid-template-columns:minmax(0,1fr)}.mi-stats{gap:12px}.stat{padding:18px}
@@ -853,10 +862,10 @@ function renderPH(){
 const MI=/*MI_DATA*/null;
 Object.assign(T.nl,{'mi.hubS':'Markt, concurrenten en trends op één plek.','mi.rasT':'Concurrentrassen','mi.hubRas':'Tomatenaanbod van concurrenten, met details en wijzigingen.','mi.open':'Openen','mi.vC':'Overzicht','mi.vX':'Details',
 'mi.c.color':'Kleur','mi.c.shape':'Vorm','mi.c.cult':'Teelt','mi.c.plant':'Groeikracht','mi.c.shelf':'Houdbaarheid','mi.c.harv':'Oogst',
-'mi.r.all':'Alle details','mi.r.res':'Resistenties','mi.r.tr':'Kenmerken','mi.r.props':'Eigenschappen','mi.r.cmp':'Vergelijkbare rassen','mi.r.cmpS':'Zelfde segment, andere bedrijven.','mi.r.hist':'Geschiedenis','mi.r.hist0':'Geen wijzigingen sinds de eerste meting.','mi.r.seen':'In beeld sinds','mi.r.nf':'Ras niet gevonden.','mi.r.w':'Vruchtgewicht','mi.hr':'Zeer resistent (HR)','mi.ir':'Gemiddeld resistent (IR)','mi.res':'Resistent',
-'mi.sub2':'Tomatenaanbod van concurrenten. Wat ze hebben en wat verandert.',
+'mi.r.all':'Alle details','mi.r.res':'Resistenties','mi.r.tr':'Kenmerken','mi.r.props':'Eigenschappen','mi.r.cmp':'Vergelijkbare rassen','mi.r.cmpS':'Zelfde segment, gesorteerd op vergelijkbaar vruchtgewicht.','mi.r.hist':'Geschiedenis','mi.r.hist0':'Geen wijzigingen sinds de eerste meting.','mi.r.seen':'In beeld sinds','mi.r.nf':'Ras niet gevonden.','mi.r.w':'Vruchtgewicht','mi.hr':'Zeer resistent (HR)','mi.ir':'Gemiddeld resistent (IR)','mi.res':'Resistent',
+'mi.sub2':'Tomatenaanbod van concurrenten naast dat van Axia. Wat ze hebben en wat verandert.',
 'mi.last':'Laatste meting','mi.meas':'metingen','mi.meas1':'meting','mi.more':'meer','mi.less':'Minder tonen','mi.showAll':'Toon alle rassen','mi.next':'Wekelijks bij te werken',
-'mi.sV':'rassen in beeld','mi.sC':'concurrenten','mi.sHR':'met ToBRFV-resistentie','mi.sCh':'wijzigingen sinds vorige meting','mi.sNew':'gemarkeerd als nieuw',
+'mi.sV':'concurrentrassen','mi.sAx':'eigen Axia-rassen','mi.r.ax':'Axia-alternatief','mi.r.axS':'Axia-rassen in hetzelfde segment, dichtst bij dit vruchtgewicht.','mi.r.ax0':'Geen Axia-ras in dit segment.','mi.r.cmpO':'Concurrenten in dit segment','mi.sC':'concurrenten','mi.sHR':'met ToBRFV-resistentie','mi.sCh':'wijzigingen sinds vorige meting','mi.sNew':'gemarkeerd als nieuw',
 'mi.segT':'Aanbod per segment','mi.segS':'Klik op een getal om de rassen te zien.',
 'mi.chT':'Wijzigingen','mi.chS':'Nieuw, verdwenen en aangepast per meting.',
 'mi.ch0':'Dit is de eerste meting. Vanaf de volgende meting zie je hier wat er verandert.','mi.flagNew':'Nu door concurrent als nieuw gemarkeerd',
@@ -872,10 +881,10 @@ segs:{snack:'Snack & cherry',cocktail:'Cocktail',truss:'Tros',plum:'Pruim',beef:
 fields:{segment:'segment',type:'type',harvest:'oogst',fruit_weight:'vruchtgewicht',color:'kleur',cultivation:'teelt',hr:'HR',ir:'IR',res:'resistenties',tobrfv:'ToBRFV',labels:'labels',new:'nieuw-label',tagline:'omschrijving',code:'code'}});
 Object.assign(T.en,{'mi.hubS':'Market, competitors and trends in one place.','mi.rasT':'Competitor varieties','mi.hubRas':'Competitors’ tomato offering, with details and changes.','mi.open':'Open','mi.vC':'Overview','mi.vX':'Details',
 'mi.c.color':'Colour','mi.c.shape':'Shape','mi.c.cult':'Cultivation','mi.c.plant':'Vigour','mi.c.shelf':'Shelf life','mi.c.harv':'Harvest',
-'mi.r.all':'All details','mi.r.res':'Resistances','mi.r.tr':'Traits','mi.r.props':'Properties','mi.r.cmp':'Similar varieties','mi.r.cmpS':'Same segment, other companies.','mi.r.hist':'History','mi.r.hist0':'No changes since the first measurement.','mi.r.seen':'Tracked since','mi.r.nf':'Variety not found.','mi.r.w':'Fruit weight','mi.hr':'High resistance (HR)','mi.ir':'Intermediate (IR)','mi.res':'Resistant',
-'mi.sub2':'Competitors’ tomato offering. What they have and what changes.',
+'mi.r.all':'All details','mi.r.res':'Resistances','mi.r.tr':'Traits','mi.r.props':'Properties','mi.r.cmp':'Similar varieties','mi.r.cmpS':'Same segment, sorted by similar fruit weight.','mi.r.hist':'History','mi.r.hist0':'No changes since the first measurement.','mi.r.seen':'Tracked since','mi.r.nf':'Variety not found.','mi.r.w':'Fruit weight','mi.hr':'High resistance (HR)','mi.ir':'Intermediate (IR)','mi.res':'Resistant',
+'mi.sub2':'Competitors’ tomato offering next to Axia’s. What they have and what changes.',
 'mi.last':'Last measured','mi.meas':'measurements','mi.meas1':'measurement','mi.more':'more','mi.less':'Show less','mi.showAll':'Show all varieties','mi.next':'Update weekly',
-'mi.sV':'varieties tracked','mi.sC':'competitors','mi.sHR':'with ToBRFV resistance','mi.sCh':'changes since last measurement','mi.sNew':'flagged as new',
+'mi.sV':'competitor varieties','mi.sAx':'own Axia varieties','mi.r.ax':'Axia alternative','mi.r.axS':'Axia varieties in the same segment, closest in fruit weight.','mi.r.ax0':'No Axia variety in this segment.','mi.r.cmpO':'Competitors in this segment','mi.sC':'competitors','mi.sHR':'with ToBRFV resistance','mi.sCh':'changes since last measurement','mi.sNew':'flagged as new',
 'mi.segT':'Offering per segment','mi.segS':'Click a number to see the varieties.',
 'mi.chT':'Changes','mi.chS':'New, removed and edited per measurement.',
 'mi.ch0':'This is the first measurement. From the next one on, you’ll see what changes here.','mi.flagNew':'Currently flagged as new by the competitor',
@@ -892,6 +901,10 @@ fields:{segment:'segment',type:'type',harvest:'harvest',fruit_weight:'fruit weig
 const SEG_ORDER=['snack','cocktail','truss','plum','beef','round','rootstock','other'];
 const mf={co:'',seg:'',tb:'',q:''};let miOpen=null,miLim=25,miEvAll=false,miView=store.get('miView','c');
 const coName=id=>(MI?.competitors.find(c=>c.id===id)||{}).name||id;
+const isOwn=id=>!!(MI?.competitors.find(c=>c.id===id)||{}).own;
+const axMark='<img class="axm" alt="" src="assets/axia-icon.svg">';
+const wMid=w=>{const n=String(w||'').replace(/,/g,'.').match(/\d+(\.\d+)?/g);return n?n.map(Number).reduce((a,b)=>a+b,0)/n.length:null};
+const nearest=(v,list)=>{const m=wMid(v.fruit_weight);return list.slice().sort((a,b)=>{const x=wMid(a.fruit_weight),y=wMid(b.fruit_weight);return (x==null)-(y==null)||(m==null?0:Math.abs(x-m)-Math.abs(y-m))||a.name.localeCompare(b.name)})};
 const segName=k=>t('segs')[k]||k;
 const fmtD=d=>new Date(d+'T12:00').toLocaleDateString(lang==='nl'?'nl-NL':'en-GB',{day:'numeric',month:'short',year:'numeric'});
 const tbBadge=v=>v==='HR'?'<span class="bd hr">HR</span>':v==='IR'?'<span class="bd ir">IR</span>':v==='R'?'<span class="bd r">R</span>':'<span class="bd no">–</span>';
@@ -907,12 +920,13 @@ function renderMI(){
  const V=MI.varieties,cos=MI.competitors.filter(c=>V.some(v=>v.company===c.id)),L=lastLog();
  $('#miMeta').innerHTML=`<span><i class="live"></i>${esc(t('mi.last'))}: ${esc(fmtD(MI.date))}</span><span>${MI.dates.length} ${esc(t(MI.dates.length===1?'mi.meas1':'mi.meas'))}</span>`;
  const nNew=V.filter(v=>v.new).length;
- $('#miStats').innerHTML=[[V.length,'mi.sV',1],[cos.length,'mi.sC'],[V.filter(v=>v.tobrfv).length,'mi.sHR'],L?[L.events.length,'mi.sCh']:[nNew,'mi.sNew']]
-  .map(([n,k,d])=>`<div class="stat${d?' deep':''}"><b>${nf(n)}</b><span>${esc(t(k))}</span></div>`).join('');
+ const comp=V.filter(v=>!isOwn(v.company)),own=V.filter(v=>isOwn(v.company));
+ $('#miStats').innerHTML=[[comp.length,'mi.sV',1],[own.length,'mi.sAx','ax'],[cos.filter(c=>!c.own).length,'mi.sC'],[comp.filter(v=>v.tobrfv).length,'mi.sHR'],L?[L.events.length,'mi.sCh']:[nNew,'mi.sNew']]
+  .map(([n,k,d])=>`<div class="stat${d===1?' deep':d==='ax'?' ax':''}"><b>${nf(n)}</b><span>${esc(t(k))}</span></div>`).join('');
  // matrix
  const segs=SEG_ORDER.filter(s=>V.some(v=>v.segment===s)),cnt={};let mx=1;
  V.forEach(v=>{const k=v.company+'|'+v.segment;cnt[k]=(cnt[k]||0)+1;mx=Math.max(mx,cnt[k])});
- $('#miMtx').innerHTML=`<thead><tr><th></th>${segs.map(s=>`<th>${esc(segName(s))}</th>`).join('')}</tr></thead><tbody>${cos.map(c=>`<tr><td>${esc(c.name)}</td>${segs.map(s=>{const n=cnt[c.id+'|'+s]||0;
+ $('#miMtx').innerHTML=`<thead><tr><th></th>${segs.map(s=>`<th>${esc(segName(s))}</th>`).join('')}</tr></thead><tbody>${cos.map(c=>`<tr${c.own?' class="own"':''}><td>${c.own?axMark:''}${esc(c.name)}</td>${segs.map(s=>{const n=cnt[c.id+'|'+s]||0;
   return `<td class="c${n?'':' z'}"><button data-mco="${c.id}" data-mseg="${s}" style="background:color-mix(in srgb,var(--accent) ${n?Math.round(14+76*n/mx):0}%,var(--surface-2))" aria-label="${esc(c.name)} · ${esc(segName(s))}: ${n}" ${n?'':'disabled'}>${n||'·'}</button></td>`}).join('')}</tr>`).join('')}</tbody>`;
  // changes
  const evHtml=e=>{const ic=e.kind==='added'?['add','+']:e.kind==='removed'?['rem','−']:['chg','~'];
@@ -951,20 +965,24 @@ function renderRas(id){
  const sp=v.specs||{};
  const facts=[[v.fruit_weight,'mi.r.w'],[v.color,'mi.c.color'],[v.tobrfv?'ToBRFV '+v.tobrfv:null,'mi.c.tb'],v.harvest?[v.harvest,'mi.c.harv']:[sp['Vruchtvorm'],'mi.c.shape']];
  const props=[['mi.d.type',v.type],['mi.c.seg',segName(v.segment)],['mi.d.harvest',v.harvest],['mi.d.cult',v.cultivation],['mi.c.plant',v.plant],['mi.d.code',v.code],['mi.d.labels',(v.labels||[]).join(', ')],...Object.entries(sp)].filter(x=>x[1]);
- const cmp=MI.varieties.filter(x=>x.segment===v.segment&&x.company!==v.company).sort((a,b)=>(b.tobrfv?1:0)-(a.tobrfv?1:0)||a.name.localeCompare(b.name)).slice(0,12);
+ const own=isOwn(v.company),same=MI.varieties.filter(x=>x.segment===v.segment&&x.company!==v.company);
+ const axAlt=own?[]:nearest(v,same.filter(x=>isOwn(x.company))).slice(0,5);
+ const cmp=nearest(v,same.filter(x=>!isOwn(x.company))).slice(0,12);
+ const cmpT=list=>`<div class="vt-wrap"><table class="cmp"><thead><tr><th>${esc(t('mi.c.name'))}</th><th>${esc(t('mi.c.co'))}</th><th>${esc(t('mi.c.w'))}</th><th>${esc(t('mi.c.tb'))}</th></tr></thead><tbody>${list.map(x=>`<tr${isOwn(x.company)?' class="own"':''}><td><a href="#market/rassen/${encodeURIComponent(x.id)}">${esc(x.name)}</a></td><td>${isOwn(x.company)?axMark:''}${esc(coName(x.company))}</td><td class="num">${esc(x.fruit_weight||'–')}</td><td>${tbBadge(x.tobrfv)}</td></tr>`).join('')}</tbody></table></div>`;
  const hist=(MI.log||[]).flatMap(l=>l.events.filter(e=>e.id===v.id).map(e=>({...e,date:l.date})));
  const hasR=v.hr?.length||v.ir?.length||v.res?.length;
  const res=hasR?`<dl class="resl">${v.hr?.length?`<dt>${esc(t('mi.hr'))}</dt><dd>${resChips(v.hr)}</dd>`:''}${v.ir?.length?`<dt>${esc(t('mi.ir'))}</dt><dd>${resChips(v.ir)}</dd>`:''}${v.res?.length?`<dt>${esc(t('mi.res'))}</dt><dd>${resChips(v.res)}</dd>`:''}</dl>`:`<p class="sub">${esc(t('mi.noDetail'))}</p>`;
  const kind=e=>t(e.kind==='added'?'mi.add':e.kind==='removed'?'mi.rem':'mi.mod');
- el.innerHTML=back+`<div class="rhead"><h1>${esc(v.name)}</h1>${v.new?'<span class="bd new">NEW</span>':''}${tbBadge(v.tobrfv)}</div>
+ el.innerHTML=back+`<div class="rhead">${own?`<span class="bd ax">${axMark}Axia</span>`:''}<h1>${esc(v.name)}</h1>${v.new?'<span class="bd new">NEW</span>':''}${tbBadge(v.tobrfv)}</div>
  <p class="rsub">${esc(coName(v.company))} · ${esc(segName(v.segment))}${v.tagline?` · ${esc(v.tagline)}`:''}</p>
  <div class="rfacts">${facts.map(([x,k],i)=>`<div class="stat${i?'':' deep'}"><b>${x?esc(x):'–'}</b><span>${esc(t(k))}</span></div>`).join('')}</div>
  <div class="rgrid"><div class="panel">${v.description?`<p>${esc(v.description)}</p>`:''}<h2>${esc(t('mi.r.res'))}</h2>${res}
   ${v.traits?.length?`<h2>${esc(t('mi.r.tr'))}</h2><ul class="trl">${v.traits.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}</div>
   <div class="panel"><h2>${esc(t('mi.r.props'))}</h2><dl class="kv">${props.map(([k,x])=>`<dt>${esc(k.startsWith('mi.')?t(k):k[0].toUpperCase()+k.slice(1))}</dt><dd>${esc(x)}</dd>`).join('')}<dt>${esc(t('mi.r.seen'))}</dt><dd>${esc(fmtD(MI.dates[0]))}</dd></dl>
   <div class="row"><a class="pill ghost sm" href="${esc(v.url)}" target="_blank" rel="noopener"><span>${esc(t('mi.d.open'))}</span><span class="dot"><svg class="i"><use href="#i-arrow"/></svg></span></a></div></div></div>
- <div class="rgrid"><div class="panel"><h2>${esc(t('mi.r.cmp'))}</h2><p class="sub">${esc(t('mi.r.cmpS'))}</p>
-  ${cmp.length?`<div class="vt-wrap"><table class="cmp"><thead><tr><th>${esc(t('mi.c.name'))}</th><th>${esc(t('mi.c.co'))}</th><th>${esc(t('mi.c.w'))}</th><th>${esc(t('mi.c.tb'))}</th></tr></thead><tbody>${cmp.map(x=>`<tr><td><a href="#market/rassen/${encodeURIComponent(x.id)}">${esc(x.name)}</a></td><td>${esc(coName(x.company))}</td><td class="num">${esc(x.fruit_weight||'–')}</td><td>${tbBadge(x.tobrfv)}</td></tr>`).join('')}</tbody></table></div>`:`<div class="empty">–</div>`}</div>
+ ${own?'':`<div class="panel axalt"><h2>${axMark}${esc(t('mi.r.ax'))}</h2><p class="sub">${esc(t('mi.r.axS'))}</p>${axAlt.length?cmpT(axAlt):`<div class="empty">${esc(t('mi.r.ax0'))}</div>`}</div>`}
+ <div class="rgrid"><div class="panel"><h2>${esc(t(own?'mi.r.cmpO':'mi.r.cmp'))}</h2><p class="sub">${esc(t('mi.r.cmpS'))}</p>
+  ${cmp.length?cmpT(cmp):`<div class="empty">–</div>`}</div>
   <div class="panel"><h2>${esc(t('mi.r.hist'))}</h2>${hist.length?`<div class="ev">${hist.map(e=>`<div class="d">${esc(fmtD(e.date))}</div><div class="e"><i aria-hidden="true">${e.kind==='added'?'+':e.kind==='removed'?'−':'~'}</i><div>${esc(kind(e))}${e.fields?`<small>${e.fields.map(f=>`${esc(t('fields')[f.field]||f.field)}: ${esc(fmtV(f.from))} → ${esc(fmtV(f.to))}`).join(' · ')}</small>`:''}</div></div>`).join('')}</div>`:`<div class="empty">${esc(t('mi.r.hist0'))}</div>`}</div></div>`;
 }
 const fmtV=v=>v==null||v===''?'–':Array.isArray(v)?v.join('/')||'–':v===true?'✓':String(v);
@@ -977,7 +995,7 @@ function renderMITable(){
  $$('#miView [data-mv]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.mv===miView));
  $('#miTbl').innerHTML=`<thead><tr>${H}</tr></thead><tbody>${R.slice(0,miLim).map(v=>{const o=miOpen===v.id;
   const hr=v.hr?.length?v.hr.join(' / '):v.res?.length?v.res.join(' / '):'';
-  return `<tr class="r${o?' open':''}" data-vid="${esc(v.id)}"><td><button class="nm" aria-expanded="${o}">${esc(v.name)}${v.new?' <span class="bd new">NEW</span>':''}<svg class="i"><use href="#i-down"/></svg></button></td><td>${esc(coName(v.company))}</td><td>${esc(segName(v.segment))}${v.type&&v.type.toLowerCase()!==segName(v.segment).toLowerCase()?`<div class="cd">${esc(v.type)}</div>`:''}</td><td class="num">${esc(v.fruit_weight||'–')}</td>${X?[v.color,sp(v,'Vruchtvorm'),v.cultivation,v.plant,sp(v,'Bewaarbaarheid')].map(x=>`<td class="cd">${esc(x||'–')}</td>`).join('')+`<td>${tbBadge(v.tobrfv)}</td>`:`<td>${tbBadge(v.tobrfv)}</td><td class="cd">${esc(hr||'–')}</td><td class="cd">${esc(v.ir?.join(' / ')||'–')}</td>`}</tr>${o?`<tr class="dt"><td colspan="${C.length}">${miDetail(v)}</td></tr>`:''}`}).join('')}</tbody>`;
+  return `<tr class="r${o?' open':''}${isOwn(v.company)?' own':''}" data-vid="${esc(v.id)}"><td><button class="nm" aria-expanded="${o}">${esc(v.name)}${v.new?' <span class="bd new">NEW</span>':''}<svg class="i"><use href="#i-down"/></svg></button></td><td>${isOwn(v.company)?axMark:''}${esc(coName(v.company))}</td><td>${esc(segName(v.segment))}${v.type&&v.type.toLowerCase()!==segName(v.segment).toLowerCase()?`<div class="cd">${esc(v.type)}</div>`:''}</td><td class="num">${esc(v.fruit_weight||'–')}</td>${X?[v.color,sp(v,'Vruchtvorm'),v.cultivation,v.plant,sp(v,'Bewaarbaarheid')].map(x=>`<td class="cd">${esc(x||'–')}</td>`).join('')+`<td>${tbBadge(v.tobrfv)}</td>`:`<td>${tbBadge(v.tobrfv)}</td><td class="cd">${esc(hr||'–')}</td><td class="cd">${esc(v.ir?.join(' / ')||'–')}</td>`}</tr>${o?`<tr class="dt"><td colspan="${C.length}">${miDetail(v)}</td></tr>`:''}`}).join('')}</tbody>`;
  $('#miMore').hidden=R.length<=miLim;$('#miMore span').textContent=`${t('mi.showAll')} (${nf(R.length)})`;
 }
 function miDetail(v){
@@ -1001,12 +1019,12 @@ $('#miCsv').onclick=async()=>{
 };
 $('#miAi').onclick=async()=>{
  const out=$('#miIns'),L=lastLog();
- const rows=MI.varieties.map(v=>[coName(v.company),v.name,v.segment,v.fruit_weight||'',v.tobrfv||'',v.new?'NEW':'',(v.tagline||'').slice(0,90)].join(' | ')).join('\n');
+ const rows=MI.varieties.map(v=>[(isOwn(v.company)?'AXIA (own) ':'')+coName(v.company),v.name,v.segment,v.fruit_weight||'',v.tobrfv||'',v.new?'NEW':'',(v.tagline||'').slice(0,90)].join(' | ')).join('\n');
  const prompt=`You are a market analyst for Axia Vegetable Seeds, a Dutch tomato seed breeder (greenhouse, NW Europe; known for ToBRFV-resistant XR varieties and the Flavorax flavour range).
-Below is the public tomato variety offering of competitors (company | variety | segment | fruit weight | ToBRFV resistance level, empty = not stated | flag | description), measured ${MI.date}.
+Below is the public tomato variety offering of Axia and its competitors (company | variety | segment | fruit weight | ToBRFV resistance level, empty = not stated | flag | description), measured ${MI.date}.
 ${rows}
 ${L?`CHANGES since ${L.since}:\n${L.events.map(e=>`${e.kind}: ${coName(e.company)} ${e.name}${e.fields?' ('+e.fields.map(f=>f.field).join(', ')+')':''}`).join('\n')}`:'No earlier measurement yet.'}
-Give 4 to 6 short, concrete insights that matter for Axia: where competitors are strong, gaps, ToBRFV coverage per segment, new introductions, notable changes. Use only this data, never invent facts. Note that "not stated" does not mean "absent".
+Rows marked AXIA (own) are Axia's own range; compare them with the competitors. Give 4 to 6 short, concrete insights that matter for Axia, including where Axia has gaps or a lead per segment and weight class: where competitors are strong, gaps, ToBRFV coverage per segment, new introductions, notable changes. Use only this data, never invent facts. Note that "not stated" does not mean "absent".
 LANGUAGE: ${lang==='nl'?'Dutch':'English'}. Titles max 6 words, text max 2 sentences. No em dashes.
 Return JSON: {"insights":[{"title":"...","text":"..."}]}`;
  const r=await ask(prompt,$('#miAi'),out,$('#miErr'));

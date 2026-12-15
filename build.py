@@ -15,7 +15,7 @@ if snaps:
     ch = json.loads((mi_dir / 'changes.json').read_text())
     srcs = json.loads((root / 'mi/sources.json').read_text())
     mi = {'date': snap['date'], 'dates': ch['dates'], 'log': ch['log'], 'status': snap['status'],
-          'competitors': [{'id': c['id'], 'name': c['name']} for c in srcs['competitors']],
+          'competitors': [{'id': c['id'], 'name': c['name'], **({'own': True} if c.get('own') else {})} for c in srcs['competitors']],
           'varieties': snap['varieties']}
     src = src.replace('/*MI_DATA*/null', json.dumps(mi, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c'))
 (root / 'index.html').write_text(src)
