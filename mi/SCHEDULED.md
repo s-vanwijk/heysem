@@ -20,8 +20,8 @@ Twee geplande taken werken Hey Sem.AI bij. Elke run start in een nieuwe sessie e
 4. **Bouwen.** `python3 build.py`.
 5. **Controleren.** `index.html` moet bestaan en groter zijn dan 300 kB. Rassen: het aantal rassen mag niet meer dan 30% lager zijn dan bij de vorige meting
    (anders is een bron waarschijnlijk stuk: publiceer niet en meld het).
-6. **Opslaan.** Commit (`data/`, `news/img/`, `index.html`, eventueel `mi/`) met een korte Nederlandse boodschap, bv. "Nieuws 2027-01-05: 4 nieuw", en push naar `claude/happy-hamilton-i4160u`.
+6. **Opslaan.** Commit (`data/`, `news/img/`, `varieties/img/`, `index.html`, eventueel `mi/`) met een korte Nederlandse boodschap, bv. "Nieuws 2027-01-05: 4 nieuw", en push naar `claude/happy-hamilton-i4160u`.
 7. **Publiceren.** Artifact slug `82002296-3b8f-4cc9-988a-8ad42af65a25` (Hey Sem.AI).
-   Haal de live versie op met `get_artifact` en publiceer met `publish_files`, `mode: "replace"`, met `index.html` en alle bestanden in `news/img/`
-   (elk als `news/img/<naam>`). Zo verdwijnen afbeeldingen van berichten die niet meer bewaard worden.
+   Haal de live versie op met `get_artifact` en publiceer met `publish_files`, `mode: "replace"`, met `index.html`, alle bestanden in `news/img/` (elk als `news/img/<naam>`) en alle bestanden in `varieties/img/` (elk als `varieties/img/<naam>`).
+   Zo verdwijnen afbeeldingen van berichten die niet meer bewaard worden, en blijven de rasfoto's staan.
 8. **Melden.** Eén korte samenvatting: wat nieuw of gewijzigd is (rassen: nieuw / uit aanbod / gewijzigd per bedrijf; nieuws: aantal en koppen), en eventuele bronnen die faalden.
