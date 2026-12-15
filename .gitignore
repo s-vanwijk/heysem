@@ -2,3 +2,4 @@
 .impeccable/config.local.json
 node_modules/
 .firecrawl/
+__pycache__/
