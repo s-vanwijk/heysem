@@ -667,6 +667,21 @@ select{appearance:none;padding-right:40px;background-image:url("data:image/svg+x
       <p class="err" id="rasCvErr" role="status"></p>
       <div class="cvlist" id="rasCvOut"></div>
      </div>
+     <div class="panel" id="rasVideo">
+      <h2><svg class="i"><use href="#i-vid"/></svg><span data-t="rv.t"></span></h2>
+      <p class="sub" data-t="rv.s"></p>
+      <label class="f"><span data-t="rv.prompt"></span><textarea id="rvPrompt" rows="3" data-ph="rv.ph"></textarea></label>
+      <div class="grid2">
+       <label class="f"><span data-t="rv.len"></span><select id="rvLen"><option value="10">10 s</option><option value="15" selected>15 s</option><option value="20">20 s</option><option value="30">30 s</option></select></label>
+       <label class="f"><span data-t="mk.format"></span><select id="rvFmt"><option value="9:16">9:16 · Reels / TikTok / Shorts</option><option value="1:1">1:1 · Feed</option><option value="4:5">4:5 · Feed</option><option value="16:9">16:9 · YouTube / LinkedIn</option></select></label>
+      </div>
+      <div class="chips"><button class="chip" type="button" id="rvMusic" aria-pressed="true"><span class="ck"><svg class="i"><use href="#i-check"/></svg></span><span data-t="rv.music"></span></button></div>
+      <div class="row"><button class="pill" id="rvGo"><span data-t="rv.go"></span><span class="dot"><svg class="i"><use href="#i-spark"/></svg></span></button><span class="err" id="rvErr" role="status"></span></div>
+      <div id="rvScript"></div>
+      <div class="stage" id="rvStage" hidden><div class="frame" id="rvFrame"><canvas id="rvCv"></canvas></div></div>
+      <div class="row" id="rvCtl" hidden><button class="pill ghost sm" id="rvPlay"><span data-t="rv.play"></span><span class="dot"><svg class="i"><use href="#i-vid"/></svg></span></button>
+       <button class="pill sm" id="rvDl"><span data-t="rv.dl"></span><span class="dot"><svg class="i"><use href="#i-dl"/></svg></span></button><span class="note" id="rvNote" role="status"></span></div>
+     </div>
     </div>
    </div>
 
@@ -994,7 +1009,7 @@ function rerenderMI(){
 }
 /* ---------- Market Intelligence: concurrent tomatenaanbod ---------- */
 const MI=/*MI_DATA*/null;
-Object.assign(T.nl,{'tab.ras':'Ras','ras.t':'Post over een Axia-ras','ras.s':'Kies een ras. Claude schrijft een voorstel met alleen de feiten van dat ras.','ras.pick':'Ras','ras.angle':'Invalshoek','ras.extra':'Extra (optioneel)','ras.extraPh':'Bijv. aankondiging beursstand, ervaring van een teler…','ras.go':'Maak voorstel','ras.headNote':'Kop en subregel staan ook klaar voor Canva en de Post-maker.','ras.noPhoto':'Geen foto beschikbaar voor dit ras.','ras.cvT':'Maak in Canva','ras.cvS':'Rasfoto, kop en subregel in een bewerkbaar Canva-ontwerp in Axia-kleuren.','ras.cvFmt':'Formaten (uit je gekozen kanalen)','ras.cvGo':'Maak in Canva','ras.toMaker':'Naar Post-maker','ras.cvBusy':'Canva maakt het ontwerp…','ras.cvOpen':'Open in Canva','ras.cvFail':'Canva-ontwerp maken lukte niet. Probeer het opnieuw.','ras.cvOff':'Canva werkt alleen als je Hey Sem.AI in Claude opent en de Canva-koppeling toestaat.',
+Object.assign(T.nl,{'rv.t':'Video van dit ras','rv.s':'Omschrijf wat je wilt. Claude maakt de scènes, Hey Sem.AI animeert ze met de rasfoto en muziek.','rv.prompt':'Wat wil je in de video?','rv.ph':'Bijv. 15 sec voor Reels: laat de smaak en het XR-label zien, eindig met een uitnodiging voor onze beursstand.','rv.len':'Lengte','rv.music':'Achtergrondmuziek','rv.go':'Maak videoscript','rv.play':'Bekijk','rv.dl':'Download video','tab.ras':'Ras','ras.t':'Post over een Axia-ras','ras.s':'Kies een ras. Claude schrijft een voorstel met alleen de feiten van dat ras.','ras.pick':'Ras','ras.angle':'Invalshoek','ras.extra':'Extra (optioneel)','ras.extraPh':'Bijv. aankondiging beursstand, ervaring van een teler…','ras.go':'Maak voorstel','ras.headNote':'Kop en subregel staan ook klaar voor Canva en de Post-maker.','ras.noPhoto':'Geen foto beschikbaar voor dit ras.','ras.cvT':'Maak in Canva','ras.cvS':'Rasfoto, kop en subregel in een bewerkbaar Canva-ontwerp in Axia-kleuren.','ras.cvFmt':'Formaten (uit je gekozen kanalen)','ras.cvGo':'Maak in Canva','ras.toMaker':'Naar Post-maker','ras.cvBusy':'Canva maakt het ontwerp…','ras.cvOpen':'Open in Canva','ras.cvFail':'Canva-ontwerp maken lukte niet. Probeer het opnieuw.','ras.cvOff':'Canva werkt alleen als je Hey Sem.AI in Claude opent en de Canva-koppeling toestaat.',
 'mi.qT':'Vraag het aan Claude','mi.qS':'Stel een vraag over alle rassen van Axia en concurrenten. Cijfers worden exact berekend; een grafiek verschijnt alleen als die helpt.','mi.qPh':'Bijv. Hoeveel concurrenten hebben HR tegen Fol?','mi.qGo':'Vraag','mi.qClear':'Wis gesprek','mi.qTable':'Toon cijfers','mi.r.na2':'Niet vermeld',
 'mi.qSugg':['Hoeveel rassen per bedrijf hebben HR tegen ToBRFV?','Welke Axia-rassen hebben geen ToBRFV-resistentie?','Hoe verdeelt het snack- en cherrysegment zich over de bedrijven?','Welke concurrentrassen lijken op Macxize XR?'],
 'nw.trd':'Automatisch vertaald door Claude','nw.showO':'Toon origineel','nw.showT':'Toon vertaling','nw.origL':'Originele taal','nw.trBusy':'Bezig met vertalen…','nw.trErr':'Vertalen lukte niet. Je ziet de originele tekst.','nw.trOff':'Vertalen werkt alleen als je Hey Sem.AI in Claude opent. Je ziet de originele tekst.','nw.t':'Nieuws','nw.s':'Tomaten, telers, kassenbouw en concurrenten. Volledige berichten met bron.','nw.hub':'Volledige berichten over tomaten, telers, kassenbouw en concurrenten.','nw.n':'berichten','nw.q':'Zoek in nieuws','nw.allSrc':'Alle bronnen','nw.all':'Alles','nw.by':'Door','nw.src':'Bron','nw.orig':'Lees bij de bron','nw.via':'Oorspronkelijk bericht','nw.more':'Meer berichten','nw.none':'Geen berichten gevonden.','nw.nf':'Bericht niet gevonden.','nw.min':'min lezen','nw.credit':'Overgenomen van','nw.new':'Nieuw',
@@ -1018,7 +1033,7 @@ ntags:{tomato:'Tomaat',comp:'Concurrenten',grow:'Telers',green:'Kassenbouw',bree
 'mi.noDetail':'Resistenties niet vermeld in de lijst.',
 segs:{snack:'Snack & cherry',cocktail:'Cocktail',truss:'Tros',plum:'Pruim',beef:'Vlees',round:'Rond los',rootstock:'Onderstam',other:'Overig'},
 fields:{segment:'segment',type:'type',harvest:'oogst',fruit_weight:'vruchtgewicht',color:'kleur',cultivation:'teelt',hr:'HR',ir:'IR',res:'resistenties',tobrfv:'ToBRFV',labels:'labels',new:'nieuw-label',tagline:'omschrijving',code:'code'}});
-Object.assign(T.en,{'tab.ras':'Variety','ras.t':'Post about an Axia variety','ras.s':'Pick a variety. Claude writes a proposal using only that variety\'s facts.','ras.pick':'Variety','ras.angle':'Angle','ras.extra':'Extra (optional)','ras.extraPh':'E.g. trade fair announcement, a grower\'s experience…','ras.go':'Write proposal','ras.headNote':'Headline and subline are also ready for Canva and the Post maker.','ras.noPhoto':'No photo available for this variety.','ras.cvT':'Make in Canva','ras.cvS':'Variety photo, headline and subline in an editable Canva design in Axia colours.','ras.cvFmt':'Formats (from your chosen channels)','ras.cvGo':'Make in Canva','ras.toMaker':'To Post maker','ras.cvBusy':'Canva is creating the design…','ras.cvOpen':'Open in Canva','ras.cvFail':'Creating the Canva design failed. Please try again.','ras.cvOff':'Canva only works when you open Hey Sem.AI in Claude and allow the Canva connector.',
+Object.assign(T.en,{'rv.t':'Video of this variety','rv.s':'Describe what you want. Claude writes the scenes, Hey Sem.AI animates them with the variety photo and music.','rv.prompt':'What do you want in the video?','rv.ph':'E.g. 15 s for Reels: show the taste and the XR label, end with an invitation to our trade fair stand.','rv.len':'Length','rv.music':'Background music','rv.go':'Write video script','rv.play':'Preview','rv.dl':'Download video','tab.ras':'Variety','ras.t':'Post about an Axia variety','ras.s':'Pick a variety. Claude writes a proposal using only that variety\'s facts.','ras.pick':'Variety','ras.angle':'Angle','ras.extra':'Extra (optional)','ras.extraPh':'E.g. trade fair announcement, a grower\'s experience…','ras.go':'Write proposal','ras.headNote':'Headline and subline are also ready for Canva and the Post maker.','ras.noPhoto':'No photo available for this variety.','ras.cvT':'Make in Canva','ras.cvS':'Variety photo, headline and subline in an editable Canva design in Axia colours.','ras.cvFmt':'Formats (from your chosen channels)','ras.cvGo':'Make in Canva','ras.toMaker':'To Post maker','ras.cvBusy':'Canva is creating the design…','ras.cvOpen':'Open in Canva','ras.cvFail':'Creating the Canva design failed. Please try again.','ras.cvOff':'Canva only works when you open Hey Sem.AI in Claude and allow the Canva connector.',
 'mi.qT':'Ask Claude','mi.qS':'Ask anything about all Axia and competitor varieties. Numbers are computed exactly; a chart appears only when it helps.','mi.qPh':'E.g. How many competitors have HR to Fol?','mi.qGo':'Ask','mi.qClear':'Clear chat','mi.qTable':'Show numbers','mi.r.na2':'Not stated',
 'mi.qSugg':['How many varieties per company have HR to ToBRFV?','Which Axia varieties have no ToBRFV resistance?','How is the snack and cherry segment split across companies?','Which competitor varieties are similar to Macxize XR?'],
 'nw.trd':'Automatically translated by Claude','nw.showO':'Show original','nw.showT':'Show translation','nw.origL':'Original language','nw.trBusy':'Translating…','nw.trErr':'Translation failed. You are seeing the original text.','nw.trOff':'Translation only works when you open Hey Sem.AI in Claude. You are seeing the original text.','nw.t':'News','nw.s':'Tomatoes, growers, greenhouse building and competitors. Full articles with source.','nw.hub':'Full articles on tomatoes, growers, greenhouse building and competitors.','nw.n':'articles','nw.q':'Search news','nw.allSrc':'All sources','nw.all':'All','nw.by':'By','nw.src':'Source','nw.orig':'Read at source','nw.via':'Original article','nw.more':'More articles','nw.none':'No articles found.','nw.nf':'Article not found.','nw.min':'min read','nw.credit':'Taken from','nw.new':'New',
@@ -1859,6 +1874,118 @@ Reply with only JSON in this shape: {"headline":"...","subline":"...","posts":[{
 };
 $('#rasToMaker').onclick=()=>{const v=rasCur();if(!v)return;if(v.img){photo=img(v.img);photo.onload=()=>drawAll()}
  $('#maker [data-title]').value=$('#rasHead').value;$('#maker [data-sub]').value=$('#rasSub').value;setTab('post');drawAll();$('#maker').scrollIntoView({behavior:'smooth',block:'start'})};
+
+
+/* ---------- Rasvideo: prompt -> script -> animatie met rasfoto, muziek en export ---------- */
+const RV_FMT={'9:16':[720,1280],'1:1':[1080,1080],'4:5':[864,1080],'16:9':[1280,720]};
+let rv=null,rvRaf=0,rvAudio=null,rvPhoto=null,rvMusic=store.get('rv.music',true);
+const rvTotal=()=>rv?rv.scenes.reduce((a,b)=>a+b.dur,0)+2.4:0;
+function rvWrap(c,txt,maxW){const out=[];let line='';for(const w of String(txt||'').split(/\s+/)){const t2=line?line+' '+w:w;if(c.measureText(t2).width>maxW&&line){out.push(line);line=w}else line=t2}if(line)out.push(line);return out}
+function rvFrame(c,W,H,tm){
+ const B=brand(),u=Math.min(W,H)/100,F=B.font,tall=H/W>1.3,wide=W/H>1.3;
+ c.textBaseline='alphabetic';c.textAlign='left';
+ let acc=0,si=rv.scenes.length,st=0;
+ for(let i=0;i<rv.scenes.length;i++){if(tm<acc+rv.scenes[i].dur){si=i;st=tm-acc;break}acc+=rv.scenes[i].dur}
+ // achtergrond
+ const g=c.createLinearGradient(0,0,0,H);g.addColorStop(0,'#ffffff');g.addColorStop(.62,'#ffffff');g.addColorStop(1,'#d9efcf');c.fillStyle=g;c.fillRect(0,0,W,H);
+ if(si>=rv.scenes.length){ // eindkaart
+  const k=tm-acc,e=ease(k/.6);const lw=Math.min(W*.6,62*u),lh=lw*.34;
+  c.save();c.globalAlpha=e;logoAt(c,B,(W-lw)/2,H*.44-lh/2,lw,lh,false,u);
+  if(rv.end){c.fillStyle=AX.blue;c.font=`600 ${4.6*u}px ${F}`;c.textAlign='center';rvWrap(c,rv.end,W*.8).forEach((l,i)=>c.fillText(l,W/2,H*.44+lh/2+9*u+i*6*u))}
+  c.restore();swoosh(c,W,u,H*.78,W*.15+W*.7*e);return;
+ }
+ const sc=rv.scenes[si],fade=Math.min(1,st/.35),e=ease(st/.55),out=Math.max(0,Math.min(1,(sc.dur-st)/.3));
+ // foto met zachte zoom (Ken Burns)
+ const ph=rvPhoto&&rvPhoto.complete&&rvPhoto.naturalWidth?rvPhoto:null;
+ const sq=!tall&&!wide,box=tall?{x:4*u,y:6*u,w:W-8*u,h:H*.5}:wide?{x:W*.04,y:H*.08,w:W*.5,h:H*.8}:{x:8*u,y:4*u,w:W-16*u,h:H*(H/W>1.1?.48:.42)};
+ if(ph&&sc.kind!=='quote'){
+  const z=1.03+.07*(st/sc.dur),dx=(si%2?-1:1)*2*u*(st/sc.dur),r=Math.min(box.w/ph.naturalWidth,box.h/ph.naturalHeight)*z,iw=ph.naturalWidth*r,ih=ph.naturalHeight*r;
+  c.save();c.beginPath();c.rect(box.x,box.y,box.w,box.h);c.clip();c.globalAlpha=fade*out;c.globalCompositeOperation='multiply';c.drawImage(ph,box.x+(box.w-iw)/2+dx,box.y+(box.h-ih)/2,iw,ih);c.restore();
+ }
+ // tekstvlak
+ const tx0=wide?W*.58:7*u,tw=wide?W*.37:W-14*u;let ty=wide?H*.18:tall?H*.6:box.y+box.h+2*u;const k=sq?.82:1;
+ c.save();c.globalAlpha=Math.min(fade,out);c.translate(0,(1-e)*5*u);
+ if(sc.kind==='fact'){
+  c.fillStyle=AX.blue;c.font=`800 ${(wide?11:14)*k*u}px ${F}`;rvWrap(c,sc.head,tw).forEach(l=>{ty+=(wide?11:14)*k*u;c.fillText(l,tx0,ty)});
+  c.fillStyle='#1d2b24';c.font=`500 ${(wide?4.2:5)*u}px ${F}`;ty+=3*u;rvWrap(c,sc.text,tw).forEach(l=>{ty+=6.5*u;c.fillText(l,tx0,ty)});
+ }else if(sc.kind==='list'){
+  c.fillStyle=AX.blue;c.font=`700 ${(wide?5.5:6.5)*k*u}px ${F}`;rvWrap(c,sc.head,tw).forEach(l=>{ty+=7.5*k*u;c.fillText(l,tx0,ty)});ty+=2*u;
+  (sc.items||[]).slice(0,4).forEach((it,i)=>{const a=Math.max(0,Math.min(1,(st-.4-i*.5)/.4));if(!a)return;c.globalAlpha=Math.min(fade,out)*a;
+   c.fillStyle=AX.green;c.beginPath();c.arc(tx0+1.6*u,ty+5*k*u,1.4*u,0,7);c.fill();c.fillStyle='#1d2b24';c.font=`500 ${(wide?4:4.8)*k*u}px ${F}`;
+   rvWrap(c,it,tw-6*u).forEach((l,j)=>{ty+=6.2*k*u;c.fillText(l,tx0+5*u,ty)})});
+ }else{
+  const big=(sc.kind==='quote'?7:9)*k;
+  c.fillStyle=AX.blue;c.font=`${sc.kind==='quote'?'italic 600':'800'} ${(wide?big*.8:big)*u}px ${F}`;rvWrap(c,sc.head,tw).forEach(l=>{ty+=(wide?big*.8:big)*u*1.1;c.fillText(l,tx0,ty)});
+  if(sc.text){c.fillStyle=AX.green;c.font=`600 ${(wide?4.2:5)*u}px ${F}`;ty+=2*u;rvWrap(c,sc.text,tw).forEach(l=>{ty+=6.5*u;c.fillText(l,tx0,ty)})}
+  if(si===0&&rv.xr){const bw=14*u,bh=6.5*u,by=ty+4*u;c.fillStyle=AX.blue;rr(c,tx0,by,bw,bh,3.2*u);c.fill();c.fillStyle='#fff';c.font=`800 ${4*u}px ${F}`;c.fillText('XR',tx0+3*u,by+4.7*u);c.fillStyle=AX.green;c.font=`700 ${3.4*u}px ${F}`;c.fillText('ToBRFV',tx0+bw+2.5*u,by+4.6*u)}
+ }
+ c.restore();
+ // merk
+ swoosh(c,W,u,H-7*u,W*.55);logoAt(c,B,W-24*u,H-12.5*u,20*u,7*u,false,u);
+}
+function rvSize(){const [w,h]=RV_FMT[$('#rvFmt').value]||RV_FMT['9:16'];return {w,h}}
+function rvShowFrame(tm){const {w,h}=rvSize(),cv=$('#rvCv'),sc=Math.min(1,640/Math.max(w,h)),W=Math.round(w*sc),H=Math.round(h*sc);
+ $('#rvFrame').style.aspectRatio=w+'/'+h;$('#rvFrame').style.maxWidth=h>w?'320px':'100%';
+ if(cv.width!==W||cv.height!==H){cv.width=W;cv.height=H}rvFrame(cv.getContext('2d'),W,H,tm)}
+function rvMusicStart(ac,dest,dur){ // eigen achtergrondmuziek: rustige akkoorden + zachte puls
+ const bpm=96,beat=60/bpm,t0=ac.currentTime+.05,master=ac.createGain();master.gain.setValueAtTime(0,t0);master.gain.linearRampToValueAtTime(.22,t0+1);master.gain.setValueAtTime(.22,t0+dur-1.5);master.gain.linearRampToValueAtTime(0,t0+dur);
+ const lp=ac.createBiquadFilter();lp.type='lowpass';lp.frequency.value=1800;lp.connect(master);master.connect(dest);
+ const chords=[[261.6,329.6,392],[196,246.9,392],[220,261.6,329.6],[174.6,220,349.2]],bar=beat*4;
+ for(let b=0;b*bar<dur;b++){const ch=chords[b%4],ts=t0+b*bar;
+  for(const f of ch){const o=ac.createOscillator(),gn=ac.createGain();o.type='triangle';o.frequency.value=f;gn.gain.setValueAtTime(0,ts);gn.gain.linearRampToValueAtTime(.08,ts+.3);gn.gain.setValueAtTime(.08,ts+bar-.3);gn.gain.linearRampToValueAtTime(0,ts+bar);o.connect(gn);gn.connect(lp);o.start(ts);o.stop(ts+bar+.05)}
+  for(let k=0;k<4;k++){const tk=ts+k*beat;if(tk>t0+dur)break;const o=ac.createOscillator(),gn=ac.createGain();o.type='sine';o.frequency.setValueAtTime(110,tk);o.frequency.exponentialRampToValueAtTime(45,tk+.18);gn.gain.setValueAtTime(.35,tk);gn.gain.exponentialRampToValueAtTime(.001,tk+.22);o.connect(gn);gn.connect(master);o.start(tk);o.stop(tk+.25)
+   const p=ac.createOscillator(),pg=ac.createGain();p.type='sine';p.frequency.value=ch[(k+b)%3]*2;pg.gain.setValueAtTime(.05,tk+beat/2);pg.gain.exponentialRampToValueAtTime(.001,tk+beat/2+.35);p.connect(pg);pg.connect(lp);p.start(tk+beat/2);p.stop(tk+beat/2+.4)}
+ }
+}
+function rvPlay(record){
+ cancelAnimationFrame(rvRaf);const total=rvTotal();if(!total)return Promise.resolve(null);
+ return new Promise(async res=>{
+  let rec=null,parts=[],type=null,ac=null;
+  if(record||rvMusic){try{ac=new AudioContext();await ac.resume()}catch(e){ac=null}}
+  let cv=$('#rvCv'),W=cv.width,H=cv.height;
+  if(record){const {w,h}=rvSize();cv=document.createElement('canvas');cv.width=w;cv.height=h;W=w;H=h;
+   type=['video/mp4;codecs=avc1.42E01E,mp4a.40.2','video/mp4','video/webm;codecs=vp9,opus','video/webm'].find(m=>window.MediaRecorder&&MediaRecorder.isTypeSupported(m));
+   if(!type){res(null);return}
+   const stream=cv.captureStream(30);
+   if(ac&&rvMusic){const dest=ac.createMediaStreamDestination();rvMusicStart(ac,dest,total);dest.stream.getAudioTracks().forEach(tr=>stream.addTrack(tr))}
+   rec=new MediaRecorder(stream,{mimeType:type,videoBitsPerSecond:6e6});rec.ondataavailable=e=>e.data.size&&parts.push(e.data);rec.start(250);
+  }else if(ac&&rvMusic)rvMusicStart(ac,ac.destination,total);
+  const x=cv.getContext('2d'),start=performance.now();
+  const loop=()=>{const tm=(performance.now()-start)/1000;rvFrame(x,W,H,Math.min(tm,total));if(record)$('#rvNote').textContent=t('mk.rec')+Math.min(100,Math.round(tm/total*100))+'%';
+   if(tm>=total){if(rec){rec.onstop=()=>{ac&&ac.close();res({blob:new Blob(parts,{type:type.split(';')[0]}),ext:type.includes('mp4')?'mp4':'webm'})};rec.stop()}else{ac&&ac.close();res(null)}return}
+   rvRaf=requestAnimationFrame(loop)};loop();
+ });
+}
+$('#rvMusic').setAttribute('aria-pressed',rvMusic);
+$('#rvMusic').onclick=()=>{rvMusic=!rvMusic;store.set('rv.music',rvMusic);$('#rvMusic').setAttribute('aria-pressed',rvMusic)};
+$('#rvFmt').addEventListener('change',()=>{if(rv)rvShowFrame(.8)});
+$('#rvGo').onclick=async()=>{
+ const v=rasCur(),err=$('#rvErr'),out=$('#rvScript');if(!v)return;
+ const len=+$('#rvLen').value,want=$('#rvPrompt').value.trim();
+ const prompt=`You write a short animated social video about one tomato variety, as scenes for an animation engine.
+${ctx('ras')}
+VARIETY FACTS (the only facts you may use; never invent yields, awards, growers or claims):
+${rasFacts(v)}
+WHAT THE USER WANTS: ${want||'A short, punchy introduction of the variety for social media.'}
+LENGTH: about ${len} seconds of scenes (an end card of 2.4 s with the Axia logo is added automatically).
+Scene kinds: "intro" (head = big line, text = short subline), "fact" (head = one striking value like "35–45 g" or "HR ToBRFV", text = what it means), "list" (head + 2-4 short items), "quote" (head = one short statement). 3 to 6 scenes, each 2-5 seconds (dur). Max 6 words per head, max 10 words per text or item. The first scene names the variety.
+Reply with only JSON: {"scenes":[{"kind":"intro","head":"...","text":"...","items":[],"dur":3}],"end_line":"short call to action, max 8 words","caption":"post caption for the video, without hashtags","hashtags":["#Axia"]}`;
+ const r=await ask(prompt,$('#rvGo'),out,err);if(!r)return;
+ const sc=(r.scenes||[]).filter(x=>x&&x.head).slice(0,6).map(x=>({kind:['intro','fact','list','quote'].includes(x.kind)?x.kind:'intro',head:String(x.head),text:x.text?String(x.text):'',items:Array.isArray(x.items)?x.items.map(String):[],dur:Math.max(2,Math.min(5,+x.dur||3))}));
+ if(!sc.length){err.textContent=t('ai.fail');out.innerHTML='';return}
+ const k=len/sc.reduce((a,b)=>a+b.dur,0);sc.forEach(x=>x.dur=Math.max(2,Math.round(x.dur*k*10)/10));
+ rv={scenes:sc,end:r.end_line||'axiaseeds.com',xr:(v.labels||[]).includes('XR'),name:v.name};
+ rvPhoto=v.img?img(v.img):null;if(rvPhoto)rvPhoto.onload=()=>rvShowFrame(.8);
+ const tags=(r.hashtags||[]).map(h=>String(h).startsWith('#')?h:'#'+h).join(' '),cap=(r.caption||'')+(tags?'\n\n'+tags:'');
+ out.innerHTML=`<div class="res">${sc.map((x,i)=>`<div class="it"><div class="hd">${i+1}. ${esc(x.head)}<span class="cnt">${x.dur}s</span></div>${x.text?`<div class="tx">${esc(x.text)}</div>`:''}${x.items.length?`<div class="tx">${x.items.map(esc).join(' · ')}</div>`:''}</div>`).join('')}
+  ${cap.trim()?`<div class="it"><div class="hd">${esc(t('vid.cap'))}</div><div class="tx">${esc(cap)}</div><div class="row"><button class="ibtn" data-copy="${esc(cap)}"><svg class="i"><use href="#i-copy"/></svg>${esc(t('ai.copy'))}</button></div></div>`:''}</div>`;
+ $('#rvStage').hidden=false;$('#rvCtl').hidden=false;rvShowFrame(.8);
+};
+$('#rvPlay').onclick=()=>{if(rv)rvPlay(false).then(()=>rvShowFrame(.8))};
+$('#rvDl').onclick=async()=>{if(!rv)return;const n=$('#rvNote');$('#rvDl').disabled=true;$('#rvPlay').disabled=true;
+ const r=await rvPlay(true);$('#rvDl').disabled=false;$('#rvPlay').disabled=false;
+ if(!r){n.textContent=t('ai.fail');return}
+ save(r.blob,`axia-${rv.name.toLowerCase().replace(/[^a-z0-9]+/g,'-')}-${$('#rvFmt').value.replace(':','x')}.${r.ext}`,n)};
 
 /* Canva via de koppeling van de gebruiker */
 let mcpApi=null;(async()=>{try{mcpApi=await window.claude?.use?.('mcp')}catch(e){}})();
