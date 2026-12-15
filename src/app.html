@@ -262,6 +262,22 @@ select{appearance:none;padding-right:40px;background-image:url("data:image/svg+x
 .scrim{display:none}
 
 /* market intelligence */
+.chat{--s1:light-dark(#257de0,#338ced);--s2:light-dark(#f47230,#e76624);--s3:light-dark(#00b894,#00a888);--s4:light-dark(#f2a600,#d28e05);--s5:light-dark(#ee7fac,#e24d8b);--s6:light-dark(#008a17,#0aac23);--s7:light-dark(#6a4ce2,#9887ef);--s8:light-dark(#ec4647,#eb6263);--s-main:var(--accent);--s-none:#8a9a93}
+.qthread{display:flex;flex-direction:column;gap:18px}
+.qm{display:flex;flex-direction:column;gap:10px}
+.qq{align-self:flex-end;max-width:80%;background:var(--accent);color:var(--on-accent);border-radius:20px 20px 6px 20px;padding:10px 16px;font-weight:500;display:flex;gap:8px;align-items:center}
+.qq svg{width:16px;height:16px}
+.qa{background:var(--deep-2);border-radius:6px 20px 20px 20px;padding:16px 20px;display:flex;flex-direction:column;gap:10px;line-height:1.6;max-width:min(100%,820px)}
+.qa ul{margin:0;padding-left:20px;display:grid;gap:4px}.qa b{color:var(--accent)}
+.qform{display:flex;gap:10px;align-items:flex-end}
+.qform textarea{flex:1;min-height:52px;resize:vertical;border-radius:22px;padding:14px 18px}
+.chart{margin:6px 0 0;background:var(--surface);color:var(--ink);border-radius:var(--r-md);padding:16px 18px;display:grid;gap:10px}
+.chart figcaption{font-weight:600}
+.chart svg{width:100%;height:auto;font:13px Outfit,system-ui,sans-serif}
+.chart .cl{fill:var(--ink)}.chart .cl.own{fill:var(--ax-blue);font-weight:600}.chart .cv{fill:var(--muted);font-variant-numeric:tabular-nums}
+.clg{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--muted)}.clg i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.ctab summary{cursor:pointer;font-size:13px;color:var(--muted)}.ctab table{border-collapse:collapse;font-size:14px;margin-top:6px}.ctab td{border-top:1px solid var(--line);padding:5px 14px 5px 0}
+.chat .chip{font-size:14px;text-align:left}
 .trn{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:14px;color:var(--muted);background:var(--surface-2);border-radius:999px;padding:6px 14px;align-self:flex-start}
 .trn svg{width:16px;height:16px}.trn .lnk{border:0;background:none;padding:0;text-decoration:underline;font-size:14px;cursor:pointer}
 .spin{width:14px;height:14px;border-radius:50%;border:2px solid var(--line);border-top-color:var(--accent);animation:spin .8s linear infinite;display:inline-block}
@@ -523,18 +539,19 @@ select{appearance:none;padding-right:40px;background-image:url("data:image/svg+x
     <div class="vt-wrap"><table class="vt" id="miTbl"></table></div>
     <div class="row"><button class="pill ghost sm" id="miMore"><span></span><span class="dot"><svg class="i"><use href="#i-down"/></svg></span></button></div>
    </div>
-   <div class="mi2">
-    <div class="panel ai">
-     <h2><svg class="i"><use href="#i-spark"/></svg><span data-t="mi.aiT"></span></h2>
-     <p class="sub" data-t="mi.aiS"></p>
-     <div class="row"><button class="pill" id="miAi"><span data-t="mi.aiGo"></span><span class="dot"><svg class="i"><use href="#i-arrow"/></svg></span></button></div>
-     <p class="err" id="miErr"></p>
-     <div class="ins" id="miIns"></div>
-    </div>
-    <div class="panel">
-     <h2 data-t="mi.srcT"></h2><p class="sub" data-t="mi.srcS"></p>
-     <div class="src" id="miSrc"></div>
-    </div>
+   <div class="panel ai chat" id="miChat">
+    <div class="row" style="justify-content:space-between"><h2><svg class="i"><use href="#i-spark"/></svg><span data-t="mi.qT"></span></h2>
+     <div class="row"><button class="pill ghost sm" id="miAi"><span data-t="mi.aiGo"></span><span class="dot"><svg class="i"><use href="#i-spark"/></svg></span></button><button class="ibtn" id="miClear" hidden data-t="mi.qClear"></button></div></div>
+    <p class="sub" data-t="mi.qS"></p>
+    <div class="qthread" id="miThread" aria-live="polite"></div>
+    <div class="chips" id="miSugg"></div>
+    <form class="qform" id="miAsk"><textarea id="miQin" rows="2" data-ph="mi.qPh" aria-label="Vraag"></textarea>
+     <button class="pill" type="submit" id="miQgo"><span data-t="mi.qGo"></span><span class="dot"><svg class="i"><use href="#i-arrow"/></svg></span></button></form>
+    <p class="err" id="miErr"></p>
+   </div>
+   <div class="panel">
+    <h2 data-t="mi.srcT"></h2><p class="sub" data-t="mi.srcS"></p>
+    <div class="src" id="miSrc"></div>
    </div>
    </div>
    <div class="misub" data-mi="ras" id="miRas"></div>
@@ -882,7 +899,7 @@ function apply(){
  $('#pKind').innerHTML=opts(t('kinds'),$('#pKind').value||0);
  $('#pHook').innerHTML=opts(t('hooks'),$('#pHook').value||0);
  $('#vSt').innerHTML=opts(t('vsts'),$('#vSt').value||0);
- renderMods();renderPH();renderMI();renderHub();if(location.hash.startsWith('#market/nieuws'))renderNews();renderChips();renderAdvice();renderFmts();renderTpls();renderThemes();renderFws();renderBrand();renderAxia();renderTabs();renderVO();greet();route();drawAll();renderSlides();
+ renderMods();renderPH();renderMI();renderHub();renderChat();if(location.hash.startsWith('#market/nieuws'))renderNews();renderChips();renderAdvice();renderFmts();renderTpls();renderThemes();renderFws();renderBrand();renderAxia();renderTabs();renderVO();greet();route();drawAll();renderSlides();
 }
 
 function renderMods(){
@@ -932,7 +949,9 @@ function rerenderMI(){
 }
 /* ---------- Market Intelligence: concurrent tomatenaanbod ---------- */
 const MI=/*MI_DATA*/null;
-Object.assign(T.nl,{'nw.trd':'Automatisch vertaald door Claude','nw.showO':'Toon origineel','nw.showT':'Toon vertaling','nw.origL':'Originele taal','nw.trBusy':'Bezig met vertalen…','nw.trErr':'Vertalen lukte niet. Je ziet de originele tekst.','nw.trOff':'Vertalen werkt alleen als je Hey Sem.AI in Claude opent. Je ziet de originele tekst.','nw.t':'Nieuws','nw.s':'Tomaten, telers, kassenbouw en concurrenten. Volledige berichten met bron.','nw.hub':'Volledige berichten over tomaten, telers, kassenbouw en concurrenten.','nw.n':'berichten','nw.q':'Zoek in nieuws','nw.allSrc':'Alle bronnen','nw.all':'Alles','nw.by':'Door','nw.src':'Bron','nw.orig':'Lees bij de bron','nw.via':'Oorspronkelijk bericht','nw.more':'Meer berichten','nw.none':'Geen berichten gevonden.','nw.nf':'Bericht niet gevonden.','nw.min':'min lezen','nw.credit':'Overgenomen van','nw.new':'Nieuw',
+Object.assign(T.nl,{'mi.qT':'Vraag het aan Claude','mi.qS':'Stel een vraag over alle rassen van Axia en concurrenten. Cijfers worden exact berekend; een grafiek verschijnt alleen als die helpt.','mi.qPh':'Bijv. Hoeveel concurrenten hebben HR tegen Fol?','mi.qGo':'Vraag','mi.qClear':'Wis gesprek','mi.qTable':'Toon cijfers','mi.r.na2':'Niet vermeld',
+'mi.qSugg':['Hoeveel rassen per bedrijf hebben HR tegen ToBRFV?','Welke Axia-rassen hebben geen ToBRFV-resistentie?','Hoe verdeelt het snack- en cherrysegment zich over de bedrijven?','Welke concurrentrassen lijken op Macxize XR?'],
+'nw.trd':'Automatisch vertaald door Claude','nw.showO':'Toon origineel','nw.showT':'Toon vertaling','nw.origL':'Originele taal','nw.trBusy':'Bezig met vertalen…','nw.trErr':'Vertalen lukte niet. Je ziet de originele tekst.','nw.trOff':'Vertalen werkt alleen als je Hey Sem.AI in Claude opent. Je ziet de originele tekst.','nw.t':'Nieuws','nw.s':'Tomaten, telers, kassenbouw en concurrenten. Volledige berichten met bron.','nw.hub':'Volledige berichten over tomaten, telers, kassenbouw en concurrenten.','nw.n':'berichten','nw.q':'Zoek in nieuws','nw.allSrc':'Alle bronnen','nw.all':'Alles','nw.by':'Door','nw.src':'Bron','nw.orig':'Lees bij de bron','nw.via':'Oorspronkelijk bericht','nw.more':'Meer berichten','nw.none':'Geen berichten gevonden.','nw.nf':'Bericht niet gevonden.','nw.min':'min lezen','nw.credit':'Overgenomen van','nw.new':'Nieuw',
 ntags:{tomato:'Tomaat',comp:'Concurrenten',grow:'Telers',green:'Kassenbouw',breed:'Veredeling & rassen',market:'Markt'},
 'mi.hubS':'Markt, concurrenten en trends op één plek.','mi.rasT':'Concurrentrassen','mi.hubRas':'Tomatenaanbod van concurrenten, met details en wijzigingen.','mi.open':'Openen','mi.vC':'Overzicht','mi.vX':'Details',
 'mi.c.color':'Kleur','mi.c.shape':'Vorm','mi.c.cult':'Teelt','mi.c.plant':'Groeikracht','mi.c.shelf':'Houdbaarheid','mi.c.harv':'Oogst',
@@ -948,12 +967,14 @@ ntags:{tomato:'Tomaat',comp:'Concurrenten',grow:'Telers',green:'Kassenbouw',bree
 'mi.tbHR':'ToBRFV HR','mi.tbIR':'ToBRFV IR / R','mi.tbNo':'Niet vermeld','mi.n':'rassen','mi.csv':'Download CSV',
 'mi.c.name':'Ras','mi.c.co':'Bedrijf','mi.c.seg':'Segment','mi.c.w':'Vruchtgewicht','mi.c.tb':'ToBRFV','mi.c.hr':'HR','mi.c.ir':'IR',
 'mi.d.type':'Type','mi.d.harvest':'Oogst','mi.d.color':'Kleur','mi.d.cult':'Teelt','mi.d.plant':'Plant','mi.d.code':'Code','mi.d.labels':'Labels','mi.d.res':'Resistenties','mi.d.src':'Bron','mi.d.open':'Bekijk bij concurrent',
-'mi.aiT':'Claude-analyse','mi.aiS':'Wat valt op in het aanbod en de wijzigingen?','mi.aiGo':'Analyseer',
+'mi.aiT':'Claude-analyse','mi.aiS':'Wat valt op in het aanbod en de wijzigingen?','mi.aiGo':'Maak Claude-analyse',
 'mi.srcT':'Bronnen','mi.srcS':'Openbare rassenlijsten. Niet elk bedrijf noemt alle details.','mi.stale':'vorige meting gebruikt','mi.none':'Niet gevonden',
 'mi.noDetail':'Resistenties niet vermeld in de lijst.',
 segs:{snack:'Snack & cherry',cocktail:'Cocktail',truss:'Tros',plum:'Pruim',beef:'Vlees',round:'Rond los',rootstock:'Onderstam',other:'Overig'},
 fields:{segment:'segment',type:'type',harvest:'oogst',fruit_weight:'vruchtgewicht',color:'kleur',cultivation:'teelt',hr:'HR',ir:'IR',res:'resistenties',tobrfv:'ToBRFV',labels:'labels',new:'nieuw-label',tagline:'omschrijving',code:'code'}});
-Object.assign(T.en,{'nw.trd':'Automatically translated by Claude','nw.showO':'Show original','nw.showT':'Show translation','nw.origL':'Original language','nw.trBusy':'Translating…','nw.trErr':'Translation failed. You are seeing the original text.','nw.trOff':'Translation only works when you open Hey Sem.AI in Claude. You are seeing the original text.','nw.t':'News','nw.s':'Tomatoes, growers, greenhouse building and competitors. Full articles with source.','nw.hub':'Full articles on tomatoes, growers, greenhouse building and competitors.','nw.n':'articles','nw.q':'Search news','nw.allSrc':'All sources','nw.all':'All','nw.by':'By','nw.src':'Source','nw.orig':'Read at source','nw.via':'Original article','nw.more':'More articles','nw.none':'No articles found.','nw.nf':'Article not found.','nw.min':'min read','nw.credit':'Taken from','nw.new':'New',
+Object.assign(T.en,{'mi.qT':'Ask Claude','mi.qS':'Ask anything about all Axia and competitor varieties. Numbers are computed exactly; a chart appears only when it helps.','mi.qPh':'E.g. How many competitors have HR to Fol?','mi.qGo':'Ask','mi.qClear':'Clear chat','mi.qTable':'Show numbers','mi.r.na2':'Not stated',
+'mi.qSugg':['How many varieties per company have HR to ToBRFV?','Which Axia varieties have no ToBRFV resistance?','How is the snack and cherry segment split across companies?','Which competitor varieties are similar to Macxize XR?'],
+'nw.trd':'Automatically translated by Claude','nw.showO':'Show original','nw.showT':'Show translation','nw.origL':'Original language','nw.trBusy':'Translating…','nw.trErr':'Translation failed. You are seeing the original text.','nw.trOff':'Translation only works when you open Hey Sem.AI in Claude. You are seeing the original text.','nw.t':'News','nw.s':'Tomatoes, growers, greenhouse building and competitors. Full articles with source.','nw.hub':'Full articles on tomatoes, growers, greenhouse building and competitors.','nw.n':'articles','nw.q':'Search news','nw.allSrc':'All sources','nw.all':'All','nw.by':'By','nw.src':'Source','nw.orig':'Read at source','nw.via':'Original article','nw.more':'More articles','nw.none':'No articles found.','nw.nf':'Article not found.','nw.min':'min read','nw.credit':'Taken from','nw.new':'New',
 ntags:{tomato:'Tomato',comp:'Competitors',grow:'Growers',green:'Greenhouse building',breed:'Breeding & varieties',market:'Market'},
 'mi.hubS':'Market, competitors and trends in one place.','mi.rasT':'Competitor varieties','mi.hubRas':'Competitors’ tomato offering, with details and changes.','mi.open':'Open','mi.vC':'Overview','mi.vX':'Details',
 'mi.c.color':'Colour','mi.c.shape':'Shape','mi.c.cult':'Cultivation','mi.c.plant':'Vigour','mi.c.shelf':'Shelf life','mi.c.harv':'Harvest',
@@ -969,7 +990,7 @@ ntags:{tomato:'Tomato',comp:'Competitors',grow:'Growers',green:'Greenhouse build
 'mi.tbHR':'ToBRFV HR','mi.tbIR':'ToBRFV IR / R','mi.tbNo':'Not stated','mi.n':'varieties','mi.csv':'Download CSV',
 'mi.c.name':'Variety','mi.c.co':'Company','mi.c.seg':'Segment','mi.c.w':'Fruit weight','mi.c.tb':'ToBRFV','mi.c.hr':'HR','mi.c.ir':'IR',
 'mi.d.type':'Type','mi.d.harvest':'Harvest','mi.d.color':'Colour','mi.d.cult':'Cultivation','mi.d.plant':'Plant','mi.d.code':'Code','mi.d.labels':'Labels','mi.d.res':'Resistances','mi.d.src':'Source','mi.d.open':'View at competitor',
-'mi.aiT':'Claude analysis','mi.aiS':'What stands out in the offering and the changes?','mi.aiGo':'Analyse',
+'mi.aiT':'Claude analysis','mi.aiS':'What stands out in the offering and the changes?','mi.aiGo':'Run Claude analysis',
 'mi.srcT':'Sources','mi.srcS':'Public variety lists. Not every company lists every detail.','mi.stale':'previous measurement used','mi.none':'Not found',
 'mi.noDetail':'Resistances not stated in the list.',
 segs:{snack:'Snack & cherry',cocktail:'Cocktail',truss:'Truss',plum:'Plum',beef:'Beef',round:'Round loose',rootstock:'Rootstock',other:'Other'},
@@ -1099,20 +1120,150 @@ $('#miCsv').onclick=async()=>{
  const csv='﻿'+cols.join(';')+'\n'+miRows().map(v=>cols.map(c=>q(c==='company'?coName(v.company):c==='segment'?segName(v.segment):c==='fruit_weight'?fmtW(v[c]):['type','harvest','color','cultivation','tagline'].includes(c)?tx(v[c]):c==='labels'?(v.labels||[]).map(tx):v[c])).join(';')).join('\n');
  save(new Blob([csv],{type:'text/csv'}),`tomaat-concurrenten-${MI.date}.csv`,$('#miNote'));
 };
-$('#miAi').onclick=async()=>{
- const out=$('#miIns'),L=lastLog();
- const rows=MI.varieties.map(v=>[(isOwn(v.company)?'AXIA (own) ':'')+coName(v.company),v.name,v.segment,v.fruit_weight||'',v.tobrfv||'',v.new?'NEW':'',(v.tagline||'').slice(0,90)].join(' | ')).join('\n');
- const prompt=`You are a market analyst for Axia Vegetable Seeds, a Dutch tomato seed breeder (greenhouse, NW Europe; known for ToBRFV-resistant XR varieties and the Flavorax flavour range).
-Below is the public tomato variety offering of Axia and its competitors (company | variety | segment | fruit weight | ToBRFV resistance level, empty = not stated | flag | description), measured ${MI.date}.
-${rows}
-${L?`CHANGES since ${L.since}:\n${L.events.map(e=>`${e.kind}: ${coName(e.company)} ${e.name}${e.fields?' ('+e.fields.map(f=>f.field).join(', ')+')':''}`).join('\n')}`:'No earlier measurement yet.'}
-Rows marked AXIA (own) are Axia's own range; compare them with the competitors. Give 4 to 6 short, concrete insights that matter for Axia, including where Axia has gaps or a lead per segment and weight class: where competitors are strong, gaps, ToBRFV coverage per segment, new introductions, notable changes. Use only this data, never invent facts. Note that "not stated" does not mean "absent".
-LANGUAGE: ${lang==='nl'?'Dutch':'English'}. Titles max 6 words, text max 2 sentences. No em dashes.
-Return JSON: {"insights":[{"title":"...","text":"..."}]}`;
- const r=await ask(prompt,$('#miAi'),out,$('#miErr'));
- if(r)out.innerHTML=(r.insights||[]).map(i=>`<div><b>${esc(i.title)}</b><p>${esc(i.text)}</p></div>`).join('');
-};
-
+/* ---------- Vraag het Claude: vragen over alle rassen ---------- */
+// Stap 1: Claude maakt een rekenplan. Stap 2: Hey Sem.AI rekent exact. Stap 3: Claude schrijft het antwoord met die cijfers.
+let chat=store.get('mi.chat',[]),chatBusy=false;
+const W_CLASSES=[[0,15,'< 15 g'],[15,30,'15–30 g'],[30,60,'30–60 g'],[60,120,'60–120 g'],[120,200,'120–200 g'],[200,1e9,'> 200 g']];
+const resCodes=v=>[...(v.hr||[]).map(c=>[c,'HR']),...(v.ir||[]).map(c=>[c,'IR']),...(v.res||[]).map(c=>[c,'R'])];
+const codeOf=c=>String(c).split(':')[0].trim().toLowerCase();
+function fMatch(v,f){
+ if(!f)return true;
+ const has=(arr,x)=>!arr||!arr.length||arr.includes(x);
+ if(!has(f.company,v.company))return false;
+ if(!has(f.segment,v.segment))return false;
+ if(f.own!=null&&f.own!==isOwn(v.company))return false;
+ if(f.tobrfv&&f.tobrfv.length&&!f.tobrfv.includes(v.tobrfv||'none'))return false;
+ if(f.new!=null&&!!v.new!==f.new)return false;
+ const w=wMid(v.fruit_weight);
+ if(f.weight_min!=null&&(w==null||w<f.weight_min))return false;
+ if(f.weight_max!=null&&(w==null||w>f.weight_max))return false;
+ if(f.color&&f.color.length&&!f.color.some(c=>[v.color,tx(v.color)].some(x=>x&&x.toLowerCase().includes(String(c).toLowerCase()))))return false;
+ if(f.label&&f.label.length&&!f.label.some(l=>(v.labels||[]).some(x=>x.toLowerCase().includes(String(l).toLowerCase()))))return false;
+ if(f.name&&f.name.length&&!f.name.some(n=>v.name.toLowerCase().includes(String(n).toLowerCase())))return false;
+ if(f.text&&f.text.length){const blob=[v.tagline,v.description,v.type,...(v.traits||[]),...Object.values(v.specs||{})].map(x=>(x||'')+' '+tx(x||'')).join(' ').toLowerCase();if(!f.text.some(x=>blob.includes(String(x).toLowerCase())))return false}
+ for(const r of f.resistance||[]){const rc=resCodes(v);if(!rc.some(([c,l])=>codeOf(c)===String(r.code).toLowerCase()&&(!r.level||r.level==='any'||r.level===l)))return false}
+ return true;
+}
+function gKeys(v,g){
+ switch(g){
+  case 'company':return [v.company];case 'segment':return [v.segment];case 'own':return [isOwn(v.company)?'own':'comp'];
+  case 'tobrfv':return [v.tobrfv||'none'];case 'color':return [tx(v.color)||'–'];
+  case 'label':return (v.labels||[]).length?v.labels:['–'];
+  case 'resistance':{const k=[...new Set(resCodes(v).map(([c])=>String(c).split(':')[0].trim()))];return k.length?k:['–']}
+  case 'weight_class':{const w=wMid(v.fruit_weight);const c=W_CLASSES.find(([a,b])=>w!=null&&w>=a&&w<b);return [c?c[2]:'–']}
+  default:return ['all'];
+ }
+}
+function gLabel(g,k){
+ if(g==='company')return coName(k);if(g==='segment')return segName(k);
+ if(g==='own')return k==='own'?'Axia':t('mi.sC');
+ if(g==='tobrfv')return k==='none'?t('mi.tbNo'):'ToBRFV '+k;
+ if(k==='–')return t('mi.r.na2');
+ return k;
+}
+const ORDER={segment:SEG_ORDER,weight_class:W_CLASSES.map(c=>c[2]).concat('–'),tobrfv:['HR','IR','R','none']};
+function runQuery(q){
+ const V=MI.varieties.filter(v=>fMatch(v,q.base)),M=V.filter(v=>fMatch(v,q.match));
+ const g=q.group_by||'none',sp=q.split_by&&q.split_by!=='none'?q.split_by:null,metric=q.metric||'count';
+ const G=new Map();
+ const add=(k,v,matched)=>{if(!G.has(k))G.set(k,{key:k,base:0,match:0,w:[],split:new Map(),names:[]});const o=G.get(k);o.base++;if(matched){o.match++;const w=wMid(v.fruit_weight);if(w!=null)o.w.push(w);o.names.push(v.name);if(sp)for(const s2 of gKeys(v,sp))o.split.set(s2,(o.split.get(s2)||0)+1)}};
+ for(const v of V){const m=M.includes(v);for(const k of gKeys(v,g))add(k,v,m)}
+ let groups=[...G.values()].map(o=>({key:o.key,label:gLabel(g,o.key),base:o.base,match:o.match,
+   value:metric==='share'?(o.base?Math.round(1000*o.match/o.base)/10:0):metric==='avg_weight'?(o.w.length?Math.round(o.w.reduce((a,b)=>a+b,0)/o.w.length):null):o.match,
+   split:sp?[...o.split.entries()].sort((a,b)=>ORDER[sp]?ORDER[sp].indexOf(a[0])-ORDER[sp].indexOf(b[0]):b[1]-a[1]).map(([k,n])=>({key:k,label:gLabel(sp,k),value:n})):null,own:g==='company'&&isOwn(o.key),names:o.names.slice(0,40)}));
+ if(metric!=='share')groups=groups.filter(x=>x.match>0||g==='none');
+ const ord=ORDER[g];
+ groups.sort(ord?(a,b)=>ord.indexOf(a.key)-ord.indexOf(b.key):(a,b)=>(b.value??-1)-(a.value??-1)||a.label.localeCompare(b.label));
+ return {id:q.id,group_by:g,split_by:sp,metric,total_base:V.length,total_match:M.length,
+  groups,list:metric==='list'||g==='none'?M.slice(0,80).map(v=>`${coName(v.company)}: ${v.name}${v.fruit_weight?' ('+fmtW(v.fruit_weight)+')':''}${v.tobrfv?' ToBRFV '+v.tobrfv:''}`):null};
+}
+function dataRows(){
+ return MI.varieties.map(v=>[v.id,(isOwn(v.company)?'AXIA(own) ':'')+coName(v.company),v.name,v.segment,fmtW(v.fruit_weight)||'',tx(v.color)||'',v.tobrfv||'-',(v.hr||[]).join('/'),(v.ir||[]).join('/'),(v.res||[]).join('/'),(v.labels||[]).join('/'),v.new?'NEW':'',(tx(v.tagline)||'').slice(0,80)].join('|')).join('\n');
+}
+function vocab(){
+ const V=MI.varieties,u=a=>[...new Set(a.filter(Boolean))];
+ return `companies (id=name): ${MI.competitors.filter(c=>V.some(v=>v.company===c.id)).map(c=>c.id+'='+c.name+(c.own?' (Axia, own)':'')).join(', ')}
+segments: ${SEG_ORDER.join(', ')}
+tobrfv values: HR, IR, R, none (none = not stated)
+resistance codes: ${u(V.flatMap(v=>resCodes(v).map(([c])=>String(c).split(':')[0].trim()))).join(', ')}
+colors: ${u(V.map(v=>tx(v.color))).join(', ')}
+labels: ${u(V.flatMap(v=>v.labels||[])).join(', ')}
+measurements: ${MI.dates.length} (${MI.dates.join(', ')})`;
+}
+const PLAN_JSON=`{"queries":[{"id":"q1","base":{FILTER},"match":{FILTER}|null,"group_by":"none|company|segment|tobrfv|color|label|resistance|weight_class|own","split_by":"none|company|segment|tobrfv|own|weight_class","metric":"count|share|avg_weight|list"}],"chart":{"query":"q1","type":"bar|stacked|none","title":"short title"}}`;
+const FILTER_DOC=`FILTER keys (all optional): company:[ids], segment:[keys], own:true|false (true = Axia), tobrfv:["HR","IR","R","none"], resistance:[{"code":"Fol","level":"HR|IR|any"}], color:[text], label:[text], name:[text], text:[words in descriptions/traits], new:true, weight_min:number, weight_max:number (grams).
+base = the population; match = the condition. count = number matching per group; share = % of base matching per group; avg_weight = average fruit weight of matches; list = the matching varieties.`;
+const history=()=>chat.slice(-3).map(m=>`Q: ${m.q}\nA: ${(m.a||'').slice(0,600)}`).join('\n');
+async function askChat(question,isAnalysis){
+ if(chatBusy)return;const err=$('#miErr');err.textContent='';
+ if(!sample){err.textContent=t('ai.off');return}
+ chatBusy=true;const msg={q:question,a:null,ts:Date.now(),analysis:!!isAnalysis};chat.push(msg);renderChat();
+ try{
+  let results=[],chartSpec=null;
+  if(!isAnalysis){
+   const plan=await sample.json(`You plan exact data queries over a tomato variety database for Axia Vegetable Seeds (Dutch tomato breeder). The app executes your plan exactly; you never count yourself.
+DATA VOCABULARY
+${vocab()}
+${FILTER_DOC}
+EARLIER CONVERSATION
+${history()||'(none)'}
+QUESTION: ${question}
+Plan 0 to 3 queries that give the exact numbers or lists needed. Use none when the question needs no counting (e.g. describe one variety). Add a chart only when a comparison of numbers across groups really helps answer this question (at least 2 groups); use "stacked" only with split_by. A line chart is impossible with ${MI.dates.length} measurement(s). Chart title in ${lang==='nl'?'Dutch':'English'}, max 8 words.
+Return JSON: ${PLAN_JSON}`,{cache:false});
+   results=(plan?.queries||[]).slice(0,3).map(q=>{try{return runQuery(q)}catch(e){return null}}).filter(Boolean);
+   const c=plan?.chart;if(c&&c.type&&c.type!=='none'){const r=results.find(x=>x.id===c.query);if(r&&r.groups.length>=2&&r.metric!=='list')chartSpec={type:c.type==='stacked'&&r.split_by?'stacked':'bar',title:c.title||'',id:r.id}}
+  }
+  const res=results.map(r=>({id:r.id,group_by:r.group_by,split_by:r.split_by,metric:r.metric,total_base:r.total_base,total_match:r.total_match,groups:r.groups.map(g=>({label:g.label,value:g.value,matches:g.match,base:g.base,split:g.split?.map(s=>s.label+': '+s.value).join(', '),examples:g.names.slice(0,12).join(', ')})),list:r.list}));
+  const ans=await sample.json(`You are Hey Sem.AI, a market analyst for Axia Vegetable Seeds (Dutch tomato seed breeder; XR = Axia's ToBRFV-resistant varieties, Flavorax = flavour range). Answer questions about the public tomato variety offering of Axia and its competitors, measured ${MI.date}.
+DATA (id|company|variety|segment|fruit weight|colour|ToBRFV|HR|IR|other resistances|labels|new|description):
+${dataRows()}
+${res.length?`EXACT RESULTS computed by the app (use these numbers, do not recount):\n${JSON.stringify(res)}`:''}
+EARLIER CONVERSATION
+${history()||'(none)'}
+${isAnalysis?`TASK: give 4 to 6 short, concrete insights that matter for Axia: where competitors are strong, where Axia has gaps or a lead per segment and weight class, ToBRFV coverage, new introductions.`:`QUESTION: ${question}`}
+RULES: answer in ${lang==='nl'?'Dutch':'English'}. Lead with the direct answer in one or two sentences, then at most 6 short bullets ("- ") if useful. Use **bold** for key numbers or names. Use only this data, never invent facts; "not stated" (ToBRFV none, empty fields) means the source does not mention it, not that it is absent, so say so when relevant. Use the computed numbers exactly. No em dashes. ${chartSpec?'A chart of the computed result is shown below your answer; do not describe it bar by bar.':''}
+Return JSON: {"answer":"..."}`,{cache:false});
+  msg.a=ans?.answer||t('ai.fail');
+  if(chartSpec){const r=results.find(x=>x.id===chartSpec.id);msg.chart={...chartSpec,order:ORDER[r.split_by]?ORDER[r.split_by].map(k=>gLabel(r.split_by,k)):null,metric:r.metric,split_by:r.split_by,group_by:r.group_by,groups:r.groups.map(g=>({label:g.label,value:g.value,own:g.own,split:g.split}))}}
+ }catch(e){chat.pop();err.textContent=e?.code==='cancelled'?'':errMsg(e)}
+ chatBusy=false;chat=chat.slice(-15);store.set('mi.chat',chat);renderChat();
+}
+const SERIES=['--s1','--s2','--s3','--s4','--s5','--s6','--s7','--s8'];
+function chartSvg(c){
+ const fmt=v=>v==null?'–':c.metric==='share'?v+'%':c.metric==='avg_weight'?v+' g':nf(v);
+ const G=c.groups.slice(0,16),rowH=34,labW=150,W=640,valW=56,plotW=W-labW-valW;
+ const tot=g=>c.split?(g.split||[]).reduce((a,b)=>a+b.value,0):(g.value||0);
+ const mx=Math.max(1,...G.map(tot));
+ const keys=c.type==='stacked'?[...new Set(G.flatMap(g=>(g.split||[]).map(s=>s.label)))].sort((a,b)=>c.order?c.order.indexOf(a)-c.order.indexOf(b):0):[];
+ const col=k=>{const i=keys.indexOf(k);return (/niet vermeld|not stated|–/i.test(k))?'var(--s-none)':`var(${SERIES[i%8]})`};
+ const H=G.length*rowH+8;
+ let body='';
+ G.forEach((g,i)=>{const y=i*rowH+4,lab=esc(g.label);
+  body+=`<text x="${labW-10}" y="${y+rowH/2}" class="cl${g.own?' own':''}" text-anchor="end" dominant-baseline="middle">${lab}</text>`;
+  if(c.type==='stacked'){let x=labW;for(const s of g.split||[]){const w=Math.max(0,plotW*s.value/mx-2);body+=`<rect x="${x}" y="${y+7}" width="${w}" height="${rowH-14}" rx="4" fill="${col(s.label)}"><title>${lab} · ${esc(s.label)}: ${fmt(s.value)}</title></rect>`;x+=w+2}}
+  else{const w=Math.max(2,plotW*(g.value||0)/mx);body+=`<rect x="${labW}" y="${y+7}" width="${w}" height="${rowH-14}" rx="4" fill="${g.own?'var(--ax-blue)':'var(--s-main)'}"><title>${lab}: ${fmt(g.value)}</title></rect>`}
+  body+=`<text x="${labW+plotW*tot(g)/mx+8}" y="${y+rowH/2}" class="cv" dominant-baseline="middle">${fmt(c.type==='stacked'&&c.metric==='count'?tot(g):g.value)}</text>`;
+ });
+ const legend=keys.length>1?`<div class="clg">${keys.map(k=>`<span><i style="background:${col(k)}"></i>${esc(k)}</span>`).join('')}</div>`:'';
+ const table=`<details class="ctab"><summary>${esc(t('mi.qTable'))}</summary><table><tbody>${G.map(g=>`<tr><td>${esc(g.label)}</td><td>${c.type==='stacked'?(g.split||[]).map(s=>`${esc(s.label)}: ${fmt(s.value)}`).join(' · '):fmt(g.value)}</td></tr>`).join('')}</tbody></table></details>`;
+ return `<figure class="chart"><figcaption>${esc(c.title)}</figcaption>${legend}<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(c.title)}">${body}</svg>${table}</figure>`;
+}
+const mdl=s=>{const lines=esc(s).split('\n');let h='',ul=false;for(const l of lines){const b=l.replace(/\*\*([^*]+)\*\*/g,'<b>$1</b>');if(/^\s*[-•]\s+/.test(l)){if(!ul){h+='<ul>';ul=true}h+=`<li>${b.replace(/^\s*[-•]\s+/,'')}</li>`}else{if(ul){h+='</ul>';ul=false}if(b.trim())h+=`<p>${b}</p>`}}return h+(ul?'</ul>':'')};
+function renderChat(){
+ const th=$('#miThread');
+ th.innerHTML=chat.map(m=>`<div class="qm"><div class="qq">${m.analysis?`<svg class="i"><use href="#i-spark"/></svg>`:''}${esc(m.analysis?t('mi.aiGo'):m.q)}</div>
+  <div class="qa">${m.a==null?`<div class="busy"><i></i>${esc(t('ai.busy'))}</div>`:mdl(m.a)+(m.chart?chartSvg(m.chart):'')}</div></div>`).join('');
+ $('#miClear').hidden=!chat.length;
+ const sug=t('mi.qSugg');
+ $('#miSugg').innerHTML=chat.length?'':sug.map(x=>`<button class="chip" type="button" data-sq="${esc(x)}">${esc(x)}</button>`).join('');
+ $('#miQgo').disabled=chatBusy;$('#miAi').disabled=chatBusy;
+ if(chat.length&&chat[chat.length-1].a==null)th.lastElementChild?.scrollIntoView({behavior:'smooth',block:'nearest'});
+}
+$('#miAsk').addEventListener('submit',e=>{e.preventDefault();const q=$('#miQin').value.trim();if(!q)return;$('#miQin').value='';askChat(q)});
+$('#miQin').addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();$('#miAsk').requestSubmit()}});
+$('#miSugg').addEventListener('click',e=>{const b=e.target.closest('[data-sq]');if(b)askChat(b.dataset.sq)});
+$('#miAi').onclick=()=>askChat(t('mi.aiGo'),true);
+$('#miClear').onclick=()=>{chat=[];store.set('mi.chat',chat);renderChat()};
 
 /* ---------- Market Intelligence: nieuws ---------- */
 const NEWS=/*NEWS_DATA*/null;
