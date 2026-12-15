@@ -52,6 +52,86 @@
       "list": "https://www.nvwa.nl/actueel",
       "link": "https://www\\.nvwa\\.nl/actueel/nieuws/\\d{4}/\\d{2}/\\d{2}/[a-z0-9-]+",
       "lang": "nl"
+    },
+    {
+      "id": "og",
+      "name": "Onder Glas",
+      "kind": "media",
+      "list": "https://www.onderglas.nl/",
+      "link": "https://www\\.onderglas\\.nl/[a-z0-9]+(?:-[a-z0-9]+){3,}/",
+      "lang": "nl"
+    },
+    {
+      "id": "gfa",
+      "name": "GFactueel",
+      "kind": "media",
+      "list": "https://www.gfactueel.nl/glas/",
+      "link": "https://www\\.gfactueel\\.nl/[a-z0-9]+(?:-[a-z0-9]+){2,}/",
+      "lang": "nl"
+    },
+    {
+      "id": "gtn",
+      "name": "Glastuinbouw Nederland",
+      "kind": "media",
+      "list": "https://www.glastuinbouwnederland.nl/nieuws/",
+      "link": "https://www\\.glastuinbouwnederland\\.nl/nieuws/[a-z0-9]+(?:-[a-z0-9]+){2,}/",
+      "lang": "nl"
+    },
+    {
+      "id": "kae",
+      "name": "Kas als Energiebron",
+      "kind": "media",
+      "list": "https://www.kasalsenergiebron.nl/nieuws/",
+      "link": "https://www\\.kasalsenergiebron\\.nl/nieuws/[a-z0-9]+(?:-[a-z0-9]+){2,}/",
+      "lang": "nl"
+    },
+    {
+      "id": "hd",
+      "name": "HortiDaily",
+      "kind": "media",
+      "strict": true,
+      "list": "https://www.hortidaily.com/",
+      "link": "https://www\\.hortidaily\\.com/article/\\d+/[^)\\s\\\"#?]+",
+      "full_page": true,
+      "lang": "en"
+    },
+    {
+      "id": "fp",
+      "name": "FreshPlaza",
+      "kind": "media",
+      "strict": true,
+      "list": "https://www.freshplaza.com/",
+      "link": "https://www\\.freshplaza\\.com/(?:europe/)?article/\\d+/[^)\\s\\\"#?]+",
+      "full_page": true,
+      "lang": "en"
+    },
+    {
+      "id": "eppo",
+      "name": "EPPO",
+      "kind": "media",
+      "strict": true,
+      "list": "https://gd.eppo.int/reporting/",
+      "latest": "https://gd\\.eppo\\.int/reporting/Rse-\\d{4}-\\d{2}",
+      "link": "https://gd\\.eppo\\.int/reporting/article-\\d+",
+      "h2_title": true,
+      "only_tomato": true,
+      "lang": "en"
+    },
+    {
+      "id": "plantum",
+      "name": "Plantum",
+      "kind": "seed",
+      "list": "https://www.plantum.nl/nieuws/",
+      "link": "https://www\\.plantum\\.nl/(?:algemeen|nieuws|themas|politiek|groenten|tuinbouw)/[a-z0-9-]+/",
+      "lang": "nl"
+    },
+    {
+      "id": "es",
+      "name": "Euroseeds",
+      "kind": "seed",
+      "list": "https://euroseeds.eu/news/",
+      "link": "https://euroseeds\\.eu/news/[a-z0-9-]+/",
+      "lang": "en"
     }
   ]
 }

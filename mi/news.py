@@ -54,6 +54,12 @@ K_OTHER = W("zeegras", "seagrass", "cannabis", "amaryllis", "paprika", "komkomme
 K_FLOWER = W("bloem", "bloemen", "sierteelt", "potplant", "kamerplant", "perkplant", "snijbloem", "rozen", "\\broos\\b", "tulp",
               "chrysant", "orchidee", "amaryllis", "boomkwekerij", "flower", "flowers", "floricult", "ornamental", "dutch flower group",
               "royal floraholland", "floraholland", "bollen", "lelie", "gerbera", "anthurium", "phalaenopsis")
+K_SEED = W("ngt", "nieuwe genomische", "new genomic", "genomic techniques", "genoombewerk", "crispr", "kwekersrecht",
+           "plant variety", "variety protection", "\\bpvr", "octrooi", "patent", "upov", "veredel", "plant breed",
+           "breeding", "breeders", "zaad", "zaden", "seed", "fytosanit", "phytosanit", "quarantaine", "quarantine",
+           "plantgezondheid", "plant health", "tobrfv", "tomat")
+K_SEED_BAD = W("vacature", "vacancy", "cursus", "opleiding", "bereikbaar", "parade", "jubileum", "anniversary",
+               "aardappel", "potato", "akkerbouw", "granen", "cereal", "maize", "\\bmais", "rassenlijst", "gras", "bieten")
 BAD_TITLE = re.compile(r"^(promotional|advertorial|sponsored|uit de oude doos|gespot:|de 10 van )", re.I)
 BAD_URL = re.compile(r"/(tuinbouwmarktplaats|video|luister-terug|hortibiz-newsradio|themapodcast|greenhouse-10)/")
 
@@ -69,6 +75,11 @@ def relevant(title, text, src):
         return False
     if len(K_FLOWER.findall(b)) >= 2 and len(K_TOMATO.findall(b)) < 2:
         return False
+    if src.get("kind") == "seed":          # zaadsector (Plantum, Euroseeds): beleid rond veredeling en zaad
+        return bool(K_SEED.search(t)) and not K_SEED_BAD.search(t)
+    if src.get("strict"):                  # brede vakbladen: alleen echt over tomaat of zaadbedrijven
+        return bool(K_TOMATO.search(t)) or len(K_TOMATO.findall(b)) >= 3 or \
+            (bool(K_COMP.search(t)) and (K_ORG.search(t) or K_BREED.search(t)))
     if src.get("kind") == "sector":        # vaksite voor tomatentelers: ruimer
         return any(k.search(t) for k in (K_TOMATO, K_GREEN, K_GROWER, K_COMP, K_ORG, K_BREED)) or \
             len(K_TOMATO.findall(b)) + len(K_GREEN.findall(b)) + len(K_GROWER.findall(b)) >= 3
@@ -85,6 +96,10 @@ def relevant(title, text, src):
 def prefilter(title, src, url=""):
     if BAD_URL.search(url) or BAD_TITLE.search(title or ""):
         return False
+    if src.get("kind") == "seed":
+        return not title or (bool(K_SEED.search(title)) and not K_SEED_BAD.search(title))
+    if src.get("strict"):
+        return not title or any(k.search(title) for k in (K_TOMATO, K_COMP))
     if not title or src.get("kind") == "sector":
         return True
     return src.get("kind") == "competitor" or src["id"] == "tn" or any(k.search(title) for k in
@@ -161,6 +176,9 @@ def get_image(url):
 # ---------------------------------------------------------------- lijst
 def list_links(src):
     md = track.fetch(src["list"])
+    if src.get("latest"):                  # index met periodieke rapporten: neem het nieuwste
+        reps = sorted(set(re.findall(src["latest"], md)))
+        md = track.fetch(reps[-1]) if reps else ""
     rx = re.compile(src["link"])
     found = {}
     for m in re.finditer(r"\]\((" + src["link"] + r")[^)]*\)", md):
@@ -192,9 +210,11 @@ def md_inline(s):
 def parse_article(md, src, url):
     lines = md.split("\n")
     ti = next((i for i, l in enumerate(lines) if l.startswith("# ")), None)
+    if ti is None and src.get("h2_title"):
+        ti = next((i for i, l in enumerate(lines) if l.startswith("## ")), None)
     if ti is None:
         return None
-    title = track.clean(lines[ti][2:])
+    title = track.clean(lines[ti].lstrip("#").strip())
     head = "\n".join(lines[max(0, ti - 6):ti + 12])
     date = None
     for rx in (r"Publicatiedatum:\s*\n+([^\n]+)", r"Geplaatst op ([^\n]+)", r"\*\*[^*]+\*\* \\?- (\d{2}-\d{2}-\d{4})",
@@ -311,6 +331,8 @@ def main():
             art = parse_article(md, src, url) if md else None
             if not art:
                 continue
+            if src.get("only_tomato") and not K_TOMATO.search(art["title"]):
+                art["blocks"] = [b for b in art["blocks"] if b.get("t") == "p" and K_TOMATO.search(b["x"])]
             text = " ".join(b.get("x", "") for b in art["blocks"])
             via = None
             if src.get("follow_more") and art["more"] and len(text.split()) < 150:
