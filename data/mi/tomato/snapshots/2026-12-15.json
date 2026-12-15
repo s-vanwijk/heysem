@@ -39,9 +39,9 @@
   },
   {
    "id": "drt",
-   "count": 0,
-   "ok": false,
-   "note": "Geen openbare NL-rassenlijst gevonden"
+   "count": 28,
+   "ok": true,
+   "source": "https://www.vegetables.bayer.com/nl/nl-nl/producten/tomaat.html"
   }
  ],
  "varieties": [
@@ -1922,6 +1922,1179 @@
    "specs": {
     "Snoeiadvies": "12 - 14 vruchten per tros",
     "Toepassingen": "Oven, Pasta, Salad, Snacks"
+   }
+  },
+  {
+   "id": "drt:admiro",
+   "company": "drt",
+   "name": "Admiro",
+   "url": "https://www.vegetables.bayer.com/nl/nl-nl/producten/tomaat/details.html/tomato_admiro_netherlands_deruiter_all_high-tech_glasshouse_all.html",
+   "segment": "beef",
+   "tagline": "Admiro: de vormvaste allrounder onder de vleestomaten. Admiro is de ideale optie voor de teler die wil inspelen op de wensen van de keten. Admiro is in België al jaren een vertrouwde allrounder in het fijne vleestomaatsegment. Admiro combineert een hoge totaalproductie met een uniforme sortering, een zeer goede houdbaarheid en een goede vruchtvorm. Daarnaast is Admiro bijzonder arbeidsvriendelijk, dankzij zijn open en korte gewas. Zeer geschikt dus voor doorteelt en korte teelt.",
+   "fruit_weight": "135-145 gram",
+   "color": "Rood",
+   "cultivation": "Netherlands / Alle / Glastuinbouw / Alle",
+   "traits": [
+    "Uniforme kleuring",
+    "Mooie, constante vruchtvorm",
+    "Houdbaarheid",
+    "Open, kort gewas"
+   ],
+   "labels": [
+    "De Ruiter"
+   ],
+   "new": true,
+   "specs": {
+    "Vruchtvorm": "Rond",
+    "Grootte": "Groot",
+    "Kroonloos": "Nee",
+    "Voordelen": "Vormvaste allrounder; Arbeidsvriendelijk (open gewas); Hoge potentiele totaalproductie; Geschikt voor doorteelt en korte teelt"
+   }
+  },
+  {
+   "id": "drt:dr0607tc",
+   "company": "drt",
+   "name": "DR0607TC",
+   "url": "https://www.vegetables.bayer.com/nl/nl-nl/producten/tomaat/details.html/tomato_dr0607tc_netherlands_deruiter_all_high-tech_glasshouse_all.html",
+   "segment": "snack",
+   "tagline": "DR0607TC is een kleine cherrytomaat, die in de glastuinbouw zeer gewaardeerd wordt door de hele keten. DR0607TC biedt de balans tussen opbrengst, smaak, houdbaarheid en een mooie presentatie. De tomaten hebben een mooie rode kleur en goede smaak. Bovendien is de kwaliteit van de groene delen zeer goed.",
+   "fruit_weight": "10-20 gram",
+   "color": "Rood",
+   "cultivation": "Netherlands / Alle / Glastuinbouw / Alle",
+   "hr": [
+    "ToMV:0-2",
+    "ToTV",
+    "Fol:0,1",
+    "Pf:A-E",
+    "Va:0",
+    "Vd:0"
+   ],
+   "ir": [
+    "Ma",
+    "Mi",
+    "Mj"
+   ],
+   "traits": [
+    "Uitstekende smaak",
+    "Prachtige, rode en glanzende vruchten",
+    "Zeer generatief karakter met een krachtig, open gewas",
+    "Zeer goede houdbaarheid",
+    "Geschikt voor losse oogst en tros"
+   ],
+   "labels": [
+    "De Ruiter"
+   ],
+   "new": true,
+   "specs": {
+    "Vruchtvorm": "Rond",
+    "Grootte": "Kers",
+    "Oogstseizoen": "Belichte teelt, Jaarrond",
+    "Kroonloos": "Nee",
+    "Voordelen": "Zeer gewaardeerd door de eindgebruiker; Prachtige presentatie in de winkel, herkenbaar in de schappen voor herhalingsaankopen; Hoge productie; Betrouwbaar en flexibel ras"
+   }
+  },
+  {
+   "id": "drt:drc-564",
+   "company": "drt",
+   "name": "DRC 564",
+   "url": "https://www.vegetables.bayer.com/nl/nl-nl/producten/tomaat/details.html/tomato_drc_564_netherlands_deruiter_all_high-tech_glasshouse_all.html",
+   "segment": "snack",
+   "tagline": "Voor de markt van cherry trostomaten is DRC 564 een uniek ras, dat mooie, dieprode vruchten aanmaakt op lange, uniforme trossen. Dit ras heeft een generatieve inslag. De tomaten hebben een uitstekende smaak. DRC 564 kan zowel los als tros geoogst worden. DRC 564 heeft het See The Taste keurmerk.",
+   "fruit_weight": "15-20 gram",
+   "color": "Rood",
+   "cultivation": "Netherlands / Alle / Glastuinbouw / Alle",
+   "hr": [
+    "ToMV:0-2",
+    "Fol:0,1",
+    "Va:0",
+    "Vd:0"
+   ],
+   "ir": [
+    "TSWV:0",
+    "Ma",
+    "Mi",
+    "Mj"
+   ],
+   "traits": [
+    "Lange, uniforme trossen",
+    "Zeer goede smaak",
+    "Mooie dieprode kleur",
+    "Sterk tegen scheuren",
+    "Generatieve plant"
+   ],
+   "labels": [
+    "De Ruiter"
+   ],
+   "new": true,
+   "specs": {
+    "Vruchtvorm": "Rond",
+    "Grootte": "Kers",
+    "Oogstseizoen": "Belichte teelt, Jaarrond",
+    "Rijpheidsgroep": "Vroeg-gemiddeld",
+    "Voordelen": "Gemakkelijk te verpakken.; Tevreden klanten; Aantrekkelijk uiterlijk; Minder uitval, meer zekerheid; Gemakkelijk te telen."
+   }
+  },
+  {
+   "id": "drt:delisher",
+   "company": "drt",
+   "name": "Delisher",
+   "url": "https://www.vegetables.bayer.com/nl/nl-nl/producten/tomaat/details.html/tomato_delisher_netherlands_deruiter_all_high-tech_glasshouse_all.html",
+   "segment": "snack",
+   "tagline": "Delisher is een cherry pruim tomaat met een hoog opbrengstpotentieel. Ze heeft produceert uniforme vruchten en is geschikt voor zowel de tros als losse oogst. Delisher heeft een uitstekende smaak, vooral wanneer zij geproduceerd is via de productiemethode 'on the vine'.",
+   "color": "Rood",
+   "cultivation": "Netherlands / Alle / Glastuinbouw / Alle",
+   "hr": [
+    "ToMV:0-2",
+    "ToTV",
+    "Fol:0",
+    "Pf:A-E"
+   ],
+   "ir": [
+    "Ma",
+    "Mi",
+    "Mj"
+   ],
+   "traits": [
+    "Uniforme vruchten",
+    "Uitstekende smaak",
+    "Geschikt voor tros en losse oogst"
+   ],
+   "labels": [
+    "De Ruiter"
+   ],
+   "new": true,
+   "specs": {
+    "Vruchtvorm": "Ovaal",
+    "Grootte": "Kers",
+    "Oogstseizoen": "Belichte teelt, Jaarrond",
+    "Kroonloos": "Nee",
+    "Rijpheidsgroep": "Vroeg-gemiddeld",
+    "Voordelen": "Hoog opbrengstpotentieel"
+   }
+  },
+  {
+   "id": "drt:elvarita",
+   "company": "drt",
+   "name": "Elvarita",
+   "url": "https://www.vegetables.bayer.com/nl/nl-nl/producten/tomaat/details.html/tomato_drtc8613_netherlands_deruiter_fresh_market_high-tech_glasshouse_all.html",
+   "segment": "snack",
+   "color": "Rood",
+   "cultivation": "Netherlands / Alle / Glastuinbouw / Versmarkt",
+   "hr": [
+    "ToMV:0-2",
+    "ToTV",
+    "Fol:0,1",
+    "Pf:A-E",
+    "Sbl",
+    "Sl",
+    "Ss",
+    "Va:0",
+    "Vd:0"
+   ],
+   "ir": [
+    "ToBRFV",
+    "TSWV:0",
+    "Pst:0",
+    "On",
+    "Ma",
+    "Mi",
+    "Mj"
+   ],
+   "tobrfv": "IR",
+   "traits": [
+    "Uitzonderlijke combinatie van producteigenschappen en Intermediaire Resistentie (IR) tegen Tomato brown rugose fruit virus (ToBRFV)",
+    "Hoge Resistentie (HR) tegen Leaf mold (bladvlekkenziekte) races A-E (Pf:A-E)",
+    "Brixwaarde tussen 7 en 9",
+    "12-14 vruchten per tros volgens de aanbevolen snoeistrategie",
+    "Gemiddeld vruchtgewicht varieert van 12 g onder lichtarme omstandigheden met een vegetatieve balans tot 20 g onder omstandigheden met veel licht",
+    "Aantrekkelijke visgraattros met een uitstekende presentatie",
+    "Weinig gesplitste trossen",
+    "Evenwichtig en krachtig gewas dat gemakkelijk te sturen is",
+    "Goede prestaties en vruchtzetting onder warme omstandigheden",
+    "Gemakkelijke gewasverzorging doordat de plant rechtop groeit en de kop gemakkelijk in te draaien is"
+   ],
+   "labels": [
+    "De Ruiter"
+   ],
+   "new": true,
+   "specs": {
+    "Maatklasse": "S",
+    "Vruchtvorm": "Rond",
+    "Grootte": "Kers",
+    "Kroonloos": "Ja",
+    "Rijpheidsgroep": "Gemiddeld",
+    "Voordelen": "Robuust gewas met een sterk uithoudingsvermogen; Arbeidsvriendelijk; Consumenten waarderen de smaak; Aantrekkelijk product voor zowel ketenpartners als consumenten; Geschikt voor zowel onbelichte als belichte teelten, met potentie voor een jaarrond leveringsprogramma"
+   }
+  },
+  {
+   "id": "drt:favorita",
+   "company": "drt",
+   "name": "Favorita",
+   "url": "https://www.vegetables.bayer.com/nl/nl-nl/producten/tomaat/details.html/tomato_favorita_netherlands_deruiter_all_high-tech_glasshouse_all.html",
+   "segment": "snack",
+   "tagline": "Favorita is onze favoriete cherrytomaat, met een zeer goede smaak en mooie rode eindkleur. Dit ras is alleen geschikt voor losse oogst.",
+   "fruit_weight": "10-15 gram",
+   "color": "Rood",
+   "cultivation": "Netherlands / Alle / Glastuinbouw / Alle",
+   "hr": [
+    "ToMV:0-2",
+    "Fol:0,1",
+    "Pf:A-E"
+   ],
+   "ir": [
+    "Ma",
+    "Mi",
+    "Mj"
+   ],
+   "traits": [
+    "Zeer goede smaak",
+    "Mooie rode eindkleur",
+    "Alleen geschikt voor losse oogst"
+   ],
+   "labels": [
+    "De Ruiter"
+   ],
+   "new": true,
+   "specs": {
+    "Vruchtvorm": "Rond",
+    "Grootte": "Kers",
+    "Oogstseizoen": "Jaarrond",
+    "Kroonloos": "Nee",
+    "Voordelen": "Al jaren een gevestigde waarde in Frankrijk, Engeland en de Nordics; Favoriet van retail en consumenten; Gemakkelijk te verpakken"
+   }
+  },
+  {
+   "id": "drt:fujimaru",
+   "company": "drt",
+   "name": "Fujimaru",
+   "url": "https://www.vegetables.bayer.com/nl/nl-nl/producten/tomaat/details.html/tomato_fujimaru_netherlands_deruiter_all_high-tech_glasshouse_all.html",
+   "segment": "beef",
+   "tagline": "Fujimaru is een vroege roze vleestomaat met een hoog opbrengst potentieel. Fujimaru is minder ontvankelijk voor neusrot en heeft een Intermediaire resistentie tegen echte meeldauw.",
+   "color": "Roze",
+   "cultivation": "Netherlands / Alle / Glastuinbouw / Alle",
+   "hr": [
+    "ToMV:0-2",
+    "ToTV",
+    "Fol:0,1",
+    "For",
+    "Pf:A-F",
+    "Va:0",
+    "Vd:0"
+   ],
+   "ir": [
+    "TYLCV",
+    "On"
+   ],
+   "traits": [
+    "Goede vrucht kwaliteit, met mogelijk geen geelverkleuring",
+    "Vegetatieve plant",
+    "Krachtige plant",
+    "Vroege variëteit",
+    "Hoge totale opbrengst"
+   ],
+   "labels": [
+    "De Ruiter"
+   ],
+   "new": true,
+   "specs": {
+    "Grootte": "Vlees",
+    "Oogstseizoen": "Belichte teelt, Jaarrond",
+    "Kroonloos": "Nee",
+    "Rijpheidsgroep": "Laat",
+    "Voordelen": "Minder afval en meer verhandelbare opbrengst dankzij minder BER en door mogelijk minder geelverkleuring; Hoog percentage vruchten van 1e klasse; Intermediaire resistentie tegen echte meeldauw"
+   }
+  },
+  {
+   "id": "drt:grandice",
+   "company": "drt",
+   "name": "Grandice",
+   "url": "https://www.vegetables.bayer.com/nl/nl-nl/producten/tomaat/details.html/tomato_grandice_netherlands_deruiter_all_high-tech_glasshouse_all.html",
+   "segment": "round",
+   "fruit_weight": "160-180 gram",
+   "color": "Rood",
+   "cultivation": "Netherlands / Alle / Glastuinbouw / Alle",
+   "hr": [
+    "ToMV:0-2",
+    "ToTV",
+    "Fol:0,1",
+    "For",
+    "Pf:A-E",
+    "Va:0",
+    "Vd:0"
+   ],
+   "ir": [
+    "On"
+   ],
+   "traits": [
+    "Hoog opbrengstpotentieel",
+    "Gemiddeld vruchtgewicht 160-180 gram",
+    "Glanzende vrucht met intens rode kleur extern en intern",
+    "Sterke jointless groene delen",
+    "Goede vrucht stevigheid",
+    "Sterke volle plant type",
+    "Compact gewas, korte behanglengte",
+    "Intermediare Resistentie tegen meeldauw",
+    "Geschikt voor belicht en onbelichte teelt"
+   ],
+   "labels": [
+    "De Ruiter"
+   ],
+   "new": true,
+   "specs": {
+    "Maatklasse": "L",
+    "Vruchtvorm": "Rond",
+    "Grootte": "Groot",
+    "Oogstseizoen": "Belichte teelt, Jaarrond",
+    "Kroonloos": "Ja",
+    "Rijpheidsgroep": "Gemiddeld",
+    "Voordelen": "Sterke groene delen en stevige vruchten; Mooie presentatie; Gelijkwaardige opbrengst met minder trossen, goede balans tussen arbeidskosten en opbrengst; Potentieel minder gebruik van gewasbeschermingsmiddelen; Mogelijk lagere kosten voor gewasbescherming; Mogelijkheid tot jaarrond leveren van het product"
+   }
+  },
+  {
+   "id": "drt:grandice-res",
+   "company": "drt",
+   "name": "Grandice Res",
+   "url": "https://www.vegetables.bayer.com/nl/nl-nl/producten/tomaat/details.html/tomato_grandice_res_netherlands_deruiter_fresh_market_high-tech_glasshouse_all.html",
+   "segment": "truss",
+   "fruit_weight": "160-180 gram",
+   "color": "Rood",
+   "cultivation": "Netherlands / Alle / Glastuinbouw / Versmarkt",
+   "hr": [
+    "ToMV:0-2",
+    "ToTV",
+    "Fol:0,1",
+    "For",
+    "Pf:A-E",
+    "Sbl",
+    "Sl",
+    "Ss",
+    "Va:0",
+    "Vd:0"
+   ],
+   "ir": [
+    "ToBRFV",
+    "On",
+    "Ma",
+    "Mi",
+    "Mj"
+   ],
+   "tobrfv": "IR",
+   "traits": [
+    "Intermediaire Resistentie (IR) to Tomato brown rugose fruit",
+    "Breed resistentiepakket",
+    "Zeer vergelijkbare gewas- en vruchtkwaliteitsprestaties als Grandice.",
+    "Sterke plant met een goed uithoudingsvermogen",
+    "Regelmatige vruchtzetting en goed gemiddeld vruchtgewicht van 160 – 180 gram (LIT-gewas 2024-2025).",
+    "Aantrekkelijke FULLRED vruchten",
+    "Uitstekende houdbaarheid van ruim 10 dagen",
+    "Hoog aantal bloemen per tros (gemiddeld 6,8)"
+   ],
+   "labels": [
+    "De Ruiter"
+   ],
+   "new": true,
+   "specs": {
+    "Maatklasse": "L",
+    "Vruchtvorm": "Rond",
+    "Grootte": "Groot",
+    "Kroonloos": "Ja",
+    "Voordelen": "Verlengde teelt onder Tomato brown rugose fruit-geïnfecteerde omstandigheden; Heeft mogelijk minder gewasbescherming nodig dan andere rassen in dit segment; Minder afval dankzij de lange houdbaarheid; Hoog opbrengstpotentieel dankzij de regelmatige vruchtzetting en het gemiddeld vruchtgewicht"
+   }
+  },
+  {
+   "id": "drt:hakumaru",
+   "company": "drt",
+   "name": "Hakumaru",
+   "url": "https://www.vegetables.bayer.com/nl/nl-nl/producten/tomaat/details.html/tomato_hakumaru_netherlands_deruiter_all_high-tech_glasshouse_all.html",
+   "segment": "other",
+   "tagline": "Hakumaru is een vrij eenvoudig te telen plant, sterk en evenwichtig gedurende het hele seizoen. De Hakumaru-vruchten hebben een aantrekkelijke vorm, en een zeer mooie roze kleur. De vruchten hebben een zeer goede kwaliteit na de oogst.",
+   "color": "Roze",
+   "cultivation": "Netherlands / Alle / Glastuinbouw / Alle",
+   "hr": [
+    "ToMV:0-2",
+    "ToTV",
+    "Fol:0,1",
+    "For",
+    "Pf:A-E",
+    "Va:0",
+    "Vd:0"
+   ],
+   "ir": [
+    "On",
+    "Ma",
+    "Mi",
+    "Mj"
+   ],
+   "traits": [
+    "Goede smaak",
+    "Zeer goede vruchtkwaliteit",
+    "Geen geelverkleuring",
+    "Minder arbeidsintensief"
+   ],
+   "labels": [
+    "De Ruiter"
+   ],
+   "new": true,
+   "specs": {
+    "Maatklasse": "L",
+    "Grootte": "Groot",
+    "Oogstseizoen": "Belichte teelt, Jaarrond",
+    "Kroonloos": "Nee",
+    "Rijpheidsgroep": "Vroeg",
+    "Voordelen": "Hoog opbrengstpotentieel; Aantrekkelijk product qua kleur, vorm, kwaliteit en glans; Evenwichtige plant met vrij sterke groeikracht en generatief karakter"
+   }
+  },
+  {
+   "id": "drt:leonisher",
+   "company": "drt",
+   "name": "Leonisher",
+   "url": "https://www.vegetables.bayer.com/nl/nl-nl/producten/tomaat/details.html/tomato_leonisher_netherlands_deruiter_all_high-tech_glasshouse_all.html",
+   "segment": "snack",
+   "tagline": "Leonisher is een uitstekend smakende oranje cherry pruimtomaat voor de trosoogst.",
+   "color": "Oranje",
+   "cultivation": "Netherlands / Alle / Glastuinbouw / Alle",
+   "hr": [
+    "ToMV:0-2",
+    "ToTV",
+    "Fol:0",
+    "Pf:A-E"
+   ],
+   "ir": [
+    "Pst:0",
+    "Ma",
+    "Mi",
+    "Mj"
+   ],
+   "traits": [
+    "Unieke presentatie dankzij de pruimvorm",
+    "Zeer aantrekkelijke trossen",
+    "Hoog °Brix-gehalte (7,5 - 10; afhankelijk van het seizoen en de groeiomstandigheden)",
+    "Vruchten per tros: aanbevolen om 12-14 stuks aan te houden",
+    "Mogelijkheid om ook los te oogsten",
+    "Gewas heeft een generatieve neiging"
+   ],
+   "labels": [
+    "De Ruiter"
+   ],
+   "new": true,
+   "specs": {
+    "Vruchtvorm": "Ovaal",
+    "Grootte": "Kers",
+    "Oogstseizoen": "Belichte teelt, Jaarrond",
+    "Kroonloos": "Nee",
+    "Voordelen": "Uitstekende smaak; Mooie externe oranje kleur; Goede houdbaarheid; Aantrekkelijk product met gemakkelijk herkenbaar voor de consument; Goede trosbevestiging; Niet gevoelig voor vruchtval en scheuren; Geschikt voor zowel traditionele / onbelichte als belichte teelt,"
+   }
+  },
+  {
+   "id": "drt:luminity",
+   "company": "drt",
+   "name": "Luminity",
+   "url": "https://www.vegetables.bayer.com/nl/nl-nl/producten/tomaat/details.html/tomato_luminity_netherlands_deruiter_fresh_market_high-tech_glasshouse_all.html",
+   "segment": "truss",
+   "color": "Rood",
+   "cultivation": "Netherlands / Alle / Glastuinbouw / Versmarkt",
+   "hr": [
+    "ToMV:0-2",
+    "ToTV",
+    "Fol:0,1",
+    "For",
+    "Pf:A-E",
+    "Sbl",
+    "Sl",
+    "Ss",
+    "Va:0",
+    "Vd:0"
+   ],
+   "ir": [
+    "ToBRFV",
+    "TSWV:0",
+    "On"
+   ],
+   "tobrfv": "IR",
+   "traits": [
+    "Gemiddelde resistentie (IR) tegen het Tomato brown rugose fruit, gecombineerd met gemiddelde resistentie tegen meeldauw (On) en de Tomato spotted wilt race 0, en hoge resistentie tegen bladschimmelrassen A-E**.",
+    "Sterke plant met een goede uithoudingsvermogen.",
+    "Regelmatige vruchtzetting en een goed gemiddeld vruchtgewicht van 150 – 170 gram (LIT en UNLIT teelt 2024-2025).",
+    "Marinice-opvolger met hoogwaardige vruchten en uitstekende houdbaarheidprestaties.",
+    "Aantrekkelijke FULLRED en glanzende vruchten.",
+    "Kan worden geteeld in LIT en UNLIT teelten"
+   ],
+   "labels": [
+    "De Ruiter"
+   ],
+   "new": true,
+   "specs": {
+    "Maatklasse": "L",
+    "Vruchtvorm": "Rond",
+    "Grootte": "Groot",
+    "Kroonloos": "Ja",
+    "Voordelen": "Goed opbrengstpotentieel en betrouwbare productlevering dankzij regelmatige vruchtzetting en een goed gemiddeld vruchtgewicht (+2% in kg/m² en +11,9% in AFW in Belgische UNLIT proeflocaties vergeleken met TOM370 tot augustus 2025).; Het hele jaar door beschikbare aantrekkelijke en smakelijke vruchten voor de consument.; Verlengd teeltpotentieel onder ToBRFV-geïnfecteerde omstandigheden.; Potentieel minder gewasbescherming nodig.; Minder afval en sorteerkosten voor alle partners in de waardeketen dankzij de lange houdbaarheid en hoge fruitkwaliteit."
+   }
+  },
+  {
+   "id": "drt:marinice",
+   "company": "drt",
+   "name": "Marinice",
+   "url": "https://www.vegetables.bayer.com/nl/nl-nl/producten/tomaat/details.html/tomato_marinice_netherlands_deruiter_all_high-tech_glasshouse_all.html",
+   "segment": "round",
+   "fruit_weight": "145-170 gram",
+   "color": "Rood",
+   "cultivation": "Netherlands / Alle / Glastuinbouw / Alle",
+   "hr": [
+    "ToMV:0-2",
+    "ToTV",
+    "Fol:0,1",
+    "For",
+    "Pf:A-E",
+    "Va:0",
+    "Vd:0"
+   ],
+   "ir": [
+    "On"
+   ],
+   "traits": [
+    "Hoog gemiddeld vruchtgewicht",
+    "In potentie een hoge Brix voor dit segment",
+    "Geweldige interne en externe kleur",
+    "Sterk tegen neusrot",
+    "Sterk tegen schade door Macrolophus"
+   ],
+   "labels": [
+    "De Ruiter"
+   ],
+   "new": true,
+   "specs": {
+    "Maatklasse": "L",
+    "Vruchtvorm": "Rond",
+    "Grootte": "Groot",
+    "Oogstseizoen": "Belichte teelt, Herfstteelt, Jaarrond",
+    "Kroonloos": "Ja",
+    "Rijpheidsgroep": "Gemiddeld-laat",
+    "Voordelen": "Hoge potentiële opbrengst, hoger winstpotentieel; Geschikt voor de meeste teeltsystemen, jaarrond beschikbaar; Minder gewasbescherming nodig vanwege breed resistentiepakket; Stabiel product gedurende het hele seizoen; Betrouwbaar ras met minder uitval; Het sterke resistentiepakket vermindert arbeidskosten; Geschikt voor losse oogst, dit creëert extra kansen op de markt"
+   }
+  },
+  {
+   "id": "drt:marisara",
+   "company": "drt",
+   "name": "Marisara",
+   "url": "https://www.vegetables.bayer.com/nl/nl-nl/producten/tomaat/details.html/tomato_marisara_netherlands_deruiter_fresh_market_high-tech_glasshouse_all.html",
+   "segment": "truss",
+   "color": "Rood",
+   "cultivation": "Netherlands / Alle / Glastuinbouw / Versmarkt",
+   "hr": [
+    "ToMV:0-2",
+    "ToTV",
+    "Fol:0,1",
+    "For",
+    "Pf:A-E",
+    "Sbl",
+    "Sl",
+    "Ss"
+   ],
+   "ir": [
+    "ToBRFV",
+    "TSWV:0",
+    "On"
+   ],
+   "tobrfv": "IR",
+   "traits": [
+    "Gemiddelde resistentie (IR) tegen Tomato brown rugose fruit",
+    "Breed resistentiepakket",
+    "Glanzende vruchten met een gemiddeld vruchtgewicht van 120 tot 140 gram",
+    "Aantrekkelijke FULLRED vruchten",
+    "Smaakvolle vruchten met een hoge °Brix van 4,5 tot 6,0",
+    "Lange houdbaarheid van ruim 10 dagen",
+    "Sterke plant met goed uithoudingsvermogen",
+    "Goede plantontwikkeling onder volledige ledverlichting"
+   ],
+   "labels": [
+    "De Ruiter"
+   ],
+   "new": true,
+   "specs": {
+    "Maatklasse": "M",
+    "Vruchtvorm": "Rond",
+    "Grootte": "Gemiddeld",
+    "Kroonloos": "Ja",
+    "Voordelen": "Verlengde teelt onder Tomato brown rugose fruit-geïnfecteerde omstandigheden; Jaarrondproductie mogelijk; Hoog opbrengstpotentieel; Aantrekkelijk product voor ketenpartners en consumenten"
+   }
+  },
+  {
+   "id": "drt:merlice",
+   "company": "drt",
+   "name": "Merlice",
+   "url": "https://www.vegetables.bayer.com/nl/nl-nl/producten/tomaat/details.html/tomato_merlice_netherlands_deruiter_all_high-tech_glasshouse_all.html",
+   "segment": "truss",
+   "tagline": "Merlice is het standaardras in trosgrof segment met hoge productiepotentieel in combinatie met zeer lage arbeidskosten en betrouwbare vruchtkwaliteit.",
+   "fruit_weight": "150-160 gram",
+   "color": "Rood",
+   "cultivation": "Netherlands / Alle / Glastuinbouw / Alle",
+   "hr": [
+    "ToMV:0-2",
+    "Fol:0,1",
+    "For",
+    "Pf:A-E",
+    "Va:0",
+    "Vd:0"
+   ],
+   "ir": [
+    "On"
+   ],
+   "traits": [
+    "Hoog gemiddeld vruchtgewicht",
+    "Uniforme, korte planten",
+    "Sterk tegen scheuren",
+    "Resistent tegen meeldauw",
+    "Jointless",
+    "Lange houdbaarheid"
+   ],
+   "labels": [
+    "De Ruiter"
+   ],
+   "new": true,
+   "specs": {
+    "Vruchtvorm": "Rond",
+    "Grootte": "Groot",
+    "Oogstseizoen": "Belichte teelt, Jaarrond",
+    "Kroonloos": "Ja",
+    "Rijpheidsgroep": "Gemiddeld",
+    "Voordelen": "Tomaat met de allerhoogste productiepotentie in de markt; Zeer arbeidsvriendelijk; Minder afval; Goed voor biologisch controle; Minder uitval; Betrouwbaar ras in de keten"
+   }
+  },
+  {
+   "id": "drt:organza",
+   "company": "drt",
+   "name": "Organza",
+   "url": "https://www.vegetables.bayer.com/nl/nl-nl/producten/tomaat/details.html/tomato_organza_netherlands_deruiter_all_high-tech_glasshouse_all.html",
+   "segment": "plum",
+   "tagline": "Organza is een pruimtomaat met een mooie oranje eindkleur. Dit ras biedt een goed productiepotentieel, aangezien het een sterke groeier is. Organza is geschikt voor losse oogst.",
+   "color": "Oranje",
+   "cultivation": "Netherlands / Alle / Glastuinbouw / Alle",
+   "traits": [
+    "Mooie oranje eindkleur",
+    "Geschikt voor losse oogst",
+    "Sterke groeier",
+    "Meeldauwresistent"
+   ],
+   "labels": [
+    "De Ruiter"
+   ],
+   "new": true,
+   "specs": {
+    "Vruchtvorm": "Ovaal",
+    "Grootte": "Gemiddeld",
+    "Kroonloos": "Nee",
+    "Voordelen": "Herkenbaar product; Aantrekkelijk voor consumenten; Goede productie potentie; Goed voor biologische controle"
+   }
+  },
+  {
+   "id": "drt:pinkmaru",
+   "company": "drt",
+   "name": "Pinkmaru",
+   "url": "https://www.vegetables.bayer.com/nl/nl-nl/producten/tomaat/details.html/tomato_drtg4876_netherlands_deruiter_fresh_market_high-tech_glasshouse_all.html",
+   "segment": "other",
+   "color": "Roze",
+   "cultivation": "Netherlands / Alle / Glastuinbouw / Versmarkt",
+   "hr": [
+    "ToMV:0-2",
+    "ToTV",
+    "Fol:0,1",
+    "For",
+    "Pf:A-E",
+    "Sbl",
+    "Sl",
+    "Ss",
+    "Va:0",
+    "Vd:0"
+   ],
+   "ir": [
+    "ToBRFV",
+    "TYLCV"
+   ],
+   "tobrfv": "IR",
+   "traits": [
+    "Stabiele vruchtmaat (BB 57–67 mm, BB+) gedurende het hele seizoen",
+    "Gemiddeld vruchtgewicht 180–220 g",
+    "Aantrekkelijke roze kleur van binnen en buiten, met een sterke en lange vruchtsteel",
+    "Hoog °Brix-potentieel (5,0–5,6, observaties 2025)",
+    "Uitzonderlijke stevigheid en houdbaarheid (bevestigd in Durofel-onderzoek)",
+    "Vruchten vertonen geen gevoeligheid voor de zogenoemde “gele vlek” (observaties 2025)",
+    "Opbrengst hoger dan Yarimaru (observaties 2025)"
+   ],
+   "labels": [
+    "De Ruiter"
+   ],
+   "new": true,
+   "specs": {
+    "Maatklasse": "L",
+    "Grootte": "Vlees",
+    "Kroonloos": "Nee",
+    "Rijpheidsgroep": "Gemiddeld-laat",
+    "Voordelen": "Pinkmaru maakt het mogelijk om de productie en levering van vruchten te behouden, zelfs onder druk van het Tomato Brown Rugose Fruit Virus en het tomatengelebladmozaïekvirus.; Stevigheid en vruchtkwaliteit blijven langer behouden; Het mogelijke ontbreken van de zogenoemde gele vlek beperkt het aandeel tweede klasse vruchten, waardoor verliezen afnemen en de rendabiliteit van de teelt toeneemt; Het aantrekkelijke uiterlijk en de uitstekende smaak stimuleren herhaalaankopen en zorgen voor een gemakkelijke introductie bij telers van Yarimaru; Het hoge opbrengstpotentieel overtreft Yarimaru, wat de rendabiliteit van de teelt verhoogt"
+   }
+  },
+  {
+   "id": "drt:portento",
+   "company": "drt",
+   "name": "Portento",
+   "url": "https://www.vegetables.bayer.com/nl/nl-nl/producten/tomaat/details.html/tomato_portento_netherlands_deruiter_all_grehig_all.html",
+   "segment": "plum",
+   "tagline": "Portento is de tomaat met die typische hoge vorm en nek van de San Marzano. Portento is weinig gevoelig voor neusrot en geeft een erg goede productie.",
+   "fruit_weight": "150-180g gram",
+   "color": "Rood",
+   "cultivation": "Netherlands / Alle / Tunnel kas / Alle",
+   "hr": [
+    "ToMV:0-2",
+    "Fol:0,1",
+    "Va:0",
+    "Vd:0"
+   ],
+   "ir": [
+    "TSWV:0",
+    "Ma",
+    "Mi",
+    "Mj"
+   ],
+   "traits": [
+    "Typische hoge vorm van het San Marzanotype",
+    "Minder gevoelig voor neusrot",
+    "Voldoende kracht in het gewas"
+   ],
+   "labels": [
+    "De Ruiter",
+    "Seminis"
+   ],
+   "new": true,
+   "specs": {
+    "Vruchtvorm": "Langwerpig cilindrisch",
+    "Grootte": "Groot",
+    "Oogstseizoen": "Jaarrond",
+    "Kroonloos": "Nee",
+    "Voordelen": "Herkenbaar product, gewaardeerd door de consument; Minder afval, meer zekerheid; Erg goede productie"
+   }
+  },
+  {
+   "id": "drt:queenita",
+   "company": "drt",
+   "name": "Queenita",
+   "url": "https://www.vegetables.bayer.com/nl/nl-nl/producten/tomaat/details.html/tomato_queenita_netherlands_deruiter_fresh_market_high-tech_glasshouse_all.html",
+   "segment": "snack",
+   "tagline": "Hoog opbrengstpotentieel, mooiere groene delen tijdens de houdbaarheid en verbeterde weerstand tegen schimmelziekten.",
+   "color": "Rood",
+   "cultivation": "Netherlands / Alle / Glastuinbouw / Versmarkt",
+   "hr": [
+    "ToMV:0-2",
+    "ToTV",
+    "Fol:0,1",
+    "For",
+    "Pf:A-E",
+    "Va:0",
+    "Vd:0"
+   ],
+   "ir": [
+    "Pst:0",
+    "Lt",
+    "On",
+    "Ma",
+    "Mi",
+    "Mj"
+   ],
+   "traits": [
+    "Gemiddeld vruchtgewicht van 15 gr (belicht, winter) tot 22 gr (zomer)",
+    "Goede °Brix voor dit vruchtgewicht",
+    "Hoog productiepotentieel kg/m2 voor een cherry tros",
+    "Minder gevorkte trossen dan andere",
+    "Positief in na-oogst traject: houdbaarheid en uiterlijk"
+   ],
+   "labels": [
+    "De Ruiter"
+   ],
+   "new": true,
+   "specs": {
+    "Vruchtvorm": "Rond",
+    "Grootte": "Kers",
+    "Kroonloos": "Ja",
+    "Rijpheidsgroep": "Vroeg-gemiddeld",
+    "Voordelen": "Hoog opbrengstpotentieel; Goede smaak; Aantrekkelijk product voor ketenpartners en consumenten; Geschikt voor jaarrond- en belichte teelt; mogelijkheid tot 12 maanden oogsten; Niet gevoelig voor vruchtval of gebarste vruchten"
+   }
+  },
+  {
+   "id": "drt:rebelski",
+   "company": "drt",
+   "name": "Rebelski",
+   "url": "https://www.vegetables.bayer.com/nl/nl-nl/producten/tomaat/details.html/tomato_rebelski_netherlands_deruiter_all_high-tech_glasshouse_all.html",
+   "segment": "beef",
+   "tagline": "Rebelski is een tomaat voor de premium markt in vleestomaat. Het is de mooiste geribde tomaat in het segment, met een dieprode interne en externe kleur. Dit ras heeft het keurmerk See the Taste meegekregen. Door zijn mooie geribde vorm en het hoge aantal trossen per stengel is dit ras één van de meest geteelde rassen in Nederland en België. Rebelski heeft een constante, betrouwbare kwaliteit in de zomer, door zijn stevige vruchten, verzonken kroontjes en houdbaarheid. Daardoor is het ras veelgevraagd door de retail.",
+   "color": "Rood",
+   "cultivation": "Netherlands / Alle / Glastuinbouw / Alle",
+   "hr": [
+    "ToMV:0-2",
+    "Fol:0,1",
+    "For",
+    "Pf:A-E",
+    "Va:0",
+    "Vd:0"
+   ],
+   "ir": [
+    "On"
+   ],
+   "traits": [
+    "Dieprode vruchten, van binnen en van buiten, met geribde vorm - ‘See the Taste’",
+    "Snelle trosafsplitsing",
+    "Meeldauwresistent",
+    "Stevige vruchten met verzonken kroontje",
+    "Sterke plant"
+   ],
+   "labels": [
+    "De Ruiter"
+   ],
+   "new": true,
+   "specs": {
+    "Vruchtvorm": "Rond",
+    "Grootte": "Groot",
+    "Oogstseizoen": "Jaarrond",
+    "Kroonloos": "Nee",
+    "Voordelen": "Herkenbaar in de schappen voor herhalingsaankopen; Vroege productie, vroeg op de markt te brengen; Biologisch evenwicht; Minder schade bij handling; Geschikt voor belichte teelt"
+   }
+  },
+  {
+   "id": "drt:riboski",
+   "company": "drt",
+   "name": "Riboski",
+   "url": "https://www.vegetables.bayer.com/nl/nl-nl/producten/tomaat/details.html/tomato_drth5066_netherlands_deruiter_fresh_market_high-tech_glasshouse_all.html",
+   "segment": "beef",
+   "color": "Rood",
+   "cultivation": "Netherlands / Alle / Glastuinbouw / Versmarkt",
+   "hr": [
+    "ToMV:0-2",
+    "Fol:0,1",
+    "For",
+    "Pf:A-E",
+    "Sbl",
+    "Sl",
+    "Ss",
+    "Va:0",
+    "Vd:0"
+   ],
+   "ir": [
+    "ToBRFV",
+    "Lt",
+    "On",
+    "Ma",
+    "Mi",
+    "Mj"
+   ],
+   "tobrfv": "IR",
+   "traits": [
+    "Gemiddelde resistentie (IR) tegen Tomato brown rugose fruit",
+    "Breed resistentiepakket",
+    "Uniek gevormde, geribbelde vruchten van 290 tot 340 gram",
+    "Aantrekkelijke FULLRED vruchten",
+    "Uitstekende houdbaarheid van ruim 10 dagen",
+    "Sterke plant met een goed uithoudingsvermogen",
+    "Smaakvolle vruchten met een hoge °Brix van 3,5 tot 5,0",
+    "Hoog aantal bloemen per tros (gemiddeld 5,5)"
+   ],
+   "labels": [
+    "De Ruiter"
+   ],
+   "new": true,
+   "specs": {
+    "Grootte": "Vlees",
+    "Kroonloos": "Nee",
+    "Voordelen": "Verlengde teelt onder Tomato brown rugose fruit-geïnfecteerde omstandigheden; Hoog opbrengstpotentieel dankzij het gemiddeld vruchtgewicht van 290 tot 340 gram, afhankelijk van snoeistrategie en stengeldichtheid; Heeft mogelijk minder gewasbescherming nodig dan andere rassen in dit segment; Minder afval dankzij de lange houdbaarheid"
+   }
+  },
+  {
+   "id": "drt:roundita",
+   "company": "drt",
+   "name": "Roundita",
+   "url": "https://www.vegetables.bayer.com/nl/nl-nl/producten/tomaat/details.html/tomato_roundita_netherlands_deruiter_all_high-tech_glasshouse_all.html",
+   "segment": "snack",
+   "tagline": "Roundita is een cherry trostomat met een hoge opbrengst- en °Brix potentieel, met een geweldige presentatie, en is goed aan te sturen in de teelt.",
+   "color": "Rood",
+   "cultivation": "Netherlands / Alle / Glastuinbouw / Alle",
+   "hr": [
+    "ToMV:0-2",
+    "ToTV",
+    "Fol:0,1",
+    "For",
+    "Pf:A-E",
+    "Va:0",
+    "Vd:0"
+   ],
+   "ir": [
+    "Pst:0",
+    "Lt",
+    "On",
+    "Ma",
+    "Mi",
+    "Mj"
+   ],
+   "traits": [
+    "Unieke presentatie: prachtige rode kleur, vruchtvorm en een compacte tros",
+    "Kort krachtig planttype",
+    "Gemakkelijk te sturen planttype",
+    "Geschikt voor oogsten als tros en losse vruchten",
+    "Niet gevoelig voor het loslaten van de vruchten"
+   ],
+   "labels": [
+    "De Ruiter"
+   ],
+   "new": true,
+   "specs": {
+    "Vruchtvorm": "Rond",
+    "Grootte": "Kers",
+    "Oogstseizoen": "Belichte teelt, Jaarrond",
+    "Kroonloos": "Nee",
+    "Rijpheidsgroep": "Zeer vroeg",
+    "Voordelen": "Hoog opbrengstpotentieel in combinatie met hoog °Brix-potentieel; Aantrekkelijk product in de markt; Makkelijk te oogsten en te verpakken; Intermediaire resistentie tegen echte meeldauw"
+   }
+  },
+  {
+   "id": "drt:sv0946ts",
+   "company": "drt",
+   "name": "SV0946TS",
+   "url": "https://www.vegetables.bayer.com/nl/nl-nl/producten/tomaat/details.html/tomato_sv0946ts_netherlands_deruiter_all_high-tech_glasshouse_all.html",
+   "segment": "plum",
+   "tagline": "De tijgertomaat SV0946TS heeft een kenmerkende, aantrekkelijke tijgerprint. Met dit Zebrino-type in pruimvorm teelt u absoluut een unieke tomaat. Dit ras is niet voor niets dé tomaat voor sterrenkoks door de exclusieve uitstraling.",
+   "fruit_weight": "35-45 gram",
+   "color": "Roodbruin",
+   "cultivation": "Netherlands / Alle / Glastuinbouw / Alle",
+   "hr": [
+    "ToMV:0-2",
+    "Fol:0,1",
+    "Va:0",
+    "Vd:0"
+   ],
+   "ir": [
+    "Ma",
+    "Mi",
+    "Mj"
+   ],
+   "traits": [
+    "Uitzonderlijke tomaat in vorm en kleur",
+    "Iets groter dan andere Zebrinotypes",
+    "Minder gevoelig voor scheuren",
+    "Geschikt voor belichte teelt, minder lichtafhankelijk",
+    "Vroege productie"
+   ],
+   "labels": [
+    "De Ruiter"
+   ],
+   "new": true,
+   "specs": {
+    "Vruchtvorm": "Ovaal",
+    "Grootte": "Cocktail",
+    "Oogstseizoen": "Belichte teelt, Jaarrond",
+    "Kroonloos": "Nee",
+    "Voordelen": "Unieke herkenbaarheid; Hoger omzetpotentieel; Minder afval, meer zekerheid; Jaarrond beschikbaar; Hogere en vroegere opbrengst"
+   }
+  },
+  {
+   "id": "drt:speedella",
+   "company": "drt",
+   "name": "Speedella",
+   "url": "https://www.vegetables.bayer.com/nl/nl-nl/producten/tomaat/details.html/tomato_speedella_netherlands_deruiter_all_high-tech_glasshouse_all.html",
+   "segment": "round",
+   "tagline": "Speedella staat voor een hoge potentiële productie, gelijk aan Komeett. Groot voordeel van dit ras is dat het veel late kilo’s geeft en geschikt is voor de zomerteelt. Speedella geeft hoogronde, goed gevulde vruchten met een mooie kleur en sterke groene delen voor een goede houdbaarheid.",
+   "color": "Rood",
+   "cultivation": "Netherlands / Alle / Glastuinbouw / Alle",
+   "hr": [
+    "ToMV:0-2",
+    "Fol:0-2",
+    "For",
+    "Pf:A-E",
+    "Va:0",
+    "Vd:0"
+   ],
+   "traits": [
+    "Goed gevulde vruchten",
+    "Sterke groene delen",
+    "Voor zomer- en herfstteelt",
+    "Krachtig ras met goede zetting"
+   ],
+   "labels": [
+    "De Ruiter"
+   ],
+   "new": true,
+   "specs": {
+    "Vruchtvorm": "Rond",
+    "Grootte": "Groot",
+    "Oogstseizoen": "Herfstteelt, Jaarrond",
+    "Kroonloos": "Nee",
+    "Voordelen": "Goede prijs-/kwaliteitverhouding; Goede houdbaarheid; Multi-inzetbaar ras; Hoge potentiële productie"
+   }
+  },
+  {
+   "id": "drt:strabelina",
+   "company": "drt",
+   "name": "Strabelina",
+   "url": "https://www.vegetables.bayer.com/nl/nl-nl/producten/tomaat/details.html/tomato_strabelina_netherlands_deruiter_all_high-tech_glasshouse_all.html",
+   "segment": "cocktail",
+   "color": "Rood",
+   "cultivation": "Netherlands / Alle / Glastuinbouw / Alle",
+   "hr": [
+    "ToMV:0-2",
+    "ToTV",
+    "Fol:0,1",
+    "Pf:A-E",
+    "Sbl",
+    "Sl",
+    "Ss"
+   ],
+   "ir": [
+    "ToBRFV",
+    "Pst:0",
+    "Ma",
+    "Mi",
+    "Mj"
+   ],
+   "tobrfv": "IR",
+   "traits": [
+    "Unieke combinatie van productspecificaties en Intermediaire Resistentie (IR) tegen ToBRFV",
+    "Hoge Resistentie (HR) tegen bladschimmelfysio’s A-E",
+    "Groeikrachtig gewas dat gemakkelijk te sturen is",
+    "Hoog opbrengstpotentieel in het cocktail pruimtomatensegment",
+    "°Brix varieert van 6.8 tot 8.4.",
+    "Gemiddeld vruchtgewicht van 18 g bij weinig licht tot 25 g bij veel licht in de zomer",
+    "Goede smaak"
+   ],
+   "labels": [
+    "De Ruiter"
+   ],
+   "new": true,
+   "specs": {
+    "Maatklasse": "S",
+    "Grootte": "Cocktail",
+    "Kroonloos": "Nee",
+    "Rijpheidsgroep": "Gemiddeld",
+    "Voordelen": "Het product kan ketenpartners en consumenten aanspreken; Geschikt voor onbelichte en belichte teelten, met mogelijkheden voor jaarrondlevering"
+   }
+  },
+  {
+   "id": "drt:tomimaru-muchoo",
+   "company": "drt",
+   "name": "Tomimaru Muchoo",
+   "url": "https://www.vegetables.bayer.com/nl/nl-nl/producten/tomaat/details.html/tomato_tomimaru_muchoo_netherlands_deruiter_all_high-tech_glasshouse_all.html",
+   "segment": "round",
+   "tagline": "Tomimaru Muchoo is hét standaard ras in de markt van roze tomaten. Tomimaru Muchoo biedt een unieke smaak, mooie lichtroze kleur (intern en extern) en is een fraaie verschijning. Door de Umami smaak is het eten van Tomimaru Muchoo een bijzondere beleving.",
+   "color": "Roze",
+   "cultivation": "Netherlands / Alle / Glastuinbouw / Alle",
+   "hr": [
+    "ToMV:0-2",
+    "Fol:0,1",
+    "For",
+    "Pf:A-E"
+   ],
+   "ir": [
+    "Ma",
+    "Mi",
+    "Mj"
+   ],
+   "traits": [
+    "Hét standaardras in roze tomaten",
+    "Bijzondere roze kleur, van binnen en van buiten",
+    "Goede smaak",
+    "Vroege productie"
+   ],
+   "labels": [
+    "De Ruiter"
+   ],
+   "new": true,
+   "specs": {
+    "Vruchtvorm": "Rond",
+    "Grootte": "Groot",
+    "Oogstseizoen": "Jaarrond",
+    "Kroonloos": "Nee",
+    "Voordelen": "Erkend door retail en consument; Herkenbaar voor consumenten; Herkenbaar in de schappen voor herhalingsaankopen; Vroeg op de markt te brengen"
+   }
+  },
+  {
+   "id": "drt:yarimaru",
+   "company": "drt",
+   "name": "Yarimaru",
+   "url": "https://www.vegetables.bayer.com/nl/nl-nl/producten/tomaat/details.html/tomato_yarimaru_netherlands_deruiter_all_high-tech_glasshouse_all.html",
+   "segment": "beef",
+   "tagline": "Yarimaru is de nieuwe roze vleestomaat met Intermediate resistentie tegen Tomato yellow leaf curl.",
+   "color": "Roze",
+   "cultivation": "Netherlands / Alle / Glastuinbouw / Alle",
+   "hr": [
+    "ToMV:0-2",
+    "ToTV",
+    "Fol:0,1",
+    "For",
+    "Pf:A-E",
+    "Sbl",
+    "Sl",
+    "Ss",
+    "Va:0",
+    "Vd:0"
+   ],
+   "ir": [
+    "TYLCV"
+   ],
+   "traits": [
+    "Sterke, generatieve plant",
+    "Goede vruchtuniformiteit",
+    "Zeer goede vruchtkwaliteit",
+    "Hoog opbrengstpotentieel",
+    "Lange internodiën",
+    "Geen geelverkleuring",
+    "Intermediare resistentie tegen Tomato yellow leaf curl"
+   ],
+   "labels": [
+    "De Ruiter"
+   ],
+   "new": true,
+   "specs": {
+    "Maatklasse": "L",
+    "Grootte": "Groot",
+    "Oogstseizoen": "Belichte teelt, Jaarrond",
+    "Kroonloos": "Nee",
+    "Rijpheidsgroep": "Vroeg",
+    "Voordelen": "Zeer goede smaak en hoog potentieel °Brix gehalte; Aantrekkelijke intensieve roze kleur, intern en extern; Lange houdbaarheid"
+   }
+  },
+  {
+   "id": "drt:yelorita",
+   "company": "drt",
+   "name": "Yelorita",
+   "url": "https://www.vegetables.bayer.com/nl/nl-nl/producten/tomaat/details.html/tomato_yelorita_netherlands_deruiter_all_high-tech_glasshouse_all.html",
+   "segment": "snack",
+   "tagline": "Yelorita is een gele cherrytomaat met uitstekende smaak en een goede houdbaarheid. Yelorita heeft een mooie trosvorm, lang en recht en is geschikt voor de trosoogst.",
+   "color": "Geel",
+   "cultivation": "Netherlands / Alle / Glastuinbouw / Alle",
+   "hr": [
+    "ToMV:0-2",
+    "ToTV",
+    "Va:0",
+    "Vd:0"
+   ],
+   "ir": [
+    "TYLCV",
+    "Pst:0",
+    "Ma",
+    "Mi",
+    "Mj"
+   ],
+   "traits": [
+    "Geel, iets afgeplatte, ronde vrucht",
+    "Geschikt voor trosoogst",
+    "Uitstekende smaak",
+    "Goede houdbaarheid"
+   ],
+   "labels": [
+    "De Ruiter"
+   ],
+   "new": true,
+   "specs": {
+    "Vruchtvorm": "Rond",
+    "Grootte": "Kers",
+    "Oogstseizoen": "Belichte teelt, Jaarrond",
+    "Kroonloos": "Nee",
+    "Rijpheidsgroep": "Vroeg-gemiddeld",
+    "Voordelen": "Goede smaak; Herkenbaar product in het schap; Goede houdbaarheid"
    }
   },
   {

@@ -363,8 +363,57 @@ def p_axia(comp):
     return out
 
 
+def p_bayer(comp):
+    """Vegetables by Bayer: merken De Ruiter (glastuinbouw) en Seminis (vollegrond)."""
+    md = fetch(comp["list"], extra=["--wait-for", "5000"])
+    items = {}
+    for m in re.finditer(r"(\*\*Nieuw\*\*\s*\n+)?### (DE RUITER|SEMINIS)\s+Tomaat\s+([^\n]+)\n(.*?)\[[^\]]*Bekijk productdetails\]\((https://[^)\s]+)\)", md, re.S):
+        new, brand, name, body, url = m.group(1), m.group(2).title(), clean(m.group(3)), m.group(4), m.group(5)
+        name = name if re.search(r"\d", name) else name.title()   # codes (DRC 564) in hoofdletters
+        mat = re.search(r"Maturity Group:\s*([^\n]+)", body)
+        desc = re.search(r"\n- ([^\n]{20,})", body)
+        it = items.setdefault(name, {"brands": [], "url": url, "new": False, "maturity": None, "desc": None})
+        it["brands"].append(brand)
+        it["new"] = it["new"] or bool(new)
+        if mat and mat.group(1).strip() not in ("null", ""):
+            it["maturity"] = clean(mat.group(1))
+        it["desc"] = it["desc"] or (clean(desc.group(1)) if desc else None)
+    out = []
+    for name, it in items.items():
+        d = fetch(it["url"], extra=["--wait-for", "4000"])
+        body = d.split("_Hoge resistentie (HR)_")[0]
+        prof = re.search(r"\nProfiel\n+([^\n]+)\n+([^\n-][^\n]+)", body)
+        sect = lambda h: [clean(x) for x in re.findall(r"^- ([^\n]+)", (re.search(r"#### " + h + r"\n+((?:- [^\n]+\n?)+)", body) or [None, ""])[1], re.M)]
+        hr = codes((re.search(r"HOGE RESISTENTIE \(HR\)\n+([^\n]+)", body) or [None, ""])[1])
+        ir = codes((re.search(r"INTERMEDIA?I?RE RESISTENTIE \(IR\)\n+([^\n]+)", body) or [None, ""])[1])
+        kv = {k.strip().capitalize(): clean(v) for k, v in re.findall(r"\n([A-Z][A-Z ]{2,30})\n+\*\*([^*\n]+)\*\*", body)}
+        tag = clean(prof.group(2)) if prof else it["desc"]
+        traits = sect("Kenmerken")
+        w = kv.pop("Gemiddeld vruchtgewicht", None)
+        seg_hint = " ".join(x for x in [tag or "", " ".join(traits), it["desc"] or ""])
+        seg = segment(seg_hint)
+        if seg in ("other", "round", "truss") and w:
+            mid = [float(x) for x in re.findall(r"\d+", w)]
+            mid = sum(mid) / len(mid) if mid else None
+            if mid and seg == "other":
+                seg = "snack" if mid < 30 else "cocktail" if mid < 70 else "truss" if "tros" in seg_hint.lower() else "beef" if mid >= 180 else "round"
+        ren = {"Vorm": "Vruchtvorm", "Segment": "Maatklasse"}      # Bayer-segment = maatklasse (S/M/L)
+        specs = {ren.get(k, k): v for k, v in kv.items() if k not in ("Vrucht kleur",)}
+        if it["maturity"]:
+            specs["Rijpheidsgroep"] = it["maturity"]
+        benefits = sect("Voordelen")
+        if benefits:
+            specs["Voordelen"] = "; ".join(benefits)
+        r = rec(comp, name, it["url"], segment=seg, tagline=tag,
+                fruit_weight=w, color=kv.get("Vrucht kleur"), cultivation=clean(prof.group(1)) if prof else None,
+                hr=hr, ir=ir, tobrfv=tobrfv(hr, ir), traits=traits, labels=it["brands"],
+                new=True if it["new"] else None, specs=specs or None)
+        out.append(r)
+    return out
+
+
 PARSERS = {"rijkzwaan": p_rijkzwaan, "enza": p_enza, "syngenta": p_syngenta,
-           "nunhems": p_nunhems, "hazera": p_hazera, "axia": p_axia}
+           "nunhems": p_nunhems, "hazera": p_hazera, "axia": p_axia, "bayer": p_bayer}
 
 
 # ---------------------------------------------------------------- diff

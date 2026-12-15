@@ -43,3 +43,12 @@ python3 mi/news.py && python3 build.py
 ```
 
 Publiceren: `index.html` plus alle bestanden in `news/img/`.
+
+### Bayer (De Ruiter / Seminis)
+De Ruiter en Seminis zijn merken van Vegetables by Bayer: De Ruiter voor de glastuinbouw, Seminis voor de vollegrond. Ze staan samen onder "Bayer (De Ruiter)", met per ras het merk als label. Bron: vegetables.bayer.com/nl/nl-nl/producten/tomaat.html.
+
+## Taal (NL / EN)
+Teksten van concurrenten en nieuws staan in de bron vaak in één taal. `data/mi/i18n.json` bevat voor elke tekst een Nederlandse en Engelse versie.
+- Na een nieuwe meting: `python3 mi/i18n.py --todo` zet nieuwe teksten in `data/mi/i18n_todo.json`. Vertaal die en voeg ze toe met `python3 mi/i18n.py --merge bestand.json`.
+- Ontbreekt een vertaling toch, dan vertaalt Hey Sem.AI de tekst zelf met Claude en onthoudt die in de browser.
+- Volledige nieuwsberichten in een andere taal vertaalt Hey Sem.AI automatisch met Claude bij openen (met "Toon origineel").

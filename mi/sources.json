@@ -64,10 +64,10 @@
     },
     {
       "id": "drt",
-      "name": "De Ruiter (Bayer)",
-      "parser": null,
-      "list": null,
-      "note": "Geen openbare NL-rassenlijst gevonden"
+      "name": "Bayer (De Ruiter)",
+      "parser": "bayer",
+      "list": "https://www.vegetables.bayer.com/nl/nl-nl/producten/tomaat.html",
+      "note": "De Ruiter (glastuinbouw) en Seminis (vollegrond) zijn merken van Vegetables by Bayer"
     }
   ]
 }

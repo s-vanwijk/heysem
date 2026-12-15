@@ -262,6 +262,9 @@ select{appearance:none;padding-right:40px;background-image:url("data:image/svg+x
 .scrim{display:none}
 
 /* market intelligence */
+.trn{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:14px;color:var(--muted);background:var(--surface-2);border-radius:999px;padding:6px 14px;align-self:flex-start}
+.trn svg{width:16px;height:16px}.trn .lnk{border:0;background:none;padding:0;text-decoration:underline;font-size:14px;cursor:pointer}
+.spin{width:14px;height:14px;border-radius:50%;border:2px solid var(--line);border-top-color:var(--accent);animation:spin .8s linear infinite;display:inline-block}
 .nwbar{gap:12px}
 .nwgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:22px}
 .nwc{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden;text-decoration:none;color:var(--ink);display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
@@ -893,9 +896,43 @@ function renderPH(){
 }
 
 
+
+/* ---------- vertalingen voor concurrent- en nieuwsteksten ---------- */
+const I18N=/*MI_I18N*/{};
+const trMem={nl:store.get('tr.nl',{}),en:store.get('tr.en',{})};
+const trQ=new Set();let trBusy=false,trTimer=null;
+window.__hsMissing=()=>[...trQ];   // voor controle: teksten die nog vertaald worden
+const KEEPTX=/^[\d\s.,\-–/%°()+]*$/;
+function tx(s){
+ if(!s||typeof s!=='string'||KEEPTX.test(s))return s;
+ const d=I18N[s];if(d&&d[lang])return d[lang];
+ const m=trMem[lang][s];if(m)return m;
+ trQ.add(s);clearTimeout(trTimer);trTimer=setTimeout(trFlush,400);
+ return s;
+}
+const fmtW=w=>w?String(w).replace(/\b(grams?|gr)\b\.?/gi,'g').replace(/(\d)\s*g\b/gi,'$1 g').replace(/\bg\s+g\b/gi,'g').trim():w;
+async function trFlush(){
+ if(trBusy||!trQ.size)return;
+ if(!sample){setTimeout(trFlush,1500);return}
+ trBusy=true;const L=lang,batch=[...trQ].slice(0,60);batch.forEach(x=>trQ.delete(x));
+ try{
+  const r=await sample.json(`Translate each string into ${L==='nl'?'Dutch':'English'} for a professional tomato seed (horticulture) context. Keep variety names, brand names, codes (ToBRFV, HR, IR, Brix) and numbers unchanged. If a string is already in ${L==='nl'?'Dutch':'English'}, return it unchanged. Return JSON {"t":[...]} with exactly ${batch.length} strings in the same order.\n${JSON.stringify(batch)}`,{cache:false});
+  (r?.t||[]).forEach((x,i)=>{if(batch[i]&&typeof x==='string'&&x)trMem[L][batch[i]]=x});
+  store.set('tr.'+L,trMem[L]);
+  if(L===lang)rerenderMI();
+ }catch(e){}
+ trBusy=false;if(trQ.size)setTimeout(trFlush,200);
+}
+function rerenderMI(){
+ const h=location.hash;
+ if(!h.startsWith('#market'))return;
+ const p=decodeURIComponent(h.slice(1)).split('/');
+ if(p[1]==='rassen'&&p[2])renderRas(p.slice(2).join('/'));else if(p[1]==='rassen')renderMI();
+ else if(p[1]==='nieuws'&&p[2])renderArt(p.slice(2).join('/'));else if(p[1]==='nieuws')renderNews();
+}
 /* ---------- Market Intelligence: concurrent tomatenaanbod ---------- */
 const MI=/*MI_DATA*/null;
-Object.assign(T.nl,{'nw.t':'Nieuws','nw.s':'Tomaten, telers, kassenbouw en concurrenten. Volledige berichten met bron.','nw.hub':'Volledige berichten over tomaten, telers, kassenbouw en concurrenten.','nw.n':'berichten','nw.q':'Zoek in nieuws','nw.allSrc':'Alle bronnen','nw.all':'Alles','nw.by':'Door','nw.src':'Bron','nw.orig':'Lees bij de bron','nw.via':'Oorspronkelijk bericht','nw.more':'Meer berichten','nw.none':'Geen berichten gevonden.','nw.nf':'Bericht niet gevonden.','nw.min':'min lezen','nw.credit':'Overgenomen van','nw.new':'Nieuw',
+Object.assign(T.nl,{'nw.trd':'Automatisch vertaald door Claude','nw.showO':'Toon origineel','nw.showT':'Toon vertaling','nw.origL':'Originele taal','nw.trBusy':'Bezig met vertalen…','nw.trErr':'Vertalen lukte niet. Je ziet de originele tekst.','nw.trOff':'Vertalen werkt alleen als je Hey Sem.AI in Claude opent. Je ziet de originele tekst.','nw.t':'Nieuws','nw.s':'Tomaten, telers, kassenbouw en concurrenten. Volledige berichten met bron.','nw.hub':'Volledige berichten over tomaten, telers, kassenbouw en concurrenten.','nw.n':'berichten','nw.q':'Zoek in nieuws','nw.allSrc':'Alle bronnen','nw.all':'Alles','nw.by':'Door','nw.src':'Bron','nw.orig':'Lees bij de bron','nw.via':'Oorspronkelijk bericht','nw.more':'Meer berichten','nw.none':'Geen berichten gevonden.','nw.nf':'Bericht niet gevonden.','nw.min':'min lezen','nw.credit':'Overgenomen van','nw.new':'Nieuw',
 ntags:{tomato:'Tomaat',comp:'Concurrenten',grow:'Telers',green:'Kassenbouw',breed:'Veredeling & rassen',market:'Markt'},
 'mi.hubS':'Markt, concurrenten en trends op één plek.','mi.rasT':'Concurrentrassen','mi.hubRas':'Tomatenaanbod van concurrenten, met details en wijzigingen.','mi.open':'Openen','mi.vC':'Overzicht','mi.vX':'Details',
 'mi.c.color':'Kleur','mi.c.shape':'Vorm','mi.c.cult':'Teelt','mi.c.plant':'Groeikracht','mi.c.shelf':'Houdbaarheid','mi.c.harv':'Oogst',
@@ -916,7 +953,7 @@ ntags:{tomato:'Tomaat',comp:'Concurrenten',grow:'Telers',green:'Kassenbouw',bree
 'mi.noDetail':'Resistenties niet vermeld in de lijst.',
 segs:{snack:'Snack & cherry',cocktail:'Cocktail',truss:'Tros',plum:'Pruim',beef:'Vlees',round:'Rond los',rootstock:'Onderstam',other:'Overig'},
 fields:{segment:'segment',type:'type',harvest:'oogst',fruit_weight:'vruchtgewicht',color:'kleur',cultivation:'teelt',hr:'HR',ir:'IR',res:'resistenties',tobrfv:'ToBRFV',labels:'labels',new:'nieuw-label',tagline:'omschrijving',code:'code'}});
-Object.assign(T.en,{'nw.t':'News','nw.s':'Tomatoes, growers, greenhouse building and competitors. Full articles with source.','nw.hub':'Full articles on tomatoes, growers, greenhouse building and competitors.','nw.n':'articles','nw.q':'Search news','nw.allSrc':'All sources','nw.all':'All','nw.by':'By','nw.src':'Source','nw.orig':'Read at source','nw.via':'Original article','nw.more':'More articles','nw.none':'No articles found.','nw.nf':'Article not found.','nw.min':'min read','nw.credit':'Taken from','nw.new':'New',
+Object.assign(T.en,{'nw.trd':'Automatically translated by Claude','nw.showO':'Show original','nw.showT':'Show translation','nw.origL':'Original language','nw.trBusy':'Translating…','nw.trErr':'Translation failed. You are seeing the original text.','nw.trOff':'Translation only works when you open Hey Sem.AI in Claude. You are seeing the original text.','nw.t':'News','nw.s':'Tomatoes, growers, greenhouse building and competitors. Full articles with source.','nw.hub':'Full articles on tomatoes, growers, greenhouse building and competitors.','nw.n':'articles','nw.q':'Search news','nw.allSrc':'All sources','nw.all':'All','nw.by':'By','nw.src':'Source','nw.orig':'Read at source','nw.via':'Original article','nw.more':'More articles','nw.none':'No articles found.','nw.nf':'Article not found.','nw.min':'min read','nw.credit':'Taken from','nw.new':'New',
 ntags:{tomato:'Tomato',comp:'Competitors',grow:'Growers',green:'Greenhouse building',breed:'Breeding & varieties',market:'Market'},
 'mi.hubS':'Market, competitors and trends in one place.','mi.rasT':'Competitor varieties','mi.hubRas':'Competitors’ tomato offering, with details and changes.','mi.open':'Open','mi.vC':'Overview','mi.vX':'Details',
 'mi.c.color':'Colour','mi.c.shape':'Shape','mi.c.cult':'Cultivation','mi.c.plant':'Vigour','mi.c.shelf':'Shelf life','mi.c.harv':'Harvest',
@@ -969,11 +1006,11 @@ function renderMI(){
   return `<td class="c${n?'':' z'}"><button data-mco="${c.id}" data-mseg="${s}" style="background:color-mix(in srgb,var(--accent) ${n?Math.round(14+76*n/mx):0}%,var(--surface-2))" aria-label="${esc(c.name)} · ${esc(segName(s))}: ${n}" ${n?'':'disabled'}>${n||'·'}</button></td>`}).join('')}</tr>`).join('')}</tbody>`;
  // changes
  const evHtml=e=>{const ic=e.kind==='added'?['add','+']:e.kind==='removed'?['rem','−']:['chg','~'];
-  const det=e.kind==='changed'?`<small>${e.fields.map(f=>`${esc(t('fields')[f.field]||f.field)}: ${esc(fmtV(f.from))} → ${esc(fmtV(f.to))}`).join(' · ')}</small>`:'';
+  const det=e.kind==='changed'?`<small>${e.fields.map(f=>`${esc(t('fields')[f.field]||f.field)}: ${esc(tx(fmtV(f.from)))} → ${esc(tx(fmtV(f.to)))}`).join(' · ')}</small>`:'';
   return `<div class="e ${ic[0]}"><i aria-hidden="true">${ic[1]}</i><div><b>${esc(e.name)}</b> · ${esc(coName(e.company))} <small>${esc(t(e.kind==='added'?'mi.add':e.kind==='removed'?'mi.rem':'mi.mod'))}</small>${det}</div></div>`};
  const logs=(MI.log||[]).filter(l=>l.events.length).slice().reverse();
  $('#miEv').innerHTML=logs.length?logs.slice(0,6).map(l=>`<div class="d">${esc(fmtD(l.date))}</div>${l.events.map(evHtml).join('')}`).join('')
-  :`<div class="empty">${esc(t('mi.ch0'))}</div>${nNew?`<div class="d">${esc(t('mi.flagNew'))}</div>${V.filter(v=>v.new).slice(0,miEvAll?99:5).map(v=>`<div class="e add"><i aria-hidden="true">+</i><div><b>${esc(v.name)}</b> · ${esc(coName(v.company))}<small>${esc(v.tagline||v.type||'')}</small></div></div>`).join('')}${nNew>5?`<button class="pill ghost sm" id="miEvMore" style="margin-top:12px"><span>${esc(miEvAll?t('mi.less'):`+${nNew-5} ${t('mi.more')}`)}</span><span class="dot"><svg class="i"><use href="#i-down"/></svg></span></button>`:''}`:''}`;
+  :`<div class="empty">${esc(t('mi.ch0'))}</div>${nNew?`<div class="d">${esc(t('mi.flagNew'))}</div>${V.filter(v=>v.new).slice(0,miEvAll?99:5).map(v=>`<div class="e add"><i aria-hidden="true">+</i><div><b>${esc(v.name)}</b> · ${esc(coName(v.company))}<small>${esc(tx(v.tagline||v.type||''))}</small></div></div>`).join('')}${nNew>5?`<button class="pill ghost sm" id="miEvMore" style="margin-top:12px"><span>${esc(miEvAll?t('mi.less'):`+${nNew-5} ${t('mi.more')}`)}</span><span class="dot"><svg class="i"><use href="#i-down"/></svg></span></button>`:''}`:''}`;
  // filters
  $('#miCo').innerHTML=`<option value="">${esc(t('mi.allCo'))}</option>`+cos.map(c=>`<option value="${c.id}"${mf.co===c.id?' selected':''}>${esc(c.name)}</option>`).join('');
  $('#miSeg').innerHTML=`<option value="">${esc(t('mi.allSeg'))}</option>`+segs.map(s=>`<option value="${s}"${mf.seg===s?' selected':''}>${esc(segName(s))}</option>`).join('');
@@ -1008,22 +1045,22 @@ function renderRas(id){
  const v=MI?.varieties.find(x=>x.id===id);
  if(!v){el.innerHTML=back+`<div class="empty">${esc(t('mi.r.nf'))}</div>`;return}
  const sp=v.specs||{};
- const facts=[[v.fruit_weight,'mi.r.w'],[v.color,'mi.c.color'],[v.tobrfv?'ToBRFV '+v.tobrfv:null,'mi.c.tb'],v.harvest?[v.harvest,'mi.c.harv']:[sp['Vruchtvorm'],'mi.c.shape']];
- const props=[['mi.d.type',v.type],['mi.c.seg',segName(v.segment)],['mi.d.harvest',v.harvest],['mi.d.cult',v.cultivation],['mi.c.plant',v.plant],['mi.d.code',v.code],['mi.d.labels',(v.labels||[]).join(', ')],...Object.entries(sp)].filter(x=>x[1]);
+ const facts=[[fmtW(v.fruit_weight),'mi.r.w'],[tx(v.color),'mi.c.color'],[v.tobrfv?'ToBRFV '+v.tobrfv:null,'mi.c.tb'],v.harvest?[tx(v.harvest),'mi.c.harv']:[tx(sp['Vruchtvorm']),'mi.c.shape']];
+ const props=[['mi.d.type',tx(v.type)],['mi.c.seg',segName(v.segment)],['mi.d.harvest',tx(v.harvest)],['mi.d.cult',tx(v.cultivation)],['mi.c.plant',tx(v.plant)],['mi.d.code',v.code],['mi.d.labels',(v.labels||[]).map(tx).join(', ')],...Object.entries(sp).map(([k,x])=>['@'+tx(k),tx(x)])].filter(x=>x[1]);
  const own=isOwn(v.company),same=MI.varieties.filter(x=>x.segment===v.segment&&x.company!==v.company);
  const axAlt=own?[]:nearest(v,same.filter(x=>isOwn(x.company))).slice(0,5);
  const cmp=nearest(v,same.filter(x=>!isOwn(x.company))).slice(0,12);
- const cmpT=list=>`<div class="vt-wrap"><table class="cmp"><thead><tr><th>${esc(t('mi.c.name'))}</th><th>${esc(t('mi.c.co'))}</th><th>${esc(t('mi.c.w'))}</th><th>${esc(t('mi.c.tb'))}</th></tr></thead><tbody>${list.map(x=>`<tr${isOwn(x.company)?' class="own"':''}><td><a href="#market/rassen/${encodeURIComponent(x.id)}">${esc(x.name)}</a></td><td>${isOwn(x.company)?axMark:''}${esc(coName(x.company))}</td><td class="num">${esc(x.fruit_weight||'–')}</td><td>${tbBadge(x.tobrfv)}</td></tr>`).join('')}</tbody></table></div>`;
+ const cmpT=list=>`<div class="vt-wrap"><table class="cmp"><thead><tr><th>${esc(t('mi.c.name'))}</th><th>${esc(t('mi.c.co'))}</th><th>${esc(t('mi.c.w'))}</th><th>${esc(t('mi.c.tb'))}</th></tr></thead><tbody>${list.map(x=>`<tr${isOwn(x.company)?' class="own"':''}><td><a href="#market/rassen/${encodeURIComponent(x.id)}">${esc(x.name)}</a></td><td>${isOwn(x.company)?axMark:''}${esc(coName(x.company))}</td><td class="num">${esc(fmtW(x.fruit_weight)||'–')}</td><td>${tbBadge(x.tobrfv)}</td></tr>`).join('')}</tbody></table></div>`;
  const hist=(MI.log||[]).flatMap(l=>l.events.filter(e=>e.id===v.id).map(e=>({...e,date:l.date})));
  const hasR=v.hr?.length||v.ir?.length||v.res?.length;
  const res=hasR?`<dl class="resl">${v.hr?.length?`<dt>${esc(t('mi.hr'))}</dt><dd>${resChips(v.hr)}</dd>`:''}${v.ir?.length?`<dt>${esc(t('mi.ir'))}</dt><dd>${resChips(v.ir)}</dd>`:''}${v.res?.length?`<dt>${esc(t('mi.res'))}</dt><dd>${resChips(v.res)}</dd>`:''}</dl>`:`<p class="sub">${esc(t('mi.noDetail'))}</p>`;
  const kind=e=>t(e.kind==='added'?'mi.add':e.kind==='removed'?'mi.rem':'mi.mod');
  el.innerHTML=back+`<div class="rhead">${own?`<span class="bd ax">${axMark}Axia</span>`:''}<h1>${esc(v.name)}</h1>${v.new?'<span class="bd new">NEW</span>':''}${tbBadge(v.tobrfv)}</div>
- <p class="rsub">${esc(coName(v.company))} · ${esc(segName(v.segment))}${v.tagline?` · ${esc(v.tagline)}`:''}</p>
+ <p class="rsub">${esc(coName(v.company))} · ${esc(segName(v.segment))}${v.tagline?` · ${esc(tx(v.tagline))}`:''}</p>
  <div class="rfacts">${facts.map(([x,k],i)=>`<div class="stat${i?'':' deep'}"><b>${x?esc(x):'–'}</b><span>${esc(t(k))}</span></div>`).join('')}</div>
- <div class="rgrid"><div class="panel">${v.description?`<p>${esc(v.description)}</p>`:''}<h2>${esc(t('mi.r.res'))}</h2>${res}
-  ${v.traits?.length?`<h2>${esc(t('mi.r.tr'))}</h2><ul class="trl">${v.traits.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}</div>
-  <div class="panel"><h2>${esc(t('mi.r.props'))}</h2><dl class="kv">${props.map(([k,x])=>`<dt>${esc(k.startsWith('mi.')?t(k):k[0].toUpperCase()+k.slice(1))}</dt><dd>${esc(x)}</dd>`).join('')}<dt>${esc(t('mi.r.seen'))}</dt><dd>${esc(fmtD(MI.dates[0]))}</dd></dl>
+ <div class="rgrid"><div class="panel">${v.description?`<p>${esc(tx(v.description))}</p>`:''}<h2>${esc(t('mi.r.res'))}</h2>${res}
+  ${v.traits?.length?`<h2>${esc(t('mi.r.tr'))}</h2><ul class="trl">${v.traits.map(x=>`<li>${esc(tx(x))}</li>`).join('')}</ul>`:''}</div>
+  <div class="panel"><h2>${esc(t('mi.r.props'))}</h2><dl class="kv">${props.map(([k,x])=>`<dt>${esc(k.startsWith('mi.')?t(k):k.slice(1)[0].toUpperCase()+k.slice(2))}</dt><dd>${esc(x)}</dd>`).join('')}<dt>${esc(t('mi.r.seen'))}</dt><dd>${esc(fmtD(MI.dates[0]))}</dd></dl>
   <div class="row"><a class="pill ghost sm" href="${esc(v.url)}" target="_blank" rel="noopener"><span>${esc(t('mi.d.open'))}</span><span class="dot"><svg class="i"><use href="#i-arrow"/></svg></span></a></div></div></div>
  ${own?'':`<div class="panel axalt"><h2>${axMark}${esc(t('mi.r.ax'))}</h2><p class="sub">${esc(t('mi.r.axS'))}</p>${axAlt.length?cmpT(axAlt):`<div class="empty">${esc(t('mi.r.ax0'))}</div>`}</div>`}
  <div class="rgrid"><div class="panel"><h2>${esc(t(own?'mi.r.cmpO':'mi.r.cmp'))}</h2><p class="sub">${esc(t('mi.r.cmpS'))}</p>
@@ -1040,14 +1077,14 @@ function renderMITable(){
  $$('#miView [data-mv]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.mv===miView));
  $('#miTbl').innerHTML=`<thead><tr>${H}</tr></thead><tbody>${R.slice(0,miLim).map(v=>{const o=miOpen===v.id;
   const hr=v.hr?.length?v.hr.join(' / '):v.res?.length?v.res.join(' / '):'';
-  return `<tr class="r${o?' open':''}${isOwn(v.company)?' own':''}" data-vid="${esc(v.id)}"><td><button class="nm" aria-expanded="${o}">${esc(v.name)}${v.new?' <span class="bd new">NEW</span>':''}<svg class="i"><use href="#i-down"/></svg></button></td><td>${isOwn(v.company)?axMark:''}${esc(coName(v.company))}</td><td>${esc(segName(v.segment))}${v.type&&v.type.toLowerCase()!==segName(v.segment).toLowerCase()?`<div class="cd">${esc(v.type)}</div>`:''}</td><td class="num">${esc(v.fruit_weight||'–')}</td>${X?[v.color,sp(v,'Vruchtvorm'),v.cultivation,v.plant,sp(v,'Bewaarbaarheid')].map(x=>`<td class="cd">${esc(x||'–')}</td>`).join('')+`<td>${tbBadge(v.tobrfv)}</td>`:`<td>${tbBadge(v.tobrfv)}</td><td class="cd">${esc(hr||'–')}</td><td class="cd">${esc(v.ir?.join(' / ')||'–')}</td>`}</tr>${o?`<tr class="dt"><td colspan="${C.length}">${miDetail(v)}</td></tr>`:''}`}).join('')}</tbody>`;
+  return `<tr class="r${o?' open':''}${isOwn(v.company)?' own':''}" data-vid="${esc(v.id)}"><td><button class="nm" aria-expanded="${o}">${esc(v.name)}${v.new?' <span class="bd new">NEW</span>':''}<svg class="i"><use href="#i-down"/></svg></button></td><td>${isOwn(v.company)?axMark:''}${esc(coName(v.company))}</td><td>${esc(segName(v.segment))}${v.type&&tx(v.type).toLowerCase()!==segName(v.segment).toLowerCase()?`<div class="cd">${esc(tx(v.type))}</div>`:''}</td><td class="num">${esc(fmtW(v.fruit_weight)||'–')}</td>${X?[v.color,sp(v,'Vruchtvorm'),v.cultivation,v.plant,sp(v,'Bewaarbaarheid')].map(x=>`<td class="cd">${esc(tx(x)||'–')}</td>`).join('')+`<td>${tbBadge(v.tobrfv)}</td>`:`<td>${tbBadge(v.tobrfv)}</td><td class="cd">${esc(hr||'–')}</td><td class="cd">${esc(v.ir?.join(' / ')||'–')}</td>`}</tr>${o?`<tr class="dt"><td colspan="${C.length}">${miDetail(v)}</td></tr>`:''}`}).join('')}</tbody>`;
  $('#miMore').hidden=R.length<=miLim;$('#miMore span').textContent=`${t('mi.showAll')} (${nf(R.length)})`;
 }
 function miDetail(v){
- const kv=[['mi.d.type',v.type],['mi.d.harvest',v.harvest],['mi.d.color',v.color],['mi.d.cult',v.cultivation],['mi.d.plant',v.plant],['mi.d.code',v.code],['mi.d.labels',(v.labels||[]).join(', ')],['mi.d.res',(v.res||[]).join(' / ')]].filter(x=>x[1]);
- const tr=v.traits?.length?`<ul>${v.traits.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:'';
+ const kv=[['mi.d.type',tx(v.type)],['mi.d.harvest',tx(v.harvest)],['mi.d.color',tx(v.color)],['mi.d.cult',tx(v.cultivation)],['mi.d.plant',tx(v.plant)],['mi.d.code',v.code],['mi.d.labels',(v.labels||[]).map(tx).join(', ')],['mi.d.res',(v.res||[]).join(' / ')]].filter(x=>x[1]);
+ const tr=v.traits?.length?`<ul>${v.traits.map(x=>`<li>${esc(tx(x))}</li>`).join('')}</ul>`:'';
  const note=!v.hr&&!v.res&&!v.ir?`<p class="sub">${esc(t('mi.noDetail'))}</p>`:'';
- return `<div class="dtl"><div>${v.tagline?`<p><b>${esc(v.tagline)}</b></p>`:''}${tr}${note}</div><dl>${kv.map(([k,x])=>`<dt>${esc(t(k))}</dt><dd>${esc(x)}</dd>`).join('')}<dt>${esc(t('mi.d.src'))}</dt><dd><a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(t('mi.d.open'))}</a></dd></dl></div><div class="row" style="margin-top:14px"><a class="pill sm" href="#market/rassen/${encodeURIComponent(v.id)}"><span>${esc(t('mi.r.all'))}</span><span class="dot"><svg class="i"><use href="#i-arrow"/></svg></span></a></div>`;
+ return `<div class="dtl"><div>${v.tagline?`<p><b>${esc(tx(v.tagline))}</b></p>`:''}${tr}${note}</div><dl>${kv.map(([k,x])=>`<dt>${esc(t(k))}</dt><dd>${esc(x)}</dd>`).join('')}<dt>${esc(t('mi.d.src'))}</dt><dd><a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(t('mi.d.open'))}</a></dd></dl></div><div class="row" style="margin-top:14px"><a class="pill sm" href="#market/rassen/${encodeURIComponent(v.id)}"><span>${esc(t('mi.r.all'))}</span><span class="dot"><svg class="i"><use href="#i-arrow"/></svg></span></a></div>`;
 }
 $('#miMtx').addEventListener('click',e=>{const b=e.target.closest('[data-mco]');if(!b)return;mf.co=b.dataset.mco;mf.seg=b.dataset.mseg;miLim=25;mf.tb='';mf.q='';$('#miQ').value='';renderMI();$('#miTbl').closest('.panel').scrollIntoView({behavior:'smooth',block:'start'})});
 $('#miTbl').addEventListener('click',e=>{const r=e.target.closest('tr.r');if(!r||e.target.closest('a'))return;miOpen=miOpen===r.dataset.vid?null:r.dataset.vid;renderMITable()});
@@ -1059,7 +1096,7 @@ for(const [id,k] of [['#miCo','co'],['#miSeg','seg'],['#miTb','tb']])$(id).addEv
 $('#miCsv').onclick=async()=>{
  const cols=['company','name','segment','type','harvest','fruit_weight','color','cultivation','tobrfv','hr','ir','res','labels','new','code','tagline','url'];
  const q=x=>`"${fmtV(x).replace(/"/g,'""')}"`;
- const csv='﻿'+cols.join(';')+'\n'+miRows().map(v=>cols.map(c=>q(c==='company'?coName(v.company):c==='segment'?segName(v.segment):v[c])).join(';')).join('\n');
+ const csv='﻿'+cols.join(';')+'\n'+miRows().map(v=>cols.map(c=>q(c==='company'?coName(v.company):c==='segment'?segName(v.segment):c==='fruit_weight'?fmtW(v[c]):['type','harvest','color','cultivation','tagline'].includes(c)?tx(v[c]):c==='labels'?(v.labels||[]).map(tx):v[c])).join(';')).join('\n');
  save(new Blob([csv],{type:'text/csv'}),`tomaat-concurrenten-${MI.date}.csv`,$('#miNote'));
 };
 $('#miAi').onclick=async()=>{
@@ -1086,7 +1123,7 @@ const mdx=s=>esc(s).replace(/\*\*([^*]+)\*\*/g,'<b>$1</b>').replace(/(^|\s)_([^_
 function nwRows(){
  const q=nf2.q.toLowerCase();
  return (NEWS?.articles||[]).filter(a=>(!nf2.src||a.source===nf2.src)&&(!nf2.tag||(a.tags||[]).includes(nf2.tag))&&
-  (!q||(a.title+' '+(a.blocks||[]).map(b=>b.x||'').join(' ')).toLowerCase().includes(q)));
+  (!q||(a.title+' '+tx(a.title)+' '+(a.blocks||[]).map(b=>b.x||'').join(' ')).toLowerCase().includes(q)));
 }
 function renderNews(){
  if(!NEWS){$('#nwList').innerHTML=`<div class="empty">${esc(t('nw.none'))}</div>`;return}
@@ -1099,18 +1136,40 @@ function renderNews(){
  $('#nwList').innerHTML=R.length?R.slice(0,nwLim).map(a=>`<a class="nwc" href="#market/nieuws/${encodeURIComponent(a.id)}">
   ${a.lead?`<img src="${esc(a.lead)}" alt="" loading="lazy">`:`<div class="noimg"><svg class="i"><use href="#i-spark"/></svg></div>`}
   <div class="nwb"><div class="nwm"><span>${esc(a.source_name)}</span><span>${esc(artDate(a))}</span>${a.fetched===NEWS.updated?`<span class="bd new">${esc(t('nw.new'))}</span>`:''}</div>
-  <h3>${esc(a.title)}</h3><p>${esc(excerpt(a))}</p>
+  <h3>${esc(tx(a.title))}</h3><p>${esc(tx(a.excerpt||excerpt(a)))}</p>
   <div class="tags">${(a.tags||[]).map(k=>`<span class="tag">${esc(t('ntags')[k]||k)}</span>`).join('')}</div></div></a>`).join(''):`<div class="empty">${esc(t('nw.none'))}</div>`;
  $('#nwMore').hidden=R.length<=nwLim;$('#nwMore span').textContent=`${t('nw.more')} (${nf(R.length-nwLim)})`;
+}
+const artTr={},artOrig={};
+async function translateArt(a,L){
+ const key='art.'+L+'.'+a.id;if(artTr[key]||store.get(key,null)){artTr[key]=artTr[key]||store.get(key,null);return}
+ if(!sample){setTimeout(()=>translateArt(a,L),1500);return}
+ const blocks=a.blocks||[],idx=[],src=[];
+ blocks.forEach((b,i)=>{if(b.x){idx.push([i,'x']);src.push(b.x)}if(b.cap){idx.push([i,'cap']);src.push(b.cap)}});
+ const out=blocks.map(b=>({...b}));
+ try{
+  for(let k=0;k<src.length;k+=25){
+   const part=src.slice(k,k+25);
+   const r=await sample.json(`Translate this news article fragment into ${L==='nl'?'Dutch':'English'}. Keep names, companies, numbers, units and **bold** / _italic_ markers. Return JSON {"t":[...]} with exactly ${part.length} strings in the same order.
+${JSON.stringify(part)}`,{cache:false});
+   (r?.t||[]).forEach((x,j)=>{const [i,f]=idx[k+j]||[];if(i!=null&&typeof x==='string')out[i][f]=x});
+  }
+  artTr[key]=out;store.set(key,out);
+ }catch(e){artTr[key]='err'}
+ if(location.hash.includes(encodeURIComponent(a.id))||location.hash.includes(a.id))renderArt(a.id);
 }
 function renderArt(id){
  const el=$('#nwArt'),back=`<a class="back" href="#market/nieuws"><svg class="i"><use href="#i-down"/></svg>${esc(t('nw.t'))}</a>`;
  const a=NEWS?.articles.find(x=>x.id===id);
  if(!a){el.innerHTML=back+`<div class="empty">${esc(t('nw.nf'))}</div>`;return}
  const leadInBody=(a.blocks||[]).some(b=>b.t==='img'&&b.src===a.lead);
+ const need=(a.lang||'nl')!==lang,key='art.'+lang+'.'+a.id,trd=artTr[key]||store.get(key,null);
+ if(need&&!trd&&!artOrig[a.id])translateArt(a,lang);
+ const useTr=need&&Array.isArray(trd)&&!artOrig[a.id];
+ const blocks=useTr?trd:(a.blocks||[]);
  let html='',list=[];
  const flush=()=>{if(list.length){html+=`<ul>${list.join('')}</ul>`;list=[]}};
- for(const b of a.blocks||[]){
+ for(const b of blocks){
   if(b.t==='li'){list.push(`<li>${mdx(b.x)}</li>`);continue}flush();
   if(b.t==='p')html+=`<p>${mdx(b.x)}</p>`;
   else if(b.t==='h')html+=`<h3>${esc(b.x)}</h3>`;
@@ -1121,7 +1180,8 @@ function renderArt(id){
  const mins=Math.max(1,Math.round((a.words||0)/220));
  el.innerHTML=back+`<article class="art">
   <div class="nwm"><span>${esc(a.source_name)}</span><span>${esc(artDate(a))}</span><span>${mins} ${esc(t('nw.min'))}</span></div>
-  <h1>${esc(a.title)}</h1>
+  <h1>${esc(artOrig[a.id]?a.title:tx(a.title))}</h1>
+  ${need?`<div class="trn">${useTr?`<svg class="i"><use href="#i-spark"/></svg><span>${esc(t('nw.trd'))}</span><button class="lnk" data-orig="${esc(a.id)}">${esc(t('nw.showO'))}</button>`:artOrig[a.id]?`<span>${esc(t('nw.origL'))}</span><button class="lnk" data-orig="${esc(a.id)}">${esc(t('nw.showT'))}</button>`:Array.isArray(trd)?'':trd==='err'?`<span>${esc(t('nw.trErr'))}</span>`:sample?`<i class="spin"></i><span>${esc(t('nw.trBusy'))}</span>`:`<span>${esc(t('nw.trOff'))}</span>`}</div>`:''}
   ${a.author?`<p class="by">${esc(t('nw.by'))} ${esc(a.author)}</p>`:''}
   <div class="tags">${(a.tags||[]).map(k=>`<span class="tag">${esc(t('ntags')[k]||k)}</span>`).join('')}</div>
   ${a.lead&&!leadInBody?`<figure class="lead"><img src="${esc(a.lead)}" alt=""></figure>`:''}
@@ -1131,6 +1191,7 @@ function renderArt(id){
  </article>`;
 }
 $('#nwQ').addEventListener('input',e=>{nf2.q=e.target.value;nwLim=12;renderNews()});
+$('#nwArt').addEventListener('click',e=>{const b=e.target.closest('[data-orig]');if(!b)return;artOrig[b.dataset.orig]=!artOrig[b.dataset.orig];renderArt(b.dataset.orig)});
 $('#nwSrc').addEventListener('change',e=>{nf2.src=e.target.value;nwLim=12;renderNews()});
 $('#nwTags').addEventListener('click',e=>{const b=e.target.closest('[data-ntag]');if(!b)return;nf2.tag=b.dataset.ntag;nwLim=12;renderNews()});
 $('#nwMore').onclick=()=>{nwLim+=12;renderNews()};

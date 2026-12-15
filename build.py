@@ -22,5 +22,8 @@ if snaps:
 news_p = root / 'data/mi/news/articles.json'
 if news_p.exists():
     src = src.replace('/*NEWS_DATA*/null', json.dumps(json.loads(news_p.read_text()), ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c'))
+i18n_p = root / 'data/mi/i18n.json'
+if i18n_p.exists():
+    src = src.replace('/*MI_I18N*/{}', json.dumps(json.loads(i18n_p.read_text()), ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c'))
 (root / 'index.html').write_text(src)
 print('index.html', len(src), 'bytes')

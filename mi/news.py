@@ -275,6 +275,14 @@ def follow(url):
     return None
 
 
+def make_excerpt(blocks):
+    p = next((b["x"] for b in blocks if b.get("t") == "p" and len(b.get("x", "")) > 60), "")
+    p = re.sub(r"\*\*|(^|\s)_|_(\s|$)", lambda m: m.group(0).replace("*", "").replace("_", ""), p).replace("**", "")
+    if len(p) > 200:
+        p = p[:200].rsplit(" ", 1)[0] + "…"
+    return p
+
+
 # ---------------------------------------------------------------- main
 def main():
     cfg = json.load(open(os.path.join(ROOT, "mi", "news_sources.json"), encoding="utf-8"))
@@ -311,7 +319,8 @@ def main():
                  "source_name": src["name"], "url": url, "title": art["title"], "date": art["date"],
                  "author": art["author"], "tags": tags_for(art["title"], text, src),
                  "lead": art["imgs"][0] if art["imgs"] else None, "blocks": art["blocks"],
-                 "words": len(text.split()), "origin": via or art["origin"], "fetched": TODAY}
+                 "words": len(text.split()), "origin": via or art["origin"], "fetched": TODAY,
+                 "lang": src.get("lang", "nl"), "excerpt": make_excerpt(art["blocks"])}
             have[url] = a
             added += 1
             print("   +", a["title"][:80])
