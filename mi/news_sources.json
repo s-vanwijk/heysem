@@ -35,6 +35,23 @@
       "link": "https://www\\.goedemorgentomaat\\.nl/nieuws/[a-z0-9-]+/[^)\\s\"#?]+",
       "follow_more": true,
       "lang": "nl"
+    },
+    {
+      "id": "agf",
+      "name": "AGF.nl",
+      "kind": "media",
+      "list": "https://www.agf.nl/",
+      "link": "https://www\\.agf\\.nl/article/\\d+/[^)\\s\"#?]+",
+      "full_page": true,
+      "lang": "nl"
+    },
+    {
+      "id": "nvwa",
+      "name": "NVWA",
+      "kind": "media",
+      "list": "https://www.nvwa.nl/actueel",
+      "link": "https://www\\.nvwa\\.nl/actueel/nieuws/\\d{4}/\\d{2}/\\d{2}/[a-z0-9-]+",
+      "lang": "nl"
     }
   ]
 }

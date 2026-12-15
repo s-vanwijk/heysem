@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Hey Sem.AI · Market Intelligence: concurrent tomatenaanbod volgen.
+"""SemIQ · Market Intelligence: concurrent tomatenaanbod volgen.
 
 Haalt de openbare rassenlijsten van concurrenten op met Firecrawl, zet ze om
 naar één formaat, slaat een gedateerde meting op en vergelijkt die met de

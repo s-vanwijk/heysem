@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Hey Sem.AI</title>
-<meta name="claude:search" content="Hey Sem.AI is a bilingual (Dutch/English) work platform with a collapsible side menu for Power BI, Market Intelligence and Social Media. The Social Media studio has tabs for posts, carousels, video scripts and repurposing long texts, a brand-style switch for Axia Vegetable Seeds, format advice and character counters per channel, and a built-in AI writer. Rounded, friendly green and deep-green design.">
+<title>SemIQ</title>
+<meta name="claude:search" content="SemIQ is a bilingual (Dutch/English) work platform with a collapsible side menu for Power BI, Market Intelligence and Social Media. The Social Media studio has tabs for posts, carousels, video scripts and repurposing long texts, a brand-style switch for Axia Vegetable Seeds, format advice and character counters per channel, and a built-in AI writer. Rounded, friendly green and deep-green design.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Fira+Sans:wght@400;600;700&display=swap" rel="stylesheet">
@@ -203,6 +203,42 @@ select{appearance:none;padding-right:40px;background-image:url("data:image/svg+x
 .view.on{display:flex;animation:in .45s cubic-bezier(.2,.8,.2,1)}
 @keyframes in{from{opacity:0;transform:translateY(8px)}}
 .scrim{display:none}
+/* home tiles with photo */
+.mod.photo{padding:0;overflow:hidden}
+.mod.photo img{width:100%;aspect-ratio:16/8;object-fit:cover;display:block}
+.mod.photo .mb{padding:22px 26px 26px;display:flex;flex-direction:column;gap:12px;flex:1}
+/* power bi */
+.ws{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.ws a{display:flex;flex-direction:column;gap:6px;padding:18px;border:1px solid var(--line);border-radius:var(--r-md);text-decoration:none;color:var(--ink);transition:.2s}
+.ws a:hover{border-color:var(--accent);transform:translateY(-2px)}
+.ws b{font-size:18px}.ws span{color:var(--muted);font-size:14px}.ws i{font-style:normal;font-size:13px;color:var(--accent-2);font-weight:600;margin-top:auto}
+.bi2{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:22px;align-items:start}
+.faq details{border-top:1px solid var(--line);padding:4px 0}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;font-weight:600;font-size:16px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary svg{width:18px;height:18px;flex:none;transition:transform .2s}
+.faq details[open] summary svg{transform:rotate(180deg)}
+.faq .fa{padding:0 0 14px;display:grid;gap:10px;line-height:1.6;color:var(--ink)}
+.faq .fa ol,.faq .fa ul{margin:0;padding-left:20px;display:grid;gap:4px}
+.faq .fa img{max-width:100%;border:1px solid var(--line);border-radius:var(--r-sm)}
+.faq .tip{background:var(--surface-2);border-radius:var(--r-sm);padding:10px 14px;font-size:15px}
+.flow{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:14px}
+.flow .src{display:grid;gap:12px}
+.flow .nd{border:1px solid var(--line);border-radius:var(--r-md);padding:16px;display:grid;gap:8px;justify-items:center;text-align:center;background:var(--surface)}
+.flow .nd img{height:46px;max-width:100%;object-fit:contain}
+.flow .nd b{font-size:16px}.flow .nd span{font-size:13px;color:var(--muted)}
+.flow .nd svg.big{width:46px;height:46px}
+.flow .ar{width:44px;height:24px;color:var(--accent-2)}
+/* beheer */
+.admhits{display:grid;gap:6px}
+.admhits button{display:flex;align-items:center;gap:10px;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:8px 16px;text-align:left;font-weight:500}
+.admhits button:hover{border-color:var(--accent)}
+.admlist{display:grid;gap:0}
+.admrow{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;border-top:1px solid var(--line);padding:12px 0}
+.admrow b{min-width:180px}
+.admrow .x{margin-left:auto;color:var(--ink);border-color:var(--line)}
+/* lange links en woorden afbreken */
+.art .body,.qa,.tx,.dtl,.faq .fa,.nwb p,.kv dd{overflow-wrap:anywhere;word-break:break-word}
 /* market intelligence */
 .chat{--s1:light-dark(#257de0,#338ced);--s2:light-dark(#f47230,#e76624);--s3:light-dark(#00b894,#00a888);--s4:light-dark(#f2a600,#d28e05);--s5:light-dark(#ee7fac,#e24d8b);--s6:light-dark(#008a17,#0aac23);--s7:light-dark(#6a4ce2,#9887ef);--s8:light-dark(#ec4647,#eb6263);--s-main:var(--accent);--s-none:#8a9a93}
 .qthread{display:flex;flex-direction:column;gap:18px}
@@ -337,8 +373,9 @@ select{appearance:none;padding-right:40px;background-image:url("data:image/svg+x
 .ins{display:grid;gap:0}
 .ins>div{border-top:1px solid var(--deep-line);padding:14px 0;display:grid;gap:4px}
 .ins b{font-weight:600}.ins p{color:var(--on-deep-2)}
-@media (max-width:1100px){.studio,.hero,.mi2,.rgrid{grid-template-columns:minmax(0,1fr)}.mi-stats{grid-template-columns:repeat(2,minmax(0,1fr))!important}.mods{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media (max-width:1100px){.ws{grid-template-columns:repeat(2,minmax(0,1fr))}.studio,.hero,.mi2,.rgrid,.bi2{grid-template-columns:minmax(0,1fr)}.mi-stats{grid-template-columns:repeat(2,minmax(0,1fr))!important}.mods{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
 @media (max-width:860px){
+ .flow{grid-template-columns:minmax(0,1fr)}.flow .ar{transform:rotate(90deg);justify-self:center}.ws{grid-template-columns:minmax(0,1fr)}
  .rfacts{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.hubc{grid-column:auto}
  .dtl{grid-template-columns:minmax(0,1fr)}.mi-stats{gap:12px}.stat{padding:18px}
  .app,.app.c{grid-template-columns:minmax(0,1fr)}
@@ -385,18 +422,20 @@ select{appearance:none;padding-right:40px;background-image:url("data:image/svg+x
  <symbol id="i-x" viewBox="0 0 24 24"><path d="M4 4l16 16M20 4 4 20"/></symbol>
  <symbol id="flag-nl" viewBox="0 0 9 6"><rect width="9" height="2" fill="#AE1C28"/><rect y="2" width="9" height="2" fill="#fff"/><rect y="4" width="9" height="2" fill="#21468B"/></symbol>
  <symbol id="flag-en" viewBox="0 0 60 30"><clipPath id="uk"><path d="M0 0v30h60V0z"/></clipPath><clipPath id="uk2"><path d="M30 15h30v15zv15H0zH0V0zV0h30z"/></clipPath><g clip-path="url(#uk)"><path d="M0 0v30h60V0z" fill="#012169"/><path d="M0 0l60 30m0-30L0 30" stroke="#fff" stroke-width="6"/><path d="M0 0l60 30m0-30L0 30" clip-path="url(#uk2)" stroke="#C8102E" stroke-width="4"/><path d="M30 0v30M0 15h60" stroke="#fff" stroke-width="10"/><path d="M30 0v30M0 15h60" stroke="#C8102E" stroke-width="6"/></g></symbol>
- <symbol id="logo" viewBox="0 0 40 40"><path d="M11 10v20M11 20h10M21 10v20" stroke="#fff" stroke-width="3.4" stroke-linecap="round" fill="none"/><circle cx="29.5" cy="27.5" r="3" fill="#74de80"/></symbol>
+ <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3 19c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5"/><path d="M16 5.2a3 3 0 0 1 0 5.6M18 13.8c1.8.6 3 2.4 3 5.2"/></symbol>
+ <symbol id="logo" viewBox="0 0 40 40"><path d="M23 12.5c-1.2-1.5-3-2.3-5.2-2.3-3 0-5.2 1.7-5.2 4.3 0 5.6 10.6 3.4 10.6 9.4 0 2.8-2.4 4.6-5.6 4.6-2.5 0-4.6-1-5.9-2.8" stroke="#fff" stroke-width="3.4" stroke-linecap="round" fill="none"/><circle cx="29.5" cy="27.5" r="3" fill="#74de80"/></symbol>
 </svg>
 
 <div class="app" id="app">
  <div class="scrim" id="scrim"></div>
  <aside id="side" aria-label="Menu">
   <div class="sidecard">
-   <a class="brand" href="#home"><span class="mark"><svg width="40" height="40"><use href="#logo"/></svg></span><span>Hey Sem<b>.AI</b></span></a>
+   <a class="brand" href="#home"><span class="mark"><svg width="40" height="40"><use href="#logo"/></svg></span><span>Sem<b>IQ</b></span></a>
    <nav id="nav">
     <a href="#home" data-v="home"><svg class="i"><use href="#i-home"/></svg><span class="lbl" data-t="nav.home"></span></a>
     <a href="#power-bi" data-v="power-bi"><svg class="i"><use href="#i-bi"/></svg><span class="lbl" data-t="nav.bi"></span></a>
     <a href="#market" data-v="market"><svg class="i"><use href="#i-mi"/></svg><span class="lbl" data-t="nav.mi"></span></a>
+    <a href="#beheer" data-v="beheer" hidden><svg class="i"><use href="#i-users"/></svg><span class="lbl" data-t="nav.adm"></span></a>
    </nav>
    <div class="side-foot">
     <button class="toggle" id="collapse" aria-expanded="true"><svg class="i"><use href="#i-side"/></svg><span class="lbl" data-t="nav.collapse"></span></button>
@@ -424,7 +463,7 @@ select{appearance:none;padding-right:40px;background-image:url("data:image/svg+x
     <div class="greet">
      <svg class="bgmark" viewBox="0 0 40 40" aria-hidden="true"><use href="#logo"/></svg>
      <div class="clock"><span class="live"></span><span id="clock"></span></div>
-     <h1><span id="greet"></span><br><span data-t="home.let"></span> <b>Hey Sem.AI</b> <span data-t="home.help"></span></h1>
+     <h1><span id="greet"></span><br><span data-t="home.let"></span> <b>SemIQ</b> <span data-t="home.help"></span></h1>
      <p data-t="home.sub"></p>
     </div>
     <div class="quick">
@@ -441,8 +480,49 @@ select{appearance:none;padding-right:40px;background-image:url("data:image/svg+x
   </section>
 
   <section class="view" id="v-power-bi">
-   <div class="phead"><h1><b>Power BI</b></h1><p data-t="bi.sub"></p></div>
-   <div class="ph" id="ph-bi"></div>
+   <div class="phead"><h1><b>Power BI</b></h1><p data-t="bi.sub2"></p></div>
+   <div class="panel">
+    <h2 data-t="bi.wsT"></h2><p class="sub" data-t="bi.wsS"></p>
+    <div class="ws" id="biWs"></div>
+   </div>
+   <div class="bi2">
+    <div class="panel">
+     <h2 data-t="bi.faqT"></h2><p class="sub" data-t="bi.faqS"></p>
+     <div class="faq" id="biFaq"></div>
+    </div>
+    <div class="panel ai chat" id="biChat">
+     <h2><svg class="i"><use href="#i-spark"/></svg><span data-t="bi.qT"></span></h2>
+     <p class="sub" data-t="bi.qS"></p>
+     <div class="qthread" id="biThread" aria-live="polite"></div>
+     <div class="chips" id="biSugg"></div>
+     <form class="qform" id="biAsk"><textarea id="biQin" rows="2" data-ph="bi.qPh" aria-label="Vraag"></textarea>
+      <button class="pill" type="submit" id="biQgo"><span data-t="mi.qGo"></span><span class="dot"><svg class="i"><use href="#i-arrow"/></svg></span></button></form>
+     <p class="err" id="biErr"></p>
+    </div>
+   </div>
+   <div class="panel" id="biFlowP">
+    <h2 data-t="bi.flowT"></h2><p class="sub" data-t="bi.flowS"></p>
+    <div class="flow" id="biFlow"></div>
+   </div>
+  </section>
+
+  <section class="view" id="v-beheer">
+   <div class="phead"><h1 data-t="adm.t"></h1><p data-t="adm.s"></p></div>
+   <p class="mi-meta" id="admNote"></p>
+   <div class="panel">
+    <h2 data-t="adm.defT"></h2><p class="sub" data-t="adm.defS"></p>
+    <div class="chips" id="admDef"></div>
+   </div>
+   <div class="panel">
+    <h2 data-t="adm.usersT"></h2><p class="sub" data-t="adm.usersS"></p>
+    <div class="mi-f"><input type="search" id="admQ" data-ph="adm.q" aria-label="Zoek collega" autocomplete="off"></div>
+    <div class="admhits" id="admHits"></div>
+    <div class="admlist" id="admList"></div>
+   </div>
+  </section>
+
+  <section class="view" id="v-noaccess">
+   <div class="empty" data-t="acc.none"></div>
   </section>
 
   <section class="view" id="v-market">
@@ -533,7 +613,7 @@ nl:{'nav.home':'Home','nav.bi':'Power BI','nav.mi':'Market Intelligence','nav.sm
 g:['Goedennacht','Goedemorgen','Goedemiddag','Goedenavond'],'home.let':'Laat','home.help':'je helpen.',
 'home.sub':'Dashboards en marktinzicht. Alles op één plek.',
 'home.quickT':'Snel starten','home.quickS':'Direct aan de slag.',
-'soon':'Binnenkort','mod.bi':'Dashboards en rapportages.','mod.mi':'Markt, concurrenten en trends.','mod.sm':'Posts, carrousels en video’s.',
+'soon':'Binnenkort','mod.bi':'Werkruimtes, uitleg en hulp bij je dashboards.','mod.mi':'Markt, concurrenten en trends.','mod.sm':'Posts, carrousels en video’s.',
 'bi.sub':'Dashboards, datasets en handige kennis.','mi.sub':'Inzicht in markt, concurrenten en trends.',
 'ph.planT':'Wat hier komt','ph.planS':'We bepalen samen de inhoud.','ph.nextT':'Volgende stap','ph.nextS':'Kies wat eerst moet.',
 'ax.sw':'Axia-stijl','ax.on':'Axia-stijl staat aan','ax.toastOn':'Axia-stijl aan','ax.toastOff':'Axia-stijl uit',
@@ -542,14 +622,14 @@ g:['Goedennacht','Goedemorgen','Goedemiddag','Goedenavond'],'home.let':'Laat','h
 'a.fmt':'Formaat','a.vid':'Video','a.txt':'Tekst','a.max':'Max tekens','a.tag':'Hashtags','a.time':'Beste moment',
 'ai.t':'Tekst schrijven','ai.theme':'Thema','ai.kind':'Soort post','ai.hook':'Opening','ai.tone':'Toon','ai.lang':'Taal','ai.topic':'Onderwerp',
 'ai.go':'Schrijf tekst','ai.ph':'Bijv. nieuw tomatenras met hoge resistentie, beurs in Almería…','ai.none':'Geen','ai.add':'Thema','ai.addPh':'Nieuw thema',
-'ai.need':'Vul eerst een onderwerp in.','ai.off':'AI werkt alleen als je Hey Sem.AI in Claude opent.','ai.rate':'Even te druk. Probeer het zo opnieuw.','ai.fail':'Er ging iets mis. Probeer opnieuw.','ai.busy':'Bezig met schrijven…','ai.nochan':'Kies eerst een kanaal.',
+'ai.need':'Vul eerst een onderwerp in.','ai.off':'AI werkt alleen als je SemIQ in Claude opent.','ai.rate':'Even te druk. Probeer het zo opnieuw.','ai.fail':'Er ging iets mis. Probeer opnieuw.','ai.busy':'Bezig met schrijven…','ai.nochan':'Kies eerst een kanaal.',
 'ai.copy':'Kopieer','ai.useHead':'Kop op beeld','ai.head':'Kop voor beeld','ai.over':'Te lang',
 kinds:['Automatisch','Verhaal','Lijst','How-to','Mening','Nieuws / aankondiging'],
 hooks:['Automatisch','Nieuwsgierig','Verhaal','Waarde','Tegendraads'],
 tones:['Professioneel','Enthousiast','Informatief','Kort en krachtig'],
 'mk.t':'Beeld maken','mk.dropP':'Foto kiezen of slepen','mk.dropPS':'JPG, PNG, WebP','mk.dropV':'Video kiezen of slepen','mk.dropVS':'MP4, MOV, WebM','mk.format':'Formaat',
 'mk.title':'Kop','mk.subt':'Subtekst','mk.tpl':'Template','mk.dlP':'Download PNG','mk.dlV':'Exporteer video','mk.noch':'Kies eerst een kanaal',
-'mk.rec':'Video opnemen… ','mk.saved':'Opgeslagen','mk.nosave':'Downloaden werkt alleen als je Hey Sem.AI in Claude opent.','mk.cancel':'Geannuleerd','mk.needv':'Kies eerst een video.',
+'mk.rec':'Video opnemen… ','mk.saved':'Opgeslagen','mk.nosave':'Downloaden werkt alleen als je SemIQ in Claude opent.','mk.cancel':'Geannuleerd','mk.needv':'Kies eerst een video.',
 tpl:['Basis','Nieuws','Event','Alleen logo'],
 'bk.t':'Eigen huisstijl','bk.s':'Voor posts buiten Axia.','bk.c1':'Hoofdkleur','bk.c2':'Accent','bk.logo':'Logo uploaden','bk.n':'Wordt in deze browser onthouden.',
 'bk.axT':'Axia-huisstijl','bk.axS':'Logo, kleuren en lettertype uit het huisstijlboek.','bk.ax1':'Axia-blauw','bk.ax2':'Axia-groen','bk.font':'Fira Sans',
@@ -568,7 +648,7 @@ en:{'nav.home':'Home','nav.bi':'Power BI','nav.mi':'Market Intelligence','nav.sm
 g:['Good night','Good morning','Good afternoon','Good evening'],'home.let':'Let','home.help':'help you.',
 'home.sub':'Dashboards and market insight. All in one place.',
 'home.quickT':'Quick start','home.quickS':'Get going right away.',
-'soon':'Coming soon','mod.bi':'Dashboards and reports.','mod.mi':'Market, competitors and trends.','mod.sm':'Posts, carousels and videos.',
+'soon':'Coming soon','mod.bi':'Workspaces, guidance and help with your dashboards.','mod.mi':'Market, competitors and trends.','mod.sm':'Posts, carousels and videos.',
 'bi.sub':'Dashboards, datasets and useful know-how.','mi.sub':'Insight into market, competitors and trends.',
 'ph.planT':'What’s coming','ph.planS':'We’ll define the content together.','ph.nextT':'Next step','ph.nextS':'Choose what comes first.',
 'ax.sw':'Axia style','ax.on':'Axia style is on','ax.toastOn':'Axia style on','ax.toastOff':'Axia style off',
@@ -577,14 +657,14 @@ g:['Good night','Good morning','Good afternoon','Good evening'],'home.let':'Let'
 'a.fmt':'Format','a.vid':'Video','a.txt':'Copy','a.max':'Max chars','a.tag':'Hashtags','a.time':'Best time',
 'ai.t':'Write copy','ai.theme':'Theme','ai.kind':'Post type','ai.hook':'Opening','ai.tone':'Tone','ai.lang':'Language','ai.topic':'Topic',
 'ai.go':'Write copy','ai.ph':'E.g. new tomato variety with high resistance, trade fair in Almería…','ai.none':'None','ai.add':'Theme','ai.addPh':'New theme',
-'ai.need':'Enter a topic first.','ai.off':'AI only works when you open Hey Sem.AI in Claude.','ai.rate':'Busy right now. Try again shortly.','ai.fail':'Something went wrong. Try again.','ai.busy':'Writing…','ai.nochan':'Pick a channel first.',
+'ai.need':'Enter a topic first.','ai.off':'AI only works when you open SemIQ in Claude.','ai.rate':'Busy right now. Try again shortly.','ai.fail':'Something went wrong. Try again.','ai.busy':'Writing…','ai.nochan':'Pick a channel first.',
 'ai.copy':'Copy','ai.useHead':'Headline on visual','ai.head':'Headline for visual','ai.over':'Too long',
 kinds:['Automatic','Story','List','How-to','Opinion','News / announcement'],
 hooks:['Automatic','Curiosity','Story','Value','Contrarian'],
 tones:['Professional','Enthusiastic','Informative','Short and punchy'],
 'mk.t':'Make your visual','mk.dropP':'Choose or drop a photo','mk.dropPS':'JPG, PNG, WebP','mk.dropV':'Choose or drop a video','mk.dropVS':'MP4, MOV, WebM','mk.format':'Format',
 'mk.title':'Headline','mk.subt':'Subline','mk.tpl':'Template','mk.dlP':'Download PNG','mk.dlV':'Export video','mk.noch':'Pick a channel first',
-'mk.rec':'Recording video… ','mk.saved':'Saved','mk.nosave':'Downloading only works when you open Hey Sem.AI in Claude.','mk.cancel':'Cancelled','mk.needv':'Choose a video first.',
+'mk.rec':'Recording video… ','mk.saved':'Saved','mk.nosave':'Downloading only works when you open SemIQ in Claude.','mk.cancel':'Cancelled','mk.needv':'Choose a video first.',
 tpl:['Basic','News','Event','Logo only'],
 'bk.t':'Own brand','bk.s':'For posts outside Axia.','bk.c1':'Main colour','bk.c2':'Accent','bk.logo':'Upload logo','bk.n':'Remembered in this browser.',
 'bk.axT':'Axia brand','bk.axS':'Logo, colours and font from the brand book.','bk.ax1':'Axia blue','bk.ax2':'Axia green','bk.font':'Fira Sans',
@@ -616,7 +696,7 @@ const toast=m=>{const e=$('#toast');e.textContent=m;e.classList.add('on');clearT
 /* greeting */
 function greet(){
  const d=new Date(),h=d.getHours(),i=h<6?0:h<12?1:h<18?2:3,loc=lang==='nl'?'nl-NL':'en-GB';
- $('#greet').textContent=t('g')[i]+'!';
+ $('#greet').textContent=t('g')[i]+(acc.name?', '+acc.name.split(' ')[0]:'')+'!';
  $('#clock').textContent=d.toLocaleDateString(loc,{weekday:'long',day:'numeric',month:'long'})+' · '+d.toLocaleTimeString(loc,{hour:'2-digit',minute:'2-digit'});
 }
 
@@ -629,15 +709,16 @@ function apply(){
  $('#langFlag').innerHTML=`<use href="#flag-${lang}"/>`;
  $('#langCode').textContent=lang.toUpperCase();
  $$('#lang [data-l]').forEach(b=>b.setAttribute('aria-selected',b.dataset.l===lang));
- renderMods();renderPH();renderMI();renderHub();renderChat();if(location.hash.startsWith('#market/nieuws'))renderNews();greet();route();
+ renderMods();renderPH();renderMI();renderHub();renderChat();if(location.hash.startsWith('#power-bi'))renderBI();if(location.hash==='#beheer')renderAdmin();if(location.hash.startsWith('#market/nieuws'))renderNews();greet();route();
 }
 
 function renderMods(){
- const m=[['power-bi','t-bi','i-bi','Power BI','mod.bi',PH.bi.plan],['market','t-mi','i-mi','Market Intelligence','mod.mi',PH.mi.plan]];
- $('#mods').innerHTML=m.map(([h,c,ic,n,d,tg],i)=>`<a class="mod" href="#${h}"><span class="tile ${c}"><svg class="i"><use href="#${ic}"/></svg></span><h3>${n}</h3><p>${esc(t(d))}</p><div class="tags">${tg[lang].slice(0,4).map(x=>`<span class="tag">${esc(x)}</span>`).join('')}</div>${i<1?`<span class="soon">${esc(t('soon'))}</span>`:''}</a>`).join('');
+ const m=[['power-bi','t-bi','i-bi','Power BI','mod.bi',{nl:['Werkruimtes','Veelgestelde vragen','Datastroom','Vraag het aan Claude'],en:['Workspaces','FAQ','Data flow','Ask Claude']},'assets/home-bi.jpg'],['market','t-mi','i-mi','Market Intelligence','mod.mi',PH.mi.plan,'assets/home-mi.jpg']].filter(([h])=>h==='power-bi'?canSee('power-bi'):canSee('rassen')||canSee('nieuws'));
+ $('#mods').innerHTML=m.map(([h,c,ic,n,d,tg,ph])=>`<a class="mod photo" href="#${h}"><img src="${ph}" alt="" loading="lazy"><div class="mb"><h3>${n}</h3><p>${esc(t(d))}</p><div class="tags">${tg[lang].slice(0,4).map(x=>`<span class="tag">${esc(x)}</span>`).join('')}</div></div></a>`).join('');
+ $$('.quick [href^="#market/rassen"]').forEach(a=>a.hidden=!canSee('rassen'));$$('.quick [href="#market/nieuws"]').forEach(a=>a.hidden=!canSee('nieuws'));
 }
 function renderPH(){
- for(const k of ['bi']){const p=PH[k];
+ for(const k of []){const p=PH[k];
   $('#ph-'+k).innerHTML=`<div class="panel deep"><h2>${esc(t('ph.planT'))}</h2><p class="sub">${esc(t('ph.planS'))}</p><div class="tags">${p.plan[lang].map(x=>`<span class="tag">${esc(x)}</span>`).join('')}</div></div>
   <div class="panel"><h2>${esc(t('ph.nextT'))}</h2><p class="sub">${esc(t('ph.nextS'))}</p><div class="tags">${p.next[lang].map(x=>`<span class="tag">${esc(x)}</span>`).join('')}</div><span class="soon">${esc(t('soon'))}</span></div>`;}
 }
@@ -679,10 +760,10 @@ function rerenderMI(){
 }
 /* ---------- Market Intelligence: concurrent tomatenaanbod ---------- */
 const MI=/*MI_DATA*/null;
-Object.assign(T.nl,{'ras.desc':'Omschrijf je post','ras.descPh':'Bijv. de tros aan de plant in een moderne kas bij ochtendlicht, strak en premium, met veel rust voor tekst.','ras.scene':'Sfeer','ras.st1':'Rasfoto naar Canva…','ras.st2':'Canva AI maakt het sfeerbeeld…','ras.st3':'Canva maakt het ontwerp…','rv.t':'Video van dit ras','rv.s':'Omschrijf wat je wilt. Claude maakt de scènes, Hey Sem.AI animeert ze met de rasfoto en muziek.','rv.prompt':'Wat wil je in de video?','rv.ph':'Bijv. 15 sec voor Reels: laat de smaak en het XR-label zien, eindig met een uitnodiging voor onze beursstand.','rv.len':'Lengte','rv.music':'Achtergrondmuziek','rv.go':'Maak videoscript','rv.play':'Bekijk','rv.dl':'Download video','tab.ras':'Ras','ras.t':'Post over een Axia-ras','ras.s':'Kies een ras. Claude schrijft een voorstel met alleen de feiten van dat ras.','ras.pick':'Ras','ras.angle':'Invalshoek','ras.extra':'Extra (optioneel)','ras.extraPh':'Bijv. aankondiging beursstand, ervaring van een teler…','ras.go':'Maak voorstel','ras.headNote':'Kop en subregel staan ook klaar voor Canva en de Post-maker.','ras.noPhoto':'Geen foto beschikbaar voor dit ras.','ras.cvT':'Maak in Canva','ras.cvS':'Omschrijf je post. Canva AI zet het ras in een sfeerbeeld en maakt er een modern, bewerkbaar ontwerp van.','ras.cvFmt':'Formaten (uit je gekozen kanalen)','ras.cvGo':'Maak in Canva','ras.toMaker':'Naar Post-maker','ras.cvBusy':'Canva maakt het ontwerp…','ras.cvOpen':'Open in Canva','ras.cvFail':'Canva-ontwerp maken lukte niet. Probeer het opnieuw.','ras.cvOff':'Canva werkt alleen als je Hey Sem.AI in Claude opent en de Canva-koppeling toestaat.',
+Object.assign(T.nl,{'nav.adm':'Beheer','acc.none':'Je hebt geen toegang tot deze pagina. Vraag Sem om toegang.','adm.t':'Beheer','adm.s':'Bepaal per collega welke pagina\'s die ziet. Alleen jij ziet deze pagina.','adm.defT':'Standaard voor collega\'s','adm.defS':'Voor iedereen die je hieronder niet apart instelt.','adm.usersT':'Collega\'s','adm.usersS':'Zoek een collega en zet per pagina aan of uit.','adm.q':'Zoek op naam','adm.rm':'Verwijder','adm.none':'Nog geen collega\'s apart ingesteld.','adm.unknown':'Onbekende collega','adm.nohit':'Niemand gevonden.','adm.saved':'Opgeslagen','adm.fail':'Opslaan lukte niet','adm.note':'Wijzigingen gelden direct voor iedereen die SemIQ opent.','adm.nodb':'Beheer werkt alleen als je SemIQ in Claude opent.','bi.sub2':'Werkruimtes, veelgestelde vragen en hulp bij de dashboards en rapporten van Axia.','bi.wsT':'Werkruimtes','bi.wsS':'Open direct de juiste werkruimte in Power BI.','bi.open':'Openen','bi.faqT':'Veelgestelde vragen','bi.faqS':'Antwoorden op de vragen die Sem het vaakst krijgt.','bi.qT':'Vraag het aan Claude','bi.qS':'Stel je vraag over Power BI. Claude gebruikt de uitleg van Sem.','bi.qPh':'Bijv. Hoe exporteer ik een tabel naar Excel?','bi.sugg':['Hoe kom ik het snelst in Power BI?','Waarom staat niet alles in mijn PDF?','Wat is het verschil tussen een rapport en een dashboard?'],'bi.flowT':'Zo komen de gegevens in Power BI','bi.flowS':'Van invoer tot dashboard.','bi.fl1':'Invoer van gegevens','bi.fl2':'Invoer van gegevens','bi.fl3':'Database','bi.fl3s':'Alle ingevoerde waarden','bi.fl4s':'Dashboards en rapporten','ras.desc':'Omschrijf je post','ras.descPh':'Bijv. de tros aan de plant in een moderne kas bij ochtendlicht, strak en premium, met veel rust voor tekst.','ras.scene':'Sfeer','ras.st1':'Rasfoto naar Canva…','ras.st2':'Canva AI maakt het sfeerbeeld…','ras.st3':'Canva maakt het ontwerp…','rv.t':'Video van dit ras','rv.s':'Omschrijf wat je wilt. Claude maakt de scènes, SemIQ animeert ze met de rasfoto en muziek.','rv.prompt':'Wat wil je in de video?','rv.ph':'Bijv. 15 sec voor Reels: laat de smaak en het XR-label zien, eindig met een uitnodiging voor onze beursstand.','rv.len':'Lengte','rv.music':'Achtergrondmuziek','rv.go':'Maak videoscript','rv.play':'Bekijk','rv.dl':'Download video','tab.ras':'Ras','ras.t':'Post over een Axia-ras','ras.s':'Kies een ras. Claude schrijft een voorstel met alleen de feiten van dat ras.','ras.pick':'Ras','ras.angle':'Invalshoek','ras.extra':'Extra (optioneel)','ras.extraPh':'Bijv. aankondiging beursstand, ervaring van een teler…','ras.go':'Maak voorstel','ras.headNote':'Kop en subregel staan ook klaar voor Canva en de Post-maker.','ras.noPhoto':'Geen foto beschikbaar voor dit ras.','ras.cvT':'Maak in Canva','ras.cvS':'Omschrijf je post. Canva AI zet het ras in een sfeerbeeld en maakt er een modern, bewerkbaar ontwerp van.','ras.cvFmt':'Formaten (uit je gekozen kanalen)','ras.cvGo':'Maak in Canva','ras.toMaker':'Naar Post-maker','ras.cvBusy':'Canva maakt het ontwerp…','ras.cvOpen':'Open in Canva','ras.cvFail':'Canva-ontwerp maken lukte niet. Probeer het opnieuw.','ras.cvOff':'Canva werkt alleen als je SemIQ in Claude opent en de Canva-koppeling toestaat.',
 'mi.qT':'Vraag het aan Claude','mi.qS':'Stel een vraag over alle rassen van Axia en concurrenten. Cijfers worden exact berekend; een grafiek verschijnt alleen als die helpt.','mi.qPh':'Bijv. Hoeveel concurrenten hebben HR tegen Fol?','mi.qGo':'Vraag','mi.qClear':'Wis gesprek','mi.qTable':'Toon cijfers','mi.r.na2':'Niet vermeld',
 'mi.qSugg':['Hoeveel rassen per bedrijf hebben HR tegen ToBRFV?','Welke Axia-rassen hebben geen ToBRFV-resistentie?','Hoe verdeelt het snack- en cherrysegment zich over de bedrijven?','Welke concurrentrassen lijken op Macxize XR?'],
-'nw.trd':'Automatisch vertaald door Claude','nw.showO':'Toon origineel','nw.showT':'Toon vertaling','nw.origL':'Originele taal','nw.trBusy':'Bezig met vertalen…','nw.trErr':'Vertalen lukte niet. Je ziet de originele tekst.','nw.trOff':'Vertalen werkt alleen als je Hey Sem.AI in Claude opent. Je ziet de originele tekst.','nw.t':'Nieuws','nw.s':'Tomaten, telers, kassenbouw en concurrenten. Volledige berichten met bron.','nw.hub':'Volledige berichten over tomaten, telers, kassenbouw en concurrenten.','nw.n':'berichten','nw.q':'Zoek in nieuws','nw.allSrc':'Alle bronnen','nw.all':'Alles','nw.by':'Door','nw.src':'Bron','nw.orig':'Lees bij de bron','nw.via':'Oorspronkelijk bericht','nw.more':'Meer berichten','nw.none':'Geen berichten gevonden.','nw.nf':'Bericht niet gevonden.','nw.min':'min lezen','nw.credit':'Overgenomen van','nw.new':'Nieuw',
+'nw.trd':'Automatisch vertaald door Claude','nw.showO':'Toon origineel','nw.showT':'Toon vertaling','nw.origL':'Originele taal','nw.trBusy':'Bezig met vertalen…','nw.trErr':'Vertalen lukte niet. Je ziet de originele tekst.','nw.trOff':'Vertalen werkt alleen als je SemIQ in Claude opent. Je ziet de originele tekst.','nw.t':'Nieuws','nw.s':'Tomaten, telers, kassenbouw en concurrenten. Volledige berichten met bron.','nw.hub':'Volledige berichten over tomaten, telers, kassenbouw en concurrenten.','nw.n':'berichten','nw.q':'Zoek in nieuws','nw.allSrc':'Alle bronnen','nw.all':'Alles','nw.by':'Door','nw.src':'Bron','nw.orig':'Lees bij de bron','nw.via':'Oorspronkelijk bericht','nw.more':'Meer berichten','nw.none':'Geen berichten gevonden.','nw.nf':'Bericht niet gevonden.','nw.min':'min lezen','nw.credit':'Overgenomen van','nw.new':'Nieuw',
 ntags:{tomato:'Tomaat',comp:'Concurrenten',grow:'Telers',green:'Kassenbouw',breed:'Veredeling & rassen',market:'Markt'},
 'mi.hubS':'Markt, concurrenten en trends op één plek.','mi.rasT':'Concurrentrassen','mi.hubRas':'Tomatenaanbod van concurrenten, met details en wijzigingen.','mi.open':'Openen','mi.vC':'Overzicht','mi.vX':'Details',
 'mi.c.color':'Kleur','mi.c.shape':'Vorm','mi.c.cult':'Teelt','mi.c.plant':'Groeikracht','mi.c.shelf':'Houdbaarheid','mi.c.harv':'Oogst',
@@ -703,10 +784,10 @@ ntags:{tomato:'Tomaat',comp:'Concurrenten',grow:'Telers',green:'Kassenbouw',bree
 'mi.noDetail':'Resistenties niet vermeld in de lijst.',
 segs:{snack:'Snack & cherry',cocktail:'Cocktail',truss:'Tros',plum:'Pruim',beef:'Vlees',round:'Rond los',rootstock:'Onderstam',other:'Overig'},
 fields:{segment:'segment',type:'type',harvest:'oogst',fruit_weight:'vruchtgewicht',color:'kleur',cultivation:'teelt',hr:'HR',ir:'IR',res:'resistenties',tobrfv:'ToBRFV',labels:'labels',new:'nieuw-label',tagline:'omschrijving',code:'code'}});
-Object.assign(T.en,{'ras.desc':'Describe your post','ras.descPh':'E.g. the truss on the plant in a modern greenhouse at morning light, clean and premium, with calm space for text.','ras.scene':'Setting','ras.st1':'Sending variety photo to Canva…','ras.st2':'Canva AI is creating the scene…','ras.st3':'Canva is creating the design…','rv.t':'Video of this variety','rv.s':'Describe what you want. Claude writes the scenes, Hey Sem.AI animates them with the variety photo and music.','rv.prompt':'What do you want in the video?','rv.ph':'E.g. 15 s for Reels: show the taste and the XR label, end with an invitation to our trade fair stand.','rv.len':'Length','rv.music':'Background music','rv.go':'Write video script','rv.play':'Preview','rv.dl':'Download video','tab.ras':'Variety','ras.t':'Post about an Axia variety','ras.s':'Pick a variety. Claude writes a proposal using only that variety\'s facts.','ras.pick':'Variety','ras.angle':'Angle','ras.extra':'Extra (optional)','ras.extraPh':'E.g. trade fair announcement, a grower\'s experience…','ras.go':'Write proposal','ras.headNote':'Headline and subline are also ready for Canva and the Post maker.','ras.noPhoto':'No photo available for this variety.','ras.cvT':'Make in Canva','ras.cvS':'Describe your post. Canva AI places the variety in a scene and turns it into a modern, editable design.','ras.cvFmt':'Formats (from your chosen channels)','ras.cvGo':'Make in Canva','ras.toMaker':'To Post maker','ras.cvBusy':'Canva is creating the design…','ras.cvOpen':'Open in Canva','ras.cvFail':'Creating the Canva design failed. Please try again.','ras.cvOff':'Canva only works when you open Hey Sem.AI in Claude and allow the Canva connector.',
+Object.assign(T.en,{'nav.adm':'Admin','acc.none':'You don\'t have access to this page. Ask Sem for access.','adm.t':'Admin','adm.s':'Choose which pages each colleague sees. Only you see this page.','adm.defT':'Default for colleagues','adm.defS':'For everyone you don\'t set up separately below.','adm.usersT':'Colleagues','adm.usersS':'Search a colleague and switch pages on or off.','adm.q':'Search by name','adm.rm':'Remove','adm.none':'No colleagues set up separately yet.','adm.unknown':'Unknown colleague','adm.nohit':'Nobody found.','adm.saved':'Saved','adm.fail':'Saving failed','adm.note':'Changes apply straight away for everyone who opens SemIQ.','adm.nodb':'Admin only works when you open SemIQ in Claude.','bi.sub2':'Workspaces, frequently asked questions and help with Axia\'s dashboards and reports.','bi.wsT':'Workspaces','bi.wsS':'Open the right Power BI workspace directly.','bi.open':'Open','bi.faqT':'Frequently asked questions','bi.faqS':'Answers to the questions Sem gets most often.','bi.qT':'Ask Claude','bi.qS':'Ask your Power BI question. Claude uses Sem\'s guidance.','bi.qPh':'E.g. How do I export a table to Excel?','bi.sugg':['What is the quickest way into Power BI?','Why isn\'t everything in my PDF?','What is the difference between a report and a dashboard?'],'bi.flowT':'How data gets into Power BI','bi.flowS':'From input to dashboard.','bi.fl1':'Data input','bi.fl2':'Data input','bi.fl3':'Database','bi.fl3s':'All entered values','bi.fl4s':'Dashboards and reports','ras.desc':'Describe your post','ras.descPh':'E.g. the truss on the plant in a modern greenhouse at morning light, clean and premium, with calm space for text.','ras.scene':'Setting','ras.st1':'Sending variety photo to Canva…','ras.st2':'Canva AI is creating the scene…','ras.st3':'Canva is creating the design…','rv.t':'Video of this variety','rv.s':'Describe what you want. Claude writes the scenes, SemIQ animates them with the variety photo and music.','rv.prompt':'What do you want in the video?','rv.ph':'E.g. 15 s for Reels: show the taste and the XR label, end with an invitation to our trade fair stand.','rv.len':'Length','rv.music':'Background music','rv.go':'Write video script','rv.play':'Preview','rv.dl':'Download video','tab.ras':'Variety','ras.t':'Post about an Axia variety','ras.s':'Pick a variety. Claude writes a proposal using only that variety\'s facts.','ras.pick':'Variety','ras.angle':'Angle','ras.extra':'Extra (optional)','ras.extraPh':'E.g. trade fair announcement, a grower\'s experience…','ras.go':'Write proposal','ras.headNote':'Headline and subline are also ready for Canva and the Post maker.','ras.noPhoto':'No photo available for this variety.','ras.cvT':'Make in Canva','ras.cvS':'Describe your post. Canva AI places the variety in a scene and turns it into a modern, editable design.','ras.cvFmt':'Formats (from your chosen channels)','ras.cvGo':'Make in Canva','ras.toMaker':'To Post maker','ras.cvBusy':'Canva is creating the design…','ras.cvOpen':'Open in Canva','ras.cvFail':'Creating the Canva design failed. Please try again.','ras.cvOff':'Canva only works when you open SemIQ in Claude and allow the Canva connector.',
 'mi.qT':'Ask Claude','mi.qS':'Ask anything about all Axia and competitor varieties. Numbers are computed exactly; a chart appears only when it helps.','mi.qPh':'E.g. How many competitors have HR to Fol?','mi.qGo':'Ask','mi.qClear':'Clear chat','mi.qTable':'Show numbers','mi.r.na2':'Not stated',
 'mi.qSugg':['How many varieties per company have HR to ToBRFV?','Which Axia varieties have no ToBRFV resistance?','How is the snack and cherry segment split across companies?','Which competitor varieties are similar to Macxize XR?'],
-'nw.trd':'Automatically translated by Claude','nw.showO':'Show original','nw.showT':'Show translation','nw.origL':'Original language','nw.trBusy':'Translating…','nw.trErr':'Translation failed. You are seeing the original text.','nw.trOff':'Translation only works when you open Hey Sem.AI in Claude. You are seeing the original text.','nw.t':'News','nw.s':'Tomatoes, growers, greenhouse building and competitors. Full articles with source.','nw.hub':'Full articles on tomatoes, growers, greenhouse building and competitors.','nw.n':'articles','nw.q':'Search news','nw.allSrc':'All sources','nw.all':'All','nw.by':'By','nw.src':'Source','nw.orig':'Read at source','nw.via':'Original article','nw.more':'More articles','nw.none':'No articles found.','nw.nf':'Article not found.','nw.min':'min read','nw.credit':'Taken from','nw.new':'New',
+'nw.trd':'Automatically translated by Claude','nw.showO':'Show original','nw.showT':'Show translation','nw.origL':'Original language','nw.trBusy':'Translating…','nw.trErr':'Translation failed. You are seeing the original text.','nw.trOff':'Translation only works when you open SemIQ in Claude. You are seeing the original text.','nw.t':'News','nw.s':'Tomatoes, growers, greenhouse building and competitors. Full articles with source.','nw.hub':'Full articles on tomatoes, growers, greenhouse building and competitors.','nw.n':'articles','nw.q':'Search news','nw.allSrc':'All sources','nw.all':'All','nw.by':'By','nw.src':'Source','nw.orig':'Read at source','nw.via':'Original article','nw.more':'More articles','nw.none':'No articles found.','nw.nf':'Article not found.','nw.min':'min read','nw.credit':'Taken from','nw.new':'New',
 ntags:{tomato:'Tomato',comp:'Competitors',grow:'Growers',green:'Greenhouse building',breed:'Breeding & varieties',market:'Market'},
 'mi.hubS':'Market, competitors and trends in one place.','mi.rasT':'Competitor varieties','mi.hubRas':'Competitors’ tomato offering, with details and changes.','mi.open':'Open','mi.vC':'Overview','mi.vX':'Details',
 'mi.c.color':'Colour','mi.c.shape':'Shape','mi.c.cult':'Cultivation','mi.c.plant':'Vigour','mi.c.shelf':'Shelf life','mi.c.harv':'Harvest',
@@ -853,7 +934,7 @@ $('#miCsv').onclick=async()=>{
  save(new Blob([csv],{type:'text/csv'}),`tomaat-concurrenten-${MI.date}.csv`,$('#miNote'));
 };
 /* ---------- Vraag het Claude: vragen over alle rassen ---------- */
-// Stap 1: Claude maakt een rekenplan. Stap 2: Hey Sem.AI rekent exact. Stap 3: Claude schrijft het antwoord met die cijfers.
+// Stap 1: Claude maakt een rekenplan. Stap 2: SemIQ rekent exact. Stap 3: Claude schrijft het antwoord met die cijfers.
 let chat=store.get('mi.chat',[]),chatBusy=false;
 const W_CLASSES=[[0,15,'< 15 g'],[15,30,'15–30 g'],[30,60,'30–60 g'],[60,120,'60–120 g'],[120,200,'120–200 g'],[200,1e9,'> 200 g']];
 const resCodes=v=>[...(v.hr||[]).map(c=>[c,'HR']),...(v.ir||[]).map(c=>[c,'IR']),...(v.res||[]).map(c=>[c,'R'])];
@@ -946,7 +1027,7 @@ Return JSON: ${PLAN_JSON}`,{cache:false});
    const c=plan?.chart;if(c&&c.type&&c.type!=='none'){const r=results.find(x=>x.id===c.query);if(r&&r.groups.length>=2&&r.metric!=='list')chartSpec={type:c.type==='stacked'&&r.split_by?'stacked':'bar',title:c.title||'',id:r.id}}
   }
   const res=results.map(r=>({id:r.id,group_by:r.group_by,split_by:r.split_by,metric:r.metric,total_base:r.total_base,total_match:r.total_match,groups:r.groups.map(g=>({label:g.label,value:g.value,matches:g.match,base:g.base,split:g.split?.map(s=>s.label+': '+s.value).join(', '),examples:g.names.slice(0,12).join(', ')})),list:r.list}));
-  const ans=await sample.json(`You are Hey Sem.AI, a market analyst for Axia Vegetable Seeds (Dutch tomato seed breeder; XR = Axia's ToBRFV-resistant varieties, Flavorax = flavour range). Answer questions about the public tomato variety offering of Axia and its competitors, measured ${MI.date}.
+  const ans=await sample.json(`You are SemIQ, a market analyst for Axia Vegetable Seeds (Dutch tomato seed breeder; XR = Axia's ToBRFV-resistant varieties, Flavorax = flavour range). Answer questions about the public tomato variety offering of Axia and its competitors, measured ${MI.date}.
 DATA (id|company|variety|segment|fruit weight|colour|ToBRFV|HR|IR|other resistances|labels|new|description):
 ${dataRows()}
 ${res.length?`EXACT RESULTS computed by the app (use these numbers, do not recount):\n${JSON.stringify(res)}`:''}
@@ -1079,14 +1160,130 @@ $('#nwSrc').addEventListener('change',e=>{nf2.src=e.target.value;nwLim=12;render
 $('#nwTags').addEventListener('click',e=>{const b=e.target.closest('[data-ntag]');if(!b)return;nf2.tag=b.dataset.ntag;nwLim=12;renderNews()});
 $('#nwMore').onclick=()=>{nwLim+=12;renderNews()};
 
+
+/* ---------- Toegang per collega (gedeelde opslag; alleen de eigenaar kan wijzigen) ---------- */
+const PAGES=[['power-bi','nav.bi'],['rassen','mi.rasT'],['nieuws','nw.t']];
+const acc={user:null,db:null,owner:false,me:null,name:'',map:null,loaded:false};
+function canSee(pg){
+ if(pg==='__owner')return acc.owner;
+ if(!acc.user||acc.owner)return true;            // buiten Claude (voorbeeld) of eigenaar: alles
+ if(!acc.loaded)return false;                     // nog laden: niets tonen
+ const m=acc.map||{},mine=m.users?.[acc.me]?.pages;
+ return (mine||m.default||PAGES.map(x=>x[0])).includes(pg);
+}
+function applyAccess(){
+ $$('#nav a').forEach(a=>{const v=a.dataset.v;a.hidden=v==='beheer'?!acc.owner:v==='power-bi'?!canSee('power-bi'):v==='market'?!(canSee('rassen')||canSee('nieuws')):false});
+ renderMods();renderHub();greet();route();
+}
+(async()=>{
+ try{acc.user=await window.claude?.use?.('user')}catch(e){}
+ if(acc.user&&typeof acc.user.isOwner!=='function')acc.user=null;
+ if(!acc.user){applyAccess();return}
+ try{acc.owner=!!(await acc.user.isOwner());acc.me=await acc.user.id();const ps=await acc.user.profiles([acc.me]);acc.name=ps?.[acc.me]?.name||''}catch(e){}
+ try{acc.db=await window.claude.use('db')}catch(e){}
+ if(acc.db&&typeof acc.db.doc!=='function')acc.db=null;
+ const timer=setTimeout(()=>{if(!acc.loaded){acc.loaded=true;applyAccess()}},10000);
+ if(acc.db){acc.db.doc('access/map').onSnapshot(snap=>{clearTimeout(timer);acc.map=snap.exists?{...snap.data()}:null;acc.fresh=!snap.metadata?.fromCache;acc.loaded=true;applyAccess();if(location.hash==='#beheer')renderAdmin()},()=>{clearTimeout(timer);acc.loaded=true;applyAccess()})}
+ else{clearTimeout(timer);acc.loaded=true}
+ applyAccess();
+})();
+async function saveAccess(next){
+ if(!acc.db||!acc.owner)return;
+ try{await acc.db.doc('access/map').set(next);toast(t('adm.saved'))}catch(e){toast(t('adm.fail'))}
+}
+const curMap=()=>({default:[...((acc.map&&acc.map.default)||PAGES.map(x=>x[0]))],users:JSON.parse(JSON.stringify((acc.map&&acc.map.users)||{}))});
+const pageChips=(sel,attr)=>PAGES.map(([k,l])=>`<button class="chip" type="button" ${attr}="${k}" aria-pressed="${sel.includes(k)}"><span class="ck"><svg class="i"><use href="#i-check"/></svg></span>${esc(t(l))}</button>`).join('');
+async function renderAdmin(){
+ if(!acc.owner){return}
+ $('#admNote').textContent=acc.db?t('adm.note'):t('adm.nodb');
+ const m=curMap();
+ $('#admDef').innerHTML=pageChips(m.default,'data-defpg');
+ const ids=Object.keys(m.users);let names={};
+ try{names=ids.length?await acc.user.profiles(ids):{}}catch(e){}
+ $('#admList').innerHTML=ids.length?ids.map(id=>`<div class="admrow" data-uid="${esc(id)}"><b></b><div class="chips">${pageChips(m.users[id].pages||[],'data-upg')}</div><button class="ibtn x" type="button" data-urm>${esc(t('adm.rm'))}</button></div>`).join(''):`<div class="empty">${esc(t('adm.none'))}</div>`;
+ $$('#admList .admrow').forEach(r=>{r.querySelector('b').textContent=names?.[r.dataset.uid]?.name||t('adm.unknown')});
+}
+$('#admDef').addEventListener('click',e=>{const b=e.target.closest('[data-defpg]');if(!b)return;const m=curMap(),k=b.dataset.defpg;m.default=m.default.includes(k)?m.default.filter(x=>x!==k):[...m.default,k];saveAccess(m)});
+$('#admList').addEventListener('click',e=>{const r=e.target.closest('[data-uid]');if(!r)return;const m=curMap(),id=r.dataset.uid;
+ if(e.target.closest('[data-urm]')){delete m.users[id];saveAccess(m);return}
+ const b=e.target.closest('[data-upg]');if(!b)return;const k=b.dataset.upg,pg=m.users[id].pages||[];m.users[id].pages=pg.includes(k)?pg.filter(x=>x!==k):[...pg,k];saveAccess(m)});
+let admT=0;
+$('#admQ').addEventListener('input',e=>{clearTimeout(admT);admT=setTimeout(async()=>{const q=e.target.value.trim(),box=$('#admHits');if(!acc.user||!q){box.innerHTML='';return}
+ let hits=[];try{hits=await acc.user.search(q)}catch(err){}
+ box.innerHTML=(hits||[]).slice(0,8).map(h=>`<button type="button" data-addid="${esc(h.id)}"><svg class="i"><use href="#i-arrow"/></svg><span></span></button>`).join('')||`<p class="sub">${esc(t('adm.nohit'))}</p>`;
+ (hits||[]).slice(0,8).forEach((h,i)=>{const sp=box.querySelectorAll('button span')[i];if(sp)sp.textContent=h.name||h.email||t('adm.unknown')})},250)});
+$('#admQ').addEventListener('focus',async()=>{try{await acc.user?.search('')}catch(e){}});
+$('#admHits').addEventListener('click',e=>{const b=e.target.closest('[data-addid]');if(!b)return;const m=curMap();if(!m.users[b.dataset.addid])m.users[b.dataset.addid]={pages:[...m.default]};$('#admQ').value='';$('#admHits').innerHTML='';saveAccess(m)});
+
+/* ---------- Power BI: werkruimtes, veelgestelde vragen, datastroom, vragen aan Claude ---------- */
+const BI_WS=[['Sales','https://app.powerbi.com/groups/b14568f0-ae17-4a59-b466-4037c83dd5f5/list?experience=power-bi&subfolderId=222593',{nl:'Verkoop, orders en klanten',en:'Sales, orders and customers'}],
+ ['Operations','https://app.powerbi.com/groups/4d8aec95-eca6-4ea9-9581-521c4cab7747/list?experience=power-bi&subfolderId=3328',{nl:'Productie, logistiek en voorraad',en:'Production, logistics and stock'}],
+ ['Research','https://app.powerbi.com/groups/73e4e711-09f6-4fb3-b478-c931e980ee26/list?experience=power-bi&subfolderId=268201',{nl:'Proeven en metingen',en:'Trials and measurements'}],
+ ['Breeding','https://app.powerbi.com/groups/f2513f34-4831-43a3-898e-11728c9a0d0e/list?experience=power-bi&subfolderId=268200',{nl:'Veredeling en selectie',en:'Breeding and selection'}]];
+const PBI_HOME='https://app.powerbi.com/home?experience=power-bi';
+const BI_FAQ={nl:[
+ ['Wat is Power BI?',`<p>Power BI is een programma van Microsoft waarmee je gegevens overzichtelijk bekijkt in <b>dashboards en rapporten</b>: grafieken, tabellen en kaarten die automatisch worden bijgewerkt.</p><p>Zie het als een slimme etalage van onze cijfers. Jij hoeft niets te rekenen of te kopiëren: je kiest met filters wat je wilt zien, en Power BI laat het direct zien.</p>`],
+ ['Hoe kom ik in Power BI?',`<p>Er zijn twee manieren:</p><ol><li><b>Via Microsoft Teams</b> (aanrader): klik in de zijbalk links op de <b>drie puntjes</b> en kies <b>Power BI</b>. Je bent dan meteen binnen, zonder opnieuw in te loggen.</li><li><b>Via de browser</b>: ga naar <a href="${PBI_HOME}" target="_blank" rel="noopener">app.powerbi.com</a>. Soms moet je dan opnieuw inloggen met je Microsoft-account.</li></ol><p class="tip">Via Teams hoef je niet opnieuw in te loggen. Daarom is dat meestal de snelste weg.</p>`],
+ ['Hoe exporteer ik een rapport naar PDF?',`<ol><li>Stel eerst met de <b>filters</b> de pagina samen zoals je hem in de PDF wilt zien.</li><li>Kies bovenin de balk <b>Exporteren</b> en daarna <b>PDF</b>.</li></ol><p class="tip">Is een tabel of grafiek langer dan de pagina (je moet erin scrollen)? Dan komt in de PDF alleen het zichtbare deel. Wil je alle gegevens, exporteer dan naar Excel (zie de volgende vraag).</p>`],
+ ['Hoe exporteer ik alle gegevens van een tabel naar Excel?',`<ol><li>Ga met je muis op de tabel staan en klik rechtsboven op de <b>drie puntjes (…)</b>.</li><li>Kies <b>Gegevens exporteren</b>.</li><li>Kies <b>Gegevens met huidige indeling</b>. Je krijgt een Excel-bestand met alle rijen.</li></ol><img src="assets/pbi-export.png" alt="Menu bij de drie puntjes van een tabel in Power BI, met Gegevens exporteren" loading="lazy">`],
+ ['Blijven de gegevens in mijn PDF of Excel actueel?',`<p><b>Nee.</b> Een PDF of Excel-bestand is een momentopname: de gegevens worden daarin niet meer bijgewerkt. Wil je altijd de nieuwste cijfers zien, gebruik dan Power BI zelf.</p>`],
+ ['Waar komen de gegevens in Power BI vandaan?',`<p>Gegevens worden ingevoerd in <b>ABS</b> of <b>Axia Web</b>. Alle ingevoerde waarden gaan naar een <b>database</b>, en die database is gekoppeld aan <b>Power BI</b>. Zo zie je in de dashboards wat er is ingevoerd. Zie de datastroom onderaan deze pagina.</p>`],
+ ['Welke werkruimtes zijn er?',`<p>Er zijn vier werkruimtes: <b>Sales</b>, <b>Operations</b>, <b>Research</b> en <b>Breeding</b>. Je opent ze met de knoppen bovenaan deze pagina. Zie je een werkruimte niet of krijg je geen toegang? Vraag het aan Sem.</p>`]],
+ en:[
+ ['What is Power BI?',`<p>Power BI is a Microsoft program for viewing data clearly in <b>dashboards and reports</b>: charts, tables and maps that update automatically.</p><p>Think of it as a smart shop window for our figures. You don't need to calculate or copy anything: you choose what you want to see with filters, and Power BI shows it straight away.</p>`],
+ ['How do I get into Power BI?',`<p>There are two ways:</p><ol><li><b>Via Microsoft Teams</b> (recommended): click the <b>three dots</b> in the left sidebar and choose <b>Power BI</b>. You're in straight away, without signing in again.</li><li><b>Via the browser</b>: go to <a href="${PBI_HOME}" target="_blank" rel="noopener">app.powerbi.com</a>. You may need to sign in again with your Microsoft account.</li></ol><p class="tip">Teams doesn't ask you to sign in again, so it's usually the quickest route.</p>`],
+ ['How do I export a report to PDF?',`<ol><li>First use the <b>filters</b> to set up the page the way you want it in the PDF.</li><li>In the top bar, choose <b>Export</b> and then <b>PDF</b>.</li></ol><p class="tip">Is a table or chart longer than the page (you have to scroll in it)? Then the PDF only contains the visible part. If you need all the data, export to Excel (see the next question).</p>`],
+ ['How do I export all data from a table to Excel?',`<ol><li>Hover over the table and click the <b>three dots (…)</b> in the top right.</li><li>Choose <b>Export data</b>.</li><li>Choose <b>Data with current layout</b>. You get an Excel file with all rows.</li></ol><img src="assets/pbi-export.png" alt="Menu under a table's three dots in Power BI, with Export data" loading="lazy">`],
+ ['Does the data in my PDF or Excel stay up to date?',`<p><b>No.</b> A PDF or Excel file is a snapshot: the data in it is no longer updated. For the latest figures, always use Power BI itself.</p>`],
+ ['Where does the data in Power BI come from?',`<p>Data is entered in <b>ABS</b> or <b>Axia Web</b>. All entered values go to a <b>database</b>, and that database is connected to <b>Power BI</b>. So the dashboards show what has been entered. See the data flow at the bottom of this page.</p>`],
+ ['Which workspaces are there?',`<p>There are four workspaces: <b>Sales</b>, <b>Operations</b>, <b>Research</b> and <b>Breeding</b>. Open them with the buttons at the top of this page. Can't see a workspace or have no access? Ask Sem.</p>`]]};
+let biChat=store.get('bi.chat',[]),biBusy=false;
+function renderBI(){
+ $('#biWs').innerHTML=BI_WS.map(([n,u,d])=>`<a href="${u}" target="_blank" rel="noopener"><b>${n}</b><span>${esc(d[lang])}</span><i>${esc(t('bi.open'))} →</i></a>`).join('');
+ $('#biFaq').innerHTML=BI_FAQ[lang].map(([q,a],i)=>`<details${i===0?' open':''}><summary>${esc(q)}<svg class="i"><use href="#i-down"/></svg></summary><div class="fa">${a}</div></details>`).join('');
+ const db=`<svg class="i big" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg>`;
+ const ar=`<svg class="ar" viewBox="0 0 44 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h38M32 4l8 8-8 8"/></svg>`;
+ $('#biFlow').innerHTML=`<div class="src"><div class="nd"><img src="assets/abs-logo.png" alt="ABS"><b>ABS</b><span>${esc(t('bi.fl1'))}</span></div><div class="nd"><img src="assets/axia-logo.svg" alt="Axia"><b>Axia Web</b><span>${esc(t('bi.fl2'))}</span></div></div>${ar}<div class="nd">${db}<b>${esc(t('bi.fl3'))}</b><span>${esc(t('bi.fl3s'))}</span></div>${ar}<div class="nd"><svg class="i big"><use href="#i-bi"/></svg><b>Power BI</b><span>${esc(t('bi.fl4s'))}</span></div>`;
+ renderBIChat();
+}
+function renderBIChat(){
+ $('#biThread').innerHTML=biChat.map(m=>`<div class="qm"><div class="qq">${esc(m.q)}</div><div class="qa">${m.a==null?`<div class="busy"><i></i>${esc(t('ai.busy'))}</div>`:mdl(m.a)}</div></div>`).join('');
+ $('#biSugg').innerHTML=biChat.length?'':t('bi.sugg').map(x=>`<button class="chip" type="button" data-bq="${esc(x)}">${esc(x)}</button>`).join('');
+ $('#biQgo').disabled=biBusy;
+}
+async function askBI(q){
+ if(biBusy)return;$('#biErr').textContent='';
+ if(!sample){$('#biErr').textContent=t('ai.off');return}
+ biBusy=true;const m={q,a:null};biChat.push(m);renderBIChat();
+ const kb=BI_FAQ.nl.map(([qq,a])=>`Q: ${qq}\nA: ${a.replace(/<[^>]+>/g,' ').replace(/\s+/g,' ')}`).join('\n\n');
+ try{const r=await sample.json(`You are SemIQ, the Power BI helpdesk for colleagues at Axia Vegetable Seeds. Sem builds the dashboards and reports at Axia.
+KNOWLEDGE (from Sem, always prefer this):
+${kb}
+WORKSPACES: ${BI_WS.map(w=>w[0]+' ('+w[2].en+'): '+w[1]).join(' | ')}
+Power BI home: ${PBI_HOME}
+EARLIER CONVERSATION: ${biChat.slice(-4,-1).map(x=>'Q: '+x.q+' A: '+(x.a||'').slice(0,300)).join(' | ')||'(none)'}
+QUESTION: ${q}
+RULES: answer in ${lang==='nl'?'Dutch':'English'}, short and practical: one or two sentences, then numbered steps ("1. ") if it is a how-to. Use **bold** for button and menu names. Use Sem's knowledge first; for general Power BI questions you may use standard Microsoft Power BI knowledge, but say so if something may differ at Axia. If it is about access rights, missing data or a specific Axia report you cannot know, say to ask Sem. Never invent Axia-specific facts. No em dashes.
+Return JSON {"answer":"..."}`,{cache:false});m.a=r?.answer||t('ai.fail')}
+ catch(e){biChat.pop();$('#biErr').textContent=errMsg(e)}
+ biBusy=false;biChat=biChat.slice(-12);store.set('bi.chat',biChat);renderBIChat();
+}
+$('#biAsk').addEventListener('submit',e=>{e.preventDefault();const q=$('#biQin').value.trim();if(!q)return;$('#biQin').value='';askBI(q)});
+$('#biQin').addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();$('#biAsk').requestSubmit()}});
+$('#biSugg').addEventListener('click',e=>{const b=e.target.closest('[data-bq]');if(b)askBI(b.dataset.bq)});
+
 /* routing */
-const VIEWS=['home','power-bi','market'];
+const VIEWS=['home','power-bi','market','beheer'];
 function route(){
- const parts=decodeURIComponent(location.hash.slice(1)).split('/'),v=VIEWS.includes(parts[0])?parts[0]:'home';
+ const parts=decodeURIComponent(location.hash.slice(1)).split('/');let v=VIEWS.includes(parts[0])?parts[0]:'home';
+ const need=v==='power-bi'?['power-bi']:v==='beheer'?['__owner']:v==='market'?(parts[1]==='rassen'?['rassen']:parts[1]==='nieuws'?['nieuws']:['rassen','nieuws']):[];
+ if(need.length&&!need.some(canSee)){$$('.view').forEach(x=>x.classList.toggle('on',x.id==='v-noaccess'));$$('#nav a').forEach(a=>a.removeAttribute('aria-current'));return}
  if(v==='market')miRoute(parts.slice(1));
+ if(v==='power-bi')renderBI();
+ if(v==='beheer')renderAdmin();
  $$('.view').forEach(s=>s.classList.toggle('on',s.id==='v-'+v));
  $$('#nav a').forEach(a=>a.dataset.v===v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
- $('#crumb').textContent=t({home:'nav.home','power-bi':'nav.bi',market:'nav.mi'}[v]);
+ $('#crumb').textContent=t({home:'nav.home','power-bi':'nav.bi',market:'nav.mi',beheer:'nav.adm'}[v]);
  $('#app').classList.remove('m');
 }
 addEventListener('hashchange',()=>{route();if(goAsk){goAsk=false;setTimeout(()=>$('#miChat').scrollIntoView({block:'start'}),80)}else scrollTo({top:0})});

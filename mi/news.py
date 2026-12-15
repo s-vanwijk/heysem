@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Hey Sem.AI · Market Intelligence: nieuws over tomaten, telers, kassenbouw en concurrenten.
+"""SemIQ · Market Intelligence: nieuws over tomaten, telers, kassenbouw en concurrenten.
 
 Haalt de nieuwsoverzichten op met Firecrawl, kiest berichten die voor Axia van belang
 zijn, leest het volledige bericht (tekst, datum, schrijver, bron) en downloadt de
@@ -49,8 +49,11 @@ K_MARKET = W("prijs", "prijzen", "price", "markt", "market", "export", "import",
 TAGS = [("comp", K_COMP), ("grow", K_GROWER), ("green", K_GREEN), ("breed", K_BREED), ("market", K_MARKET)]
 
 
-K_OTHER = W("cannabis", "amaryllis", "paprika", "komkommer", "\\bsla\\b", "bloem", "rozen", "chrysant", "orchidee",
+K_OTHER = W("zeegras", "seagrass", "cannabis", "amaryllis", "paprika", "komkommer", "\\bsla\\b", "bloem", "rozen", "chrysant", "orchidee",
             "aardbei", "blauwe bes", "bes(sen)?\\b", "druiv", "appel", "peren", "citrus", "avocado", "wijn", "thee", "tulp")
+K_FLOWER = W("bloem", "bloemen", "sierteelt", "potplant", "kamerplant", "perkplant", "snijbloem", "rozen", "\\broos\\b", "tulp",
+              "chrysant", "orchidee", "amaryllis", "boomkwekerij", "flower", "flowers", "floricult", "ornamental", "dutch flower group",
+              "royal floraholland", "floraholland", "bollen", "lelie", "gerbera", "anthurium", "phalaenopsis")
 BAD_TITLE = re.compile(r"^(promotional|advertorial|sponsored|uit de oude doos|gespot:|de 10 van )", re.I)
 BAD_URL = re.compile(r"/(tuinbouwmarktplaats|video|luister-terug|hortibiz-newsradio|themapodcast|greenhouse-10)/")
 
@@ -60,6 +63,11 @@ def relevant(title, text, src):
     if BAD_TITLE.search(t):
         return False
     if K_OTHER.search(t) and not K_TOMATO.search(t):
+        return False
+    # planten en bloemen (sierteelt) niet: ook niet als het alleen in de tekst duidelijk daarover gaat
+    if K_FLOWER.search(t) and not K_TOMATO.search(t):
+        return False
+    if len(K_FLOWER.findall(b)) >= 2 and len(K_TOMATO.findall(b)) < 2:
         return False
     if src.get("kind") == "sector":        # vaksite voor tomatentelers: ruimer
         return any(k.search(t) for k in (K_TOMATO, K_GREEN, K_GROWER, K_COMP, K_ORG, K_BREED)) or \
@@ -327,6 +335,14 @@ def main():
     for u in [u for u, a in have.items() if re.search(r"promotional|advertorial|sponsored", a.get("author") or "", re.I) or not relevant(a["title"], " ".join(x.get("x", "") for x in a["blocks"]),
                                                                next((x for x in cfg["sources"] if x["id"] == a["source"]), {"id": ""}))]:
         del have[u]
+    # ontdubbelen op titel (zustersites zoals GroentenNieuws en AGF.nl plaatsen hetzelfde bericht)
+    seen_t = {}
+    for u, a in sorted(have.items(), key=lambda kv: kv[1].get("fetched", "")):
+        k = re.sub(r"[^a-z0-9]+", " ", a["title"].lower()).strip()
+        if k in seen_t:
+            del have[u]
+        else:
+            seen_t[k] = u
     arts = sorted(have.values(), key=lambda a: (a.get("date") or a["fetched"], a["fetched"]), reverse=True)[:cfg["keep"]]
     json.dump({"updated": TODAY, "articles": arts}, open(store_p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     # opruimen: afbeeldingen die bij geen bericht meer horen
