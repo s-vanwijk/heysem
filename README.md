@@ -65,3 +65,7 @@ Op 15 december 2026 is de Social Media-pagina in zijn geheel verwijderd (posts, 
 
 ## Power BI-pagina
 Werkruimtes (Sales, Operations, Research, Breeding), veelgestelde vragen, de datastroom (ABS / Axia Web → database → Power BI) en "Vraag het aan Claude" op basis van Sems uitleg.
+
+## Home: nieuws en updates
+- **Laatste tomatennieuws**: de 4 nieuwste berichten met het label Tomaat; wisselt elke 15 s. Wordt automatisch ververst na elke nieuwsrun.
+- **Nieuwste updates van SemIQ**: automatisch uit de data (nieuwe berichten van de laatste ronde, wijzigingen in het rassenaanbod per concurrent), plus nieuwe functies uit de lijst `FEATURES` in `src/app.html`. Voeg daar een regel toe bij een nieuwe functie.
