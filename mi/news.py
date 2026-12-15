@@ -50,7 +50,8 @@ TAGS = [("comp", K_COMP), ("grow", K_GROWER), ("green", K_GREEN), ("breed", K_BR
 
 
 K_OTHER = W("zeegras", "seagrass", "cannabis", "amaryllis", "paprika", "komkommer", "\\bsla\\b", "bloem", "rozen", "chrysant", "orchidee",
-            "aardbei", "blauwe bes", "bes(sen)?\\b", "druiv", "appel", "peren", "citrus", "avocado", "wijn", "thee", "tulp")
+            "aardbei", "blauwe bes", "blackberr", "braam", "bramen", "raspberr", "framboz", "clementin", "mandarin", "walnut", "walnoot",
+            "broccoli", "potato", "aardappel", "asparag", "asperge", "grapevine", "\\bgrape", "\\bcitrus", "bes(sen)?\\b", "druiv", "appel", "peren", "citrus", "avocado", "wijn", "thee", "tulp")
 K_FLOWER = W("bloem", "bloemen", "sierteelt", "potplant", "kamerplant", "perkplant", "snijbloem", "rozen", "\\broos\\b", "tulp",
               "chrysant", "orchidee", "amaryllis", "boomkwekerij", "flower", "flowers", "floricult", "ornamental", "dutch flower group",
               "royal floraholland", "floraholland", "bollen", "lelie", "gerbera", "anthurium", "phalaenopsis")
@@ -58,7 +59,7 @@ K_SEED = W("ngt", "nieuwe genomische", "new genomic", "genomic techniques", "gen
            "plant variety", "variety protection", "\\bpvr", "octrooi", "patent", "upov", "veredel", "plant breed",
            "breeding", "breeders", "zaad", "zaden", "seed", "fytosanit", "phytosanit", "quarantaine", "quarantine",
            "plantgezondheid", "plant health", "tobrfv", "tomat")
-K_SEED_BAD = W("vacature", "vacancy", "cursus", "opleiding", "bereikbaar", "parade", "jubileum", "anniversary",
+K_SEED_BAD = W("symposium", "save the date", "program", "infographic", "magazine", "impactprijs", "impact prijs", "vacature", "vacancy", "cursus", "opleiding", "bereikbaar", "parade", "jubileum", "anniversary",
                "aardappel", "potato", "akkerbouw", "granen", "cereal", "maize", "\\bmais", "rassenlijst", "gras", "bieten")
 BAD_TITLE = re.compile(r"^(promotional|advertorial|sponsored|uit de oude doos|gespot:|de 10 van )", re.I)
 BAD_URL = re.compile(r"/(tuinbouwmarktplaats|video|luister-terug|hortibiz-newsradio|themapodcast|greenhouse-10)/")
@@ -78,8 +79,7 @@ def relevant(title, text, src):
     if src.get("kind") == "seed":          # zaadsector (Plantum, Euroseeds): beleid rond veredeling en zaad
         return bool(K_SEED.search(t)) and not K_SEED_BAD.search(t)
     if src.get("strict"):                  # brede vakbladen: alleen echt over tomaat of zaadbedrijven
-        return bool(K_TOMATO.search(t)) or len(K_TOMATO.findall(b)) >= 3 or \
-            (bool(K_COMP.search(t)) and (K_ORG.search(t) or K_BREED.search(t)))
+        return bool(K_TOMATO.search(t)) or len(K_TOMATO.findall(b)) >= 3 or bool(K_COMP.search(t)) or bool(K_BREED.search(t))
     if src.get("kind") == "sector":        # vaksite voor tomatentelers: ruimer
         return any(k.search(t) for k in (K_TOMATO, K_GREEN, K_GROWER, K_COMP, K_ORG, K_BREED)) or \
             len(K_TOMATO.findall(b)) + len(K_GREEN.findall(b)) + len(K_GROWER.findall(b)) >= 3
@@ -99,7 +99,8 @@ def prefilter(title, src, url=""):
     if src.get("kind") == "seed":
         return not title or (bool(K_SEED.search(title)) and not K_SEED_BAD.search(title))
     if src.get("strict"):
-        return not title or any(k.search(title) for k in (K_TOMATO, K_COMP))
+        return not title or (any(k.search(title) for k in (K_TOMATO, K_COMP, K_BREED)) and
+                             not (K_OTHER.search(title) and not K_TOMATO.search(title)))
     if not title or src.get("kind") == "sector":
         return True
     return src.get("kind") == "competitor" or src["id"] == "tn" or any(k.search(title) for k in
@@ -126,7 +127,7 @@ MONTHS = {m: i + 1 for i, ms in enumerate([("jan", "januari", "january"), ("feb"
 def parse_date(s):
     if not s:
         return None
-    m = re.search(r"(\d{1,2})[-/.](\d{1,2})[-/.](\d{4})", s)
+    m = re.search(r"(\d{1,2})\s*[-/.|]\s*(\d{1,2})\s*[-/.|]\s*(\d{4})", s)
     if m:
         d, mo, y = map(int, m.groups())
         try:
@@ -139,7 +140,26 @@ def parse_date(s):
             return datetime.date(int(m.group(3)), MONTHS[m.group(2).lower()], int(m.group(1))).isoformat()
         except ValueError:
             return None
+    m = re.search(r"\b([A-Za-z]+)\.? (\d{1,2}),? (\d{4})", s)          # June 17, 2026
+    if m and m.group(1).lower() in MONTHS:
+        try:
+            return datetime.date(int(m.group(3)), MONTHS[m.group(1).lower()], int(m.group(2))).isoformat()
+        except ValueError:
+            return None
     return None
+
+
+def parse_date_noyear(s):
+    """'3 december' zonder jaar: dit jaar, of vorig jaar als dat in de toekomst zou liggen."""
+    m = re.fullmatch(r"(?:[a-z]+dag )?(\d{1,2}) ([a-z]+)", s.strip().lower())
+    if not m or m.group(2) not in MONTHS:
+        return None
+    t = datetime.date.today()
+    try:
+        d = datetime.date(t.year, MONTHS[m.group(2)], int(m.group(1)))
+    except ValueError:
+        return None
+    return (d if d <= t else d.replace(year=t.year - 1)).isoformat()
 
 
 # ---------------------------------------------------------------- afbeeldingen
@@ -181,23 +201,32 @@ def list_links(src):
         md = track.fetch(reps[-1]) if reps else ""
     rx = re.compile(src["link"])
     found = {}
+    best = {}                              # beste titel per link: titelattribuut, anders platte linktekst
+    for m in re.finditer(r"\[([^\[\]]{12,250})\]\((" + src["link"] + r")(?:\s+\"([^\"]*)\")?\)", md):
+        best.setdefault(m.group(2), track.clean(m.group(3) or m.group(1)).strip("#* "))
+    for m in re.finditer(r"\]\((" + src["link"] + r")\s+\"([^\"]{12,})\"\)", md):
+        best[m.group(1)] = track.clean(m.group(2))
     for m in re.finditer(r"\]\((" + src["link"] + r")[^)]*\)", md):
         url = m.group(1)
         before = md[max(0, m.start() - 500):m.start()]
         bold = re.findall(r"\*\*([^*\n]{12,})\*\*", before)
         tail = before.rsplit("[", 1)[-1]
-        title = track.clean(bold[-1] if bold else tail).strip("[]* ")
+        title = track.clean(bold[-1] if bold else tail).strip("[]* #")
         if len(title) < 12 or title.lower() in ("lees meer", "read more", "meer info"):
             title = found.get(url, "")
         found[url] = title or found.get(url, "")
-    return [(u, t) for u, t in found.items() if rx.fullmatch(u)]
+    def fix(u, t):                         # bijschrift of rommel als titel: neem de slug
+        if not t or "](" in t or re.search(r"Foto:|^\(https?:", t):
+            return re.sub(r"[-_]+", " ", u.rstrip("/").rsplit("/", 1)[-1]).capitalize()
+        return t
+    return [(u, fix(u, best.get(u) or t)) for u, t in found.items() if rx.fullmatch(u)]
 
 
 # ---------------------------------------------------------------- bericht
 STOP = re.compile(r"^(## Gerelateerde|## Related|Deel artikel|Meer nieuws|Gerelateerde artikelen|Related articles|"
                   r"Voorpaginafoto:|Publicatiedatum:|- \[Share|Share$|\* \* \*|\[Terug naar|Lees ook|"
-                  r"Reacties|Meer weten\?$|_Bron:_\s*$)", re.I)
-SKIP = re.compile(r"^(- \[(Facebook|LinkedIn|WhatsApp|Email|Twitter|X)\]|\[.*Google-favoriet|Maak ons uw|"
+                  r"Reacties|Meer weten\?$|_Bron:_\s*$|!\[\]\(https://www\.plantum\.nl/wp-content/plugins/bb-plugin/img/pixel)", re.I)
+SKIP = re.compile(r"^(- \[(Facebook|LinkedIn|WhatsApp|Email|Twitter|X)\]|\[.*Google-favoriet|Maak ons uw|\[?Make us your|"
                   r"\[<\s*Terug|Home$|Nieuws$|/ |Geplaatst op|Tags$|\[In the field|\[Science|\[[A-Z][a-z]+ ?[a-z]*\]\(https://tomatonews\.com/[a-z-]+/ \")")
 
 
@@ -217,13 +246,20 @@ def parse_article(md, src, url):
     title = track.clean(lines[ti].lstrip("#").strip())
     head = "\n".join(lines[max(0, ti - 6):ti + 12])
     date = None
-    for rx in (r"Publicatiedatum:\s*\n+([^\n]+)", r"Geplaatst op ([^\n]+)", r"\*\*[^*]+\*\* \\?- (\d{2}-\d{2}-\d{4})",
+    for rx in (r"(?:Publicatiedatum|Publication date):\s*\n+([^\n]+)", r"Geplaatst op ([^\n]+)", r"\*\*[^*]+\*\* \\?- (\d{2}-\d{2}-\d{4})",
                r"\n(\d{2}/\d{2}/\d{4})\n"):
-        m = re.search(rx, md if rx.startswith("Publicatie") else head)
+        m = re.search(rx, md if rx.startswith("(?:Publicatie") else head)
         if m:
             date = parse_date(m.group(1))
             if date:
                 break
+    if not date:                    # algemeen: eerste datum vlak rond de titel
+        for l in lines[max(0, ti - 4):ti + 14]:
+            l = md_inline(l)
+            if len(l) < 160 and not l.startswith("!"):
+                date = parse_date(l) or parse_date_noyear(l)
+                if date:
+                    break
     author = None
     m = re.search(r"©\s*\n+\[GroentenNieuws\.nl\]\([^)]*\)/\[([^\]]+)\]", md)
     if m:
@@ -318,19 +354,25 @@ def main():
     store_p = os.path.join(DATA, "articles.json")
     store = json.load(open(store_p, encoding="utf-8")) if os.path.exists(store_p) else {"articles": []}
     have = {a["url"]: a for a in store["articles"]}
-    if track.USE_CACHE:
+    seen = list(store.get("rejected", []))           # al gelezen en afgewezen: niet opnieuw ophalen
+    seen_set = set(seen)
+    if track.USE_CACHE and not os.environ.get("NEWS_ONLY"):
         have = {}
     added = 0
+    only = os.environ.get("NEWS_ONLY", "").split(",") if os.environ.get("NEWS_ONLY") else None   # bv. NEWS_ONLY=plantum,es
     for src in cfg["sources"]:
+        if only and src["id"] not in only:
+            continue
         print("·", src["name"])
         links = list_links(src)
-        cand = [(u, t) for u, t in links if u not in have and prefilter(t, src, u)][:999 if track.USE_CACHE else cfg["max_new_per_source"]]
+        cand = [(u, t) for u, t in links if u not in have and (track.USE_CACHE or u not in seen_set) and prefilter(t, src, u)][:999 if track.USE_CACHE else cfg["max_new_per_source"]]
         print(f"   {len(links)} links, {len(cand)} nieuw om te lezen")
         for url, ltitle in cand:
             md = track.fetch(url, extra=["--full-page"] if src.get("full_page") else None)
             art = parse_article(md, src, url) if md else None
             if not art:
                 continue
+            seen.append(url)                         # als hij wordt bewaard, haalt 'have' hem er toch uit
             if src.get("only_tomato") and not K_TOMATO.search(art["title"]):
                 art["blocks"] = [b for b in art["blocks"] if b.get("t") == "p" and K_TOMATO.search(b["x"])]
             text = " ".join(b.get("x", "") for b in art["blocks"])
@@ -343,6 +385,10 @@ def main():
                     art["imgs"] = art["imgs"] or full["imgs"]
                     art["author"] = art["author"] or full["author"]
                     text = " ".join(b.get("x", "") for b in art["blocks"])
+            if not art["date"] and src.get("kind") == "seed":     # zonder datum weten we niet of het actueel is
+                continue
+            if art["date"] and art["date"] < (datetime.date.today() - datetime.timedelta(days=cfg.get("max_age_days", 120))).isoformat():
+                continue
             if not relevant(art["title"], text, src) or re.search(r"promotional|advertorial|sponsored", art["author"] or "", re.I):
                 continue
             a = {"id": src["id"] + "-" + hashlib.sha1(url.encode()).hexdigest()[:10], "source": src["id"],
@@ -365,8 +411,24 @@ def main():
             del have[u]
         else:
             seen_t[k] = u
+    # ontdubbelen over talen heen (HortiDaily/FreshPlaza vertalen GroentenNieuws/AGF-berichten): eigennamen + getallen
+    def keyset(t):
+        t = re.sub(r"(?<=\d)[.,](?=\d{3})", "", t)
+        return {w.lower() for w in re.findall(r"[A-Za-zÀ-ÿ0-9-]+", t) if (w[:1].isupper() and len(w) > 3) or re.fullmatch(r"\d{2,}", w)}
+    nl = [a for a in have.values() if a.get("lang", "nl") == "nl"]
+    for u, a in list(have.items()):
+        if a.get("lang") != "en":
+            continue
+        ka = keyset(a["title"])
+        for b in nl:
+            da, db = a.get("date") or a["fetched"], b.get("date") or b["fetched"]
+            if len(ka & keyset(b["title"])) >= 2 and abs((datetime.date.fromisoformat(da) - datetime.date.fromisoformat(db)).days) <= 7:
+                del have[u]
+                break
     arts = sorted(have.values(), key=lambda a: (a.get("date") or a["fetched"], a["fetched"]), reverse=True)[:cfg["keep"]]
-    json.dump({"updated": TODAY, "articles": arts}, open(store_p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    keep_urls = {a["url"] for a in arts}
+    seen = [u for u in dict.fromkeys(seen) if u not in keep_urls][-4000:]
+    json.dump({"updated": TODAY, "articles": arts, "rejected": seen}, open(store_p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     # opruimen: afbeeldingen die bij geen bericht meer horen
     used = {b["src"].split("/")[-1] for a in arts for b in a["blocks"] if b.get("t") == "img"} | \
            {a["lead"].split("/")[-1] for a in arts if a.get("lead")}

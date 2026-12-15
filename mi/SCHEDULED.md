@@ -25,3 +25,11 @@ Twee geplande taken werken SemIQ bij. Elke run start in een nieuwe sessie en vol
    Haal de live versie op met `get_artifact` en publiceer met `publish_files`, `mode: "replace"`, met `index.html` en alle bestanden in `news/img/` (elk als `news/img/<naam>`).
    Zo verdwijnen afbeeldingen van berichten die niet meer bewaard worden.
 8. **Melden.** Eén korte samenvatting: wat nieuw of gewijzigd is (rassen: nieuw / uit aanbod / gewijzigd per bedrijf; nieuws: aantal en koppen), en eventuele bronnen die faalden.
+
+## Nieuwsbronnen (stand 15 dec 2026)
+
+- 15 bronnen in `mi/news_sources.json`. Brede vakbladen (HortiDaily, FreshPlaza, Onder Glas, GFactueel, Glastuinbouw Nederland, Kas als Energiebron) staan op `strict`: alleen tomaat, zaadbedrijven of veredeling.
+- EPPO: het script volgt automatisch het nieuwste maandrapport en houdt alleen tomaatberichten over.
+- Plantum en Euroseeds (`kind: seed`): alleen beleid rond NGT, kwekersrecht, octrooien, zaad en plantgezondheid; berichten zonder datum of ouder dan 120 dagen vallen af.
+- Afgewezen links staan in `articles.json` onder `rejected` en worden niet opnieuw gelezen (spaart de gratis Firecrawl-limiet).
+- Loopt de gratis limiet vol ("rate limit"), dan mislukken enkele berichten; die komen de volgende dag vanzelf mee. Eén bron los draaien: `NEWS_ONLY=hd,fp python3 -u mi/news.py`.
