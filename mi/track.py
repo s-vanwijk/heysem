@@ -333,27 +333,6 @@ def p_hazera(comp):
     return out
 
 
-def save_photo(url, name):
-    """Rasfoto downloaden en verkleinen naar varieties/img/ (de pagina mag geen externe beelden laden)."""
-    import io, urllib.request
-    from PIL import Image
-    d = os.path.join(ROOT, "varieties", "img")
-    os.makedirs(d, exist_ok=True)
-    fn = re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-") + ".jpg"
-    path = os.path.join(d, fn)
-    if not os.path.exists(path):
-        try:
-            raw = urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; HeySemAI/1.0)"}), timeout=30).read()
-            im = Image.open(io.BytesIO(raw)).convert("RGB")
-            if im.width > 1200:
-                im = im.resize((1200, round(im.height * 1200 / im.width)), Image.LANCZOS)
-            im.save(path, "JPEG", quality=82, optimize=True, progressive=True)
-        except Exception as e:
-            print("  ! foto:", name, e)
-            return None
-    return "varieties/img/" + fn
-
-
 def p_axia(comp):
     """Eigen Axia-rassen: segmentpagina's -> raspagina's (volledige pagina nodig)."""
     links = {}
@@ -383,8 +362,7 @@ def p_axia(comp):
             leaflet = lm.group(1)
             pm = re.search(r"\n!\[[^\]]*\]\((https://www\.axiaseeds\.com/wp-content/uploads/[^)\s]+\.(?:jpe?g|png|webp))", d[lm.end():], re.I)
             photo = pm.group(1) if pm else None
-        r_img = save_photo(photo, name) if photo else None
-        r = rec(comp, name, url, photo=photo, img=r_img, leaflet=leaflet, type=kv.get("Segment"), segment=segment(seg_txt.replace("-nl", "").replace("-", " ")),
+        r = rec(comp, name, url, photo=photo, leaflet=leaflet, type=kv.get("Segment"), segment=segment(seg_txt.replace("-nl", "").replace("-", " ")),
                 harvest=kv.get("Oogst"), color=kv.get("Kleur"), fruit_weight=kv.get("Weight") or kv.get("Gewicht"),
                 hr=hr, ir=ir, tobrfv=tobrfv(hr, ir), traits=trs, labels=labels, specs=specs or None)
         out.append(r)

@@ -42,3 +42,6 @@ Werkplatform voor Sem (Axia Vegetable Seeds) en collega's. Eén plek om werk te 
 - Pagina Market Intelligence toont het tomatenaanbod van Rijk Zwaan, Enza Zaden, Syngenta, BASF Nunhems en Hazera (De Ruiter: geen openbare lijst).
 - Kerncijfers, segmentmatrix (klikbaar), wijzigingen per meting, doorzoekbare rassentabel met details, CSV-export, Claude-analyse.
 - Data komt uit gedateerde metingen in `data/mi/tomato/`; wijzigingen worden per veld bijgehouden.
+
+## Update · Social Media verwijderd
+De Social Media-pagina is op verzoek volledig verwijderd. Hey Sem.AI bestaat nu uit Home, Power BI (binnenkort) en Market Intelligence.

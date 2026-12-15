@@ -52,3 +52,6 @@ Teksten van concurrenten en nieuws staan in de bron vaak in één taal. `data/mi
 - Na een nieuwe meting: `python3 mi/i18n.py --todo` zet nieuwe teksten in `data/mi/i18n_todo.json`. Vertaal die en voeg ze toe met `python3 mi/i18n.py --merge bestand.json`.
 - Ontbreekt een vertaling toch, dan vertaalt Hey Sem.AI de tekst zelf met Claude en onthoudt die in de browser.
 - Volledige nieuwsberichten in een andere taal vertaalt Hey Sem.AI automatisch met Claude bij openen (met "Toon origineel").
+
+## Social Media (verwijderd)
+Op 15 december 2026 is de Social Media-pagina in zijn geheel verwijderd (posts, carrousels, video, hergebruiken, tab Ras, Canva-koppeling, Axia-stijlschakelaar en rasfoto's). Eerdere versies staan in de git-geschiedenis.
