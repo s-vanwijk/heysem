@@ -1,9 +1,9 @@
-# SemIQ — Design
+# AxIA — Design
 
 Mode: **Operate** (tool). Referentie: CodePix-stijl — rond, zacht, pill-knoppen.
 
 ## Type
-- Outfit (Google Fonts) 300/400/500/600/700. Koppen licht + vet contrast ("Laat **SemIQ** je helpen").
+- Outfit (Google Fonts) 300/400/500/600/700. Koppen licht + vet contrast ("Laat Ax**IA** je helpen").
 
 ## Kleur (voorlopig)
 | Token | Licht | Donker |

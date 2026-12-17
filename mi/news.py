@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""SemIQ · Market Intelligence: nieuws over tomaten, telers, kassenbouw en concurrenten.
+"""AxIA · Market Intelligence: nieuws over tomaten, telers, kassenbouw en concurrenten.
 
 Haalt de nieuwsoverzichten op met Firecrawl, kiest berichten die voor Axia van belang
 zijn, leest het volledige bericht (tekst, datum, schrijver, bron) en downloadt de
