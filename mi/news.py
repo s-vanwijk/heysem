@@ -409,6 +409,7 @@ def main():
         k = re.sub(r"[^a-z0-9]+", " ", a["title"].lower()).strip()
         if k in seen_t:
             del have[u]
+            seen.append(u)
         else:
             seen_t[k] = u
     # ontdubbelen over talen heen (HortiDaily/FreshPlaza vertalen GroentenNieuws/AGF-berichten): eigennamen + getallen
@@ -424,6 +425,7 @@ def main():
             da, db = a.get("date") or a["fetched"], b.get("date") or b["fetched"]
             if len(ka & keyset(b["title"])) >= 2 and abs((datetime.date.fromisoformat(da) - datetime.date.fromisoformat(db)).days) <= 7:
                 del have[u]
+                seen.append(u)
                 break
     arts = sorted(have.values(), key=lambda a: (a.get("date") or a["fetched"], a["fetched"]), reverse=True)[:cfg["keep"]]
     keep_urls = {a["url"] for a in arts}

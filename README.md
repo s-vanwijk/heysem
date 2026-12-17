@@ -69,3 +69,12 @@ Werkruimtes (Sales, Operations, Research, Breeding), veelgestelde vragen, de dat
 ## Home: nieuws en updates
 - **Laatste tomatennieuws**: de 4 nieuwste berichten met het label Tomaat; wisselt elke 15 s. Wordt automatisch ververst na elke nieuwsrun.
 - **Nieuwste updates van SemIQ**: automatisch uit de data (nieuwe berichten van de laatste ronde, wijzigingen in het rassenaanbod per concurrent), plus nieuwe functies uit de lijst `FEATURES` in `src/app.html`. Voeg daar een regel toe bij een nieuwe functie.
+
+## Marktdata (halfjaarlijkse marktcijfers)
+
+- Pagina `#marktdata` in SemIQ. Twee periodes per jaar: H1 (deadline 30 juni) en H2 (deadline 31 december). De open periode is standaard gekozen; oudere periodes blijven terug te kijken en te corrigeren.
+- Tabbladen: **Overzicht** (Heated · High Tech en Non Heated · Mid Tech per segment), **TOV HT**, **Cherry HT**, **Cocktail HT** (per land) en **Analyse & export**.
+- Bij elk veld staat wat er in de vergelijkingsperiode stond (niet vooringevuld); een klik neemt die waarde over. Totalen en verschil in % worden berekend.
+- Opslag: de database van het artifact (`md/<periode>/r/<rij>`), niet in deze repo. Lezen en schrijven alleen met de rol Bijdrager of hoger (regel `{path:"md",read:"interact",write:"interact"}`); de pagina is in Beheer per persoon aan te zetten en staat standaard uit.
+- Analyse: vergelijkingstabel, vragen aan Claude over alle periodes, download als PowerPoint (PptxGenJS, met kernpunten van Claude, grafieken en alle tabellen) of Excel (SheetJS).
+- Segmenten, landen en kolommen staan bovenaan het blok `Marktdata` in `src/app.html` (`MD_OV`, `MD_DT`). Een segment of land hernoemen geeft een nieuwe rij; oude cijfers blijven onder de oude naam bewaard.

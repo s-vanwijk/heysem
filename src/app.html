@@ -348,6 +348,27 @@ select{appearance:none;padding-right:40px;background-image:url("data:image/svg+x
 .stat b{font-size:clamp(34px,3.6vw,46px);font-weight:600;letter-spacing:-.03em;line-height:1;font-variant-numeric:tabular-nums}
 .stat span{color:var(--muted);font-size:15px}
 .stat.deep{background:var(--deep);color:var(--on-deep);border:0}.stat.deep span{color:var(--on-deep-2)}
+.mdbar{gap:14px}.mdl{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--muted)}
+.mdtabs{flex-wrap:wrap;align-self:flex-start;border-radius:22px}
+.mdbody{display:flex;flex-direction:column;gap:22px}
+.mdt{width:100%;min-width:900px;border-collapse:collapse;font-size:14px}
+.mdt th,.mdt td{border-bottom:1px solid var(--line);padding:6px 8px;vertical-align:top;text-align:left}
+.mdt thead th{font-size:13px;color:var(--muted);font-weight:500;white-space:nowrap;vertical-align:bottom}
+.mdt .n{text-align:right}.mdt tbody th{font-weight:500;white-space:nowrap;padding-top:13px;position:sticky;left:0;background:var(--surface);z-index:1}
+.mdt input,.mdt textarea{width:100%;font:inherit;font-size:15px;border:1px solid var(--line);border-radius:10px;padding:7px 10px;background:var(--surface-2);color:var(--ink);min-height:38px}
+.mdt td.n input{text-align:right;width:118px;font-variant-numeric:tabular-nums}.mdt textarea{resize:none;min-width:190px;line-height:1.35;display:block}
+.mdt input:focus,.mdt textarea:focus{outline:2px solid var(--accent);outline-offset:0;background:var(--surface)}
+.mdt .bad{border-color:var(--warn);outline-color:var(--warn)}
+.mdt .pv{display:block;font-size:12px;color:var(--muted);margin-top:3px;line-height:1.3}
+.mdt .pv .lnk{font:inherit;font-size:12px;font-weight:400;color:var(--muted);text-decoration:underline dotted;padding:0;background:none;border:0;cursor:pointer;text-align:inherit}
+.mdt b.up,.mdt b.dn{font-size:12px;font-weight:600}.mdt b.up{color:light-dark(#0a7a2b,#7fe08f)}.mdt b.dn{color:var(--warn)}
+.dtl-hint{display:block;font-size:12px;color:light-dark(var(--ax-blue),#8fb2ff);margin-top:2px}
+.mdt tfoot th,.mdt tfoot td{font-weight:600;border-top:2px solid var(--line);border-bottom:0;padding-top:10px;font-variant-numeric:tabular-nums}
+.mdc{min-width:640px}.mdc td{font-variant-numeric:tabular-nums}.mdc tbody th{padding-top:6px}
+.mdh3{margin:8px 0 4px;font-size:16px;font-weight:600}
+.mdadd{display:flex;flex-wrap:wrap;gap:8px}.mdadd input{flex:0 1 260px;border:1px solid var(--line);border-radius:999px;padding:8px 16px;min-height:40px;font-size:15px;background:var(--surface);color:var(--ink)}
+.mdx{margin-left:6px;border:0;background:none;color:var(--muted);cursor:pointer;font-size:16px;line-height:1}
+@media (max-width:600px){.mdt input,.mdt textarea{font-size:16px}.mdt tbody th,.mdt tfoot th{white-space:normal;min-width:110px;max-width:130px;font-size:13px}.mdt td.n input{width:96px}}
 .mi-meta{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;color:var(--muted);font-size:14px}
 .mi-meta .live{width:8px;height:8px;border-radius:50%;background:var(--accent);display:inline-block;margin-right:6px}
 .mtx{width:100%;border-collapse:separate;border-spacing:2px;font-variant-numeric:tabular-nums}
@@ -448,6 +469,7 @@ select{appearance:none;padding-right:40px;background-image:url("data:image/svg+x
  <symbol id="i-x" viewBox="0 0 24 24"><path d="M4 4l16 16M20 4 4 20"/></symbol>
  <symbol id="flag-nl" viewBox="0 0 9 6"><rect width="9" height="2" fill="#AE1C28"/><rect y="2" width="9" height="2" fill="#fff"/><rect y="4" width="9" height="2" fill="#21468B"/></symbol>
  <symbol id="flag-en" viewBox="0 0 60 30"><clipPath id="uk"><path d="M0 0v30h60V0z"/></clipPath><clipPath id="uk2"><path d="M30 15h30v15zv15H0zH0V0zV0h30z"/></clipPath><g clip-path="url(#uk)"><path d="M0 0v30h60V0z" fill="#012169"/><path d="M0 0l60 30m0-30L0 30" stroke="#fff" stroke-width="6"/><path d="M0 0l60 30m0-30L0 30" clip-path="url(#uk2)" stroke="#C8102E" stroke-width="4"/><path d="M30 0v30M0 15h60" stroke="#fff" stroke-width="10"/><path d="M30 0v30M0 15h60" stroke="#C8102E" stroke-width="6"/></g></symbol>
+ <symbol id="i-table" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 10h18M3 15h18M9 10v10"/></symbol>
  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3 19c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5"/><path d="M16 5.2a3 3 0 0 1 0 5.6M18 13.8c1.8.6 3 2.4 3 5.2"/></symbol>
  <symbol id="logo" viewBox="0 0 40 40"><path d="M23 12.5c-1.2-1.5-3-2.3-5.2-2.3-3 0-5.2 1.7-5.2 4.3 0 5.6 10.6 3.4 10.6 9.4 0 2.8-2.4 4.6-5.6 4.6-2.5 0-4.6-1-5.9-2.8" stroke="#fff" stroke-width="3.4" stroke-linecap="round" fill="none"/><circle cx="29.5" cy="27.5" r="3" fill="#74de80"/></symbol>
 </svg>
@@ -461,6 +483,7 @@ select{appearance:none;padding-right:40px;background-image:url("data:image/svg+x
     <a href="#home" data-v="home"><svg class="i"><use href="#i-home"/></svg><span class="lbl" data-t="nav.home"></span></a>
     <a href="#power-bi" data-v="power-bi"><svg class="i"><use href="#i-bi"/></svg><span class="lbl" data-t="nav.bi"></span></a>
     <a href="#market" data-v="market"><svg class="i"><use href="#i-mi"/></svg><span class="lbl" data-t="nav.mi"></span></a>
+    <a href="#marktdata" data-v="marktdata" hidden><svg class="i"><use href="#i-table"/></svg><span class="lbl" data-t="md.t"></span></a>
     <a href="#beheer" data-v="beheer" hidden><svg class="i"><use href="#i-users"/></svg><span class="lbl" data-t="nav.adm"></span></a>
    </nav>
    <div class="side-foot">
@@ -556,6 +579,16 @@ select{appearance:none;padding-right:40px;background-image:url("data:image/svg+x
     <div class="admhits" id="admHits"></div>
     <div class="admlist" id="admList"></div>
    </div>
+  </section>
+
+  <section class="view" id="v-marktdata">
+   <div class="phead"><h1 data-t="md.t"></h1><p data-t="md.s"></p></div>
+   <div class="panel mdbar">
+    <div class="mi-f"><label class="mdl"><span data-t="md.per"></span><select id="mdPer"></select></label><label class="mdl"><span data-t="md.cmpL"></span><select id="mdCmp"></select></label><span class="mi-meta" id="mdSaved" aria-live="polite"></span></div>
+    <div class="mi-meta" id="mdMeta"></div>
+    <div class="seg2 mdtabs" role="group" id="mdTabs"><button data-tab="ov" data-t="md.tOv"></button><button data-tab="tov">TOV HT</button><button data-tab="cherry">Cherry HT</button><button data-tab="cocktail">Cocktail HT</button><button data-tab="an" data-t="md.tAn"></button></div>
+   </div>
+   <div class="mdbody" id="mdBody"></div>
   </section>
 
   <section class="view" id="v-noaccess">
@@ -746,7 +779,7 @@ function apply(){
  $('#langFlag').innerHTML=`<use href="#flag-${lang}"/>`;
  $('#langCode').textContent=lang.toUpperCase();
  $$('#lang [data-l]').forEach(b=>b.setAttribute('aria-selected',b.dataset.l===lang));
- renderMods();renderPH();renderMI();renderHub();renderChat();renderHomeNews();renderUpdates();if(location.hash.startsWith('#power-bi'))renderBI();if(location.hash==='#beheer')renderAdmin();if(location.hash.startsWith('#market/nieuws'))renderNews();greet();route();
+ renderMods();renderPH();renderMI();renderHub();renderChat();renderHomeNews();renderUpdates();if(location.hash.startsWith('#power-bi'))renderBI();if(location.hash==='#beheer')renderAdmin();if(location.hash.startsWith('#market/nieuws'))renderNews();if(location.hash==='#marktdata'&&$('#v-marktdata').classList.contains('on'))renderMD();greet();route();
 }
 
 function renderMods(){
@@ -797,6 +830,7 @@ function rerenderMI(){
 }
 /* ---------- Market Intelligence: concurrent tomatenaanbod ---------- */
 const MI=/*MI_DATA*/null;
+Object.assign(T.nl,{"md.t": "Marktdata", "md.s": "Halfjaarlijkse marktcijfers tomaat. Invullen voor eind juni en eind december; alles wordt direct opgeslagen.", "md.per": "Periode", "md.cmpL": "Vergelijk met", "md.open": "nu open", "md.tOv": "Overzicht", "md.tAn": "Analyse & export", "md.seg": "Segment", "md.country": "Land", "md.ha": "Ha", "md.val": "Waarde (x € 1.000)", "md.vol": "Volume (x 1.000 zaden)", "md.valS": "Waarde", "md.volS": "Volume", "md.reg": "Key regions / landen", "md.vars": "Rassen", "md.rem": "Opmerkingen", "md.total": "Totaal", "md.prev": "vorige:", "md.copy": "Klik om de vorige waarde over te nemen", "md.detail": "detail", "md.rowsF": "rijen ingevuld", "md.add": "Land toevoegen", "md.addPh": "Nieuw land of regio", "md.del": "Verwijder deze rij", "md.delSure": "Deze rij heeft cijfers. Klik nog een keer om te verwijderen.", "md.delPrev": "Deze rij staat ook in de vergelijkingsperiode en blijft daarom zichtbaar.", "md.dl": "Deadline", "md.today": "vandaag", "md.days": "nog {n} dagen", "md.closed": "afgesloten", "md.filled": "cijfers ingevuld", "md.last": "Laatst gewijzigd", "md.loading": "Laden…", "md.err": "Laden lukt niet. Heb je de rol Bijdrager?", "md.saving": "Opslaan…", "md.saved": "Opgeslagen", "md.saveErr": "Opslaan lukte niet. Je hebt minimaal de rol Bijdrager nodig.", "md.badnum": "Vul een getal in, bijvoorbeeld 1.250 of 12,5.", "md.nodb": "De gedeelde opslag is niet beschikbaar. Open SemIQ in Claude en vraag de eigenaar om de rol Bijdrager.", "md.noclaude": "Marktdata werkt alleen als je SemIQ in Claude opent.", "md.anT": "Vergelijking per segment", "md.anS": "Hectare en waarde van de gekozen periode naast de vergelijkingsperiode.", "md.qT": "Vraag het aan Claude", "md.qS": "Stel vragen over alle ingevulde periodes. Claude rekent met de cijfers zelf.", "md.qPh": "Bijv. Welke segmenten groeiden het hardst in hectare?", "md.sugg": ["Welke segmenten groeiden het hardst in hectare?", "Wat zijn de grootste verschillen met de vorige periode?", "In welke landen is Large TOV het grootst?", "Vat deze periode samen in vijf punten."], "md.empty": "Er zijn nog geen cijfers ingevuld.", "md.exT": "Exporteren", "md.exS": "Maak een PowerPoint met kernpunten, grafieken en alle tabellen, of een Excel-bestand met dezelfde opbouw als jullie huidige bestand.", "md.ppt": "Download PowerPoint", "md.xls": "Download Excel", "md.making": "Bestand maken…", "md.thinking": "Claude schrijft de kernpunten…", "md.exErr": "Het bestand maken lukte niet.", "md.pptSub": "Marktcijfers tomaat, vergeleken met", "md.key": "Kernpunten", "md.aiNote": "Kernpunten opgesteld door Claude op basis van de ingevulde cijfers. Controleer ze voor gebruik.", "md.haPerSeg": "hectare per segment", "md.vs": "t.o.v.", "md.units": "Eenheden", "md.unitsTxt": "Ha = hectare · Waarde = x € 1.000 · Volume = x 1.000 zaden · Δ = verandering in hectare ten opzichte van de vergelijkingsperiode."});Object.assign(T.en,{"md.t": "Market data", "md.s": "Half-yearly tomato market figures. Fill in by the end of June and the end of December; everything is saved straight away.", "md.per": "Period", "md.cmpL": "Compare with", "md.open": "open now", "md.tOv": "Overview", "md.tAn": "Analysis & export", "md.seg": "Segment", "md.country": "Country", "md.ha": "Ha", "md.val": "Value (x € 1,000)", "md.vol": "Volume (x 1,000 seeds)", "md.valS": "Value", "md.volS": "Volume", "md.reg": "Key regions / countries", "md.vars": "Varieties", "md.rem": "Remarks", "md.total": "Total", "md.prev": "previous:", "md.copy": "Click to take over the previous value", "md.detail": "detail", "md.rowsF": "rows filled in", "md.add": "Add country", "md.addPh": "New country or region", "md.del": "Delete this row", "md.delSure": "This row has figures. Click again to delete.", "md.delPrev": "This row is also in the comparison period, so it stays visible.", "md.dl": "Deadline", "md.today": "today", "md.days": "{n} days left", "md.closed": "closed", "md.filled": "figures filled in", "md.last": "Last changed", "md.loading": "Loading…", "md.err": "Loading failed. Do you have the Contributor role?", "md.saving": "Saving…", "md.saved": "Saved", "md.saveErr": "Saving failed. You need at least the Contributor role.", "md.badnum": "Enter a number, for example 1,250 or 12.5.", "md.nodb": "Shared storage is not available. Open SemIQ in Claude and ask the owner for the Contributor role.", "md.noclaude": "Market data only works when you open SemIQ in Claude.", "md.anT": "Comparison per segment", "md.anS": "Hectares and value of the selected period next to the comparison period.", "md.qT": "Ask Claude", "md.qS": "Ask questions about all periods filled in. Claude calculates with the figures themselves.", "md.qPh": "E.g. Which segments grew most in hectares?", "md.sugg": ["Which segments grew most in hectares?", "What are the biggest differences with the previous period?", "In which countries is Large TOV biggest?", "Summarise this period in five points."], "md.empty": "No figures have been filled in yet.", "md.exT": "Export", "md.exS": "Make a PowerPoint with key points, charts and all tables, or an Excel file with the same layout as your current file.", "md.ppt": "Download PowerPoint", "md.xls": "Download Excel", "md.making": "Making the file…", "md.thinking": "Claude is writing the key points…", "md.exErr": "Making the file failed.", "md.pptSub": "Tomato market figures, compared with", "md.key": "Key points", "md.aiNote": "Key points drafted by Claude from the figures entered. Check them before use.", "md.haPerSeg": "hectares per segment", "md.vs": "vs", "md.units": "Units", "md.unitsTxt": "Ha = hectares · Value = x € 1,000 · Volume = x 1,000 seeds · Δ = change in hectares compared with the comparison period."});
 Object.assign(T.nl,{'hn.t':'Laatste tomatennieuws','hn.read':'Lees het volledige bericht','hu.t':'Nieuwste updates van SemIQ','hu.s':'Wat er nieuw of veranderd is.','nav.adm':'Beheer','acc.none':'Je hebt geen toegang tot deze pagina. Vraag Sem om toegang.','adm.t':'Beheer','adm.s':'Bepaal per collega welke pagina\'s die ziet. Alleen jij ziet deze pagina.','adm.defT':'Standaard voor collega\'s','adm.defS':'Voor iedereen die je hieronder niet apart instelt.','adm.usersT':'Collega\'s','adm.usersS':'Zoek een collega en zet per pagina aan of uit.','adm.q':'Zoek op naam','adm.rm':'Verwijder','adm.none':'Nog geen collega\'s apart ingesteld.','adm.unknown':'Onbekende collega','adm.nohit':'Niemand gevonden.','adm.saved':'Opgeslagen','adm.fail':'Opslaan lukte niet','adm.note':'Wijzigingen gelden direct voor iedereen die SemIQ opent.','adm.nodb':'Beheer werkt alleen als je SemIQ in Claude opent.','bi.sub2':'Werkruimtes, veelgestelde vragen en hulp bij de dashboards en rapporten van Axia.','bi.wsT':'Werkruimtes','bi.wsS':'Open direct de juiste werkruimte in Power BI.','bi.open':'Openen','bi.faqT':'Veelgestelde vragen','bi.faqS':'Antwoorden op de vragen die Sem het vaakst krijgt.','bi.qT':'Vraag het aan Claude','bi.qS':'Stel je vraag over Power BI. Claude gebruikt de uitleg van Sem.','bi.qPh':'Bijv. Hoe exporteer ik een tabel naar Excel?','bi.sugg':['Hoe kom ik het snelst in Power BI?','Waarom staat niet alles in mijn PDF?','Wat is het verschil tussen een rapport en een dashboard?'],'bi.flowT':'Zo komen de gegevens in Power BI','bi.flowS':'Van invoer tot dashboard.','bi.fl1':'Invoer van gegevens','bi.fl2':'Invoer van gegevens','bi.fl3':'Database','bi.fl3s':'Alle ingevoerde waarden','bi.fl4s':'Dashboards en rapporten','ras.desc':'Omschrijf je post','ras.descPh':'Bijv. de tros aan de plant in een moderne kas bij ochtendlicht, strak en premium, met veel rust voor tekst.','ras.scene':'Sfeer','ras.st1':'Rasfoto naar Canva…','ras.st2':'Canva AI maakt het sfeerbeeld…','ras.st3':'Canva maakt het ontwerp…','rv.t':'Video van dit ras','rv.s':'Omschrijf wat je wilt. Claude maakt de scènes, SemIQ animeert ze met de rasfoto en muziek.','rv.prompt':'Wat wil je in de video?','rv.ph':'Bijv. 15 sec voor Reels: laat de smaak en het XR-label zien, eindig met een uitnodiging voor onze beursstand.','rv.len':'Lengte','rv.music':'Achtergrondmuziek','rv.go':'Maak videoscript','rv.play':'Bekijk','rv.dl':'Download video','tab.ras':'Ras','ras.t':'Post over een Axia-ras','ras.s':'Kies een ras. Claude schrijft een voorstel met alleen de feiten van dat ras.','ras.pick':'Ras','ras.angle':'Invalshoek','ras.extra':'Extra (optioneel)','ras.extraPh':'Bijv. aankondiging beursstand, ervaring van een teler…','ras.go':'Maak voorstel','ras.headNote':'Kop en subregel staan ook klaar voor Canva en de Post-maker.','ras.noPhoto':'Geen foto beschikbaar voor dit ras.','ras.cvT':'Maak in Canva','ras.cvS':'Omschrijf je post. Canva AI zet het ras in een sfeerbeeld en maakt er een modern, bewerkbaar ontwerp van.','ras.cvFmt':'Formaten (uit je gekozen kanalen)','ras.cvGo':'Maak in Canva','ras.toMaker':'Naar Post-maker','ras.cvBusy':'Canva maakt het ontwerp…','ras.cvOpen':'Open in Canva','ras.cvFail':'Canva-ontwerp maken lukte niet. Probeer het opnieuw.','ras.cvOff':'Canva werkt alleen als je SemIQ in Claude opent en de Canva-koppeling toestaat.',
 'mi.qT':'Vraag het aan Claude','mi.qS':'Stel een vraag over alle rassen van Axia en concurrenten. Cijfers worden exact berekend; een grafiek verschijnt alleen als die helpt.','mi.qPh':'Bijv. Hoeveel concurrenten hebben HR tegen Fol?','mi.qGo':'Vraag','mi.qClear':'Wis gesprek','mi.qTable':'Toon cijfers','mi.r.na2':'Niet vermeld',
 'mi.qSugg':['Hoeveel rassen per bedrijf hebben HR tegen ToBRFV?','Welke Axia-rassen hebben geen ToBRFV-resistentie?','Hoe verdeelt het snack- en cherrysegment zich over de bedrijven?','Welke concurrentrassen lijken op Macxize XR?'],
@@ -1199,17 +1233,18 @@ $('#nwMore').onclick=()=>{nwLim+=12;renderNews()};
 
 
 /* ---------- Toegang per collega (gedeelde opslag; alleen de eigenaar kan wijzigen) ---------- */
-const PAGES=[['power-bi','nav.bi'],['rassen','mi.rasT'],['nieuws','nw.t']];
+const PAGES=[['power-bi','nav.bi'],['rassen','mi.rasT'],['nieuws','nw.t'],['marktdata','md.t']];
+const PAGES_DEF=['power-bi','rassen','nieuws'];   // marktdata is vertrouwelijk: alleen voor wie het expliciet krijgt
 const acc={user:null,db:null,owner:false,me:null,name:'',map:null,loaded:false};
 function canSee(pg){
  if(pg==='__owner')return acc.owner;
  if(!acc.user||acc.owner)return true;            // buiten Claude (voorbeeld) of eigenaar: alles
  if(!acc.loaded)return false;                     // nog laden: niets tonen
  const m=acc.map||{},mine=m.users?.[acc.me]?.pages;
- return (mine||m.default||PAGES.map(x=>x[0])).includes(pg);
+ return (mine||m.default||PAGES_DEF).includes(pg);
 }
 function applyAccess(){
- $$('#nav a').forEach(a=>{const v=a.dataset.v;a.hidden=v==='beheer'?!acc.owner:v==='power-bi'?!canSee('power-bi'):v==='market'?!(canSee('rassen')||canSee('nieuws')):false});
+ $$('#nav a').forEach(a=>{const v=a.dataset.v;a.hidden=v==='beheer'?!acc.owner:v==='marktdata'?!canSee('marktdata'):v==='power-bi'?!canSee('power-bi'):v==='market'?!(canSee('rassen')||canSee('nieuws')):false});
  renderMods();renderHub();renderHomeNews();renderUpdates();greet();route();
 }
 (async()=>{
@@ -1228,7 +1263,7 @@ async function saveAccess(next){
  if(!acc.db||!acc.owner)return;
  try{await acc.db.doc('access/map').set(next);toast(t('adm.saved'))}catch(e){toast(t('adm.fail'))}
 }
-const curMap=()=>({default:[...((acc.map&&acc.map.default)||PAGES.map(x=>x[0]))],users:JSON.parse(JSON.stringify((acc.map&&acc.map.users)||{}))});
+const curMap=()=>({default:[...((acc.map&&acc.map.default)||PAGES_DEF)],users:JSON.parse(JSON.stringify((acc.map&&acc.map.users)||{}))});
 const pageChips=(sel,attr)=>PAGES.map(([k,l])=>`<button class="chip" type="button" ${attr}="${k}" aria-pressed="${sel.includes(k)}"><span class="ck"><svg class="i"><use href="#i-check"/></svg></span>${esc(t(l))}</button>`).join('');
 async function renderAdmin(){
  if(!acc.owner){return}
@@ -1310,6 +1345,242 @@ $('#biQin').addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.shiftKey){e.pr
 $('#biSugg').addEventListener('click',e=>{const b=e.target.closest('[data-bq]');if(b)askBI(b.dataset.bq)});
 
 
+/* ---------- Marktdata: halfjaarlijkse marktcijfers (gedeeld via de db, alleen voor Bijdragers en hoger) ---------- */
+const MD_OV=[
+ {id:'ht',name:'Heated · High Tech',rows:['TOV large','Beef','Cherry TOV (premium)','MiniPlum/Snack','Pink Beef (excl Japan)','Cocktail','Cherry TOV (standard)','Loose round','TOV small-mid','Midiplum (Sunstream)','Small beef','Plum','Berry']},
+ {id:'nh',name:'Non Heated · Mid Tech',rows:['Beef','Plum (100-140gr)','Loose/Export t (180+ gr)','TOV large','Cherry TOV','Loose/Export t (<150 gr)','MiniPlum/Snack (excl Jap/Kor)','Pink Beef (excl Japan)','Plum (150+gr)','Midiplum']}];
+const MD_DT=[
+ {id:'tov',name:'TOV · High Tech',blocks:[
+  {id:'tov-tylcv',name:'TYLCV & ToBRFV-r',rows:['Turkey (west)','Kazachstan','Turkmenistan','Azerbadjan','Saudi-Arabia','Uzbekistan','Emirates']},
+  {id:'tov-large',name:'Large TOV (145gr+)',rows:['Netherlands','Turkey (high land)','Mexico','France','Canada','United States','Russia','Belgium','Australia','Poland','Greece','Czech Rep.','Ukraine','Croatia/Slovenia']},
+  {id:'tov-small',name:'Small-Medium TOV',rows:['Netherlands','Germany','Belgium','Netherlands (small)','Hungary','Finland','Australia','UK']}]},
+ {id:'cherry',name:'Cherry · High Tech',blocks:[
+  {id:'cherry-prem',name:'Premium types',rows:['China','Spain/Port','NL','Canada','Russia','Tunesie','France','UK','Belgium','USA','Austria','Poland','Germany','Scandinavia']},
+  {id:'cherry-std',name:'Standard types',rows:['Russia','France','NL','Belgium','NL','Germany','Polen','Australia','Belarus','Turkey','Austria','Hungary','UK']}]},
+ {id:'cocktail',name:'Cocktail · High Tech',blocks:[
+  {id:'cocktail-3060',name:'30-60gr',rows:['Netherlands','Canada-USA','Germany','France','UK','Belgium','Hungary']}]}];
+/* welk overzichtssegment hoort bij welk detailblok (ter controle: het detailtotaal staat onder het veld) */
+const MD_LINK={'ht--tov-large':'tov-large','ht--tov-small-mid':'tov-small','ht--cherry-tov-premium':'cherry-prem','ht--cherry-tov-standard':'cherry-std','ht--cocktail':'cocktail-3060'};
+const MD_NUM=['ha','val','vol'];
+const mdSlug=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')||'x';
+const mdIds=(bk,rows)=>{const seen={};return rows.map(l=>{let s=mdSlug(l);seen[s]=(seen[s]||0)+1;if(seen[s]>1)s+='-'+seen[s];return {id:bk+'--'+s,label:l}})};
+/* perioden: H1 (deadline 30 juni) en H2 (deadline 31 december) */
+const mdPer=(y,h)=>({id:`${y}-H${h}`,y,h,dl:h===1?`${y}-06-30`:`${y}-12-31`});
+const mdToday=()=>{const d=new Date();return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`};
+function mdPeriods(){const td=mdToday(),cy=+td.slice(0,4),out=[];for(let y=2024;y<=cy;y++)for(const h of[1,2])out.push(mdPer(y,h));const cur=out.find(p=>p.dl>=td)||mdPer(cy+1,1);if(!out.some(p=>p.id===cur.id))out.push(cur);return out.filter(p=>p.id<=cur.id).reverse()}
+const mdCur=()=>mdPeriods()[0];
+const mdPrev=id=>{const [y,h]=id.split('-H').map(Number);return h===2?`${y}-H1`:`${y-1}-H2`};
+const mdPLabel=id=>{const [y,h]=id.split('-H');return `${y} · H${h}`};
+const md={p:null,cmp:null,tab:'ov',data:{},ok:{},subs:{},dirty:{},writing:{},chat:[],busy:false};
+const mdParse=s=>{s=String(s??'').replace(/[\s€]/g,'');if(!s)return null;if(s.includes(','))s=s.replace(/\./g,'').replace(',','.');else if(/^-?\d{1,3}(\.\d{3})+$/.test(s))s=s.replace(/\./g,'');const n=Number(s);return Number.isFinite(n)?n:NaN};
+const mdFmt=v=>v==null||v===''||Number.isNaN(v)?'':Number(v).toLocaleString(lang==='nl'?'nl-NL':'en-GB',{maximumFractionDigits:1});
+const mdRow=(p,id)=>md.data[p]?.[id]||null;
+/* rijen per blok: vaste landen + zelf toegevoegde (uit deze of de vergelijkingsperiode) */
+function mdRows(bk,base){
+ const rows=mdIds(bk,base),have=new Set(rows.map(r=>r.id));
+ for(const p of[md.p,md.cmp])for(const [id,d] of Object.entries(md.data[p]||{}))if(id.startsWith(bk+'--')&&d.custom&&!have.has(id)){have.add(id);rows.push({id,label:d.label||id,custom:true})}
+ return rows;
+}
+function mdSub(p){
+ if(!acc.db||md.subs[p])return;
+ md.subs[p]=acc.db.collection(`md/${p}/r`).onSnapshot(snap=>{
+  const o={};snap.docs.forEach(d=>{o[d.id]=d.data()});md.data[p]=o;if(!snap.metadata?.fromCache)md.ok[p]=true;mdPatch();
+ },()=>{md.ok[p]='err';mdPatch()});
+}
+function mdNeed(){return acc.db&&canSee('marktdata')}
+function renderMD(){
+ const box=$('#mdBody');
+ if(!md.p)md.p=mdCur().id;if(!md.cmp)md.cmp=mdPrev(md.p);
+ const ps=mdPeriods();
+ $('#mdPer').innerHTML=ps.map(p=>`<option value="${p.id}"${p.id===md.p?' selected':''}>${esc(mdPLabel(p.id))}${p.id===mdCur().id?' · '+esc(t('md.open')):''}</option>`).join('');
+ $('#mdCmp').innerHTML=ps.concat([mdPer(2023,2)]).filter(p=>p.id!==md.p).map(p=>`<option value="${p.id}"${p.id===md.cmp?' selected':''}>${esc(mdPLabel(p.id))}</option>`).join('');
+ $$('#mdTabs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.tab===md.tab));
+ if(!acc.db){box.innerHTML=`<div class="empty">${esc(t(acc.user?'md.nodb':'md.noclaude'))}</div>`;$('#mdMeta').innerHTML='';return}
+ mdSub(md.p);mdSub(md.cmp);
+ if(md.tab==='an'){mdPeriods().forEach(p=>mdSub(p.id));box.innerHTML=mdAnalysisHTML();renderMDChat()}
+ else if(md.tab==='ov')box.innerHTML=MD_OV.map(b=>mdTable(b.id,b.name,b.rows,'ov')).join('');
+ else{const d=MD_DT.find(x=>x.id===md.tab);box.innerHTML=d.blocks.map(b=>mdTable(b.id,b.name,b.rows,'dt')).join('')}
+ mdPatch();
+}
+function mdTable(bk,name,base,kind){
+ const rows=mdRows(bk,base),txt=kind==='ov'?['reg']:['vars','rem'];
+ const head=`<tr><th>${esc(kind==='ov'?t('md.seg'):t('md.country'))}</th><th class="n">${esc(t('md.ha'))}</th><th class="n">${esc(t('md.val'))}</th><th class="n">${esc(t('md.vol'))}</th>${txt.map(f=>`<th>${esc(t('md.'+f))}</th>`).join('')}</tr>`;
+ const body=rows.map(r=>`<tr data-r="${esc(r.id)}"><th scope="row">${esc(r.label)}${r.custom?`<button class="lnk mdx" data-del="${esc(r.id)}" title="${esc(t('md.del'))}" aria-label="${esc(t('md.del'))}">×</button>`:''}</th>`+
+  MD_NUM.map(f=>`<td class="n"><input inputmode="decimal" autocomplete="off" data-f="${f}" aria-label="${esc(r.label)} ${esc(t('md.'+f))}"><span class="pv" data-pv="${f}"></span>${kind==='ov'&&f==='ha'&&MD_LINK[r.id]?`<span class="dtl-hint" data-link="${MD_LINK[r.id]}"></span>`:''}</td>`).join('')+
+  txt.map(f=>`<td class="tx"><textarea rows="1" data-f="${f}" aria-label="${esc(r.label)} ${esc(t('md.'+f))}"></textarea><span class="pv" data-pv="${f}"></span></td>`).join('')+`</tr>`).join('');
+ const foot=`<tr class="tot"><th>${esc(t('md.total'))}</th>${MD_NUM.map(f=>`<td class="n" data-tot="${bk}" data-f="${f}"></td>`).join('')}<td colspan="${txt.length}"></td></tr>`;
+ const add=kind==='dt'?`<form class="mdadd" data-add="${bk}"><input data-ph="md.addPh" placeholder="${esc(t('md.addPh'))}" aria-label="${esc(t('md.addPh'))}" maxlength="40"><button class="pill ghost sm" type="submit"><span>${esc(t('md.add'))}</span></button></form>`:'';
+ return `<div class="panel mdp"><div class="row" style="justify-content:space-between"><h2>${esc(name)}</h2><span class="mi-meta" data-fill="${bk}"></span></div><div class="vt-wrap"><table class="mdt" data-b="${bk}"><thead>${head}</thead><tbody>${body}</tbody><tfoot>${foot}</tfoot></table></div>${add}</div>`;
+}
+const mdSum=(p,bk,f)=>{let s=0,n=0;for(const [id,d] of Object.entries(md.data[p]||{}))if(id.startsWith(bk+'--')&&typeof d[f]==='number'){s+=d[f];n++}return n?s:null};
+const mdPct=(a,b)=>a!=null&&b?Math.round((a/b-1)*100):null;
+function mdPatch(){
+ const box=$('#mdBody');if(!box||!$('#v-marktdata').classList.contains('on'))return;
+ const P=md.data[md.p]||{},C=md.data[md.cmp]||{},per=mdPeriods().find(x=>x.id===md.p)||mdPer(+md.p.slice(0,4),+md.p.slice(-1));
+ // meta: deadline, voortgang, laatste wijziging
+ const td=mdToday(),days=Math.round((new Date(per.dl+'T12:00')-new Date(td+'T12:00'))/864e5);
+ const filled=Object.values(P).reduce((s,d)=>s+MD_NUM.filter(f=>typeof d[f]==='number').length,0);
+ const last=Object.values(P).filter(d=>d.at).sort((a,b)=>b.at.localeCompare(a.at))[0];
+ $('#mdMeta').innerHTML=`<span><span class="live"></span>${esc(t('md.dl'))}: ${esc(fmtD(per.dl))}${days>=0?` · ${days===0?esc(t('md.today')):esc(t('md.days').replace('{n}',days))}`:` · ${esc(t('md.closed'))}`}</span><span>${nf(filled)} ${esc(t('md.filled'))}</span>${last?`<span>${esc(t('md.last'))}: ${esc(last.byName||'')} · ${esc(new Date(last.at).toLocaleString(lang==='nl'?'nl-NL':'en-GB',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}))}</span>`:''}${md.ok[md.p]==='err'?`<span class="err">${esc(t('md.err'))}</span>`:!md.ok[md.p]?`<span>${esc(t('md.loading'))}</span>`:''}`;
+ if(md.tab==='an'){const a=$('#mdAnT');if(a)a.outerHTML=mdCompareHTML();return}
+ box.querySelectorAll('tr[data-r]').forEach(tr=>{const id=tr.dataset.r,d=P[id]||{},c=C[id]||{};
+  tr.querySelectorAll('[data-f]').forEach(el=>{const f=el.dataset.f;if(document.activeElement===el||md.dirty[md.p+'/'+id])return;
+   const v=MD_NUM.includes(f)?mdFmt(d[f]):(d[f]||'');if(el.value!==v){el.value=v;if(el.tagName==='TEXTAREA')mdGrow(el)}el.classList.remove('bad')});
+  tr.querySelectorAll('[data-pv]').forEach(el=>{const f=el.dataset.pv,v=c[f];if(v==null||v===''){el.innerHTML='';return}
+   const show=MD_NUM.includes(f)?mdFmt(v):String(v),pc=MD_NUM.includes(f)?mdPct(d[f],v):null;
+   el.innerHTML=`<button type="button" class="lnk" data-copy="${f}" title="${esc(t('md.copy'))}">${esc(t('md.prev'))} ${esc(show.length>40?show.slice(0,40)+'…':show)}</button>${pc!=null?` <b class="${pc>=0?'up':'dn'}">${pc>=0?'+':''}${pc}%</b>`:''}`});
+  const h=tr.querySelector('[data-link]');if(h){const s=mdSum(md.p,h.dataset.link,'ha');h.textContent=s!=null?`${t('md.detail')}: ${mdFmt(s)} ha`:''}
+ });
+ box.querySelectorAll('td[data-tot]').forEach(td=>{const bk=td.dataset.tot,f=td.dataset.f,s=mdSum(md.p,bk,f),c=mdSum(md.cmp,bk,f),pc=mdPct(s,c);
+  td.innerHTML=s==null?'–':`${esc(mdFmt(s))}${pc!=null?` <b class="${pc>=0?'up':'dn'}">${pc>=0?'+':''}${pc}%</b>`:''}`});
+ box.querySelectorAll('[data-fill]').forEach(el=>{const bk=el.dataset.fill,tb=box.querySelector(`table[data-b="${CSS.escape(bk)}"]`),n=tb.querySelectorAll('tr[data-r]').length;
+  const k=[...tb.querySelectorAll('tr[data-r]')].filter(tr=>MD_NUM.some(f=>typeof P[tr.dataset.r]?.[f]==='number')).length;el.textContent=`${k} / ${n} ${t('md.rowsF')}`});
+}
+const mdGrow=el=>{el.style.height='auto';el.style.height=Math.min(160,el.scrollHeight)+'px'};
+/* opslaan: één document per rij, één schrijfactie tegelijk per rij */
+async function mdSave(tr){
+ const id=tr.dataset.r,p=md.p,key=p+'/'+id;if(!acc.db)return;
+ const cur={...(md.data[p]?.[id]||{})};let bad=false;
+ tr.querySelectorAll('[data-f]').forEach(el=>{const f=el.dataset.f;if(MD_NUM.includes(f)){const v=mdParse(el.value);if(Number.isNaN(v)){el.classList.add('bad');bad=true}else{el.classList.remove('bad');cur[f]=v}}else cur[f]=el.value.trim().slice(0,600)});
+ if(bad){toast(t('md.badnum'));return}
+ const lab=tr.querySelector('th').firstChild?.textContent||'';cur.label=cur.label||lab;
+ Object.assign(cur,{by:acc.me||'',byName:acc.name||'',at:new Date().toISOString()});
+ if(md.writing[key]){md.writing[key]='again';return}
+ md.writing[key]=true;md.dirty[key]=true;$('#mdSaved').textContent=t('md.saving');
+ try{await acc.db.doc(`md/${p}/r/${id}`).set(cur);$('#mdSaved').textContent=t('md.saved')}
+ catch(e){$('#mdSaved').textContent=t('md.saveErr');toast(t('md.saveErr'))}
+ const again=md.writing[key]==='again';md.writing[key]=false;md.dirty[key]=false;if(again)mdSave(tr);
+}
+const mdTimers={};
+$('#mdBody').addEventListener('input',e=>{const el=e.target.closest('[data-f]'),tr=e.target.closest('tr[data-r]');if(!el||!tr)return;if(el.tagName==='TEXTAREA')mdGrow(el);
+ md.dirty[md.p+'/'+tr.dataset.r]=true;clearTimeout(mdTimers[tr.dataset.r]);mdTimers[tr.dataset.r]=setTimeout(()=>mdSave(tr),1200)});
+$('#mdBody').addEventListener('change',e=>{const tr=e.target.closest('tr[data-r]');if(!tr)return;clearTimeout(mdTimers[tr.dataset.r]);mdSave(tr)});
+$('#mdBody').addEventListener('focusout',e=>{const el=e.target.closest('input[data-f]');if(el&&MD_NUM.includes(el.dataset.f)){const v=mdParse(el.value);if(v!=null&&!Number.isNaN(v))el.value=mdFmt(v)}});
+$('#mdBody').addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.matches('input[data-f]')){e.preventDefault();const all=[...$('#mdBody').querySelectorAll('input[data-f]')],i=all.indexOf(e.target),col=e.target.dataset.f;
+ const nx=all.slice(i+1).find(x=>x.dataset.f===col);(nx||all[i+1])?.focus()}});
+$('#mdBody').addEventListener('click',async e=>{
+ const cp=e.target.closest('[data-copy]');if(cp){const tr=cp.closest('tr[data-r]'),f=cp.dataset.copy,v=(md.data[md.cmp]?.[tr.dataset.r]||{})[f];const el=tr.querySelector(`[data-f="${f}"]`);el.value=MD_NUM.includes(f)?mdFmt(v):v;if(el.tagName==='TEXTAREA')mdGrow(el);mdSave(tr);return}
+ const del=e.target.closest('[data-del]');if(del){const id=del.dataset.del,d=md.data[md.p]?.[id];
+  if(d&&MD_NUM.some(f=>typeof d[f]==='number')&&!del.dataset.sure){del.dataset.sure=1;toast(t('md.delSure'));return}
+  try{if(d)await acc.db.doc(`md/${md.p}/r/${id}`).delete();if(md.data[md.cmp]?.[id]?.custom)toast(t('md.delPrev'));renderMD()}catch(err){toast(t('md.saveErr'))}}
+});
+$('#mdBody').addEventListener('submit',async e=>{const f=e.target.closest('[data-add]');if(!f)return;e.preventDefault();const inp=f.querySelector('input'),lab=inp.value.trim();if(!lab||!acc.db)return;
+ const id=f.dataset.add+'--'+mdSlug(lab)+'-c';inp.value='';
+ try{await acc.db.doc(`md/${md.p}/r/${id}`).set({label:lab,custom:true,by:acc.me||'',byName:acc.name||'',at:new Date().toISOString()});renderMD()}catch(err){toast(t('md.saveErr'))}});
+$('#mdTabs').addEventListener('click',e=>{const b=e.target.closest('[data-tab]');if(b){md.tab=b.dataset.tab;renderMD()}});
+$('#mdPer').addEventListener('change',e=>{md.p=e.target.value;md.cmp=mdPrev(md.p);renderMD()});
+$('#mdCmp').addEventListener('change',e=>{md.cmp=e.target.value;renderMD()});
+
+/* analyse: vergelijking, Claude, PowerPoint, Excel */
+function mdCompareHTML(){
+ const cell=(a,b)=>`<td class="n">${a==null?'–':esc(mdFmt(a))}</td><td class="n">${b==null?'–':esc(mdFmt(b))}</td><td class="n">${(()=>{const p=mdPct(a,b);return p==null?'':`<b class="${p>=0?'up':'dn'}">${p>=0?'+':''}${p}%</b>`})()}</td>`;
+ return `<div id="mdAnT">${MD_OV.map(b=>{const rows=mdIds(b.id,b.rows);
+  return `<h3 class="mdh3">${esc(b.name)}</h3><div class="vt-wrap"><table class="mdt mdc"><thead><tr><th>${esc(t('md.seg'))}</th><th class="n">Ha ${esc(mdPLabel(md.p))}</th><th class="n">${esc(mdPLabel(md.cmp))}</th><th class="n">Δ</th><th class="n">${esc(t('md.valS'))} ${esc(mdPLabel(md.p))}</th><th class="n">${esc(mdPLabel(md.cmp))}</th><th class="n">Δ</th></tr></thead><tbody>${
+  rows.map(r=>{const a=mdRow(md.p,r.id)||{},c=mdRow(md.cmp,r.id)||{};return `<tr><th scope="row">${esc(r.label)}</th>${cell(a.ha,c.ha)}${cell(a.val,c.val)}</tr>`}).join('')}</tbody><tfoot><tr class="tot"><th>${esc(t('md.total'))}</th>${cell(mdSum(md.p,b.id,'ha'),mdSum(md.cmp,b.id,'ha'))}${cell(mdSum(md.p,b.id,'val'),mdSum(md.cmp,b.id,'val'))}</tr></tfoot></table></div>`}).join('')}</div>`;
+}
+function mdAnalysisHTML(){
+ return `<div class="panel"><h2>${esc(t('md.anT'))}</h2><p class="sub">${esc(t('md.anS'))}</p>${mdCompareHTML()}</div>
+ <div class="panel ai chat"><h2><svg class="i"><use href="#i-spark"/></svg><span>${esc(t('md.qT'))}</span></h2><p class="sub">${esc(t('md.qS'))}</p>
+  <div class="qthread" id="mdThread" aria-live="polite"></div><div class="chips" id="mdSugg"></div>
+  <form class="qform" id="mdAsk"><textarea id="mdQin" rows="2" placeholder="${esc(t('md.qPh'))}" aria-label="${esc(t('md.qT'))}"></textarea><button class="pill" type="submit" id="mdQgo"><span>${esc(t('mi.qGo'))}</span><span class="dot"><svg class="i"><use href="#i-arrow"/></svg></span></button></form><p class="err" id="mdErr"></p></div>
+ <div class="panel"><h2>${esc(t('md.exT'))}</h2><p class="sub">${esc(t('md.exS'))}</p>
+  <div class="row"><button class="pill" id="mdPpt"><span>${esc(t('md.ppt'))}</span><span class="dot"><svg class="i"><use href="#i-dl"/></svg></span></button><button class="pill ghost" id="mdXls"><span>${esc(t('md.xls'))}</span><span class="dot"><svg class="i"><use href="#i-dl"/></svg></span></button></div>
+  <p class="sub" id="mdExNote" aria-live="polite"></p></div>`;
+}
+function mdDataset(){ // compacte data voor Claude: per periode alleen ingevulde rijen
+ const out={};for(const p of mdPeriods().map(x=>x.id).concat([md.cmp])){const D=md.data[p];if(!D||!Object.keys(D).length)continue;const rows=[];
+  const add=(bk,name,base,kind)=>mdRows(bk,base).forEach(r=>{const d=D[r.id];if(!d)return;const o={block:name,[kind==='ov'?'segment':'country']:r.label};MD_NUM.forEach(f=>{if(typeof d[f]==='number')o[f]=d[f]});['reg','vars','rem'].forEach(f=>{if(d[f])o[f]=d[f]});if(Object.keys(o).length>2)rows.push(o)});
+  MD_OV.forEach(b=>add(b.id,b.name,b.rows,'ov'));MD_DT.forEach(s=>s.blocks.forEach(b=>add(b.id,s.name+' / '+b.name,b.rows,'dt')));
+  if(rows.length)out[p]=rows}
+ return out;
+}
+function renderMDChat(){
+ const th=$('#mdThread');if(!th)return;
+ th.innerHTML=md.chat.map(m=>`<div class="qm"><div class="qq">${esc(m.q)}</div><div class="qa">${m.a==null?`<div class="busy"><i></i>${esc(t('ai.busy'))}</div>`:mdl(m.a)}</div></div>`).join('');
+ $('#mdSugg').innerHTML=md.chat.length?'':t('md.sugg').map(x=>`<button class="chip" type="button" data-mq="${esc(x)}">${esc(x)}</button>`).join('');
+ $('#mdQgo').disabled=md.busy;
+}
+async function askMD(q){
+ if(md.busy)return;$('#mdErr').textContent='';if(!sample){$('#mdErr').textContent=t('ai.off');return}
+ const data=mdDataset();if(!Object.keys(data).length){$('#mdErr').textContent=t('md.empty');return}
+ md.busy=true;const m={q,a:null};md.chat.push(m);renderMDChat();
+ try{const r=await sample.json(`You are SemIQ, a market analyst for Axia Vegetable Seeds (Dutch tomato seed breeder). Below is the company's own half-yearly tomato market data, entered by the market team.
+UNITS: ha = hectares; val = value in thousands of euros (seed market value); vol = volume in thousands of seeds; reg = key regions/countries; vars = varieties seen; rem = remarks. Periods: YYYY-H1 (deadline end of June) and YYYY-H2 (deadline end of December). Blocks "Heated · High Tech" and "Non Heated · Mid Tech" are the total overview per segment; the other blocks are country details for High Tech TOV, Cherry and Cocktail.
+DATA (JSON, only filled-in rows): ${JSON.stringify(data)}
+CURRENTLY SELECTED: ${md.p}, compared with ${md.cmp}.
+EARLIER CONVERSATION: ${md.chat.slice(-4,-1).map(x=>'Q: '+x.q+' A: '+(x.a||'').slice(0,300)).join(' | ')||'(none)'}
+QUESTION: ${q}
+RULES: answer in ${lang==='nl'?'Dutch':'English'}. Lead with the direct answer in one or two sentences, then at most 6 short bullets ("- ") if useful. Use **bold** for key numbers. Calculate carefully from the data; never invent numbers; if something is not in the data, say so. Mention units. No em dashes.
+Return JSON {"answer":"..."}`,{cache:false});m.a=r?.answer||t('ai.fail')}
+ catch(e){md.chat.pop();$('#mdErr').textContent=errMsg(e)}
+ md.busy=false;md.chat=md.chat.slice(-12);renderMDChat();
+}
+$('#mdBody').addEventListener('submit',e=>{if(e.target.id!=='mdAsk')return;e.preventDefault();const q=$('#mdQin').value.trim();if(!q)return;$('#mdQin').value='';askMD(q)});
+$('#mdBody').addEventListener('keydown',e=>{if(e.target.id==='mdQin'&&e.key==='Enter'&&!e.shiftKey){e.preventDefault();$('#mdAsk').requestSubmit()}});
+$('#mdBody').addEventListener('click',e=>{const b=e.target.closest('[data-mq]');if(b)askMD(b.dataset.mq);
+ if(e.target.closest('#mdPpt'))mdPpt();if(e.target.closest('#mdXls'))mdXls()});
+const mdLib=(url,name)=>window[name]?Promise.resolve(window[name]):new Promise((ok,no)=>{const s=document.createElement('script');s.src=url;s.onload=()=>ok(window[name]);s.onerror=no;document.head.appendChild(s)});
+/* tabellen voor export: [titel, kop, rijen, totaal] */
+function mdTablesFor(p,cmp){
+ const T=[],D=md.data[p]||{},C=md.data[cmp]||{},n=v=>typeof v==='number'?v:null;
+ MD_OV.forEach(b=>{const rows=mdRows(b.id,b.rows).map(r=>{const d=D[r.id]||{},c=C[r.id]||{};return [r.label,n(d.ha),n(d.val),n(d.vol),mdPct(n(d.ha),n(c.ha)),d.reg||'']});
+  T.push({title:b.name,kind:'ov',head:[t('md.seg'),'Ha',t('md.valS'),t('md.volS'),'Δ ha',t('md.reg')],rows,tot:['ha','val','vol'].map(f=>mdSum(p,b.id,f))})});
+ MD_DT.forEach(s=>s.blocks.forEach(b=>{const rows=mdRows(b.id,b.rows).map(r=>{const d=D[r.id]||{};return [r.label,n(d.ha),n(d.val),n(d.vol),d.vars||'',d.rem||'']});
+  T.push({title:s.name+' · '+b.name,kind:'dt',head:[t('md.country'),'Ha',t('md.valS'),t('md.volS'),t('md.vars'),t('md.rem')],rows,tot:['ha','val','vol'].map(f=>mdSum(p,b.id,f))})}));
+ return T;
+}
+async function mdXls(){
+ const note=$('#mdExNote');note.textContent=t('md.making');
+ try{const X=await mdLib('https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js','XLSX');const wb=X.utils.book_new();
+  const T=mdTablesFor(md.p,md.cmp),sheets=[['Overzicht',T.filter(x=>x.kind==='ov')]].concat(MD_DT.map(s=>[s.name.replace(' · High Tech',' HT'),T.filter(x=>x.title.startsWith(s.name))]));
+  for(const [nm,list] of sheets){const aoa=[[`${nm} · ${mdPLabel(md.p)}`],[]];list.forEach(tb=>{aoa.push([tb.title]);aoa.push(tb.head);tb.rows.forEach(r=>aoa.push(r.map(v=>v==null?'':v)));aoa.push([t('md.total'),...tb.tot.map(v=>v??'')]);aoa.push([])});
+   const ws=X.utils.aoa_to_sheet(aoa);ws['!cols']=[{wch:30},{wch:10},{wch:14},{wch:14},{wch:30},{wch:40}];X.utils.book_append_sheet(wb,ws,nm.slice(0,31))}
+  const buf=X.write(wb,{bookType:'xlsx',type:'array'});
+  await save(new Blob([buf],{type:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'}),`Marktdata ${md.p}.xlsx`,note)}
+ catch(e){note.textContent=t('md.exErr')}
+}
+async function mdPpt(){
+ const note=$('#mdExNote'),btn=$('#mdPpt');btn.disabled=true;note.textContent=t('md.making');
+ try{
+  const P=await mdLib('https://cdn.jsdelivr.net/npm/pptxgenjs@3.12.0/dist/pptxgen.bundle.js','PptxGenJS');
+  let insights=null;const data=mdDataset();
+  if(sample&&Object.keys(data).length){note.textContent=t('md.thinking');
+   try{const r=await sample.json(`You are a market analyst for Axia Vegetable Seeds (tomato seed breeder). Write the key takeaways slide for a management presentation of the half-yearly tomato market data for ${md.p} compared with ${md.cmp}.
+Units: ha = hectares; val = value x 1000 euro; vol = volume x 1000 seeds.
+DATA: ${JSON.stringify(data)}
+Return JSON {"title":"short slide title, max 7 words","bullets":["4 to 6 bullets, each max 18 words, concrete numbers, in ${lang==='nl'?'Dutch':'English'}"]}. Use only the data. No em dashes.`,{cache:false});if(r?.bullets?.length)insights=r}catch(e){}}
+  note.textContent=t('md.making');
+  const pp=new P();pp.layout='LAYOUT_WIDE';const BL='003DA5',GR='43B02A',INK='08291F',MU='5B6B66',F='Arial';
+  const fmt=v=>v==null?'–':mdFmt(v);
+  let s=pp.addSlide();s.background={color:BL};
+  s.addText(`${t('md.t')} · ${mdPLabel(md.p)}`,{x:0.7,y:2.3,w:12,h:1.2,fontFace:F,fontSize:40,bold:true,color:'FFFFFF'});
+  s.addText(`${t('md.pptSub')} ${mdPLabel(md.cmp)}`,{x:0.7,y:3.5,w:12,h:0.6,fontFace:F,fontSize:18,color:'DDE7F7'});
+  s.addText(`Axia Vegetable Seeds · ${fmtD(mdToday())}`,{x:0.7,y:6.6,w:12,h:0.4,fontFace:F,fontSize:12,color:'DDE7F7'});
+  if(insights){s=pp.addSlide();s.addText(insights.title||t('md.key'),{x:0.6,y:0.4,w:12,h:0.8,fontFace:F,fontSize:28,bold:true,color:INK});
+   s.addText(insights.bullets.slice(0,6).map(b=>({text:String(b),options:{bullet:true,breakLine:true}})),{x:0.7,y:1.4,w:11.8,h:5.2,fontFace:F,fontSize:18,color:INK,paraSpaceAfter:10,valign:'top'});
+   s.addText(t('md.aiNote'),{x:0.7,y:6.9,w:11.8,h:0.3,fontFace:F,fontSize:10,color:MU})}
+  const T=mdTablesFor(md.p,md.cmp);
+  // grafiek: hectare per segment, deze vs vorige periode
+  MD_OV.forEach(b=>{const rows=mdIds(b.id,b.rows),cur=rows.map(r=>mdRow(md.p,r.id)?.ha??0),prev=rows.map(r=>mdRow(md.cmp,r.id)?.ha??0);if(!cur.some(Boolean)&&!prev.some(Boolean))return;
+   s=pp.addSlide();s.addText(`${b.name} · ${t('md.haPerSeg')}`,{x:0.6,y:0.4,w:12,h:0.7,fontFace:F,fontSize:26,bold:true,color:INK});
+   s.addChart(pp.ChartType.bar,[{name:mdPLabel(md.cmp),labels:rows.map(r=>r.label),values:prev},{name:mdPLabel(md.p),labels:rows.map(r=>r.label),values:cur}],
+    {x:0.6,y:1.2,w:12.1,h:5.9,barDir:'bar',barGrouping:'clustered',chartColors:['B7C3BF',BL],catAxisLabelFontFace:F,catAxisLabelFontSize:11,valAxisLabelFontSize:10,valAxisLabelFontFace:F,showLegend:true,legendPos:'t',legendFontFace:F,legendFontSize:12,catAxisOrientation:'maxMin',valGridLine:{color:'E3E8E6',size:0.5},dataLabelFontSize:9,showValue:false})});
+  // tabellen
+  T.forEach(tb=>{const rows=tb.rows.filter(r=>r.slice(1).some(v=>v!=null&&v!==''));if(!rows.length)return;
+   s=pp.addSlide();s.addText(tb.title,{x:0.6,y:0.35,w:12,h:0.7,fontFace:F,fontSize:24,bold:true,color:INK});
+   s.addText(mdPLabel(md.p)+(tb.kind==='ov'?` · Δ ${t('md.vs')} ${mdPLabel(md.cmp)}`:''),{x:0.6,y:0.95,w:12,h:0.4,fontFace:F,fontSize:12,color:MU});
+   const hd=tb.head.map((h,i)=>({text:h,options:{bold:true,color:'FFFFFF',fill:{color:BL},align:i>0&&i<(tb.kind==='ov'?5:4)?'right':'left'}}));
+   const body=rows.map(r=>r.map((v,i)=>({text:i===0||typeof v==='string'?String(v??''):i===4&&tb.kind==='ov'?(v==null?'':`${v>=0?'+':''}${v}%`):fmt(v),options:{align:i>0&&i<5&&!(tb.kind==='dt'&&i===4)?'right':'left',color:i===4&&tb.kind==='ov'&&v!=null?(v>=0?GR:'C0392B'):INK}})));
+   const tot=[{text:t('md.total'),options:{bold:true}},...tb.tot.map(v=>({text:fmt(v),options:{bold:true,align:'right'}})),{text:''},{text:''}];
+   s.addTable([hd,...body,tot],{x:0.6,y:1.45,w:12.1,colW:tb.kind==='ov'?[3,1.3,1.8,1.8,1.1,3.1]:[2.4,1.1,1.6,1.6,2.8,2.6],fontFace:F,fontSize:11,border:{type:'solid',pt:0.5,color:'D5DDDA'},rowH:0.3,autoPage:true,autoPageRepeatHeader:true,autoPageCharWeight:-0.5,margin:0.05,valign:'middle'})});
+  s=pp.addSlide();s.addText(t('md.units'),{x:0.6,y:0.5,w:12,h:0.6,fontFace:F,fontSize:22,bold:true,color:INK});
+  s.addText(t('md.unitsTxt'),{x:0.6,y:1.3,w:12,h:2,fontFace:F,fontSize:14,color:MU,valign:'top'});
+  const blob=await pp.write({outputType:'blob'});
+  await save(blob,`Marktdata ${md.p}.pptx`,note);
+ }catch(e){console.warn('ppt',e);note.textContent=t('md.exErr')}
+ btn.disabled=false;
+}
+
 /* ---------- Home: laatste tomatennieuws (wisselt elke 15 s) en updates van SemIQ ---------- */
 const HN_MS=15000;let hnIdx=0,hnT0=0,hnRaf=0,hnPause=false,hnPausedAt=0;
 const hnList=()=>{const A=(NEWS?.articles||[]).slice().sort((a,b)=>(b.date||b.fetched).localeCompare(a.date||a.fetched));const tom=A.filter(a=>(a.tags||[]).includes('tomato'));return (tom.length>=4?tom:A).slice(0,4)};
@@ -1343,6 +1614,7 @@ const FEATURES=[
  ['2026-12-15','power-bi',{nl:['Hulp bij Power BI','Open de werkruimtes, lees de antwoorden op veelgestelde vragen of stel je vraag aan Claude.'],en:['Power BI help','Open the workspaces, read answers to common questions or ask Claude.']},'#power-bi'],
  ['2026-12-15','rassen',{nl:['Vragen over rassen','Stel vragen over alle tomatenrassen van Axia en concurrenten, met cijfers en grafieken.'],en:['Ask about varieties','Ask about all Axia and competitor tomato varieties, with figures and charts.']},'#market/rassen'],
  ['2026-12-15','rassen',{nl:['Bayer en Axia vergelijken','Rassen van Bayer (De Ruiter, Seminis) staan nu naast die van Axia, met per ras een Axia-alternatief.'],en:['Compare Bayer and Axia','Bayer varieties (De Ruiter, Seminis) now sit next to Axia\'s, with an Axia alternative per variety.']},'#market/rassen'],
+ ['2026-12-17','marktdata',{nl:['Nieuw: Marktdata','Vul twee keer per jaar de marktcijfers in, zie wat je vorige keer invulde, stel vragen aan Claude en maak er een PowerPoint of Excel van.'],en:['New: Market data','Enter the market figures twice a year, see what you entered last time, ask Claude and turn it into a PowerPoint or Excel file.']},'#marktdata'],
  ['2026-12-15','nieuws',{nl:['Meer nieuwsbronnen','Nu ook HortiDaily, FreshPlaza, EPPO-meldingen (ToBRFV), Euroseeds, Plantum en vakbladen als Onder Glas. Alleen berichten die echt over tomaat, zaad en veredeling gaan.'],en:['More news sources','Now also HortiDaily, FreshPlaza, EPPO reports (ToBRFV), Euroseeds, Plantum and trade magazines such as Onder Glas. Only items that are really about tomato, seed and breeding.']},'#market/nieuws']];
 function renderUpdates(){
  const items=[];
@@ -1368,17 +1640,19 @@ function renderUpdates(){
 }
 
 /* routing */
-const VIEWS=['home','power-bi','market','beheer'];
+const VIEWS=['home','power-bi','market','marktdata','beheer'];
 function route(){
  const parts=decodeURIComponent(location.hash.slice(1)).split('/');let v=VIEWS.includes(parts[0])?parts[0]:'home';
- const need=v==='power-bi'?['power-bi']:v==='beheer'?['__owner']:v==='market'?(parts[1]==='rassen'?['rassen']:parts[1]==='nieuws'?['nieuws']:['rassen','nieuws']):[];
+ const need=v==='power-bi'?['power-bi']:v==='marktdata'?['marktdata']:v==='beheer'?['__owner']:v==='market'?(parts[1]==='rassen'?['rassen']:parts[1]==='nieuws'?['nieuws']:['rassen','nieuws']):[];
  if(need.length&&!need.some(canSee)){$$('.view').forEach(x=>x.classList.toggle('on',x.id==='v-noaccess'));$$('#nav a').forEach(a=>a.removeAttribute('aria-current'));return}
  if(v==='market')miRoute(parts.slice(1));
  if(v==='power-bi')renderBI();
  if(v==='beheer')renderAdmin();
  $$('.view').forEach(s=>s.classList.toggle('on',s.id==='v-'+v));
+ if(v==='marktdata')renderMD();
+ $$('.view').forEach(s=>s.classList.toggle('on',s.id==='v-'+v));
  $$('#nav a').forEach(a=>a.dataset.v===v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
- $('#crumb').textContent=t({home:'nav.home','power-bi':'nav.bi',market:'nav.mi',beheer:'nav.adm'}[v]);
+ $('#crumb').textContent=t({home:'nav.home','power-bi':'nav.bi',market:'nav.mi',marktdata:'md.t',beheer:'nav.adm'}[v]);
  $('#app').classList.remove('m');
 }
 addEventListener('hashchange',()=>{route();if(goAsk){goAsk=false;setTimeout(()=>$('#miChat').scrollIntoView({block:'start'}),80)}else scrollTo({top:0})});
