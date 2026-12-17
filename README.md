@@ -78,3 +78,46 @@ Werkruimtes (Sales, Operations, Research, Breeding), veelgestelde vragen, de dat
 - Opslag: de database van het artifact (`md/<periode>/r/<rij>`), niet in deze repo. Lezen en schrijven alleen met de rol Bijdrager of hoger (regel `{path:"md",read:"interact",write:"interact"}`); de pagina is in Beheer per persoon aan te zetten en staat standaard uit.
 - Analyse: vergelijkingstabel, vragen aan Claude over alle periodes, download als PowerPoint (PptxGenJS, met kernpunten van Claude, grafieken en alle tabellen) of Excel (SheetJS).
 - Segmenten, landen en kolommen staan bovenaan het blok `Marktdata` in `src/app.html` (`MD_OV`, `MD_DT`). Een segment of land hernoemen geeft een nieuwe rij; oude cijfers blijven onder de oude naam bewaard.
+
+## Architectuur (backend-review 17 dec 2026)
+
+```mermaid
+flowchart LR
+  subgraph Bronnen
+    W[Websites concurrenten] --> T
+    N[Nieuwssites, EPPO, Euroseeds, Plantum] --> NW
+  end
+  T[mi/track.py<br/>rassen, ma 04:00] --> D[(data/ in repo)]
+  NW[mi/news.py<br/>nieuws, dag 11:00] --> D
+  I[mi/i18n.py<br/>NL/EN] --> D
+  D --> B[build.py] --> H[index.html + news/img + assets]
+  H --> A[Artifact AxIA op claude.ai]
+  A <--> DB[(Artifact-database<br/>access/map · md/periode/r/rij)]
+  A --> C[Claude via sample<br/>vragen, vertalen, kernpunten]
+  A --> X[PowerPoint / Excel downloads]
+```
+
+**Grenzen tussen onderdelen**
+- *Batch* (Python, geplande taken): alles wat van internet komt. Schrijft alleen naar de repo en zet daarna een nieuwe versie van het artifact neer. Raakt de database nooit aan.
+- *Artifact* (één HTML-pagina): toont de ingebakken data, leest en schrijft alleen in de artifact-database.
+- *Database*: alleen gegevens die mensen zelf invullen (toegang, marktdata). Staat los van de pagina, dus een nieuwe versie wist niets.
+
+**Datamodel (database)**
+
+| Pad | Inhoud | Lezen | Schrijven |
+|---|---|---|---|
+| `access/map` | `{default:[pagina's], users:{<id>:{pages:[...]}}}` | iedereen met toegang | alleen eigenaar |
+| `md/<periode>/r/<blok>--<rij>` | `ha, val, vol` (getal of null), `reg` of `vars, rem` (tekst), `label`, `custom`, `by, byName, at` | Bijdrager en hoger | Bijdrager en hoger |
+
+Periode = `2026-H2`, `2027-H1`, … Rij-id = blok + genormaliseerde naam (een hernoemd land wordt een nieuwe rij). Opslaan schrijft alleen de gewijzigde velden (`update`), zodat twee mensen in dezelfde rij elkaar niet overschrijven; lege rijen worden niet aangemaakt.
+
+**Toegang en beveiliging**
+- Niet ingelogd (openbare link) of nog niet herkend: alleen Home met een inlogmelding, geen menu.
+- Pagina's verbergen is een weergaveregel: rassen, nieuws en Power BI-uitleg zitten in de pagina zelf. Marktdata zit alleen in de database en is daar echt afgeschermd (Lezers krijgen geen rijen).
+- Alle data van buiten (webpagina's, database, Claude) wordt als tekst ingevoegd (`esc`/`textContent`), nooit als HTML.
+
+**Knelpunten en aandachtspunten**
+- Scrapen loopt via de gratis Firecrawl-laag (met limiet). Afgewezen links worden onthouden (`rejected`) zodat ze niet dagelijks opnieuw gelezen worden.
+- De geplande taken moeten de repo kunnen pushen; anders begint elke run met oude data. In de prompts staat dat de run de repo zelf koppelt (`add_repo`) als pushen faalt.
+- `index.html` is ~1 MB door ingebakken nieuws en rassen; ruim binnen de grens van 16 MB. Bij veel groei: nieuws als los JSON-bestand laden.
+- Geen wijzigingshistorie per veld in Marktdata (laatste wijziging + wie wel). Back-up: Excel-export per periode.
