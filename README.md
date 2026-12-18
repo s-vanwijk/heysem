@@ -121,3 +121,10 @@ Periode = `2026-H2`, `2027-H1`, … Rij-id = blok + genormaliseerde naam (een he
 - De geplande taken moeten de repo kunnen pushen; anders begint elke run met oude data. In de prompts staat dat de run de repo zelf koppelt (`add_repo`) als pushen faalt.
 - `index.html` is ~1 MB door ingebakken nieuws en rassen; ruim binnen de grens van 16 MB. Bij veel groei: nieuws als los JSON-bestand laden.
 - Geen wijzigingshistorie per veld in Marktdata (laatste wijziging + wie wel). Back-up: Excel-export per periode.
+
+## Marktsignalen (voor Sales)
+
+- Pagina `#market/signalen`, bovenaan in Market Intelligence. Sales deelt in een tekstvak wat ze in de markt horen, kiest een land of regio (eerst de belangrijkste landen, dan Europa en Wereldwijd, dan de rest) en dient in. De naam van de invuller komt er automatisch bij.
+- Na indienen verschijnt "AI is aan het nadenken" en maakt Claude er een inzicht van: titel, wat het betekent voor Axia, vervolgstap, categorie en impact. Eerdere signalen gaan als context mee.
+- "Wat valt op?" vat alle (gefilterde) signalen samen; die samenvatting wordt niet opgeslagen.
+- Opslag: `sig/<id>` met `text, country, by, byName, at, ai{status,title,insight,action,cat,impact}`. Regel `{path:"sig",read:"interact",write:"interact"}`: lezen en invullen met de rol Bijdrager. In de pagina kan alleen de invuller (of de eigenaar) een signaal verwijderen of het inzicht vernieuwen.
