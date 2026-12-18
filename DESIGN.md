@@ -1,9 +1,9 @@
-# AxIA — Design
+# TomAIto — Design
 
 Mode: **Operate** (tool). Referentie: CodePix-stijl — rond, zacht, pill-knoppen.
 
 ## Type
-- Outfit (Google Fonts) 300/400/500/600/700. Koppen licht + vet contrast ("Laat Ax**IA** je helpen").
+- Outfit (Google Fonts) 300/400/500/600/700. Koppen licht + vet contrast ("Laat Tom**AI**to je helpen").
 
 ## Kleur (voorlopig)
 | Token | Licht | Donker |

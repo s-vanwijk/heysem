@@ -1,6 +1,6 @@
 # Geplande runs · Market Intelligence
 
-Twee geplande taken werken AxIA bij en volgen dit draaiboek. Sinds 18 dec 2026 draaien ze allebei in één vaste sessie, "AxIA · geplande runs" (session_012UWoYwwzKSmMfaBeTw69oF). Die sessie heeft de repo als bron en mag naar `claude/happy-hamilton-i4160u` pushen. De oude taken, die elke keer een nieuwe sessie zonder repotoegang startten, staan uit ("(oud, uit)").
+Twee geplande taken werken TomAIto bij en volgen dit draaiboek. Sinds 18 dec 2026 draaien ze allebei in één vaste sessie, "TomAIto · geplande runs" (session_012UWoYwwzKSmMfaBeTw69oF). Die sessie heeft de repo als bron en mag naar `claude/happy-hamilton-i4160u` pushen. De oude taken, die elke keer een nieuwe sessie zonder repotoegang startten, staan uit ("(oud, uit)").
 
 | Taak | Wanneer (Nederlandse tijd) | Script |
 |---|---|---|
@@ -21,7 +21,7 @@ Twee geplande taken werken AxIA bij en volgen dit draaiboek. Sinds 18 dec 2026 d
 5. **Controleren.** `index.html` moet bestaan en groter zijn dan 300 kB. Rassen: het aantal rassen mag niet meer dan 30% lager zijn dan bij de vorige meting
    (anders is een bron waarschijnlijk stuk: publiceer niet en meld het).
 6. **Opslaan.** Commit (`data/`, `news/img/`, `index.html`, eventueel `mi/`) met een korte Nederlandse boodschap, bv. "Nieuws 2027-01-05: 4 nieuw", en push naar `claude/happy-hamilton-i4160u`.
-7. **Publiceren.** Artifact slug `82002296-3b8f-4cc9-988a-8ad42af65a25` (AxIA).
+7. **Publiceren.** Artifact slug `82002296-3b8f-4cc9-988a-8ad42af65a25` (TomAIto).
    Haal de live versie op met `get_artifact` en publiceer met `publish_files`, `mode: "replace"`, met `index.html`, alle bestanden in `news/img/` (elk als `news/img/<naam>`) én de vaste afbeeldingen `assets/home-bi.jpg`, `assets/home-mi.jpg`, `assets/abs-logo.png`, `assets/pbi-export.png` en `assets/axia-logo.svg` (elk als `assets/<naam>`). Zonder die assets verdwijnen ze bij `replace`.
    Zo verdwijnen afbeeldingen van berichten die niet meer bewaard worden.
 8. **Melden.** Eén korte samenvatting: wat nieuw of gewijzigd is (rassen: nieuw / uit aanbod / gewijzigd per bedrijf; nieuws: aantal en koppen), en eventuele bronnen die faalden.

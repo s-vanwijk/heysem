@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""AxIA · Market Intelligence: nieuws over tomaten, telers, kassenbouw en concurrenten.
+"""TomAIto · Market Intelligence: nieuws over tomaten, telers, kassenbouw en concurrenten.
 
 Haalt de nieuwsoverzichten op met Firecrawl, kiest berichten die voor Axia van belang
 zijn, leest het volledige bericht (tekst, datum, schrijver, bron) en downloadt de
@@ -196,7 +196,7 @@ def get_image(url):
 def og_image(url):
     """De deelafbeelding (og:image) van een artikelpagina; direct opgehaald, zonder Firecrawl."""
     try:
-        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; AxIA/1.0)"})
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; TomAIto/1.0)"})
         html = urllib.request.urlopen(req, timeout=30).read(600000).decode("utf-8", "ignore")
     except Exception as e:
         print("    ! og:image:", url[:80], e)

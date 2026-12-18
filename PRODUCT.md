@@ -1,4 +1,4 @@
-# AxIA — Product
+# TomAIto — Product
 
 Werkplatform voor Sem (Axia Vegetable Seeds) en collega's. Eén plek om werk te vinden én te doen.
 
@@ -44,4 +44,4 @@ Werkplatform voor Sem (Axia Vegetable Seeds) en collega's. Eén plek om werk te 
 - Data komt uit gedateerde metingen in `data/mi/tomato/`; wijzigingen worden per veld bijgehouden.
 
 ## Update · Social Media verwijderd
-De Social Media-pagina is op verzoek volledig verwijderd. AxIA bestaat nu uit Home, Power BI (binnenkort) en Market Intelligence.
+De Social Media-pagina is op verzoek volledig verwijderd. TomAIto bestaat nu uit Home, Power BI (binnenkort) en Market Intelligence.

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""AxIA · vertalingen voor Market Intelligence.
+"""TomAIto · vertalingen voor Market Intelligence.
 
 Verzamelt alle teksten uit de rassendata en nieuwskoppen die vertaald moeten worden
 en houdt een vertaalbestand bij: data/mi/i18n.json  ->  {"tekst": {"nl": "...", "en": "..."}}.
@@ -7,7 +7,7 @@ en houdt een vertaalbestand bij: data/mi/i18n.json  ->  {"tekst": {"nl": "...", 
   python3 mi/i18n.py --todo     # schrijft data/mi/i18n_todo.json met nog niet vertaalde teksten
   python3 mi/i18n.py --merge F  # voegt vertalingen uit bestand F toe aan i18n.json
 
-Teksten die nog niet in het bestand staan, vertaalt AxIA zelf met Claude (en bewaart die
+Teksten die nog niet in het bestand staan, vertaalt TomAIto zelf met Claude (en bewaart die
 in de browser). Zo is de weergave altijd in de gekozen taal.
 """
 import json
