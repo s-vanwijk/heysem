@@ -193,6 +193,22 @@ def get_image(url):
         return None
 
 
+def og_image(url):
+    """De deelafbeelding (og:image) van een artikelpagina; direct opgehaald, zonder Firecrawl."""
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; AxIA/1.0)"})
+        html = urllib.request.urlopen(req, timeout=30).read(600000).decode("utf-8", "ignore")
+    except Exception as e:
+        print("    ! og:image:", url[:80], e)
+        return None
+    m = re.search(r'<meta[^>]+(?:property|name)=["\'](?:og:image|twitter:image)["\'][^>]+content=["\']([^"\']+)', html, re.I) or \
+        re.search(r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+(?:property|name)=["\'](?:og:image|twitter:image)', html, re.I)
+    if not m:
+        return None
+    img = urllib.parse.urljoin(url, m.group(1).replace("&amp;", "&"))
+    return get_image(img)
+
+
 # ---------------------------------------------------------------- lijst
 def list_links(src):
     md = track.fetch(src["list"])
@@ -399,6 +415,10 @@ def main():
                 continue
             if not relevant(art["title"], text, src) or re.search(r"promotional|advertorial|sponsored", art["author"] or "", re.I):
                 continue
+            if not art["imgs"] and not track.USE_CACHE:      # geen foto in de tekst: de deelafbeelding van de pagina
+                og = og_image((via or {}).get("url") or url) or (og_image(url) if via else None)
+                if og:
+                    art["imgs"] = [og]
             a = {"id": src["id"] + "-" + hashlib.sha1(url.encode()).hexdigest()[:10], "source": src["id"],
                  "source_name": src["name"], "url": url, "title": art["title"], "date": art["date"],
                  "author": art["author"], "tags": tags_for(art["title"], text, src),
@@ -435,6 +455,16 @@ def main():
                 del have[u]
                 seen.append(u)
                 break
+    if not track.USE_CACHE:
+        tries = 0
+        for a in have.values():
+            if not a.get("lead") and not a.get("og_tried") and tries < 60:
+                tries += 1
+                a["og_tried"] = TODAY
+                og = og_image((a.get("origin") or {}).get("url") or a["url"]) or og_image(a["url"])
+                if og:
+                    a["lead"] = og
+                    print("   🖼", a["title"][:70])
     arts = sorted(have.values(), key=lambda a: (a.get("date") or a["fetched"], a["fetched"]), reverse=True)[:cfg["keep"]]
     keep_urls = {a["url"] for a in arts}
     seen = [u for u in dict.fromkeys(seen) if u not in keep_urls][-4000:]

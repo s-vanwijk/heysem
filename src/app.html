@@ -289,6 +289,7 @@ select{appearance:none;padding-right:40px;background-image:url("data:image/svg+x
 .nwgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:22px}
 .nwc{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden;text-decoration:none;color:var(--ink);display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
 .nwc:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.noimg{display:grid;place-content:center;gap:4px;text-align:center;background:radial-gradient(120% 140% at 100% 0%,var(--deep-2) 0%,var(--deep) 65%)!important;color:var(--on-deep)!important}.noimg .ni-src{font-size:clamp(20px,2.2vw,28px);font-weight:600;letter-spacing:-.01em}.noimg .ni-t{font-size:13px;color:var(--on-deep-2)}
 .nwc img,.nwc .noimg{width:100%;aspect-ratio:16/9;object-fit:cover;background:var(--surface-2);display:grid;place-items:center;color:var(--muted)}
 .nwb{padding:18px 22px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
 .nwb h3{font-size:19px;font-weight:600;line-height:1.25}
@@ -1228,7 +1229,7 @@ function renderNews(){
  $('#nwTags').innerHTML=[['',t('nw.all')],...tg.map(k=>[k,t('ntags')[k]])].map(([k,n])=>`<button class="chip" data-ntag="${k}" aria-pressed="${nf2.tag===k}">${esc(n)}</button>`).join('');
  const R=nwRows();
  $('#nwList').innerHTML=R.length?R.slice(0,nwLim).map(a=>`<a class="nwc" href="#market/nieuws/${encodeURIComponent(a.id)}">
-  ${a.lead?`<img src="${esc(a.lead)}" alt="" loading="lazy">`:`<div class="noimg"><svg class="i"><use href="#i-spark"/></svg></div>`}
+  ${a.lead?`<img src="${esc(a.lead)}" alt="" loading="lazy">`:`<div class="noimg"><span class="ni-src">${esc(a.source_name)}</span><span class="ni-t">${esc((a.tags||[]).includes('tomato')?t('ntags').tomato:t('nw.t'))}</span></div>`}
   <div class="nwb"><div class="nwm"><span>${esc(a.source_name)}</span><span>${esc(artDate(a))}</span>${a.fetched===NEWS.updated?`<span class="bd new">${esc(t('nw.new'))}</span>`:''}</div>
   <h3>${esc(tx(a.title))}</h3><p>${esc(tx(a.excerpt||excerpt(a)))}</p>
   <div class="tags">${(a.tags||[]).map(k=>`<span class="tag">${esc(t('ntags')[k]||k)}</span>`).join('')}</div></div></a>`).join(''):`<div class="empty">${esc(t('nw.none'))}</div>`;
@@ -1768,7 +1769,7 @@ const hnList=()=>{const A=(NEWS?.articles||[]).slice().sort((a,b)=>(b.date||b.fe
 function renderHomeNews(){
  const box=$('#hNews'),L=hnList();box.hidden=!L.length||!canSee('nieuws');if(box.hidden)return;
  hnIdx=hnIdx%L.length;const a=L[hnIdx];
- $('#hSlide').innerHTML=`${a.lead?`<img src="${esc(a.lead)}" alt="" loading="lazy">`:`<div class="noimg"></div>`}<div class="hb"><div class="nwm"><span>${esc(a.source_name)}</span><span>${esc(artDate(a))}</span></div><h3>${esc(tx(a.title))}</h3><p>${esc(tx(a.excerpt||excerpt(a)))}</p>
+ $('#hSlide').innerHTML=`${a.lead?`<img src="${esc(a.lead)}" alt="" loading="lazy">`:`<div class="noimg"><span class="ni-src">${esc(a.source_name)}</span></div>`}<div class="hb"><div class="nwm"><span>${esc(a.source_name)}</span><span>${esc(artDate(a))}</span></div><h3>${esc(tx(a.title))}</h3><p>${esc(tx(a.excerpt||excerpt(a)))}</p>
   <a class="pill sm" href="#market/nieuws/${encodeURIComponent(a.id)}"><span>${esc(t('hn.read'))}</span><span class="dot"><svg class="i"><use href="#i-arrow"/></svg></span></a></div>`;
  $('#hDots').innerHTML=L.map((x,i)=>`<button type="button" data-hn="${i}" aria-label="${i+1}" aria-current="${i===hnIdx}"></button>`).join('');
  hnT0=performance.now();
