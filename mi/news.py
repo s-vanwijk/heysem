@@ -223,6 +223,8 @@ def list_links(src):
 
 
 # ---------------------------------------------------------------- bericht
+DATE_LINE = re.compile(r"^(maandag|dinsdag|woensdag|donderdag|vrijdag|zaterdag|zondag|monday|tuesday|wednesday|thursday|friday|saturday|sunday),? \d{1,2} [a-z]+ \d{4}$", re.I)
+LIST_END = re.compile(r"^(Toon volgende berichten|Toon meer|Meer berichten|Meer nieuws|Direct naar|Ontvang de nieuwsmail|Volg ons|Lees ook|Ook interessant|Bekijk ook|Andere berichten|More news|Read also)\b", re.I)
 STOP = re.compile(r"^(## Gerelateerde|## Related|Deel artikel|Meer nieuws|Gerelateerde artikelen|Related articles|"
                   r"Voorpaginafoto:|Publicatiedatum:|- \[Share|Share$|\* \* \*|\[Terug naar|Lees ook|"
                   r"Reacties|Meer weten\?$|_Bron:_\s*$|!\[\]\(https://www\.plantum\.nl/wp-content/plugins/bb-plugin/img/pixel)", re.I)
@@ -277,8 +279,13 @@ def parse_article(md, src, url):
         l = raw.strip()
         if not l:
             continue
-        if STOP.match(l):
+        if STOP.match(l) or LIST_END.match(md_inline(l).lstrip("# ")):
             break
+        if DATE_LINE.match(md_inline(l)):
+            if sum(1 for b in blocks if b["t"] == "p") >= 2:      # tweede datum na de tekst: hier begint een lijst met andere berichten
+                break
+            date = date or parse_date(md_inline(l))
+            continue
         if SKIP.match(l) or re.match(r"^\d{2}/\d{2}/\d{4}$", l) or l in ("Italy,", "European Union") or (author and l == author):
             continue
         im = re.match(r"^!\[([^\]]*)\]\(([^)\s]+)[^)]*\)(.*)$", l)
@@ -381,7 +388,8 @@ def main():
                 full = follow(art["more"])
                 if full:
                     via = {"name": (art["origin"] or {}).get("name") or urllib.parse.urlparse(art["more"]).netloc, "url": art["more"]}
-                    art["blocks"] = [b for b in art["blocks"]] + [{"t": "sep"}] + full["blocks"]
+                    lead_img = [b for b in art["blocks"] if b["t"] == "img"][:1] if not any(b["t"] == "img" for b in full["blocks"]) else []
+                    art["blocks"] = lead_img + full["blocks"]
                     art["imgs"] = art["imgs"] or full["imgs"]
                     art["author"] = art["author"] or full["author"]
                     text = " ".join(b.get("x", "") for b in art["blocks"])

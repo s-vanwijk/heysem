@@ -2,6 +2,95 @@
  "updated": "2026-12-17",
  "articles": [
   {
+   "id": "gmt-aa72b7728c",
+   "source": "gmt",
+   "source_name": "Goedemorgen Tomaat",
+   "url": "https://www.goedemorgentomaat.nl/nieuws/energie/slimme-energiemix-bryte-vraagt-andere-teeltwijze",
+   "title": "Slimme energiemix Bryte vraagt andere teeltwijze",
+   "date": "2026-12-17",
+   "author": null,
+   "tags": [
+    "tomato",
+    "green"
+   ],
+   "lead": "news/img/56a05e224767e716.jpg",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "news/img/56a05e224767e716.jpg",
+     "cap": null
+    },
+    {
+     "t": "p",
+     "x": "Full LED, dubbele klimaatschermen, zonnepanelen, accu’s en binnenkort ook aardwarmte. Bij tomatenbedrijf Bryte komen verschillende energietechnieken samen. Maar investeren in deze technieken is één ding. Ze optimaal inzetten en afstemmen op de behoefte van het gewas vraagt om nieuwe kennis en een andere teeltstrategie. Themaspecialist Robert Solleveld ging op bezoek bij Erik Zwinkels."
+    },
+    {
+     "t": "p",
+     "x": "Bij aankomst vallen de accu’s direct op. Bryte investeerde het afgelopen jaar in energieopslag, heeft zonnepanelen op de verwerkingsruimte en werkt aan de laatste voorbereidingen voor de aansluiting op aardwarmte. Ook in de kas heeft het bedrijf de afgelopen jaren flinke stappen gezet. Zo zijn alle SON-T-lampen vervangen door LED-belichting."
+    },
+    {
+     "t": "p",
+     "x": "Met de verschillende energietechnieken neemt ook de complexiteit van het energiemanagement toe. De grootste veranderingen merkt Erik echter in de kas."
+    },
+    {
+     "t": "h",
+     "x": "Full LED verandert het kasklimaat"
+    },
+    {
+     "t": "p",
+     "x": "In 2018 zette Bryte de eerste stap richting LED-belichting met een hybride installatie. Twee jaar later volgde de overstap naar full LED. Vooral die laatste stap had grote gevolgen voor de teelt. “De overgang van SON-T naar hybride maakte klimatologisch geen groot verschil. Maar de overstap naar full LED was voor ons een heel grote verandering”, vertelt Erik. SON-T-lampen geven veel stralingswarmte af. Bij full LED valt een groot deel van die stralingswarmte weg en ontstaan grotere verticale temperatuurverschillen in het gewas."
+    },
+    {
+     "t": "p",
+     "x": "Tegelijkertijd ging Bryte naar een hogere lichtintensiteit, waardoor de planten meer verdampen. “De lampen geven minder warmte af. Dat proberen we te compenseren met dubbele schermen. We ventileren ook minder, waardoor ons vochtprobleem groter werd.”"
+    },
+    {
+     "t": "h",
+     "x": "Meten en sturen op plantniveau"
+    },
+    {
+     "t": "p",
+     "x": "Om beter grip te krijgen op het kasklimaat, maakt Bryte gebruik van sensoren op plantniveau. “We kijken met sensoren naar wat er op plantniveau gebeurt en proberen daarop te reageren. Met een kiertje in het scherm, door de ventilatieopening te vergroten of de buistemperatuur te verhogen. Zo proberen we het klimaat voor de plant zo goed mogelijk te maken.”"
+    },
+    {
+     "t": "p",
+     "x": "Ook de LED-installaties zelf bieden steeds meer sturingsmogelijkheden. Met afzonderlijk aanstuurbare lichtkleuren kan Bryte het lichtspectrum afstemmen op het gewas. In de tomatenteelt werkt het bedrijf met rood, groen en blauw licht. Op een andere locatie, waar Bryte komkommers teelt, maakt ook verrood deel uit van het spectrum."
+    },
+    {
+     "t": "h",
+     "x": "Ook de hommels bewegen mee"
+    },
+    {
+     "t": "p",
+     "x": "De veranderende belichtingsstrategie heeft zelfs gevolgen voor de bestuiving. Zodra hommels licht waarnemen, willen ze uitvliegen. Bij nachtelijke belichting vinden ze echter moeilijker de weg terug naar hun nest. “Voor de hommels was het ook een grote verandering”, vertelt Erik. “We sluiten de hommelkasten af en kunnen deze automatisch via de computer openen op de juiste tijdstippen om de hommels te laten uitvliegen.”"
+    },
+    {
+     "t": "p",
+     "x": "Het is een concreet voorbeeld van hoe veranderingen in de energiehuishouding doorwerken in andere onderdelen van de teelt."
+    },
+    {
+     "t": "h",
+     "x": "Verder komen door kennis te delen"
+    },
+    {
+     "t": "p",
+     "x": "Met aardwarmte, accu’s, LED-belichting en dubbele klimaatschermen heeft Bryte steeds meer mogelijkheden om flexibel met energie om te gaan. De uitdaging is om tegelijkertijd de omstandigheden voor het gewas te optimaliseren. Volgens Erik speelt kennisdeling daarin een belangrijke rol. “Ik denk dat we door kennis te delen steeds verder komen. Door met elkaar kennis te vergaren en te delen, komen we verder dan waar we nu staan. Ik ben ervan overtuigd dat we in de toekomst nog steeds die stappen kunnen maken.”"
+    },
+    {
+     "t": "p",
+     "x": "Benieuwd hoe Bryte de verschillende energietechnieken in de praktijk combineert? Bekijk het bezoek van Robert aan Erik in de volledige uitzending van EnergiekNieuws van 8 december."
+    }
+   ],
+   "words": 558,
+   "origin": {
+    "name": "Glastuinbouw Nederland",
+    "url": "https://www.glastuinbouwnederland.nl/nieuws/de-slimme-energiemix-van-bryte-vraagt-om-een-andere-manier-van-telen/"
+   },
+   "fetched": "2026-12-17",
+   "lang": "nl",
+   "excerpt": "Full LED, dubbele klimaatschermen, zonnepanelen, accu’s en binnenkort ook aardwarmte. Bij tomatenbedrijf Bryte komen verschillende energietechnieken samen. Maar investeren in deze technieken is één…"
+  },
+  {
    "id": "tn-5fac0a1620",
    "source": "tn",
    "source_name": "TomatoNews",
@@ -100,328 +189,6 @@
    "fetched": "2026-12-17",
    "lang": "en",
    "excerpt": "Modelled on what has been presented for many years in the monthly articles devoted to export and import statistics ( quantities and values) of tomato paste, the Tomato News website provides…"
-  },
-  {
-   "id": "gmt-aa72b7728c",
-   "source": "gmt",
-   "source_name": "Goedemorgen Tomaat",
-   "url": "https://www.goedemorgentomaat.nl/nieuws/energie/slimme-energiemix-bryte-vraagt-andere-teeltwijze",
-   "title": "Slimme energiemix Bryte vraagt andere teeltwijze",
-   "date": "2026-12-17",
-   "author": null,
-   "tags": [
-    "tomato",
-    "green"
-   ],
-   "lead": "news/img/56a05e224767e716.jpg",
-   "blocks": [
-    {
-     "t": "img",
-     "src": "news/img/56a05e224767e716.jpg",
-     "cap": null
-    },
-    {
-     "t": "p",
-     "x": "**Full LED, dubbele klimaatschermen, zonnepanelen, accu’s en binnenkort ook aardwarmte. Bij tomatenbedrijf Bryte komen verschillende energietechnieken samen. Maar investeren in deze technieken is één ding. Ze optimaal inzetten en afstemmen op de behoefte van het gewas vraagt om nieuwe kennis en een andere teeltstrategie. Themaspecialist Robert Solleveld van Glastuinbouw Nederland ging op bezoek bij Erik Zwinkels.**"
-    },
-    {
-     "t": "p",
-     "x": "Bij aankomst vallen de accu’s direct op. Bryte investeerde het afgelopen jaar in energieopslag, heeft zonnepanelen op de verwerkingsruimte en werkt aan de laatste voorbereidingen voor de aansluiting op aardwarmte. Ook in de kas heeft het bedrijf de afgelopen jaren flinke stappen gezet. Zo zijn alle SON-T-lampen vervangen door LED-belichting. Met de verschillende energietechnieken neemt ook de complexiteit van het energiemanagement toe. De grootste veranderingen merkt Erik echter in de kas."
-    },
-    {
-     "t": "p",
-     "x": "Lees hier verder"
-    },
-    {
-     "t": "p",
-     "x": "_Bron:_Glastuinbouw Nederland"
-    },
-    {
-     "t": "sep"
-    },
-    {
-     "t": "p",
-     "x": "woensdag 16 december 2026"
-    },
-    {
-     "t": "p",
-     "x": "Full LED, dubbele klimaatschermen, zonnepanelen, accu’s en binnenkort ook aardwarmte. Bij tomatenbedrijf Bryte komen verschillende energietechnieken samen. Maar investeren in deze technieken is één ding. Ze optimaal inzetten en afstemmen op de behoefte van het gewas vraagt om nieuwe kennis en een andere teeltstrategie. Themaspecialist Robert Solleveld ging op bezoek bij Erik Zwinkels."
-    },
-    {
-     "t": "p",
-     "x": "Bij aankomst vallen de accu’s direct op. Bryte investeerde het afgelopen jaar in energieopslag, heeft zonnepanelen op de verwerkingsruimte en werkt aan de laatste voorbereidingen voor de aansluiting op aardwarmte. Ook in de kas heeft het bedrijf de afgelopen jaren flinke stappen gezet. Zo zijn alle SON-T-lampen vervangen door LED-belichting."
-    },
-    {
-     "t": "p",
-     "x": "Met de verschillende energietechnieken neemt ook de complexiteit van het energiemanagement toe. De grootste veranderingen merkt Erik echter in de kas."
-    },
-    {
-     "t": "h",
-     "x": "Full LED verandert het kasklimaat"
-    },
-    {
-     "t": "p",
-     "x": "In 2018 zette Bryte de eerste stap richting LED-belichting met een hybride installatie. Twee jaar later volgde de overstap naar full LED. Vooral die laatste stap had grote gevolgen voor de teelt. “De overgang van SON-T naar hybride maakte klimatologisch geen groot verschil. Maar de overstap naar full LED was voor ons een heel grote verandering”, vertelt Erik. SON-T-lampen geven veel stralingswarmte af. Bij full LED valt een groot deel van die stralingswarmte weg en ontstaan grotere verticale temperatuurverschillen in het gewas."
-    },
-    {
-     "t": "p",
-     "x": "Tegelijkertijd ging Bryte naar een hogere lichtintensiteit, waardoor de planten meer verdampen. “De lampen geven minder warmte af. Dat proberen we te compenseren met dubbele schermen. We ventileren ook minder, waardoor ons vochtprobleem groter werd.”"
-    },
-    {
-     "t": "h",
-     "x": "Meten en sturen op plantniveau"
-    },
-    {
-     "t": "p",
-     "x": "Om beter grip te krijgen op het kasklimaat, maakt Bryte gebruik van sensoren op plantniveau. “We kijken met sensoren naar wat er op plantniveau gebeurt en proberen daarop te reageren. Met een kiertje in het scherm, door de ventilatieopening te vergroten of de buistemperatuur te verhogen. Zo proberen we het klimaat voor de plant zo goed mogelijk te maken.”"
-    },
-    {
-     "t": "p",
-     "x": "Ook de LED-installaties zelf bieden steeds meer sturingsmogelijkheden. Met afzonderlijk aanstuurbare lichtkleuren kan Bryte het lichtspectrum afstemmen op het gewas. In de tomatenteelt werkt het bedrijf met rood, groen en blauw licht. Op een andere locatie, waar Bryte komkommers teelt, maakt ook verrood deel uit van het spectrum."
-    },
-    {
-     "t": "h",
-     "x": "Ook de hommels bewegen mee"
-    },
-    {
-     "t": "p",
-     "x": "De veranderende belichtingsstrategie heeft zelfs gevolgen voor de bestuiving. Zodra hommels licht waarnemen, willen ze uitvliegen. Bij nachtelijke belichting vinden ze echter moeilijker de weg terug naar hun nest. “Voor de hommels was het ook een grote verandering”, vertelt Erik. “We sluiten de hommelkasten af en kunnen deze automatisch via de computer openen op de juiste tijdstippen om de hommels te laten uitvliegen.”"
-    },
-    {
-     "t": "p",
-     "x": "Het is een concreet voorbeeld van hoe veranderingen in de energiehuishouding doorwerken in andere onderdelen van de teelt."
-    },
-    {
-     "t": "h",
-     "x": "Verder komen door kennis te delen"
-    },
-    {
-     "t": "p",
-     "x": "Met aardwarmte, accu’s, LED-belichting en dubbele klimaatschermen heeft Bryte steeds meer mogelijkheden om flexibel met energie om te gaan. De uitdaging is om tegelijkertijd de omstandigheden voor het gewas te optimaliseren. Volgens Erik speelt kennisdeling daarin een belangrijke rol. “Ik denk dat we door kennis te delen steeds verder komen. Door met elkaar kennis te vergaren en te delen, komen we verder dan waar we nu staan. Ik ben ervan overtuigd dat we in de toekomst nog steeds die stappen kunnen maken.”"
-    },
-    {
-     "t": "p",
-     "x": "Benieuwd hoe Bryte de verschillende energietechnieken in de praktijk combineert? Bekijk het bezoek van Robert aan Erik in de volledige uitzending van EnergiekNieuws van 8 december."
-    },
-    {
-     "t": "p",
-     "x": "woensdag 16 december 2026"
-    },
-    {
-     "t": "img",
-     "src": "news/img/31543226c5550958.jpg",
-     "cap": null
-    },
-    {
-     "t": "p",
-     "x": "Energie Belichting Chrysant"
-    },
-    {
-     "t": "p",
-     "x": "woensdag 16 december 2026"
-    },
-    {
-     "t": "h",
-     "x": "Masterplan Licht: chrysant biedt ruimte voor flexibel belichten"
-    },
-    {
-     "t": "p",
-     "x": "Een constante dagelijkse lichtsom is niet noodzakelijk om een goede chrysantentak te produceren. Dat blijkt uit onderzoek van Plant Lighting binnen het Masterplan Licht. Chrysanten kunnen wekelijkse schommelingen in het lichtaanbod goed opvangen,…"
-    },
-    {
-     "t": "img",
-     "src": "news/img/b3db1fe7aeb13270.jpg",
-     "cap": null
-    },
-    {
-     "t": "p",
-     "x": "SIGN Tuinbouw Ondernemersprijs"
-    },
-    {
-     "t": "p",
-     "x": "woensdag 16 december 2026"
-    },
-    {
-     "t": "h",
-     "x": "Genomineerden Tuinbouw Ondernemersprijs 2027 en Bio-economie Business Challenge bekend"
-    },
-    {
-     "t": "p",
-     "x": "Microgroentenkwekerij Koppert Cress Group, gerberakwekerij LG Flowers en boomkwekerij Eden Plants & Creations zijn genomineerd voor de 41e Tuinbouw Ondernemersprijs. Voor de Bio-economie Business Challenge dingen Alga.farm, Beyond Chrysant en Leen…"
-    },
-    {
-     "t": "img",
-     "src": "news/img/404a21aaf4dd1f6b.jpg",
-     "cap": null
-    },
-    {
-     "t": "p",
-     "x": "Plantgezondheid Biologische bestrijding Trips Potorchidee Gewascoöperatie Potorchidee"
-    },
-    {
-     "t": "p",
-     "x": "dinsdag 15 december 2026"
-    },
-    {
-     "t": "h",
-     "x": "Medetera veelbelovend als biologische bestrijder van Vandatrips"
-    },
-    {
-     "t": "p",
-     "x": "Onderzoek laat zien dat twee soorten Medetera de ontwikkeling van tripspopulaties kunnen onderdrukken. Daarmee kunnen deze natuurlijke vijanden een waardevolle aanvulling vormen op de biologische bestrijding van trips in de glastuinbouw."
-    },
-    {
-     "t": "img",
-     "src": "news/img/f546518049432633.jpg",
-     "cap": null
-    },
-    {
-     "t": "p",
-     "x": "Energie"
-    },
-    {
-     "t": "p",
-     "x": "dinsdag 15 december 2026"
-    },
-    {
-     "t": "h",
-     "x": "Van tripsbeheersing tot energiebesparing: telers delen kennis tijdens Pot- en Perkplantendag 2026"
-    },
-    {
-     "t": "p",
-     "x": "Hoe houd je trips onder controle, bespaar je energie en krijg je meer grip op je kostprijs? Op donderdag 3 december 2026 bezochten zo’n 70 vakgenoten de Pot- en Perkplantendag in het Improvement Centre van Delphy in Bleiswijk. Glastuinbouw Nederland…"
-    },
-    {
-     "t": "img",
-     "src": "news/img/11a720659f21b65d.jpg",
-     "cap": null
-    },
-    {
-     "t": "p",
-     "x": "Arbeid CAO Looncijfers"
-    },
-    {
-     "t": "p",
-     "x": "dinsdag 15 december 2026"
-    },
-    {
-     "t": "h",
-     "x": "Loontabel per 1 januari 2027 beschikbaar"
-    },
-    {
-     "t": "p",
-     "x": "De loontabel die geldt per 1 januari 2027 is door de Werkgeverslijn land- en tuinbouw gepubliceerd. De bijbehorende cao-tekst volgt binnenkort."
-    },
-    {
-     "t": "img",
-     "src": "news/img/7bb20cc82d53179f.jpg",
-     "cap": null
-    },
-    {
-     "t": "p",
-     "x": "Noord-Holland Water Watercoach"
-    },
-    {
-     "t": "p",
-     "x": "dinsdag 15 december 2026"
-    },
-    {
-     "t": "h",
-     "x": "Weet je waar je water blijft?"
-    },
-    {
-     "t": "p",
-     "x": "Schoon oppervlaktewater is belangrijk voor een gezonde leefomgeving én een toekomstbestendige glastuinbouw. Emissies van gewasbeschermingsmiddelen en meststoffen naar het oppervlaktewater vormen nog altijd een uitdaging. Door deze emissies te…"
-    },
-    {
-     "t": "p",
-     "x": "Toon volgende berichten"
-    },
-    {
-     "t": "h",
-     "x": "Direct naar"
-    },
-    {
-     "t": "p",
-     "x": "Kennis in je Kas"
-    },
-    {
-     "t": "p",
-     "x": "Glastuinbouw Waterproof"
-    },
-    {
-     "t": "p",
-     "x": "Het Nieuwe Doen in Plantgezondheid"
-    },
-    {
-     "t": "p",
-     "x": "Kas als Energiebron"
-    },
-    {
-     "t": "p",
-     "x": "SIGN - Innovatie"
-    },
-    {
-     "t": "p",
-     "x": "Ledenvoordeel"
-    },
-    {
-     "t": "p",
-     "x": "Meldpunt Foute Feiten"
-    },
-    {
-     "t": "p",
-     "x": "Vacatures"
-    },
-    {
-     "t": "h",
-     "x": "Contact"
-    },
-    {
-     "t": "p",
-     "x": "[+31 85 003 64 00](tel:+31850036400)"
-    },
-    {
-     "t": "p",
-     "x": "[info@glastuinbouwnederland.nl](mailto:info@glastuinbouwnederland.nl)"
-    },
-    {
-     "t": "p",
-     "x": "Alle contactinformatie"
-    },
-    {
-     "t": "h",
-     "x": "Volg ons"
-    },
-    {
-     "t": "p",
-     "x": "WhatsappLinked inFacebookYoutubeInstagramVimeo"
-    },
-    {
-     "t": "h",
-     "x": "Ontvang de nieuwsmail"
-    },
-    {
-     "t": "p",
-     "x": "Inschrijven"
-    },
-    {
-     "t": "p",
-     "x": "Glastuinbouw Nederland - © 2026"
-    },
-    {
-     "t": "p",
-     "x": "Copyright - Disclaimer - Privacy en cookies"
-    }
-   ],
-   "words": 1031,
-   "origin": {
-    "name": "Glastuinbouw Nederland",
-    "url": "https://www.glastuinbouwnederland.nl/nieuws/de-slimme-energiemix-van-bryte-vraagt-om-een-andere-manier-van-telen/"
-   },
-   "fetched": "2026-12-17",
-   "lang": "nl",
-   "excerpt": "Full LED, dubbele klimaatschermen, zonnepanelen, accu’s en binnenkort ook aardwarmte. Bij tomatenbedrijf Bryte komen verschillende energietechnieken samen. Maar investeren in deze technieken is één…"
   },
   {
    "id": "gn-40901ff6e2",
@@ -1356,6 +1123,68 @@
    "excerpt": "Cyclic lipopeptides (cLPs) play key roles as antimicrobial agents and elicitors that induce disease resistance, in the biological control by Bacillus spp. Previous studies suggested that Bacillus…"
   },
   {
+   "id": "gmt-670359541f",
+   "source": "gmt",
+   "source_name": "Goedemorgen Tomaat",
+   "url": "https://www.goedemorgentomaat.nl/nieuws/water/30mhz-biedt-telers-nu-irrigatieadvies-per-zone",
+   "title": "30MHz biedt telers nu irrigatieadvies per zone",
+   "date": "2026-12-15",
+   "author": null,
+   "tags": [
+    "grow",
+    "green"
+   ],
+   "lead": "news/img/6ca8d84b6d2d86c3.jpg",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "news/img/6ca8d84b6d2d86c3.jpg",
+     "cap": null
+    },
+    {
+     "t": "p",
+     "x": "**Telers zien nu in één oogopslag welke zones te nat, te droog of op koers zijn. De nieuwe Irrigatiemodule van 30MHz zet de eigen vocht- en EC-data van de teler om in advies per zone. Een zone is elk gebied dat de teler zelf indeelt met sensoren, van één klep tot een hele kas. Het advies volgt dus de manier waarop hij water geeft. De module werkt met 30MHz-sensoren én met vochtsensoren van elk ander merk. 30MHz brengt alle bestaande sensordata samen op één plek. Telers kunnen de module één week gratis testen.**"
+    },
+    {
+     "t": "p",
+     "x": "Om grip te houden op de watergift, kijkt de teler naar drain, watergehalte en EC per afdeling. Die gegevens staan vaak verspreid over meerdere grafieken en schermen. Hoe meer zones, hoe langer het duurt om te zien welke te nat bleven of te ver terugvielen, en wat er moet veranderen. De Irrigatiemodule doet die controle voor de teler. De module vergelijkt elke zone met het eigen bereik van de teler, zet de zones die aandacht nodig hebben bovenaan en geeft per zone concreet advies. Het bereik stelt de teler zelf in, of hij krijgt bij het inrichten van de zone eenvoudig een voorstel op basis van zijn eigen sensordata."
+    },
+    {
+     "t": "p",
+     "x": "“Elke afdeling nalopen in grafieken en schermen kost tijd die niemand heeft,” zegt Dax Denneboom, directeur van 30MHz. “De Irrigatiemodule doet die controle. Je ziet direct waar je moet ingrijpen, en waar alles goed gaat.”"
+    },
+    {
+     "t": "p",
+     "x": "Per zone ziet de teler:"
+    },
+    {
+     "t": "li",
+     "x": "Praktisch advies, zoals “start later met de eerste watergift” of “geef iets minder water per beurt”"
+    },
+    {
+     "t": "li",
+     "x": "De reden erachter, bijvoorbeeld: “het bleef steken op 48,3%, boven je bereik van 45–48%”"
+    },
+    {
+     "t": "li",
+     "x": "Een check op EC en temperatuur, zodat een afwijking in vocht nooit los wordt bekeken"
+    },
+    {
+     "t": "p",
+     "x": "Het resultaat: minder zoeken en beslissingen over de watergift op basis van wat er echt in de wortelzone gebeurt."
+    },
+    {
+     "t": "p",
+     "x": "Telers kunnen de Irrigatiemodule één week gratis proberen. Start de proefperiode via 30mhz.com/nl/irrigatiemodule."
+    }
+   ],
+   "words": 319,
+   "origin": null,
+   "fetched": "2026-12-15",
+   "lang": "nl",
+   "excerpt": "Telers zien nu in één oogopslag welke zones te nat, te droog of op koers zijn. De nieuwe Irrigatiemodule van 30MHz zet de eigen vocht- en EC-data van de teler om in advies per zone. Een zone is elk…"
+  },
+  {
    "id": "gn-47a5641801",
    "source": "gn",
    "source_name": "GroentenNieuws",
@@ -1828,68 +1657,6 @@
    "fetched": "2026-12-15",
    "lang": "nl",
    "excerpt": "Zodra een schermdoek halverwege de ochtend wordt uitgerold, verandert de waterbehoefte van het gewas binnen enkele minuten. Als het irrigatieprogramma daar geen rekening mee houdt, krijgt de plant…"
-  },
-  {
-   "id": "gmt-670359541f",
-   "source": "gmt",
-   "source_name": "Goedemorgen Tomaat",
-   "url": "https://www.goedemorgentomaat.nl/nieuws/water/30mhz-biedt-telers-nu-irrigatieadvies-per-zone",
-   "title": "30MHz biedt telers nu irrigatieadvies per zone",
-   "date": "2026-12-15",
-   "author": null,
-   "tags": [
-    "grow",
-    "green"
-   ],
-   "lead": "news/img/6ca8d84b6d2d86c3.jpg",
-   "blocks": [
-    {
-     "t": "img",
-     "src": "news/img/6ca8d84b6d2d86c3.jpg",
-     "cap": null
-    },
-    {
-     "t": "p",
-     "x": "**Telers zien nu in één oogopslag welke zones te nat, te droog of op koers zijn. De nieuwe Irrigatiemodule van 30MHz zet de eigen vocht- en EC-data van de teler om in advies per zone. Een zone is elk gebied dat de teler zelf indeelt met sensoren, van één klep tot een hele kas. Het advies volgt dus de manier waarop hij water geeft. De module werkt met 30MHz-sensoren én met vochtsensoren van elk ander merk. 30MHz brengt alle bestaande sensordata samen op één plek. Telers kunnen de module één week gratis testen.**"
-    },
-    {
-     "t": "p",
-     "x": "Om grip te houden op de watergift, kijkt de teler naar drain, watergehalte en EC per afdeling. Die gegevens staan vaak verspreid over meerdere grafieken en schermen. Hoe meer zones, hoe langer het duurt om te zien welke te nat bleven of te ver terugvielen, en wat er moet veranderen. De Irrigatiemodule doet die controle voor de teler. De module vergelijkt elke zone met het eigen bereik van de teler, zet de zones die aandacht nodig hebben bovenaan en geeft per zone concreet advies. Het bereik stelt de teler zelf in, of hij krijgt bij het inrichten van de zone eenvoudig een voorstel op basis van zijn eigen sensordata."
-    },
-    {
-     "t": "p",
-     "x": "“Elke afdeling nalopen in grafieken en schermen kost tijd die niemand heeft,” zegt Dax Denneboom, directeur van 30MHz. “De Irrigatiemodule doet die controle. Je ziet direct waar je moet ingrijpen, en waar alles goed gaat.”"
-    },
-    {
-     "t": "p",
-     "x": "Per zone ziet de teler:"
-    },
-    {
-     "t": "li",
-     "x": "Praktisch advies, zoals “start later met de eerste watergift” of “geef iets minder water per beurt”"
-    },
-    {
-     "t": "li",
-     "x": "De reden erachter, bijvoorbeeld: “het bleef steken op 48,3%, boven je bereik van 45–48%”"
-    },
-    {
-     "t": "li",
-     "x": "Een check op EC en temperatuur, zodat een afwijking in vocht nooit los wordt bekeken"
-    },
-    {
-     "t": "p",
-     "x": "Het resultaat: minder zoeken en beslissingen over de watergift op basis van wat er echt in de wortelzone gebeurt."
-    },
-    {
-     "t": "p",
-     "x": "Telers kunnen de Irrigatiemodule één week gratis proberen. Start de proefperiode via 30mhz.com/nl/irrigatiemodule."
-    }
-   ],
-   "words": 319,
-   "origin": null,
-   "fetched": "2026-12-15",
-   "lang": "nl",
-   "excerpt": "Telers zien nu in één oogopslag welke zones te nat, te droog of op koers zijn. De nieuwe Irrigatiemodule van 30MHz zet de eigen vocht- en EC-data van de teler om in advies per zone. Een zone is elk…"
   },
   {
    "id": "tn-b9a25c32e1",
@@ -3291,49 +3058,6 @@
    "excerpt": "Chalkis Health Industry, once the world’s leading exporter of Xinjiang tomato paste and the 6th largest tomato processor in our last TOP 50 table, has avoided bankruptcy. On 4 December 2026 the…"
   },
   {
-   "id": "gmt-a1ad73818a",
-   "source": "gmt",
-   "source_name": "Goedemorgen Tomaat",
-   "url": "https://www.goedemorgentomaat.nl/nieuws/organisatie/willem-unger-wordt-nieuwe-ceo-van-agro-care-growers",
-   "title": "Willem Unger nieuwe CEO van Agro Care Growers",
-   "date": "2026-12-14",
-   "author": null,
-   "tags": [
-    "tomato",
-    "comp",
-    "grow"
-   ],
-   "lead": "news/img/16146ff56364f1d9.jpg",
-   "blocks": [
-    {
-     "t": "img",
-     "src": "news/img/16146ff56364f1d9.jpg",
-     "cap": null
-    },
-    {
-     "t": "p",
-     "x": "**Per 1 maart 2027 treedt Willem Unger aan als nieuwe CEO van Agro Care. Hij volgt Kees van Veen op, die als Managing Director actief blijft binnen Agro Care. In deze rol wordt Kees verantwoordelijk voor verschillende internationale vestigingen en nieuwe projecten, waarbij hij zich kan blijven richten op ondernemerschap en zijn passie voor de tomatenteelt.**"
-    },
-    {
-     "t": "p",
-     "x": "Willem brengt ruim 20 jaar internationale ervaring in de agrarische sector en tuinbouw mee. Hij werkte 14 jaar bij Syngenta in met name bloemenveredeling en was vervolgens ruim 7 jaar werkzaam bij Agrifirm, waar hij de functie van directeur van de plantaardige divisie vervulde."
-    },
-    {
-     "t": "p",
-     "x": "Met zijn brede kennis van de sector, internationale ervaring en sterke betrokkenheid bij de teelt brengt Willem waardevolle expertise mee om Agro Care verder te ontwikkelen. Willem Unger kijkt uit naar zijn nieuwe rol: \"Wat mij altijd heeft aangesproken in de tuinbouw, is de uitdaging om iedere dag opnieuw voedsel van een constant hoge kwaliteit te produceren tegen de best mogelijke kostprijs, en dat ieder jaar weer een stukje beter te doen. De enorme innovatieve kracht van de sector en het ondernemerschap van de mensen die erin werken, inspireren mij. In mijn loopbaan heb ik ervaren hoe vakmanschap, innovatie en ondernemerschap samen het verschil maken. Ik kijk ernaar uit om bij Agro Care, samen met alle collega's, verder te bouwen aan een groeiende, innovatieve, efficiënte en toekomstbestendige onderneming.\""
-    },
-    {
-     "t": "p",
-     "x": "Agro Care spreekt haar waardering uit voor de grote inzet en betrokkenheid van Kees van Veen als algemeen directeur. We zijn blij dat hij zijn kennis, ervaring en ondernemerschap blijft inzetten als Managing Director. Met de komst van Willem als CEO en de verdere inzet van Kees kijkt Agro Care vol vertrouwen naar de toekomst."
-    }
-   ],
-   "words": 283,
-   "origin": null,
-   "fetched": "2026-12-15",
-   "lang": "nl",
-   "excerpt": "Per 1 maart 2027 treedt Willem Unger aan als nieuwe CEO van Agro Care. Hij volgt Kees van Veen op, die als Managing Director actief blijft binnen Agro Care. In deze rol wordt Kees verantwoordelijk…"
-  },
-  {
    "id": "hd-07f4a50891",
    "source": "hd",
    "source_name": "HortiDaily",
@@ -3474,6 +3198,49 @@
    "fetched": "2026-12-15",
    "lang": "en",
    "excerpt": "The European Union and the United Kingdom announced the conclusion of negotiations on a Common Sanitary and Phytosanitary (SPS) Area on 20 November 2026, marking an important step towards…"
+  },
+  {
+   "id": "gmt-a1ad73818a",
+   "source": "gmt",
+   "source_name": "Goedemorgen Tomaat",
+   "url": "https://www.goedemorgentomaat.nl/nieuws/organisatie/willem-unger-wordt-nieuwe-ceo-van-agro-care-growers",
+   "title": "Willem Unger nieuwe CEO van Agro Care Growers",
+   "date": "2026-12-14",
+   "author": null,
+   "tags": [
+    "tomato",
+    "comp",
+    "grow"
+   ],
+   "lead": "news/img/16146ff56364f1d9.jpg",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "news/img/16146ff56364f1d9.jpg",
+     "cap": null
+    },
+    {
+     "t": "p",
+     "x": "**Per 1 maart 2027 treedt Willem Unger aan als nieuwe CEO van Agro Care. Hij volgt Kees van Veen op, die als Managing Director actief blijft binnen Agro Care. In deze rol wordt Kees verantwoordelijk voor verschillende internationale vestigingen en nieuwe projecten, waarbij hij zich kan blijven richten op ondernemerschap en zijn passie voor de tomatenteelt.**"
+    },
+    {
+     "t": "p",
+     "x": "Willem brengt ruim 20 jaar internationale ervaring in de agrarische sector en tuinbouw mee. Hij werkte 14 jaar bij Syngenta in met name bloemenveredeling en was vervolgens ruim 7 jaar werkzaam bij Agrifirm, waar hij de functie van directeur van de plantaardige divisie vervulde."
+    },
+    {
+     "t": "p",
+     "x": "Met zijn brede kennis van de sector, internationale ervaring en sterke betrokkenheid bij de teelt brengt Willem waardevolle expertise mee om Agro Care verder te ontwikkelen. Willem Unger kijkt uit naar zijn nieuwe rol: \"Wat mij altijd heeft aangesproken in de tuinbouw, is de uitdaging om iedere dag opnieuw voedsel van een constant hoge kwaliteit te produceren tegen de best mogelijke kostprijs, en dat ieder jaar weer een stukje beter te doen. De enorme innovatieve kracht van de sector en het ondernemerschap van de mensen die erin werken, inspireren mij. In mijn loopbaan heb ik ervaren hoe vakmanschap, innovatie en ondernemerschap samen het verschil maken. Ik kijk ernaar uit om bij Agro Care, samen met alle collega's, verder te bouwen aan een groeiende, innovatieve, efficiënte en toekomstbestendige onderneming.\""
+    },
+    {
+     "t": "p",
+     "x": "Agro Care spreekt haar waardering uit voor de grote inzet en betrokkenheid van Kees van Veen als algemeen directeur. We zijn blij dat hij zijn kennis, ervaring en ondernemerschap blijft inzetten als Managing Director. Met de komst van Willem als CEO en de verdere inzet van Kees kijkt Agro Care vol vertrouwen naar de toekomst."
+    }
+   ],
+   "words": 283,
+   "origin": null,
+   "fetched": "2026-12-15",
+   "lang": "nl",
+   "excerpt": "Per 1 maart 2027 treedt Willem Unger aan als nieuwe CEO van Agro Care. Hij volgt Kees van Veen op, die als Managing Director actief blijft binnen Agro Care. In deze rol wordt Kees verantwoordelijk…"
   },
   {
    "id": "agf-ff03fb1bb5",
@@ -3809,59 +3576,6 @@
    "excerpt": "When it comes to growing processing tomatoes in the tropical conditions of Nigeria’s Southern Guinea Savannah, success isn’t just about throwing seeds into the ground; it is all about _when_ you…"
   },
   {
-   "id": "gmt-12695bd255",
-   "source": "gmt",
-   "source_name": "Goedemorgen Tomaat",
-   "url": "https://www.goedemorgentomaat.nl/nieuws/energie/wet-bijmengverplichting-groen-gas-start-1-januari",
-   "title": "Wet bijmengverplichting groen gas start 1 januari",
-   "date": "2026-12-11",
-   "author": null,
-   "tags": [
-    "grow",
-    "green"
-   ],
-   "lead": "news/img/acb5a9d104d45043.jpg",
-   "blocks": [
-    {
-     "t": "img",
-     "src": "news/img/acb5a9d104d45043.jpg",
-     "cap": null
-    },
-    {
-     "t": "p",
-     "x": "**Gasleveranciers worden vanaf 1 januari 2027 verplicht om jaarlijks een oplopend aandeel groen gas te leveren door dit bij het normale aardgas te mengen. Dit is het gevolg van de Wet bijmengverplichting groen gas die op 8 december door de Eerste Kamer werd aangenomen. Naar verwachting zal de gasprijs hierdoor stijgen, hoewel daar voor 2027 een fiscale compensatie tegenover staat voor telers.**"
-    },
-    {
-     "t": "p",
-     "x": "De compensatie voor 2027 heeft het kabinet geregeld door het verlaagd tarief tuinbouw van de energiebelasting op te rekken tot de schijf van 1 miljoen – 10 miljoen m3 aardgas."
-    },
-    {
-     "t": "h",
-     "x": "Grote bezwaren"
-    },
-    {
-     "t": "p",
-     "x": "Glastuinbouw Nederland is voorstander van groen gas, maar heeft grote bezwaren tegen deze wet. De wet sluit namelijk aan bij ETS2, het Europese handelssysteem voor CO2-emissierechten waar de glastuinbouw op dit moment niet onder valt. “Sterker nog, de Tweede Kamer wil de sector juist buiten ETS2 houden”, aldus Alexander Formsma, beleidsspecialist Energie & Klimaat bij Glastuinbouw Nederland."
-    },
-    {
-     "t": "p",
-     "x": "Lees hier verder"
-    },
-    {
-     "t": "p",
-     "x": "_Bron:_Glastuinbouw Nederland"
-    }
-   ],
-   "words": 156,
-   "origin": {
-    "name": "Glastuinbouw Nederland",
-    "url": "https://www.glastuinbouwnederland.nl/nieuws/eerste-kamer-akkoord-wet-bijmengverplichting-groen-gas-gaat-per-1-januari-2027-in/"
-   },
-   "fetched": "2026-12-15",
-   "lang": "nl",
-   "excerpt": "Gasleveranciers worden vanaf 1 januari 2027 verplicht om jaarlijks een oplopend aandeel groen gas te leveren door dit bij het normale aardgas te mengen. Dit is het gevolg van de Wet…"
-  },
-  {
    "id": "hd-3d13af746e",
    "source": "hd",
    "source_name": "HortiDaily",
@@ -4158,6 +3872,59 @@
    "fetched": "2026-12-15",
    "lang": "en",
    "excerpt": "Sakata Seed Sudamérica, the South American subsidiary of Japanese multinational Sakata, added a new seed coating film that is 100% free of microplastics to its regional product range in August 2026.…"
+  },
+  {
+   "id": "gmt-12695bd255",
+   "source": "gmt",
+   "source_name": "Goedemorgen Tomaat",
+   "url": "https://www.goedemorgentomaat.nl/nieuws/energie/wet-bijmengverplichting-groen-gas-start-1-januari",
+   "title": "Wet bijmengverplichting groen gas start 1 januari",
+   "date": "2026-12-11",
+   "author": null,
+   "tags": [
+    "grow",
+    "green"
+   ],
+   "lead": "news/img/acb5a9d104d45043.jpg",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "news/img/acb5a9d104d45043.jpg",
+     "cap": null
+    },
+    {
+     "t": "p",
+     "x": "**Gasleveranciers worden vanaf 1 januari 2027 verplicht om jaarlijks een oplopend aandeel groen gas te leveren door dit bij het normale aardgas te mengen. Dit is het gevolg van de Wet bijmengverplichting groen gas die op 8 december door de Eerste Kamer werd aangenomen. Naar verwachting zal de gasprijs hierdoor stijgen, hoewel daar voor 2027 een fiscale compensatie tegenover staat voor telers.**"
+    },
+    {
+     "t": "p",
+     "x": "De compensatie voor 2027 heeft het kabinet geregeld door het verlaagd tarief tuinbouw van de energiebelasting op te rekken tot de schijf van 1 miljoen – 10 miljoen m3 aardgas."
+    },
+    {
+     "t": "h",
+     "x": "Grote bezwaren"
+    },
+    {
+     "t": "p",
+     "x": "Glastuinbouw Nederland is voorstander van groen gas, maar heeft grote bezwaren tegen deze wet. De wet sluit namelijk aan bij ETS2, het Europese handelssysteem voor CO2-emissierechten waar de glastuinbouw op dit moment niet onder valt. “Sterker nog, de Tweede Kamer wil de sector juist buiten ETS2 houden”, aldus Alexander Formsma, beleidsspecialist Energie & Klimaat bij Glastuinbouw Nederland."
+    },
+    {
+     "t": "p",
+     "x": "Lees hier verder"
+    },
+    {
+     "t": "p",
+     "x": "_Bron:_Glastuinbouw Nederland"
+    }
+   ],
+   "words": 156,
+   "origin": {
+    "name": "Glastuinbouw Nederland",
+    "url": "https://www.glastuinbouwnederland.nl/nieuws/eerste-kamer-akkoord-wet-bijmengverplichting-groen-gas-gaat-per-1-januari-2027-in/"
+   },
+   "fetched": "2026-12-15",
+   "lang": "nl",
+   "excerpt": "Gasleveranciers worden vanaf 1 januari 2027 verplicht om jaarlijks een oplopend aandeel groen gas te leveren door dit bij het normale aardgas te mengen. Dit is het gevolg van de Wet…"
   },
   {
    "id": "gn-6aa30bb6b2",
