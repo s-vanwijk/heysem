@@ -131,3 +131,18 @@ Periode = `2026-H2`, `2027-H1`, … Rij-id = blok + genormaliseerde naam (een he
 - Opmerkingen: `sig/<uid>/c/<id>` met `on` (signaal-id), `onUid`, `text`, `by`, `byName`, `at`, en `dup:true` als het een gelijk signaal was. Alleen de schrijver en de eigenaar kunnen een opmerking verwijderen.
 - Dubbele meldingen: vóór indienen vergelijkt Claude de nieuwe melding met de laatste 150 signalen. Alleen bij inhoudelijk dezelfde gebeurtenis (niet alleen dezelfde klant) volgt een pop-up: als opmerking toevoegen, toch los indienen of annuleren.
 - Beheer: wie AxIA opent met minimaal de rol Bijdrager, meldt zich aan in `people/<uid>` (naam, laatst geopend) en verschijnt vanzelf in Beheer. Regels `{path:"people",read:"owner",write:"owner"}` en `{path:"people/{self}",read:"interact",write:"interact"}`. Lezers kunnen niets opslaan; die voeg je toe via zoeken.
+
+## Securitycheck (18 dec 2026)
+
+Getoetst met de aanpak van de skill `cloud-security` (minimale rechten, publieke blootstelling, datalekken, geheimen). AxIA gebruikt geen AWS/Azure/GCP, dus de scantool zelf is niet van toepassing.
+
+| Onderdeel | Bevinding | Status |
+|---|---|---|
+| GitHub-repo `s-vanwijk/heysem` | **Publiek**: code, `index.html` met rassen, nieuws, Power BI-werkruimtelinks en FAQ zijn voor iedereen te lezen | Advies: repo privé maken (eigenaar) |
+| Geheimen (sleutels, wachtwoorden) | Geen gevonden in code of geschiedenis | OK |
+| Databaseregels | Marktdata en Marktsignalen alleen voor Bijdragers; signalen en opmerkingen alleen door invuller of eigenaar te wijzigen; `people` alleen door eigenaar te lezen; `access` alleen door eigenaar te schrijven | OK |
+| Openbare link / niet ingelogd | Alleen Home met inlogmelding | OK |
+| Data van buiten in de pagina | Altijd als tekst ingevoegd (`esc`/`textContent`) | OK |
+| Externe bibliotheken (Excel, PowerPoint) | Vaste versie, nu met SRI-vingerafdruk | Opgelost |
+| AI | Draait op het eigen Claude-account van de gebruiker; antwoorden worden als tekst getoond | OK |
+| Marktdata binnen een periode | Elke Bijdrager kan alle rijen wijzigen (bewust: samen invullen); geen geschiedenis per veld | Aandachtspunt |

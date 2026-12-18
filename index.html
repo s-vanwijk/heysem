@@ -1773,7 +1773,9 @@ Return JSON {"answer":"..."}`,{cache:false});m.a=r?.answer||t('ai.fail')}
  catch(e){md.chat.pop();$('#mdErr').textContent=errMsg(e)}
  md.busy=false;md.chat=md.chat.slice(-12);renderMDChat();
 }
-const mdLib=(url,name)=>window[name]?Promise.resolve(window[name]):new Promise((ok,no)=>{const s=document.createElement('script');s.src=url;s.onload=()=>ok(window[name]);s.onerror=no;document.head.appendChild(s)});
+/* externe bibliotheken alleen met vaste vingerafdruk (SRI): een gewijzigd bestand wordt geweigerd */
+const MD_SRI={'https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js':'sha384-vtjasyidUo0kW94K5MXDXntzOJpQgBKXmE7e2Ga4LG0skTTLeBi97eFAXsqewJjw','https://cdn.jsdelivr.net/npm/pptxgenjs@3.12.0/dist/pptxgen.bundle.js':'sha384-Cck14aA9cifjYolcnjebXRfWGkz5ltHMBiG4px/j8GS+xQcb7OhNQWZYyWjQ+UwQ'};
+const mdLib=(url,name)=>window[name]?Promise.resolve(window[name]):new Promise((ok,no)=>{const s=document.createElement('script');s.src=url;if(MD_SRI[url]){s.integrity=MD_SRI[url];s.crossOrigin='anonymous'}s.onload=()=>ok(window[name]);s.onerror=no;document.head.appendChild(s)});
 /* tabellen voor export, volgens de vinkjes */
 function mdTablesFor(p,cmp,sel){
  const T=[],D=md.data[p]||{},C=(cmp&&md.data[cmp])||{},n=v=>typeof v==='number'?v:null,keep=r=>!sel.filled||r.slice(1).some(v=>v!=null&&v!=='');
