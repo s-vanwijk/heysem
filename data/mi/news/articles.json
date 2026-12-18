@@ -1,6 +1,1064 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "articles": [
+  {
+   "id": "gn-77b47bc69c",
+   "source": "gn",
+   "source_name": "GroentenNieuws",
+   "url": "https://www.groentennieuws.nl/article/9903650/eerste-planten-in-nieuwe-kas-tomatenteler/",
+   "title": "Eerste planten in nieuwe kas tomatenteler",
+   "date": "2026-12-17",
+   "author": null,
+   "tags": [
+    "tomato",
+    "green"
+   ],
+   "lead": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Woensdagochtend zijn de eerste planten de nieuwe kas bij Prince Valley binnengereden. Een mijlpaal voor de tomatenteler, die is gevierd met een officiële lintknipceremonie."
+    },
+    {
+     "t": "p",
+     "x": "In Vierpolders gaat The Valley op ruim 15 hectare onbelicht tomaten telen. De eerste oogst wordt in april verwacht."
+    }
+   ],
+   "words": 43,
+   "origin": null,
+   "fetched": "2026-12-18",
+   "lang": "nl",
+   "excerpt": "Woensdagochtend zijn de eerste planten de nieuwe kas bij Prince Valley binnengereden. Een mijlpaal voor de tomatenteler, die is gevierd met een officiële lintknipceremonie."
+  },
+  {
+   "id": "gn-ae2e296c81",
+   "source": "gn",
+   "source_name": "GroentenNieuws",
+   "url": "https://www.groentennieuws.nl/article/9903659/tomatenteler-voorkomt-problemen-met-tobrfv-alleen-als-alle-details-kloppen/",
+   "title": "Tomatenteler voorkomt problemen met ToBRFV alleen als alle details kloppen",
+   "date": "2026-12-17",
+   "author": "Thijmen Tiersma",
+   "tags": [
+    "tomato",
+    "grow",
+    "green",
+    "breed"
+   ],
+   "lead": "news/img/b65d8db978d835ab.jpg",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Tholen - Wat is het effect van klimaatregeling en teeltsturing op het Tomato Brown Rugose Fruit Virus (ToBRFV) in de kas? Dit najaar is hier onderzoek naar gedaan. Het was het laatste onderzoek in een groot Vlaams onderzoeksproject gericht op ToBRFV dat vier jaar duurde. Medio december is het onderzoek afgesloten met een presentatie van alle resultaten."
+    },
+    {
+     "t": "p",
+     "x": "Het onderzoek, gericht op de beheersing van ToBRFV op Belgische tomatenbedrijven, ging in september 2022 van start. Daarna zijn héél véél onderzoeken gedaan door Harvestis en Scientia Terrae. In eerste instantie lag de focus op het leren kennen van het virus, waar na de eerste officiële vondst in een Vlaamse kas in 2021 snel veel telers besmet mee raakten."
+    },
+    {
+     "t": "h",
+     "x": "Genetische variatie"
+    },
+    {
+     "t": "p",
+     "x": "Onderzoekers zochten uit hoe het virus er genetisch uitziet, en zagen dat verschillende isolaten van het virus verschillende symptomen opleverden. Met de jaren is het virus ook gaan veranderen. Zo zagen de onderzoekers de laatste jaren 'clade 7', een bepaalde variant van ToBRFV die zich kenmerkt door ernstige mozaïekverkleuring, opgekruld en vervormd blad, vaker voorkomen."
+    },
+    {
+     "t": "p",
+     "x": "Bij telers met een uitbraak van ToBRFV in hun kas kun je symptomen op het blad of op vruchten tegenkomen. De onderzoekers leerden uit veel testen en ook het opvolgen van besmettingen bij telers in de praktijk, dat verkleuring van vruchten het vaakst voorkomt. Rugosevlekken, bruine ingezonken vlekken, komen alweer minder vaak voor, ondanks dat de naam van het virus anders doet vermoeden."
+    },
+    {
+     "t": "h",
+     "x": "Virus vinden in drainwater"
+    },
+    {
+     "t": "p",
+     "x": "In het onderzoek is gekeken naar mogelijkheden om in drainwater vroegtijdig achter aanwezigheid van ToBRFV in de kas te komen. Binnen het onderzoek werd een NFG-PCR-test ontwikkeld die bijna het volledige genoom van het virus kan detecteren. Bij gebruik van de test kunnen onderzoekers zien of het virus intact is of niet meer intact. Dat kwam goed van pas toen allerhande technieken werden getest op hun werking bij het verwijderen en doden van het virus."
+    },
+    {
+     "t": "p",
+     "x": "Veel aandacht in het onderzoek ging uit naar waterdesinfectie. Hiervoor gebruiken telers verschillende systemen. Onder meer de resultaten van het gebruik van ozon en NUF, een ultrafiltratietechniek, passeerden dinsdag de revue."
+    },
+    {
+     "t": "img",
+     "src": "news/img/b65d8db978d835ab.jpg",
+     "cap": "© Thijmen Tiersma | GroentenNieuws.nl"
+    },
+    {
+     "t": "h",
+     "x": "Organische vervuiling schuilplaats voor virus"
+    },
+    {
+     "t": "p",
+     "x": "Tijdens teeltwissels hebben telers de mogelijkheid hun kassen grondig schoon te maken. De onderzoekers benadrukken de juiste volgorde van werken. Dat is: reinigen, naspoelen, desinfecteren, contacttijd en tot slot naspoelen. Een uitdaging blijkt in de praktijk het goed reinigen van teeltgoten. In organische vervuiling bleek ToBRFV zich te kunnen 'verstoppen' waardoor na gebruik van alle vier de geteste reinigingsmethoden er nog intact virus gevonden werd."
+    },
+    {
+     "t": "p",
+     "x": "Een grote groep bedrijven participeerde in het onderzoek, maar ook producten van bedrijven die niet participeerden, werden de afgelopen jaren op verzoek van telers getest. Zo werd FerSol in onderzoek meegenomen en dinsdag in Hoogstraten besproken. Bij een 2% dosering en 2 minuten contacttijd constateerden onderzoekers een goede effectiviteit. Wel zouden ze graag nog bevestiging van de leverancier ontvangen over onderzoeken naar corrosiviteit. Daar is binnen het ToBRFV-onderzoek niet naar gekeken."
+    },
+    {
+     "t": "h",
+     "x": "Mens is verspreider virus"
+    },
+    {
+     "t": "p",
+     "x": "Hoe komt virus in je kas? De mens is hier een groot gevaar, zo bleek al snel na uitbraak van het virus. Ook allerlei andere mogelijke bronnen of verspreiders van virus zijn onderzocht. In het project is gekeken naar paprika- en aubergineplanten, onkruiden én naar de rol van Macrolophus. Als primaire bron van besmetting werd geen van de planten aangewezen en hoewel onderzoekers zagen dat er virus op Macrolophus kan gaan zitten, zagen de onderzoekers de roofwants niet als overdrager van virus. Virusverspreiding in een rij met planten is duidelijk te linken aan de werkrichting van mensen."
+    },
+    {
+     "t": "h",
+     "x": "Resistente rassen en biostimulanten"
+    },
+    {
+     "t": "p",
+     "x": "Zodra er resistente rassen beschikbaar kwamen, zijn ook die rassen veelvuldig onderzocht. Onderzoekers onderscheiden vier soorten werkingsmechanismen in resistente rassen en zien dat veredelingsbedrijven in sommige gevallen meerdere werkingsmechanismen combineren. Desondanks constateren de onderzoekers dat er bij geen enkel zaadhuis sluitende garantie is dat de resistentie ook in de praktijk onder alle omstandigheden standhoudt. Daarom is en blijft hygiëne cruciaal bij de beheersing van ToBRFV."
+    },
+    {
+     "t": "p",
+     "x": "Op zoek naar een weerbare teelt kijken telers en onderzoekers ook naar biostimulanten. In onderzoek is gekeken wat het effect van het gebruik van biostimulanten is bij een niet-resistent tomatenras. Hier bleek dat verschillende biostimulanten voor vertraging van symptoomexpressie kunnen zorgen."
+    },
+    {
+     "t": "img",
+     "src": "news/img/192a7bd840c56a7e.jpg",
+     "cap": "© Thijmen Tiersma | GroentenNieuws.nl"
+    },
+    {
+     "t": "h",
+     "x": "Extreem klimaat en waterstress"
+    },
+    {
+     "t": "p",
+     "x": "Het allerlaatste onderzoek in het ruim 4 jaar durende onderzoekstraject kwam voort uit vragen van telers die wilden weten of ze met klimaatsturing een bijdrage kunnen leveren aan het beheersen van ToBRFV. In het korte onderzoek dat bij Harvestis is uitgevoerd, viel op dat er in een extreem klimaat in de kas meer symptomen op vruchten voorkwamen. Er werd geen effect van klimaat gezien op de opbouw van virus in de plant. Voor de opbouw van virus in de plant heeft het ras het grootste effect."
+    },
+    {
+     "t": "p",
+     "x": "Als telers alle puzzelstukjes goed combineren, dan kunnen ze problemen met vruchtkwaliteit beperken. In een situatie met een gevoelig ras, een extreem klimaat en waterstress zagen de onderzoekers bij 45% van de vruchten symptomen, terwijl dat bij een resistent ras in een gematigd klimaat met een goede watergift bij 8% symptomen gaf."
+    },
+    {
+     "t": "p",
+     "x": "Ook 70 uur geen watergeven om stress op te wekken, is getest. Hierbij viel op dat dit 5% meer problemen met vruchten gaf. Dat lijkt niet veel, maar kan op een groot areaal een wereld van verschil maken, aldus de onderzoekers."
+    },
+    {
+     "t": "p",
+     "x": "Voor meer informatie:"
+    },
+    {
+     "t": "p",
+     "x": "**Harvestis** [info@harvestis.eu](mailto:info@harvestis.eu?subject=Reactie%20op%20GroentenNieuws.nl%20artikel)"
+    },
+    {
+     "t": "p",
+     "x": "https://harvestis.eu/project/b2b-beheersing-van-tobrfv-op-belgische-tomatenbedrijven/"
+    }
+   ],
+   "words": 887,
+   "origin": null,
+   "fetched": "2026-12-18",
+   "lang": "nl",
+   "excerpt": "Tholen - Wat is het effect van klimaatregeling en teeltsturing op het Tomato Brown Rugose Fruit Virus (ToBRFV) in de kas? Dit najaar is hier onderzoek naar gedaan. Het was het laatste onderzoek in…"
+  },
+  {
+   "id": "gn-8d18e8278c",
+   "source": "gn",
+   "source_name": "GroentenNieuws",
+   "url": "https://www.groentennieuws.nl/article/9903425/nederland-investeert-in-tuinbouw-west-afrika/",
+   "title": "Nederland investeert in tuinbouw West-Afrika",
+   "date": "2026-12-17",
+   "author": null,
+   "tags": [
+    "tomato",
+    "grow",
+    "breed",
+    "market"
+   ],
+   "lead": "news/img/d17146b891248d32.jpg",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "De groeiende vraag naar verse groenten in de steeds verder uitbreidende kuststeden van West-Afrika biedt kansen voor telers en tuinbouwbedrijven. De toegang tot betaalbare groenterassen die zijn aangepast aan de lokale omstandigheden blijft echter een belemmering voor de ontwikkeling van de sector."
+    },
+    {
+     "t": "p",
+     "x": "HortiFuture is een nieuw vijfjarig programma dat wordt gefinancierd door de Nederlandse overheid en wordt geleid door WorldVeg. Het programma moet de inkomens van telers verhogen, hun weerbaarheid tegen klimaatverandering verbeteren, zakelijke kansen creëren, met name voor vrouwen en jongeren, en het aanbod van betaalbare groenten vergroten."
+    },
+    {
+     "t": "p",
+     "x": "Het programma wordt uitgevoerd in Benin, Ivoorkust, Ghana en Senegal, waar de tuinbouw een nationale landbouwprioriteit is."
+    },
+    {
+     "t": "img",
+     "src": "news/img/d17146b891248d32.jpg",
+     "cap": "© World Vegetable Centre"
+    },
+    {
+     "t": "p",
+     "x": "Tot de belangrijkste gewassen behoren tomaten, uien en paprika's, naast traditionele Afrikaanse groenten zoals okra, Afrikaanse aubergine, jute-kattensnor en amarant. In Senegal richt het programma zich ook op aardappelen. Telers zijn daar momenteel volledig afhankelijk van geïmporteerd pootgoed."
+    },
+    {
+     "t": "p",
+     "x": "Met demonstraties op het veld, trainingen voor telers, bedrijfsontwikkeling en een betere toegang tot groenterassen die aansluiten bij de lokale teeltomstandigheden en de marktvraag, wil HortiFuture 290.000 kleinschalige telers rechtstreeks of indirect bereiken. Onder hen zijn 141.000 vrouwen en 95.000 jongeren. Daarnaast moet het programma de bestaanszekerheid van bijna 100.000 telers verbeteren."
+    },
+    {
+     "t": "p",
+     "x": "WorldVeg werkt hiervoor samen met Advance Consulting, het International Potato Center (CIP), Naktuinbouw, Resilience BV, SeedNL, SEPIA Foundation en Wageningen University & Research (WUR). Ook nationale landbouwonderzoeksorganisaties, universiteiten en zaadbedrijven zijn bij het programma betrokken."
+    },
+    {
+     "t": "p",
+     "x": "Het programma bouwt voort op bestaande Nederlandse investeringen in de tuinbouwsector in West-Afrika. Een voorbeeld daarvan is het vijfjarige project SafeVeg in Benin, Burkina Faso en Mali, dat in juni 2026 werd afgerond. HortiFuture combineert overheidsfinanciering met investeringen uit de private sector en maakt daarbij gebruik van de Nederlandse expertise op het gebied van groenteveredeling en kwaliteitsborging."
+    },
+    {
+     "t": "p",
+     "x": "HortiFuture werd vorige week officieel gelanceerd in Cotonou, Benin."
+    },
+    {
+     "t": "img",
+     "src": "news/img/6fe378e3d477ad1f.jpg",
+     "cap": "© World Vegetable Centre"
+    },
+    {
+     "t": "p",
+     "x": "**Versterking van de West-Afrikaanse tuinbouwsector** Het programma gaat samenwerken met nationale overheden om de registratieprocedures voor groenterassen te vereenvoudigen, de kwaliteitsborging van zaden te verbeteren en de regionale handel te vergemakkelijken."
+    },
+    {
+     "t": "p",
+     "x": "Investeringen in veldproeven en diagnostiek van plantenziekten moeten helpen bij het identificeren van rassen die beter aansluiten bij de teeltomstandigheden in West-Afrika. Sommige geïmporteerde tomaten- en paprikarassen zijn bijvoorbeeld niet bestand tegen lokale stammen van de bacterie die verwelkingsziekte veroorzaakt."
+    },
+    {
+     "t": "p",
+     "x": "Daarnaast investeert het programma in het behoud van traditionele Afrikaanse groenterassen in genenbanken. Ook wordt genetisch materiaal beschikbaar gesteld aan plantenveredelaars, zodat zij voedzamere rassen kunnen ontwikkelen die beter bestand zijn tegen klimaatverandering. Dit werk draagt bij aan Vegetables4Life, een wereldwijd initiatief dat in 2025 werd gelanceerd door WorldVeg en de Crop Trust."
+    },
+    {
+     "t": "p",
+     "x": "Door lokale tuinbouwbedrijven te versterken, de toegang tot aangepaste rassen te verbeteren en de gewasdiversiteit te ondersteunen, wil HortiFuture inspelen op de groeiende vraag naar groenten en de economische kansen in heel West-Afrika vergroten."
+    },
+    {
+     "t": "p",
+     "x": "Voor meer informatie:"
+    },
+    {
+     "t": "h",
+     "x": "World Vegetable Center"
+    },
+    {
+     "t": "p",
+     "x": "Tel.: +229 6418 1313"
+    },
+    {
+     "t": "p",
+     "x": "www.worldveg.org"
+    }
+   ],
+   "words": 466,
+   "origin": null,
+   "fetched": "2026-12-18",
+   "lang": "nl",
+   "excerpt": "De groeiende vraag naar verse groenten in de steeds verder uitbreidende kuststeden van West-Afrika biedt kansen voor telers en tuinbouwbedrijven. De toegang tot betaalbare groenterassen die zijn…"
+  },
+  {
+   "id": "gn-beade1e26e",
+   "source": "gn",
+   "source_name": "GroentenNieuws",
+   "url": "https://www.groentennieuws.nl/article/9903019/mexicaanse-tomatenexport-gaat-gebukt-amerikaanse-invoerheffing/",
+   "title": "Mexicaanse tomatenexport gaat gebukt Amerikaanse invoerheffing",
+   "date": "2026-12-17",
+   "author": null,
+   "tags": [
+    "tomato",
+    "grow",
+    "market"
+   ],
+   "lead": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Mexicaanse tomatentelers en -exporteurs passen zich aan aan minimale exportprijzen, antidumpingheffingen en grenscontrolevereisten. Dit volgt op de terugtrekking van de VS uit de Suspension Agreement van 2019."
+    },
+    {
+     "t": "p",
+     "x": "De bedrijfsspecifieke antidumpingheffingen variëren van 2,81% tot 273,43%. De meeste Mexicaanse telers betalen een tarief van 17,09%. Het Mexicaanse ministerie van Economische Zaken en het ministerie van Landbouw en Plattelandsontwikkeling hebben minimale exportprijzen ingevoerd om de exportprijzen te reguleren."
+    },
+    {
+     "t": "p",
+     "x": "Als reactie op de heffingen hebben Mexicaanse telers hun teeltareaal en exportvolumes teruggebracht. Het aandeel van Mexico in het Amerikaanse tomatenverbruik daalde van 65,1% naar 61,5%. Toch is Mexico nog steeds goed voor 88,3% van de Amerikaanse tomatenimport."
+    },
+    {
+     "t": "p",
+     "x": "Bij de gezamenlijke herziening van de USMCA in 2026 bleef de tariefvrije toegang voor Mexicaanse land- en tuinbouwproducten die aan de regels voldoen gehandhaafd. Tot 2036 vinden er jaarlijkse evaluaties plaats. Amerikaanse brancheorganisaties blijven pleiten voor seizoensgebonden handelsmaatregelen, voedselveiligheidscontroles en verificatie van arbeidsomstandigheden."
+    },
+    {
+     "t": "p",
+     "x": "De Mexicaanse autoriteiten hebben het digitale traceerbaarheidsplatform Velagro geïntroduceerd. Daarmee worden exportzendingen geregistreerd, arbeidsnormen gecontroleerd en naleving van de regels gedocumenteerd."
+    },
+    {
+     "t": "p",
+     "x": "Exporteurs moeten ook voldoen aan logistieke eisen voor internationaal transport. Denk aan gekoeld vervoer, continue temperatuurbewaking, fytosanitaire inspecties en douanedocumentatie. Deze eisen gelden voor kastelers, pakstations en logistieke dienstverleners die de Amerikaanse markt beleveren."
+    }
+   ],
+   "words": 202,
+   "origin": null,
+   "fetched": "2026-12-18",
+   "lang": "nl",
+   "excerpt": "Mexicaanse tomatentelers en -exporteurs passen zich aan aan minimale exportprijzen, antidumpingheffingen en grenscontrolevereisten. Dit volgt op de terugtrekking van de VS uit de Suspension Agreement…"
+  },
+  {
+   "id": "gn-727cfd323d",
+   "source": "gn",
+   "source_name": "GroentenNieuws",
+   "url": "https://www.groentennieuws.nl/article/9903444/zuid-koreaanse-cherrytomaat-wordt-duurder-door-tobrfv/",
+   "title": "Zuid-Koreaanse cherrytomaat wordt duurder door ToBRFV",
+   "date": "2026-12-17",
+   "author": null,
+   "tags": [
+    "tomato",
+    "market"
+   ],
+   "lead": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "De tomatenprijzen in Zuid-Korea zijn sinds begin 2026 met minstens 30% gedaald ten opzichte van een jaar eerder, door een groter aanbod. Toch baart de verspreiding van het tomatenvirus ToBRFV (Tomato Brown Rugose Fruit Virus) zorgen over de toekomstige beschikbaarheid en prijzen."
+    },
+    {
+     "t": "p",
+     "x": "Volgens het Koreaanse informatiesysteem voor de distributie van landbouwproducten (KAMIS) bedroeg de tomatenprijs in de supermarkt op 14 december 4.211 won (ongeveer €2,91) per kilogram. Dat is 32,24% minder dan een jaar eerder. Meer zonneschijn in de regio's Honam en Gangwon zorgde voor een betere vruchtzetting, waardoor de aanvoer op de markt met 34,8% steeg ten opzichte van een jaar eerder."
+    },
+    {
+     "t": "p",
+     "x": "ToBRFV werd voor het eerst vastgesteld in Gimje, in de provincie Noord-Jeolla, op 22 oktober. Tegen 30 november waren er al 638 gevallen gemeld op 450 teeltbedrijven in zeven steden en provincies."
+    },
+    {
+     "t": "p",
+     "x": "Het Koreaanse Instituut voor Plattelandseconomie verwacht dat het oogstareaal en de verzonden hoeveelheden cherrytomaten in december met respectievelijk 6,4% en 7,6% zullen dalen ten opzichte van een jaar eerder. Dit komt door de vernietiging van gewassen in de getroffen teeltgebieden. In januari kan het oogstareaal zelfs met 8,3% krimpen."
+    },
+    {
+     "t": "p",
+     "x": "De groothandelsprijs voor cherrytomaten in december wordt geraamd op 19.000 won (ongeveer €13,15) per 3 kilogram, een stijging van 8,57% ten opzichte van een jaar eerder."
+    },
+    {
+     "t": "p",
+     "x": "Bedrijven in de horeca houden de ontwikkelingen op de markt nauwlettend in de gaten. Een kleiner aanbod en hogere prijzen kunnen namelijk gevolgen hebben voor de inkoop van ingrediënten en de bedrijfskosten."
+    }
+   ],
+   "words": 242,
+   "origin": null,
+   "fetched": "2026-12-18",
+   "lang": "nl",
+   "excerpt": "De tomatenprijzen in Zuid-Korea zijn sinds begin 2026 met minstens 30% gedaald ten opzichte van een jaar eerder, door een groter aanbod. Toch baart de verspreiding van het tomatenvirus ToBRFV (Tomato…"
+  },
+  {
+   "id": "gn-c0dbee5184",
+   "source": "gn",
+   "source_name": "GroentenNieuws",
+   "url": "https://www.groentennieuws.nl/article/9902996/griekse-tomatenteler-kiest-voor-kwaliteit-boven-volume/",
+   "title": "Griekse tomatenteler kiest voor kwaliteit boven volume",
+   "date": "2026-12-17",
+   "author": "Fotis Karampetsos",
+   "tags": [
+    "tomato",
+    "comp",
+    "grow",
+    "green"
+   ],
+   "lead": "news/img/90f31f226683d9e3.jpg",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Productieleider zijn bij een Grieks tuinbouwbedrijf dat tomaten teelt is geen gemakkelijke job. Andreas Lypas, directeur van Fertile Land, is een ervaren agronoom met veel kennis van kasgewassen en de AGF-sector. Hij heeft aan meerdere kasprojecten in verschillende landen meegewerkt en weet goed welke uitdagingen er komen kijken bij zo'n bedrijf in Griekenland."
+    },
+    {
+     "t": "p",
+     "x": "\"De teelt van tomaten in Griekenland brengt grote commerciële uitdagingen met zich mee. Je hebt doorzettingsvermogen nodig om je staande te houden in een relatief kleine markt. Het vraagt om heel precieze beslissingen, een goed oog voor kosten, een constant hoge productkwaliteit en vaste afzetkanalen. Het voorbeeld van de kassen van Kartsa in Oinofyta, ongeveer een uur van Athene, laat duidelijk zien dat hightech productie alleen niet genoeg is voor commercieel succes. Telers moeten hun productieplannen ook afstemmen op wat de markt werkelijk kan opnemen\", zegt hij."
+    },
+    {
+     "t": "img",
+     "src": "news/img/90f31f226683d9e3.jpg",
+     "cap": "© Fotis Karampetsos | GroentenNieuws.nl"
+    },
+    {
+     "t": "p",
+     "x": "_Andreas Lypas, directeur van Fertile Land en productieleider bij Kartsa_"
+    },
+    {
+     "t": "p",
+     "x": "In de kassen in Oinofyta groeien Patzcuaro-tomatenplanten, een ras van het Nederlandse veredelingsbedrijf Rijk Zwaan. Het teeltseizoen duurt 11 maanden, van eind februari tot eind januari. Andreas Lypas legt uit: \"Dit jaar hebben we in de eerste week van december al 48,5 kg per vierkante meter gehaald. Vorig jaar was dat nog 38,5 kg. Het einddoel ligt op 50 tot 52 kg per vierkante meter. De oogst piekt tussen mei en augustus, maar dankzij de gecontroleerde omstandigheden in de kas blijven de planten ook in de winter goed produceren.\""
+    },
+    {
+     "t": "img",
+     "src": "news/img/9185e556b071315c.jpg",
+     "cap": "© Fotis Karampetsos | GroentenNieuws.nl"
+    },
+    {
+     "t": "p",
+     "x": "_Terwijl het op 7 december buiten in Oinofyta 6°C was, bleef het in de kas 25°C. Daardoor staan de tomatenplanten er nog goed bij, ook al zitten ze al ver in het seizoen._"
+    },
+    {
+     "t": "p",
+     "x": "\"Aanvankelijk wilden we de productie uitbreiden, maar uiteindelijk hebben we het omgekeerde gedaan: we zijn teruggeschaald van 6 naar 2 hectare\", zegt Lypas. Hij is op dat moment bezig met een speciaal meetinstrument om het vochtgehalte in de teeltsubstraten te controleren en bij te sturen waar nodig. Hij brengt al urenlang door in de kassen en kan er tot 18 uur per dag doorbrengen om de kwaliteit zo hoog mogelijk te houden. \"Minder produceren is een bewuste marktstrategie, maar dat betekent niet dat we inleveren op kwaliteit\", benadrukt hij."
+    },
+    {
+     "t": "img",
+     "src": "news/img/6b4a6f1a8ed05922.jpg",
+     "cap": "© Fotis Karampetsos | GroentenNieuws.nl"
+    },
+    {
+     "t": "p",
+     "x": "\"We hebben het teeltareaal verkleind, niet omdat we de productie of kwaliteit niet onder controle hadden, maar omdat we een tomaat willen leveren waarvan de kwaliteit en de productiekosten door de markt worden erkend. De prijzen die door concurrentie op de markt ontstaan, laten gewoon niet toe dat je grote volumes produceert. We willen niet de druk voelen van te grote volumes, en we willen al helemaal niet dat die druk ten koste gaat van de kwaliteit van ons werk\", aldus Lypas."
+    },
+    {
+     "t": "img",
+     "src": "news/img/d710516fc3d597e6.jpg",
+     "cap": "© Fotis Karampetsos | GroentenNieuws.nl"
+    },
+    {
+     "t": "p",
+     "x": "De productie gaat vooral naar de Griekse markt, voornamelijk via grote supermarktketens. Volgens Lypas maken de productiekosten van tomaten op water het moeilijk om te concurreren op exportmarkten. Toch vindt hij een overstap naar vaste teeltcontracten onvermijdelijk: \"De toekomst van de Griekse tomatenteelt ligt in meer gestructureerde commerciële samenwerkingen. We willen een overeenkomst sluiten met een grote supermarktketen waarbij volumes, kwaliteit en prijzen van tevoren worden vastgelegd, met wederzijdse verplichtingen voor zowel de levering als de afname. We vinden dat er boetes moeten gelden voor beide partijen, zodat de afgesproken volumes ook echt worden nagekomen. Ofwel steunen supermarkten de Griekse telers, ofwel zullen ze moeten inzien dat de Griekse productie verdwijnt als ze blijven werken zoals ze nu doen.\""
+    },
+    {
+     "t": "img",
+     "src": "news/img/6a6f385a9d0c3aff.jpg",
+     "cap": "© Fotis Karampetsos | GroentenNieuws.nl"
+    },
+    {
+     "t": "p",
+     "x": "De tomaten worden verkocht onder het merk Aphrodite, met als doel ze te positioneren als een premiumproduct. Het eigen pakstation speelt een belangrijke rol in de bedrijfsvoering en verwerkt in de zomer grote hoeveelheden. \"Op het hoogtepunt van de productie verlieten wekelijks 375 tot 390 pallets het pakstation. Maar zelfs in de eerste koude week van december verwerkte het pakstation nog 60 tot 65 pallets per week, dankzij de technologische ondersteuning van de teelt\", zegt de productieleider."
+    },
+    {
+     "t": "img",
+     "src": "news/img/0dfc15e08c4bc6d8.jpg",
+     "cap": "© Fotis Karampetsos | GroentenNieuws.nl"
+    },
+    {
+     "t": "p",
+     "x": "_De tomaten van Kartsa worden verkocht onder het merk Aphrodite._"
+    },
+    {
+     "t": "p",
+     "x": "Ondanks de commerciële uitdagingen legt Andreas de lat voor kwaliteit niet lager. Integendeel, hij werkt er voortdurend aan om die nog verder te verhogen. Zo heeft hij camera's in de kassen geïnstalleerd om insectenpopulaties te volgen en te beoordelen hoe nuttige insecten zich vestigen en in balans blijven. Dit is een pilotproject dat in Griekenland wordt uitgevoerd in samenwerking met Nederlandse partners, met als doel de nieuwste technologieën voor gewasbescherming in te voeren. Daarnaast hecht hij veel waarde aan de dagelijkse controles ter plaatse, die hij samen met zijn team van ervaren agronomisten uitvoert. In de zomer worden ook drones ingezet om de planten en de bespuitingen te monitoren."
+    },
+    {
+     "t": "img",
+     "src": "news/img/c8aab1a02f154cfa.jpg",
+     "cap": "© Fotis Karampetsos | GroentenNieuws.nl"
+    },
+    {
+     "t": "p",
+     "x": "_Lypas heeft camera's geïnstalleerd om insectenpopulaties te volgen en te beoordelen hoe nuttige insecten zich vestigen en in balans blijven_"
+    },
+    {
+     "t": "p",
+     "x": "\"Zowel vanuit onze visie als vanwege onze keuze voor hydroponics, nemen we geen genoegen met minder dan een premiumproduct. Dat is eigenlijk een basisvoorwaarde voor ons succes. Daarnaast moet je goed kunnen inschatten wat de markt kan opnemen, je eigen aanbod daarop afstemmen en je commerciële afspraken op die basis vastleggen\", besluit Lypas."
+    },
+    {
+     "t": "img",
+     "src": "news/img/4ad06673cf7c6ef6.jpg",
+     "cap": "© Fotis Karampetsos | GroentenNieuws.nl"
+    },
+    {
+     "t": "p",
+     "x": "Voor meer informatie:"
+    },
+    {
+     "t": "p",
+     "x": "Andreas Lypas"
+    },
+    {
+     "t": "p",
+     "x": "**Fertile Land Ltd** Tel.: +30 698 070 1506"
+    },
+    {
+     "t": "p",
+     "x": "[lypas@icloud.gr](mailto:lypas@icloud.gr?subject=Response%20to%20FreshPlaza.com%20article)"
+    }
+   ],
+   "words": 845,
+   "origin": null,
+   "fetched": "2026-12-18",
+   "lang": "nl",
+   "excerpt": "Productieleider zijn bij een Grieks tuinbouwbedrijf dat tomaten teelt is geen gemakkelijke job. Andreas Lypas, directeur van Fertile Land, is een ervaren agronoom met veel kennis van kasgewassen en…"
+  },
+  {
+   "id": "gn-493e00b60c",
+   "source": "gn",
+   "source_name": "GroentenNieuws",
+   "url": "https://www.groentennieuws.nl/article/9903014/verstoring-gaslevering-iran-treft-telers/",
+   "title": "Verstoring gaslevering Iran treft telers",
+   "date": "2026-12-17",
+   "author": null,
+   "tags": [
+    "tomato",
+    "grow",
+    "green",
+    "market"
+   ],
+   "lead": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Onderbrekingen in de gaslevering en verminderde gasdruk hebben gevolgen voor de tuinbouw in Iran. In de provincies Isfahan en Teheran, en ook elders in het land, melden telers verlies van tomatenoogsten."
+    },
+    {
+     "t": "p",
+     "x": "Volgens lokale berichten zijn de verwarmingssystemen in kassen uitgevallen door verstoringen in de gaslevering. Daardoor daalden de temperaturen in de kassen, met vorstschade aan tomatengewassen en mislukte oogsten tot gevolg."
+    },
+    {
+     "t": "p",
+     "x": "De groothandelsprijzen voor tomaten in Teheran schommelen tussen de 130.000 en 250.000 tomans (€0,42 en €0,81). Tomaten uit kassen brengen hogere prijzen op. Een exportverbod op tomaten uit de volle grond heeft de binnenlandse prijzen niet gestabiliseerd, omdat het aanbod krap blijft."
+    },
+    {
+     "t": "p",
+     "x": "In de winter geeft de overheid voorrang aan gaslevering voor huishoudens. Dit leidt tot verminderde druk of onderbrekingen voor kassen en industriële bedrijven."
+    },
+    {
+     "t": "p",
+     "x": "In verschillende tuinbouwregio's heeft de infrastructuur voor gasdistributie de uitbreiding van het kasareaal niet bijgehouden. Aanpassingen aan de gastarieven voor kassen en mogelijke gasafsluitingen voor bedrijven met verwarmingssystemen die niet aan de technische normen voldoen, verhogen de bedrijfskosten voor telers."
+    },
+    {
+     "t": "p",
+     "x": "De combinatie van een onbetrouwbare energielevering, stijgende teeltkosten en mislukte oogsten treft de tuinbouwbedrijven hard. Het aanbod van groenten neemt af en de prijzen voor consumenten stijgen."
+    }
+   ],
+   "words": 193,
+   "origin": null,
+   "fetched": "2026-12-18",
+   "lang": "nl",
+   "excerpt": "Onderbrekingen in de gaslevering en verminderde gasdruk hebben gevolgen voor de tuinbouw in Iran. In de provincies Isfahan en Teheran, en ook elders in het land, melden telers verlies van…"
+  },
+  {
+   "id": "gmt-514a820b2c",
+   "source": "gmt",
+   "source_name": "Goedemorgen Tomaat",
+   "url": "https://www.goedemorgentomaat.nl/nieuws/opinie/wat-deden-we-vorig-jaar-tegen-trips",
+   "title": "Wat deden we vorig jaar tegen trips?",
+   "date": "2026-12-17",
+   "author": null,
+   "tags": [
+    "grow",
+    "green"
+   ],
+   "lead": "news/img/4d0e2fece6b09ca7.jpg",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "news/img/4d0e2fece6b09ca7.jpg",
+     "cap": null
+    },
+    {
+     "t": "p",
+     "x": "**Vorig jaar liep de tripsdruk op en besloot je nog even af te wachten. Waarom ook alweer? De tellingen vind je terug in je scoutverslag. Je afweging moet je uit je geheugen halen. De digitale registratieplicht biedt een kans om juist die keuze volgend seizoen beter te kunnen maken, zegt Thomas Kern, Manager Business Development & Strategy bij Royal Brinkman, in een column.**"
+    },
+    {
+     "t": "p",
+     "x": "Er is weinig zo leerzaam als een goed teeltoverleg. Zes telers rond de tafel, zes kladblokken. De een kreeg zijn trips onder controle, de ander probeerde ongeveer hetzelfde en zag de plaag juist oplopen. De adviseur vraagt door, iedereen schrijft mee. Twee uur later vertrekt een schat aan kennis. In zes verschillende auto's. Bij het volgende overleg komt de vraag hoe ze dat vorig jaar ook alweer deden. Dan begint de speurtocht. Een behandeling staat in de spuitregistratie, de tellingen in een scoutverslag, de inzet van natuurlijke vijanden in de bestelapp. Waarom een teler besloot niet te spuiten, dénkt iemand in het bedrijf nog ongeveer te weten. Iemand herinnert zich nog een warme week, een ander de levering die later kwam. Allemaal bruikbare details, zolang je nog weet bij welke teelt ze hoorden."
+    },
+    {
+     "t": "h",
+     "x": "De inspecteur tevreden, de kladblokken blijven"
+    },
+    {
+     "t": "p",
+     "x": "Vanaf 1 januari 2027 moet je als teler het gebruik van gewasbeschermingsmiddelen digitaal registreren. Zelfs een Word-document kan daarvoor volstaan, zolang een computer de gegevens kan lezen. De inspecteur tevreden, de kladblokken blijven. Dat snap ik wel. Na een lange teeltdag zit niemand op nog meer overtypwerk te wachten. Er zullen vermoedelijk weinig champagneflessen voor worden opengetrokken. En toch komt die verplichting op een interessant moment. We zoeken in de glastuinbouw naar manieren om met steeds gerichtere ingrepen een gewas gezond te houden. De ervaring van telers en adviseurs groeit met elk seizoen. Alleen blijkt die ervaring lastiger terug te halen dan de grafiek van de etmaaltemperatuur."
+    },
+    {
+     "t": "h",
+     "x": "Het geheugen van de kas is goud waard"
+    },
+    {
+     "t": "p",
+     "x": "De wet kan zelfs vragen naar het groeistadium van het gewas. Hoeveel trips er in de bloemen zaten en of de bespuiting werkte, hoeft er niet bij. De klimaatcomputer legt elke tiende graad vast. Een telling of afweging moet iemand bewust vastleggen. Waarom hij besloot in te grijpen, zit soms alleen in het hoofd van de meest ervaren teler aan tafel. Die herkent wanneer de plaagdruk oploopt, weet waarom hij nog even wachtte en wanneer ingrijpen verstandig was. Zijn geheugen is goud waard. Binnenkort is hij met pensioen. Die kennis hoort ook thuis in de geschiedenis van de teelt. Neem twee telers die in dezelfde week een vergelijkbare behandeling uitvoerden. Bij de een daalde de tripsdruk, bij de ander liep die op. Was het wel dezelfde trips? Welke natuurlijke vijanden zaten er al? De bestelapp vertelt wat er besteld is. Of de Orius ook in de kas is teruggevonden, moet uit scouting blijken. Zonder zulke waarnemingen en de eerdere afwegingen lijkt het alsof beide telers hetzelfde deden. Dat is een magere basis voor de volgende beslissing. Veel gegevens zijn er al, verspreid over spuitregistraties, scoutprogramma's en bestelapps. Aan adviseurs en leveranciers de taak om die informatie bruikbaar bij elkaar te brengen, zonder extra invoerwerk. Een Excelbestand met twaalf nieuwe kolommen is nergens voor nodig. Een teler moet straks kunnen terugzien welke keuzes hij maakte en wat er daarna in het gewas gebeurde."
+    },
+    {
+     "t": "h",
+     "x": "Waarom we ingrepen en wat er daarna gebeurde"
+    },
+    {
+     "t": "p",
+     "x": "Nu we toch digitaal moeten registreren, kunnen we bij een toepassing meteen twee dingen meenemen: waarom kozen we hiervoor en wat zagen we daarna gebeuren? Dat laatste vraagt natuurlijk om een waarneming op het juiste moment. Een dalende tripsdruk bewijst op zichzelf nog niet dat een middel de oorzaak was. Biologie, klimaat en timing spelen mee. Juist daarom wil je die gegevens bij elkaar hebben. Voor de inspecteur is de registratie een terugblik op het gebruik. Voor de teler kan ze een beginpunt zijn voor analyse. Wanneer begon de druk op te lopen? Wat gebeurde er na het uitzetten van natuurlijke vijanden? Onder welke omstandigheden kon een bespuiting achterwege blijven? Door verschillende momenten uit zijn eigen teelt naast elkaar te leggen, kan een teler patronen herkennen en eerdere keuzes opnieuw beoordelen. Stel dat de zes telers over een jaar weer bij elkaar zitten. De adviseur hoeft hun ervaring niet te vervangen door een grafiek. Hij kan gerichter doorvragen, omdat zichtbaar is wat er feitelijk gebeurde. Misschien begrijpen de twee telers beter waarom hun aanpak zo verschillend uitpakte. Een volgend seizoen kunnen ze hun vermoeden aan nieuwe waarnemingen toetsen. Volgend jaar rijden er weer zes auto's van het erf. Bij de volgende teelt komen ongetwijfeld nieuwe vragen. Het zou mooi zijn als iedere teler dan uit zijn eigen gegevens kan leren waarom iets werkte en welke keuzes hij de volgende keer anders maakt."
+    }
+   ],
+   "words": 789,
+   "origin": null,
+   "fetched": "2026-12-18",
+   "lang": "nl",
+   "excerpt": "Vorig jaar liep de tripsdruk op en besloot je nog even af te wachten. Waarom ook alweer? De tellingen vind je terug in je scoutverslag. Je afweging moet je uit je geheugen halen. De digitale…"
+  },
+  {
+   "id": "gmt-ea6cf0119f",
+   "source": "gmt",
+   "source_name": "Goedemorgen Tomaat",
+   "url": "https://www.goedemorgentomaat.nl/nieuws/water/kennisuitwisseling-met-spanje-over-water",
+   "title": "Kennisuitwisseling met Spanje over water",
+   "date": "2026-12-17",
+   "author": null,
+   "tags": [
+    "green"
+   ],
+   "lead": "news/img/4705614f8712a490.jpg",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "news/img/4705614f8712a490.jpg",
+     "cap": null
+    },
+    {
+     "t": "p",
+     "x": "**Hoe kunnen we gebruikt en gezuiverd water zoals effluent beter benutten als alternatieve waterbron? Nederlandse en Spaanse waterspecialisten kwamen in Spanje bijeen om hierover kennis en ervaringen uit te wisselen. Glastuinbouw Nederland nam namens de primaire agrarische sector deel aan deze bijeenkomst. De uitwisseling vormde de basis voor een gezamenlijke inbreng tijdens de VN-waterconferentie van 8 tot en met 10 december.**"
+    },
+    {
+     "t": "p",
+     "x": "Spanje heeft al ruime ervaring met het hergebruik van gezuiverd rioolwater (effluent). Met ondersteuning van de overheid wordt daar inmiddels 15% van het effluent gebruikt in de landbouw. Voor Nederland biedt deze aanpak waardevolle inzichten in de mogelijkheden om waterhergebruik verder te ontwikkelen. Andersom is Spanje geïnteresseerd in Nederlandse kennis over het voorkomen van wateroverlast. Beide landen kunnen zo van elkaars ervaringen leren."
+    },
+    {
+     "t": "h",
+     "x": "Belangrijk voor de glastuinbouw"
+    },
+    {
+     "t": "p",
+     "x": "Voor glastuinbouwondernemers is voldoende water van goede kwaliteit essentieel. Het veilig hergebruiken van gezuiverd water kan een aanvullende bron van gietwater bieden, vooral tijdens droge perioden. Nederland en Spanje willen waterhergebruik daarom internationaal nadrukkelijker onder de aandacht brengen. Dit kan bijdragen aan meer draagvlak voor waterhergebruik en een gelijker speelveld binnen de Europese Unie."
+    },
+    {
+     "t": "p",
+     "x": "_Bron:_Glastuinbouwwaterproof.nl"
+    }
+   ],
+   "words": 183,
+   "origin": {
+    "name": "Glastuinbouwwaterproof.nl",
+    "url": "https://www.glastuinbouwwaterproof.nl/nieuws/nederland-en-spanje-wisselen-kennis-uit-over-waterhergebruik/"
+   },
+   "fetched": "2026-12-18",
+   "lang": "nl",
+   "excerpt": "Hoe kunnen we gebruikt en gezuiverd water zoals effluent beter benutten als alternatieve waterbron? Nederlandse en Spaanse waterspecialisten kwamen in Spanje bijeen om hierover kennis en ervaringen…"
+  },
+  {
+   "id": "agf-1c5561353d",
+   "source": "agf",
+   "source_name": "AGF.nl",
+   "url": "https://www.agf.nl/article/9903405/tomaten-als-tussendoortje-de-kans-die-de-sector-laat-liggen/",
+   "title": "Tomaten als tussendoortje: de kans die de sector laat liggen",
+   "date": "2026-12-17",
+   "author": null,
+   "tags": [
+    "tomato",
+    "green",
+    "breed",
+    "market"
+   ],
+   "lead": "news/img/53f2de7e26b08810.jpg",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "\"Negen op de tien huishoudens kopen tomaten, en de meeste kopers eten ze twee of drie keer per week\", zegt Loes van der Velden, sales- en marketingdirecteur bij Den Berk Délice, een tomatenbedrijf uit Hoogstraten. \"Groei betekent meer dagen per week, niet meer kopers.\""
+    },
+    {
+     "t": "img",
+     "src": "news/img/53f2de7e26b08810.jpg",
+     "cap": "© Den Berk Delice"
+    },
+    {
+     "t": "h",
+     "x": "37% van de vaste kopers vindt cherrytomaten lekker"
+    },
+    {
+     "t": "p",
+     "x": "Bijna negen op de tien consumenten kennen cherrytomaten, maar meer dan drie op de tien eten ze bijna nooit als tussendoortje. \"Een cherrytomaat heeft geen saus, salade of dressing om zich achter te verschuilen. Het product is de ervaring zelf\", zegt Loes. Uit haar cijfers blijkt dat slechts 22% van de mensen die snacktomaten kennen, vindt ze ook lekker. Onder vaste kopers ligt dat op 37%. \"Snacktomaten moeten steeds meer op prijs concurreren, maar dat gaat vaak ten koste van de smaak. Dat is een gevaarlijke spiraal, want dit is nu juist een categorie die sterk groeit.\""
+    },
+    {
+     "t": "p",
+     "x": "In het marktonderzoek dat Den Berk Délice momenteel uitvoert, vergeleken proefpersonen die een zoete trostomaat van het eigen merk Miss Perfect Délice proefden het tomaatje met snoep. Ze wilden het mee naar huis nemen en delen. \"Dat is een reactie op genot, niet op een gezondheidsbelofte.\" Is het argument dat iets gezond is dan zwakker dan het argument dat iets lekker is? Op dit moment is dat inderdaad het geval. Consumenten weten al lang dat tomaten gezond zijn, maar dat overtuigt hen niet om er meer van te eten.\""
+    },
+    {
+     "t": "p",
+     "x": "Een eerder onderzoek dat het bedrijf samen met de KU Leuven uitvoerde, toonde aan dat gezondheidsclaims de aankopen eerder deden dalen. \"Gezondheid is een grote meerwaarde, maar geen reden op zich. Het werkt als een extra pluspunt bij een product dat al overtuigt door smaak en beleving.\""
+    },
+    {
+     "t": "img",
+     "src": "news/img/3e0a13142d98a36f.jpg",
+     "cap": "© Visivasnc | Dreamstime"
+    },
+    {
+     "t": "h",
+     "x": "Bijzondere tomaten zijn bij de meeste consumenten nog onbekend"
+    },
+    {
+     "t": "p",
+     "x": "Slechts een derde van de kopers zegt echt verschil te merken tussen de verschillende soorten tomaten. Zeven op de tien consumenten beschouwen het kopen van tomaten als een routineaankoop. \"Die onverschilligheid verdwijnt zodra een tomatensoort een naam heeft\", legt Loes uit. Twee op de drie mensen die de Kumato kennen, kopen hem ook. Toch kent maar 36% hem. \"De verschillen in marktpenetratie tussen tomatensoorten zijn dus verschillen in bekendheid, niet in aantrekkingskracht. Niemand die weet wat een Kumato is, hoeft nog overtuigd te worden.\""
+    },
+    {
+     "t": "p",
+     "x": "Tomaten worden bijna uitsluitend los of onder huismerk verkocht. In het onderzoek geven kopers aan dat tomaten met een merknaam beter scoren op smaak, variatie, specialiteiten en constante kwaliteit. Huismerken winnen het op herkomst en lokale inkoop. \"Een merk is er niet om te concurreren met het huismerk\", zegt Van der Velden. \"Het speelt een andere rol ernaast. Het huismerk vult de dagelijkse boodschappentas, terwijl een merk variatie biedt, een verhaal vertelt en een reden geeft om voor iets beters te kiezen. We halen daar nog lang niet het maximale uit, en dat is de meest voor de hand liggende gemiste kans in deze categorie.\""
+    },
+    {
+     "t": "img",
+     "src": "news/img/775c921359af3541.jpg",
+     "cap": "© Mauricio Garcia | AGF.nl"
+    },
+    {
+     "t": "p",
+     "x": "_Loes van der Velden tijdens het Tomato Congress in Granada_"
+    },
+    {
+     "t": "h",
+     "x": "Cherrytomaten concurreren met hartige snacks"
+    },
+    {
+     "t": "p",
+     "x": "Eten onderweg is het minst voorkomende moment in het onderzoek. De helft van de kopers doet dat nooit met tomaten. \"Het begint bij het product, want zonder een goed product werkt niets. Een ras dat geselecteerd is op zoetheid en dat je in zijn geheel kunt eten, zonder wassen of snijden\", zegt Loes. \"De verpakking moet kopers ook vertellen wanneer ze het product kunnen eten, zoals andere categorieën dat doen: in de lunchbox, op kantoor, in de auto. Nu vertelt onze verpakking wat het product is, niet wanneer je het gebruikt. En de verpakking is het enige communicatiemiddel dat we op dat moment hebben.\""
+    },
+    {
+     "t": "p",
+     "x": "Negen op de tien kopers beslissen wat ze gaan kopen voordat ze de winkel binnenstappen. \"Je zult nooit een impulsaankoop realiseren in het AGF-pad. Tomaten moeten staan waar de beslissing echt wordt genomen, en naast de producten waarmee ze echt concurreren: hartige snacks en rauwkost.\" De plekken die ze bedoelt zijn de kassa, de afhaalhoek, de lunchsectie en gemakswinkels. \"Een koper bij de supermarktkas vergelijkt tomaten met een zak chips, niet met een kilo tomaten. Dat betekent een lage prijs per portie voor een kleine hoeveelheid, en in ruil daarvoor een hogere prijs per kilo accepteren.\""
+    },
+    {
+     "t": "p",
+     "x": "Aan zowel telers als retailers vraagt ze hetzelfde: \"Laten we beginnen bij de consument, niet bij de teelt. Als de hele keten denkt vanuit de eindgebruiker, maken we betere producten en concepten. En die slagen om de juiste reden: mensen vinden ze lekker. Dat vertaalt zich in verkoopvolume, voor zowel de teler als de retailer.\""
+    },
+    {
+     "t": "p",
+     "x": "\"De positionering zou dus eerst genieten zijn, en gezondheid als rechtvaardiging. Mensen geloven al dat tomaten gezond zijn. Maar ze geloven nog niet dat een tomaat een verwennerij kan zijn. En ik kan beloven dat onze tomaten de perfecte verwennerij zijn.\""
+    },
+    {
+     "t": "p",
+     "x": "**Den Berk Délice** Tel: +32 (0) 32 89 50 38 (België) [info@denberkdelice.be](mailto:info@denberkdelice.be?subject=Respuesta%20a%20HortiDaily.es%20art%C3%ADculo)"
+    },
+    {
+     "t": "p",
+     "x": "www.denberk-delice.be"
+    }
+   ],
+   "words": 807,
+   "origin": null,
+   "fetched": "2026-12-18",
+   "lang": "nl",
+   "excerpt": "\"Negen op de tien huishoudens kopen tomaten, en de meeste kopers eten ze twee of drie keer per week\", zegt Loes van der Velden, sales- en marketingdirecteur bij Den Berk Délice, een tomatenbedrijf…"
+  },
+  {
+   "id": "hd-a5eb238f6e",
+   "source": "hd",
+   "source_name": "HortiDaily",
+   "url": "https://www.hortidaily.com/article/9903335/fighting-botrytis-in-organic-greenhouse-tomatoes/",
+   "title": "Fighting Botrytis in organic greenhouse tomatoes",
+   "date": "2026-12-17",
+   "author": null,
+   "tags": [
+    "tomato",
+    "grow",
+    "green"
+   ],
+   "lead": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A new BioGreenet video has been published on the project's YouTube channel. In it, crop advisor Floris Coenders of Delphy demonstrates how to control Botrytis without fungicides at Frank de Koning's organic greenhouse in Brielle, the Netherlands."
+    },
+    {
+     "t": "p",
+     "x": "Grey mould is one of the most persistent diseases in organic greenhouse tomatoes. Once it enters the stem, it can cost growers the whole plant, and there is no reliable spray to cure it in organic cultivation. Control therefore relies on the knife and a good climate strategy."
+    },
+    {
+     "t": "p",
+     "x": "Prevention and treatment of grey mold in organic greenhouse tomatoes - YouTube"
+    },
+    {
+     "t": "p",
+     "x": "Tap to unmute"
+    },
+    {
+     "t": "p",
+     "x": "Prevention and treatment of grey mold in organic greenhouse tomatoes BIOGREENET"
+    },
+    {
+     "t": "p",
+     "x": "BIOGREENET10 subscribers"
+    },
+    {
+     "t": "p",
+     "x": "Watch on"
+    },
+    {
+     "t": "p",
+     "x": "The video explains how Botrytis enters the plant, how clean leaf cutting prevents infections and how stem lesions can be treated once they appear. Coenders guides viewers through the topic in the greenhouse itself, showing every step directly in the crop."
+    },
+    {
+     "t": "p",
+     "x": "Source: BioGreenet"
+    },
+    {
+     "t": "p",
+     "x": "Frontpage photo: © Roy Janssen | Dreamstime"
+    },
+    {
+     "t": "p",
+     "x": "Publication date:"
+    },
+    {
+     "t": "p",
+     "x": "Thu 17 Dec 2026"
+    },
+    {
+     "t": "li",
+     "x": "![](https://www.hortidaily.com/click/72490/?utm_medium=website)"
+    }
+   ],
+   "words": 172,
+   "origin": null,
+   "fetched": "2026-12-18",
+   "lang": "en",
+   "excerpt": "A new BioGreenet video has been published on the project's YouTube channel. In it, crop advisor Floris Coenders of Delphy demonstrates how to control Botrytis without fungicides at Frank de Koning's…"
+  },
+  {
+   "id": "hd-17b0b740df",
+   "source": "hd",
+   "source_name": "HortiDaily",
+   "url": "https://www.hortidaily.com/article/9901378/us-international-students-gain-hands-on-plant-breeding-experience-at-research-center-in-scottsbluff/",
+   "title": "US: International students gain hands-on plant breeding experience at research center in Scottsbluff",
+   "date": "2026-12-17",
+   "author": null,
+   "tags": [
+    "green",
+    "breed"
+   ],
+   "lead": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Three international students are gaining valuable hands-on experience in dry bean breeding and genetics at the University of Nebraska–Lincoln (UNL) Panhandle Research, Extension and Education Center (PREEC) in Scottsbluff. Abriana Biggs of Jamaica, Elvis Picado of Nicaragua and Dayeli Soto of Peru have been working alongside UNL Dry Bean Breeder Carlos Urrea, learning how genetic improvement, field research and the development of new bean varieties can help strengthen agricultural production."
+    },
+    {
+     "t": "p",
+     "x": "Through their internships, the students have participated in various stages of the plant breeding process, including field preparation, planting, data collection, disease resistance evaluations, harvesting and post-harvest activities. Their experiences have provided a better understanding of how research can help producers overcome challenges and improve crop productivity."
+    },
+    {
+     "t": "p",
+     "x": "Biggs, from Saint Catherine, Jamaica, is studying agronomy at EARTH University in Costa Rica. Her interest in sustainable agriculture and genetics led her to seek an internship where she could experience plant breeding firsthand."
+    },
+    {
+     "t": "p",
+     "x": "\"I wanted an internship where I could see how genetic improvement works,\" Biggs said. \"I wanted to learn breeding and understand improvements, from the field to the lab.\""
+    },
+    {
+     "t": "p",
+     "x": "Read more at News Channel Nebraska"
+    },
+    {
+     "t": "p",
+     "x": "Frontpage photo: © Oleksandra Osadcha | Dreamstime"
+    },
+    {
+     "t": "p",
+     "x": "Publication date:"
+    },
+    {
+     "t": "p",
+     "x": "Thu 17 Dec 2026"
+    },
+    {
+     "t": "li",
+     "x": "![](https://www.hortidaily.com/click/72490/?utm_medium=website)"
+    }
+   ],
+   "words": 199,
+   "origin": null,
+   "fetched": "2026-12-18",
+   "lang": "en",
+   "excerpt": "Three international students are gaining valuable hands-on experience in dry bean breeding and genetics at the University of Nebraska–Lincoln (UNL) Panhandle Research, Extension and Education Center…"
+  },
+  {
+   "id": "hd-5ce9cb9df5",
+   "source": "hd",
+   "source_name": "HortiDaily",
+   "url": "https://www.hortidaily.com/article/9903330/agdia-releases-rapid-molecular-test-kit-and-service-for-tomato-fruit-blotch-virus-tofbv/",
+   "title": "Agdia releases rapid molecular test kit and service for Tomato Fruit Blotch Virus (ToFBV)",
+   "date": "2026-12-17",
+   "author": null,
+   "tags": [
+    "tomato",
+    "grow",
+    "green",
+    "breed"
+   ],
+   "lead": "news/img/23b9e40cad2288c3.jpg",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Agdia has announced the commercial launch of a field-deployable rapid molecular test kit for the onsite detection of Tomato fruit blotch virus (ToFBV)."
+    },
+    {
+     "t": "p",
+     "x": "Growers can also send samples to Agdia's Testing Services diagnostic laboratory for expanded tomato pathogen screening that now includes ToFBV testing."
+    },
+    {
+     "t": "p",
+     "x": "Tomato fruit blotch virus (Blunervirus solani, genus Blunervirus) is a plant pathogenic virus known to cause disease in tomato, and possibly other solanaceous crops."
+    },
+    {
+     "t": "img",
+     "src": "news/img/23b9e40cad2288c3.jpg",
+     "cap": "© Agdia"
+    },
+    {
+     "t": "p",
+     "x": "First identified in tomato plants in Italy in 2018, ToFBV has since also been reported in Australia, Belgium, Brazil, France, Greece, Malta, Portugal, Slovenia, Spain and Switzerland. The virus may also be present in Tunisia and the Canary Islands, but this is yet to be confirmed. The European and Mediterranean Plant Protection Organization (EPPO) Distribution Map provides the most up-to-date information on ToFBV distribution."
+    },
+    {
+     "t": "p",
+     "x": "This virus is transmitted by the tomato russet mite (Aculops lycopersici). Experimental attempts to transmit the virus by mechanical means were not successful. The virus was reportedly detected on the external seed coat of fruits from infected plants, but plants grown from these seeds were not infected."
+    },
+    {
+     "t": "p",
+     "x": "While other solanaceous species such as potato and other nightshades may be potential hosts, tomato is the only crop of economic significance currently confirmed to be impacted by this virus. Symptoms of ToFBV infection in tomato include:"
+    },
+    {
+     "t": "li",
+     "x": "Fruit symptoms: Blotchy, uneven ripening, dark localized lesions, chlorotic blotches, chlorotic rings and other surface distortions."
+    },
+    {
+     "t": "li",
+     "x": "Foliar symptoms (unconfirmed, only reported in one study as of 2026): mild mosaic, chlorosis and discoloration."
+    },
+    {
+     "t": "p",
+     "x": "Since most documented cases of ToFBV infection report no foliar symptoms, visual identification of this disease early in the plant's growth cycle is unreliable at best. The highest viral titer was shown to occur between 10 and 14 weeks post-inoculation (Bertin et al. 2025, Scientific Reports 15:12079)."
+    },
+    {
+     "t": "h",
+     "x": "Sensitive, specific detection of ToFBV in the greenhouse or field"
+    },
+    {
+     "t": "p",
+     "x": "Because ToFBV rarely shows leaf symptoms, infections often go unnoticed until fruit is blemished and unmarketable. Agdia's AmplifyRP® XRT kit lets growers confirm infection onsite in under 30 minutes, so they can remove infected plants and start mite control earlier."
+    },
+    {
+     "t": "p",
+     "x": "Extensive validation studies were conducted to demonstrate fitness-for-purpose of the new molecular assay developed by Agdia for the detection of ToFBV:"
+    },
+    {
+     "t": "li",
+     "x": "Diagnostic specificity is 97.9% (94 out of 96 known-negative samples tested negative). No cross-reactivity was observed with other pathogens tested during product validation."
+    },
+    {
+     "t": "li",
+     "x": "The new assay successfully detected 120 out of 125 positive samples, resulting in a diagnostic sensitivity of 96%."
+    },
+    {
+     "t": "li",
+     "x": "This test detects or is predicted to detect (via in silico analysis) all known isolates from various geographic regions, including Australia, Belgium, Brazil, Greece, Italy, Slovenia, Switzerland and Tunisia."
+    },
+    {
+     "t": "p",
+     "x": "For more information:"
+    },
+    {
+     "t": "p",
+     "x": "**Agd![](https://www.hortidaily.com/remote/https/agfstorage.blob.core.windows.net/misc/FD_com/2020/06/16/agdialogo.jpg?preset=ContentCustom)ia**"
+    },
+    {
+     "t": "p",
+     "x": "52642 County Road 1"
+    },
+    {
+     "t": "p",
+     "x": "Elkhart, IN 46514"
+    },
+    {
+     "t": "p",
+     "x": "phone 1-574-264-2615"
+    },
+    {
+     "t": "p",
+     "x": "fax 1-574-264-2153"
+    },
+    {
+     "t": "p",
+     "x": "[info@agdia.com](mailto:info@agdia.com?subject=Response%20to%20HortiDaily.com%20article)"
+    },
+    {
+     "t": "p",
+     "x": "www.agdia.com"
+    },
+    {
+     "t": "p",
+     "x": "Publication date:"
+    },
+    {
+     "t": "p",
+     "x": "Thu 17 Dec 2026"
+    },
+    {
+     "t": "li",
+     "x": "![](https://www.hortidaily.com/click/72490/?utm_medium=website)"
+    }
+   ],
+   "words": 460,
+   "origin": null,
+   "fetched": "2026-12-18",
+   "lang": "en",
+   "excerpt": "Agdia has announced the commercial launch of a field-deployable rapid molecular test kit for the onsite detection of Tomato fruit blotch virus (ToFBV)."
+  },
+  {
+   "id": "hd-36e3113807",
+   "source": "hd",
+   "source_name": "HortiDaily",
+   "url": "https://www.hortidaily.com/article/9901954/nigeria-targets-us-17-million-investment-in-100-hectare-tomato-hub/",
+   "title": "Nigeria targets US$17 million investment in 100-hectare tomato hub",
+   "date": "2026-12-17",
+   "author": null,
+   "tags": [
+    "tomato",
+    "grow",
+    "green",
+    "breed"
+   ],
+   "lead": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Nigeria's Tomatoes and Orchard Producers Association (TOPAN) plans to raise 23 billion naira (US$17 million) to expand tomato cultivation and processing capacity, according to association president Bola Oyeleke."
+    },
+    {
+     "t": "p",
+     "x": "The project involves developing a 100-hectare farming and processing hub in Karshi, Nasarawa State, allocating 65 hectares to commercial tomato cultivation, 10 hectares to nurseries and greenhouses, and 10 hectares to seed trials. The remaining land would accommodate processing, packaging, cold storage, and logistics infrastructure."
+    },
+    {
+     "t": "p",
+     "x": "TOPAN also plans to integrate up to 70,000 growers into a structured supply chain and is seeking financing from the Bank of Agriculture, the Bank of Industry, and the African Export-Import Bank (Afreximbank)."
+    },
+    {
+     "t": "p",
+     "x": "The investment follows tomato price fluctuations throughout 2026. According to the Central Bank of Nigeria, tomato prices fell 56.8 per cent in July compared with June before increasing again later in the year."
+    },
+    {
+     "t": "p",
+     "x": "Rising input costs, rainfall, pests, crop diseases, and logistical constraints have affected supplies. A regional Nigerian Export Promotion Council representative estimated post-harvest losses could reach 40 per cent to 50 per cent due to inadequate cold storage, transportation, and handling practices."
+    },
+    {
+     "t": "p",
+     "x": "Nigeria harvested approximately 3.7 million tons of tomatoes in 2024."
+    },
+    {
+     "t": "p",
+     "x": "Frontpage photo: © Ronstik | Dreamstime"
+    },
+    {
+     "t": "p",
+     "x": "Source: ecofinagency.com"
+    },
+    {
+     "t": "p",
+     "x": "Publication date:"
+    },
+    {
+     "t": "p",
+     "x": "Thu 17 Dec 2026"
+    },
+    {
+     "t": "li",
+     "x": "![](https://www.hortidaily.com/click/72490/?utm_medium=website)"
+    }
+   ],
+   "words": 205,
+   "origin": null,
+   "fetched": "2026-12-18",
+   "lang": "en",
+   "excerpt": "Nigeria's Tomatoes and Orchard Producers Association (TOPAN) plans to raise 23 billion naira (US$17 million) to expand tomato cultivation and processing capacity, according to association president…"
+  },
   {
    "id": "gmt-aa72b7728c",
    "source": "gmt",
@@ -2308,69 +3366,6 @@
    "excerpt": "Chena Hot Springs, a resort located about 60 miles from Fairbanks, Alaska, has been growing vegetables in geothermally heated greenhouses since 2004, in a region where winter temperatures can drop to…"
   },
   {
-   "id": "hd-e2add3a382",
-   "source": "hd",
-   "source_name": "HortiDaily",
-   "url": "https://www.hortidaily.com/article/9900809/new-tomato-hybrids-in-ghana-yield-up-to-52-tons-per-hectare/",
-   "title": "New tomato hybrids in Ghana yield up to 52 tons per hectare",
-   "date": "2026-12-15",
-   "author": null,
-   "tags": [
-    "tomato",
-    "green",
-    "breed",
-    "market"
-   ],
-   "lead": null,
-   "blocks": [
-    {
-     "t": "p",
-     "x": "Scientists at the University of Ghana's West Africa Centre for Crop Improvement (WACCI) have developed three hybrid tomato varieties to reduce the country's dependence on imports and address domestic demand."
-    },
-    {
-     "t": "p",
-     "x": "Plant breeder and seed systems specialist Dr Mawulawoe Awity said Ghana's annual tomato demand stands at about 2.7 million metric tons, while domestic output remains below one million metric tons."
-    },
-    {
-     "t": "p",
-     "x": "Researchers evaluated tomato lines across Ghana's Coastal Savannah, Forest, and Transition belts to identify varieties suited to local growing conditions."
-    },
-    {
-     "t": "p",
-     "x": "The three hybrids, including Lemon Tomato, recorded average yields ranging between 48 and 52 tons per hectare, compared with the national average of about eight tons per hectare. The varieties also demonstrated disease tolerance, fruit firmness, and a shelf life of between 15 and 30 days."
-    },
-    {
-     "t": "p",
-     "x": "\"These varieties demonstrate that African scientists can develop solutions tailored to African conditions. The challenge now is commercialisation and getting the seeds into the hands of farmers,\" Awity said."
-    },
-    {
-     "t": "p",
-     "x": "WACCI has partnered with seed companies and government agencies to expand seed multiplication. Awity called for further collaboration and investment to support commercial cultivation, reduce post-harvest losses, and supply the processing sector."
-    },
-    {
-     "t": "p",
-     "x": "Frontpage photo: © Gaurav Masand | Dreamstime"
-    },
-    {
-     "t": "p",
-     "x": "Source: gna.org.gh"
-    },
-    {
-     "t": "p",
-     "x": "Publication date:"
-    },
-    {
-     "t": "p",
-     "x": "Tue 15 Dec 2026"
-    }
-   ],
-   "words": 207,
-   "origin": null,
-   "fetched": "2026-12-15",
-   "lang": "en",
-   "excerpt": "Scientists at the University of Ghana's West Africa Centre for Crop Improvement (WACCI) have developed three hybrid tomato varieties to reduce the country's dependence on imports and address domestic…"
-  },
-  {
    "id": "hd-c107581ed7",
    "source": "hd",
    "source_name": "HortiDaily",
@@ -3243,6 +4238,53 @@
    "excerpt": "Per 1 maart 2027 treedt Willem Unger aan als nieuwe CEO van Agro Care. Hij volgt Kees van Veen op, die als Managing Director actief blijft binnen Agro Care. In deze rol wordt Kees verantwoordelijk…"
   },
   {
+   "id": "gn-9d47415e12",
+   "source": "gn",
+   "source_name": "GroentenNieuws",
+   "url": "https://www.groentennieuws.nl/article/9901127/nieuwe-tomatenrassen-in-ghana-leveren-tot-52-ton-per-hectare-op/",
+   "title": "Nieuwe tomatenrassen in Ghana leveren tot 52 ton per hectare op",
+   "date": "2026-12-11",
+   "author": null,
+   "tags": [
+    "tomato",
+    "grow",
+    "green",
+    "breed"
+   ],
+   "lead": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Wetenschappers van het West Africa Centre for Crop Improvement (WACCI) aan de Universiteit van Ghana hebben drie hybride tomatenrassen ontwikkeld. Daarmee wil Ghana minder afhankelijk worden van import en beter inspelen op de binnenlandse vraag."
+    },
+    {
+     "t": "p",
+     "x": "Plantenveredeling- en zaadsysteemspecialist dr. Mawulawoe Awity legt uit dat Ghana jaarlijks zo'n 2,7 miljoen ton tomaten nodig heeft, terwijl de eigen productie onder de één miljoen ton blijft."
+    },
+    {
+     "t": "p",
+     "x": "Onderzoekers testten tomatenlijnen in verschillende teeltgebieden in Ghana, waaronder de Coastal Savannah, het bosgebied en de overgangszone. Zo zochten ze naar rassen die goed gedijen onder lokale omstandigheden."
+    },
+    {
+     "t": "p",
+     "x": "De drie hybride rassen, waaronder de Lemon Tomato, haalden gemiddelde opbrengsten van 48 tot 52 ton per ha. Dat steekt gunstig af bij het nationale gemiddelde van ongeveer acht ton per ha. De rassen zijn ook bestand tegen ziekten, hebben een stevige vrucht en een houdbaarheid van 15 tot 30 dagen."
+    },
+    {
+     "t": "p",
+     "x": "\"Deze rassen laten zien dat Afrikaanse wetenschappers oplossingen kunnen ontwikkelen die zijn afgestemd op Afrikaanse omstandigheden. De uitdaging is nu om ze op de markt te brengen en de zaden bij de telers te krijgen\", aldus Awity."
+    },
+    {
+     "t": "p",
+     "x": "WACCI werkt samen met zaadondernemingen en overheidsinstanties om de zaadvermeerdering op te schalen. Awity roept op tot meer samenwerking en investeringen. Dat moet de commerciële teelt stimuleren, oogstverliezen beperken en de verwerkingssector van grondstoffen voorzien."
+    }
+   ],
+   "words": 214,
+   "origin": null,
+   "fetched": "2026-12-18",
+   "lang": "nl",
+   "excerpt": "Wetenschappers van het West Africa Centre for Crop Improvement (WACCI) aan de Universiteit van Ghana hebben drie hybride tomatenrassen ontwikkeld. Daarmee wil Ghana minder afhankelijk worden van…"
+  },
+  {
    "id": "agf-ff03fb1bb5",
    "source": "agf",
    "source_name": "AGF.nl",
@@ -4085,6 +5127,71 @@
    "excerpt": "Comparison of monthly exports of tomato paste (HS code 200290) over past two years, comparison with the previous three marketing years (September – August periods)"
   },
   {
+   "id": "gn-988354f722",
+   "source": "gn",
+   "source_name": "GroentenNieuws",
+   "url": "https://www.groentennieuws.nl/article/9900909/ruimte-voor-meer-tomatentelers-door-nieuwe-proefontheffing-tutavir/",
+   "title": "Ruimte voor meer tomatentelers door nieuwe proefontheffing Tutavir",
+   "date": "2026-12-09",
+   "author": null,
+   "tags": [
+    "tomato",
+    "green"
+   ],
+   "lead": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Tomatentelers, verenigd in de gewascoöperatie Tomaat, kunnen vanaf 1 januari 2027 opnieuw deelnemen aan proeven met het correctiemiddel Tutavir, deelt Glastuinbouw Nederland. De nieuwe proefontheffing geldt voor twee jaar en een maximaal areaal van 150 hectare. Hierdoor kunnen bestaande proeven doorgaan en is er ruimte voor nieuwe deelnemers. Met de proeven onderzoekt de sector of Tutavir de geïntegreerde plaagbeheersing in tomaat kan versterken."
+    },
+    {
+     "t": "p",
+     "x": "Preventieve feromoonverwarringssystemen zijn in veel situaties al zeer effectief. Tutavir kan hierop een aanvulling zijn. Het middel kan gericht worden ingezet om de plaagopbouw te stoppen, zonder het systeem van biologische bestrijders te verstoren. De nieuwe proefontheffing maakt het mogelijk om Tutavir in verschillende teeltsystemen en regio's te testen. Zo kan de tomatensector onderzoeken of het middel de geïntegreerde plaagbeheersingssysteem verder kan versterken en robuuster maken."
+    },
+    {
+     "t": "h",
+     "x": "Wat is Tutavir?"
+    },
+    {
+     "t": "p",
+     "x": "Tutavir is een middel op basis van Phthorimea opercullela granulosevirus (PhopGV). Dit virus is in Europa aangemerkt als laagrisicostof. Het middel werkt specifiek tegen tomatenmineermot (Tuta absoluta), is daardoor selectief voor natuurlijke vijanden die worden ingezet bij biologische bestrijding en is vrij van MRL."
+    },
+    {
+     "t": "h",
+     "x": "Proefontheffing"
+    },
+    {
+     "t": "p",
+     "x": "Glastuinbouw Nederland heeft de proefontheffing aangevraagd en werkt samen met toelatingshouder Andermatt Nederland. Wij zijn nauw betrokken bij de initiatieven die de gewasgroep tomaat ontplooit om de proefontheffing goed te kunnen borgen. De opzet is om ook op enkele locaties een zogenaamde A/B test te organiseren, waarbij een onafhankelijke teeltadviseur wordt betrokken."
+    },
+    {
+     "t": "h",
+     "x": "Deelnemen aan de proef?"
+    },
+    {
+     "t": "p",
+     "x": "Ben je tomatenteler en wil je in 2027 deelnemen aan de proef met Tutavir? Neem dan contact op met je adviseur, distributeur of Andermatt Nederland. Weet je al zeker dat je wilt deelnemen? Neem dan rechtstreeks contact op met Jacob van Daalen, Productadviseur groenten en sierteelt bij Andermatt Nederland."
+    },
+    {
+     "t": "p",
+     "x": "E-mail: [jacob.vandaalen@andermattnederland.nl](mailto:jacob.vandaalen@andermattnederland.nl?subject=Reactie%20op%20GroentenNieuws.nl%20artikel)"
+    },
+    {
+     "t": "p",
+     "x": "Mobiel: 06 293 033 53"
+    },
+    {
+     "t": "p",
+     "x": "Algemene e-mail: [contact@andermattnederland.nl](mailto:contact@andermattnederland.nl?subject=Reactie%20op%20GroentenNieuws.nl%20artikel)"
+    }
+   ],
+   "words": 292,
+   "origin": null,
+   "fetched": "2026-12-18",
+   "lang": "nl",
+   "excerpt": "Tomatentelers, verenigd in de gewascoöperatie Tomaat, kunnen vanaf 1 januari 2027 opnieuw deelnemen aan proeven met het correctiemiddel Tutavir, deelt Glastuinbouw Nederland. De nieuwe…"
+  },
+  {
    "id": "hd-0915c798e9",
    "source": "hd",
    "source_name": "HortiDaily",
@@ -4769,6 +5876,125 @@
    "excerpt": "The seventh edition of the Morocco Tomato Conference (MTC) will take place on 25 March 2027 at Les Dunes d'Or Congress Hall in Agadir, Morocco, bringing together professionals from across the…"
   },
   {
+   "id": "gn-53b667231b",
+   "source": "gn",
+   "source_name": "GroentenNieuws",
+   "url": "https://www.groentennieuws.nl/article/9898409/biochar-uit-olijfpulp-verhoogt-tomatenopbrengst-met-18/",
+   "title": "\"Biochar uit olijfpulp verhoogt tomatenopbrengst met 18%\"",
+   "date": "2026-12-07",
+   "author": null,
+   "tags": [
+    "tomato",
+    "grow",
+    "market"
+   ],
+   "lead": "news/img/c016ecdf57a57097.jpg",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "De oorlog in het Midden-Oosten heeft opnieuw een kwetsbaarheid van de Europese tuinbouw blootgelegd: de afhankelijkheid van kunstmest. Verstoringen van de handel via de Straat van Hormuz hebben de toeleveringsketens onder druk gezet en de kosten van meststoffen flink verhoogd. Die meststoffen zijn onmisbaar om de landbouwopbrengsten op peil te houden. Álvaro Espuny, CEO van Carboliva, ziet in turbulente tijden voor biostimulanten. Hieronder legt hij uit waarom."
+    },
+    {
+     "t": "p",
+     "x": "De cijfers spreken voor zich. Volgens de Europese Commissie lagen de prijzen van stikstofmeststoffen in de EU in april 2026 maar liefst 71% hoger dan het gemiddelde van 2024. Europa is ook sterk afhankelijk van import: ongeveer 30% van de stikstofmeststoffen, 70% van de fosfaatmeststoffen en 40% van de kalimeststoffen komen van buiten de EU. Daar komt bij dat aardgas goed is voor zo'n 70% van de productiekosten van stikstofmeststoffen. Daardoor zijn de prijzen van die meststoffen rechtstreeks gekoppeld aan de energiemarkt."
+    },
+    {
+     "t": "img",
+     "src": "news/img/c016ecdf57a57097.jpg",
+     "cap": "© Carboliva"
+    },
+    {
+     "t": "p",
+     "x": "De oorlog in het Midden-Oosten heeft de situatie verder verslechterd. De regio is goed voor zo'n 35% van de wereldwijde export van stikstofmeststoffen. Verstoringen van de handelsroutes hebben hun weerslag gehad op de internationale markt."
+    },
+    {
+     "t": "p",
+     "x": "In de kasteelt bepaalt bemesting rechtstreeks de kosten, de gemiddelde opbrengsten en de kwaliteit van de oogst. Gewassen als tomaten, paprika's en komkommers hebben in verschillende groeifasen precieze hoeveelheden stikstof, fosfor en kalium nodig. Die voedingsstoffen vervullen elk een eigen rol: stikstof stimuleert de bladgroei, fosfor bevordert de wortelontwikkeling en het energiemetabolisme, en kalium regelt de waterhuishouding en de kwaliteit van de vruchten. Als meststoffen duurder worden of schaarser zijn, moeten telers de productiviteit zien te handhaven zonder dat de bemestingskosten de winstgevendheid in gevaar brengen."
+    },
+    {
+     "t": "p",
+     "x": "De oplossing ligt niet in het afzien van kunstmest, want die blijft nodig om gewassen voldoende voedingsstoffen te geven. Het gaat er eerder om de bronnen van voedingsstoffen te spreiden en de beschikbare middelen beter te benutten. Dat vraagt aandacht voor niet alleen de hoeveelheid die wordt toegediend, maar ook voor de wisselwerking tussen voedingsstoffen, bodem, water en wortels. In intensieve teeltsystemen kan een deel van de toegediende voedingsstoffen verloren gaan door uitspoeling: het irrigatiewater voert ze mee, voorbij de wortelzone. Dat verlaagt de efficiëntie van de bemesting en kan schade aan het milieu veroorzaken. Dat is in Spanje bijvoorbeeld het geval in de intensieve tuinbouwgebieden rond Almería en in het stroomgebied van de Mar Menor, waar nitraatvervuiling door de tuinbouw een serieus milieuprobleem is."
+    },
+    {
+     "t": "p",
+     "x": "**Biochar: een nieuwe manier om gewassen te voeden en de bodem gezond te houden** In deze context biedt biochar een interessant alternatief. Het is een koolstofrijke stof die ontstaat door biomassa te verhitten zonder zuurstof, of met zeer weinig zuurstof. Biochar kan organische voedingsstoffen leveren en bepaalde bodemeigenschappen verbeteren. De samenstelling en de werking in de tuinbouw hangen af van de gebruikte grondstof en het productieproces. Niet alle biochar is dus hetzelfde."
+    },
+    {
+     "t": "p",
+     "x": "Biochar gemaakt van olijfpulp bevat veel kalium. Dat is een van de belangrijkste voedingsstoffen voor planten en speelt een grote rol bij de ontwikkeling en kwaliteit van vruchten. Biochar is dan ook meer dan alleen een bodemverbeteraar: het kan ook voedingsstoffen leveren en deel uitmaken van een aanvullende strategie voor organische bemesting."
+    },
+    {
+     "t": "p",
+     "x": "Daar komt nog een belangrijke eigenschap bij: biochar is zeer poreus. De interne structuur kan water vasthouden en bepaalde voedingsstoffen langer in de buurt van de wortels houden. Bij gewassen met druppelirrigatie en fertigatie is dat bijzonder nuttig. Het kan ertoe bijdragen dat de toegediende middelen beschikbaar blijven voor de plant, in plaats van met het water mee te spoelen."
+    },
+    {
+     "t": "p",
+     "x": "De poriën van biochar bieden ook ruimte aan micro-organismen in de bodem. Dat is belangrijk, want die micro-organismen spelen een rol bij de afbraak van organisch materiaal en bij de beschikbaarheid van voedingsstoffen voor planten. Door ze een gunstige leefomgeving te bieden, kan biochar het herstel van het bodemleven bevorderen, vooral in uitgeputte bodems. Zo kunnen essentiële biologische processen voor de bodemvruchtbaarheid worden hersteld. Een actievere bodembiologie kan gewassen ook helpen om beter om te gaan met moeilijke omstandigheden en stress."
+    },
+    {
+     "t": "p",
+     "x": "Biochar werkt goed samen met andere organische bodemverbeteraars, zoals mest. Mest levert organisch materiaal en voedingsstoffen die het bodemleven stimuleren. Biochar voegt daar een poreuze structuur aan toe die water en bepaalde stoffen vasthoudt en ruimte biedt voor micro-organismen. Samen kunnen ze de biologische activiteit rond de wortels versterken en de werking van organische mest langer in stand houden."
+    },
+    {
+     "t": "p",
+     "x": "Er is nog een belangrijk verschil met andere bodemverbeteraars: de koolstof in biochar is zeer stabiel en breekt veel langzamer af dan gewone organische stof. Daardoor blijft biochar lang in de bodem aanwezig en beperkt de bijdrage zich niet tot het moment van toediening. Op middellange en lange termijn kan het de structuur en vruchtbaarheid van de bodem helpen herstellen, vooral bij uitgeputte bodems met weinig koolstof. Naarmate die omstandigheden verbeteren, kunnen telers hun productiviteit handhaven met een efficiënter gebruik van water en voedingsstoffen, en geleidelijk minder afhankelijk worden van kunstmest."
+    },
+    {
+     "t": "p",
+     "x": "De combinatie van deze eigenschappen, namelijk het leveren van voedingsstoffen, het vasthouden van water en mineralen, het bieden van een leefomgeving voor micro-organismen en de langdurige aanwezigheid van koolstof, verklaart de tuinbouwkundige interesse in biochar. Het vervangt niet zomaar een kunstmestprogramma, en de effecten zijn niet in elk gewas vanzelfsprekend. De kracht van biochar ligt in het aanvullen van andere voedingsstoffenbronnen en het helpen vasthouden en beschikbaar stellen van die stoffen voor de plant."
+    },
+    {
+     "t": "h",
+     "x": "Proefresultaten tonen potentieel van biochar in tomatenteelt"
+    },
+    {
+     "t": "p",
+     "x": "Een deel van deze mogelijkheden is onderzocht in een proef van de Fundación Tecnova in Almería. Het onderzoek volgde gedurende 157 dagen een tomatenteelt op een uitgeputte, traditionele zandgrond. Er werden vijf behandelingen vergeleken: een bodem zonder organische toevoeging, een bodem met mest, een bodem met biochar van olijfpulp, en twee combinaties van beide materialen."
+    },
+    {
+     "t": "p",
+     "x": "Wat de verkoopbare opbrengst betreft, bracht de behandeling met biochar 17% meer op dan de controlegroep. De combinatie van 60% mest en 40% biochar haalde zelfs 18% meer. De behandeling met biochar scoorde ook goed op het aantal verkoopbare vruchten. De combinatie met de hoogste verhouding mest en biochar gaf de beste resultaten voor versgewicht en vruchtgrootte."
+    },
+    {
+     "t": "p",
+     "x": "De analyse van de voedingstoestand van de planten leverde nog een opvallend gegeven op: bij de behandeling met biochar werden in de bladeren aanzienlijk hogere concentraties kalium, mangaan, koper en zink gemeten dan bij de controlegroep. De verschillen bleven dus niet beperkt tot de opbrengst, maar waren ook zichtbaar in de mineralensamenstelling van de planten."
+    },
+    {
+     "t": "p",
+     "x": "Het onderzoeksteam analyseerde ook de nitraatconcentratie in het bodemvocht. Vierentwintig dagen na het uitplanten bedroeg die concentratie bij de behandeling met biochar 850 ppm, tegenover 1.350 ppm bij de controlegroep. Na 37 dagen waren de waarden respectievelijk 1.600 en 2.000 ppm. De verschillen waren statistisch significant in de vroege groeifasen. Het rapport suggereert dat deze resultaten mogelijk verband houden met de opname en vasthouding van nitraten door biochar. Ook de beschikbare bodemvochtigheid verbeterde bij de behandelingen met biochar, vooral in combinatie met mest."
+    },
+    {
+     "t": "p",
+     "x": "Het is belangrijk om de reikwijdte van deze gegevens goed te begrijpen. De proef werd uitgevoerd in één specifieke kas, op een uitgeputte bodem en met hoge experimentele doseringen. De resultaten zijn dus geen directe aanbeveling voor elke teler. Bovendien kregen alle behandelingen dezelfde voedingsoplossing. Het onderzoek toont dus niet aan dat biochar het mogelijk maakt om minder kunstmest te gebruiken. Wel levert het experimentele resultaten op over de bijdrage van biochar aan de voeding van planten en over de waargenomen veranderingen in opbrengst, bladsamenstelling en bepaalde bodemeigenschappen."
+    },
+    {
+     "t": "p",
+     "x": "De kunstmestcrisis heeft opnieuw aangetoond hoe afhankelijk de sector is van externe leveranciers. Die kwetsbaarheid verminderen vraagt om meer spreiding van leveranciers, maar ook om het benutten van grondstoffen die lokaal beschikbaar zijn. Biochar lost de Europese afhankelijkheid van kunstmest niet in zijn eentje op, maar kan wel deel uitmaken van een bredere aanpak: organische voedingsstoffen leveren, de benutting ervan verbeteren en bijproducten van de teelt van gewassen omzetten in nuttige middelen voor de voedselproductie."
+    },
+    {
+     "t": "p",
+     "x": "**Carboliva** Calle Vía Sacra, n.º 4"
+    },
+    {
+     "t": "p",
+     "x": "41640 Osuna (Sevilla) – SpanjeTel.: +34 639 116 293"
+    },
+    {
+     "t": "p",
+     "x": "[hola@carboliva.es](mailto:hola@carboliva.es?subject=Respuesta%20a%20FreshPlaza.es%20art%C3%ADculo)"
+    },
+    {
+     "t": "p",
+     "x": "Carboliva.es"
+    }
+   ],
+   "words": 1321,
+   "origin": null,
+   "fetched": "2026-12-18",
+   "lang": "nl",
+   "excerpt": "De oorlog in het Midden-Oosten heeft opnieuw een kwetsbaarheid van de Europese tuinbouw blootgelegd: de afhankelijkheid van kunstmest. Verstoringen van de handel via de Straat van Hormuz hebben de…"
+  },
+  {
    "id": "agf-1fe5a63136",
    "source": "agf",
    "source_name": "AGF.nl",
@@ -4969,6 +6195,78 @@
    "fetched": "2026-12-15",
    "lang": "en",
    "excerpt": "The analysis of Turkey’s trade positioning on the global market for tomato products from 2020 to 2025, as well as over the recent period from October 2025 to September 2026, confirms the…"
+  },
+  {
+   "id": "gn-9a5fa53cef",
+   "source": "gn",
+   "source_name": "GroentenNieuws",
+   "url": "https://www.groentennieuws.nl/article/9898340/gebruikt-kokossubstraat-krijgt-een-tweede-seizoen-in-britse-kassen/",
+   "title": "Gebruikt kokossubstraat krijgt een tweede seizoen in Britse kassen",
+   "date": "2026-12-04",
+   "author": null,
+   "tags": [
+    "grow",
+    "green",
+    "market"
+   ],
+   "lead": "news/img/f413e47f9d6974dc.jpg",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Teeltsubstraten veranderen snel. In het VK bestond 55% van de teeltsubstraten in 2013 uit veen, en tien jaar later nog maar zo'n 25%. Dat blijkt uit een rapport dat WWF Frankrijk deze herfst publiceerde. Kokos heeft een groot deel van die plek ingenomen."
+    },
+    {
+     "t": "p",
+     "x": "Maar het aanbod staat onder druk. In het overzicht van tuinbouwinputprijzen voor 2026 meldt de Ierse tuinbouw- en voedselorganisatie Teagasc dat verstoringen in de aanvoer van teeltsubstraten zoals kokos voor veel zorgen zorgen. Telers krijgen te maken met toeslagen voor transport en brandstof, en de prijs van kokos is dit jaar met 3 tot 4% gestegen. WWF wijst ook op knelpunten en schommelingen in de keten voor veenlevering."
+    },
+    {
+     "t": "img",
+     "src": "news/img/f413e47f9d6974dc.jpg",
+     "cap": "© BIOGROW"
+    },
+    {
+     "t": "p",
+     "x": "Regrow biedt een oplossing met een grondstof die al op Britse teeltbedrijven aanwezig is: gebruikt kokossubstraat. Die wordt ingezameld bij Britse telers, gesteriliseerd om onkruid en ziekteverwekkers te verwijderen, gemengd met nieuwe kokosvezel en teruggestuurd naar kassen en tunnels als groeimatten, bigbags of in bulk."
+    },
+    {
+     "t": "p",
+     "x": "Waarom niet gewoon opnieuw planten in de oude mat? Omdat dat ten koste gaat van de opbrengst. Uit proeven van NIAB bleek dat aardbeien die opnieuw in gebruikte kokos werden geplant, 10% minder opleverden dan in nieuwe kokos, en 16% minder in gecomposteerde kokos. Zelfs kokos die industrieel werd gerecycled, zonder toevoegingen, leverde nog altijd 4% minder op."
+    },
+    {
+     "t": "p",
+     "x": "Het probleem zit in de structuur. In de loop van een seizoen zakken fijne deeltjes naar de bodem van de mat en verstoppen die, waardoor de wortels te nat staan en te weinig zuurstof krijgen. Regrow voegt nieuwe kokosvezel toe om die structuur te herstellen, en daarmee ook de prestaties."
+    },
+    {
+     "t": "p",
+     "x": "De eerste resultaten in een commercieel gewas zijn veelbelovend. In een recente proef met doordragers gaf de gerecyclede kokosvezel van Regrow dezelfde opbrengst als de matten waarmee werd vergeleken."
+    },
+    {
+     "t": "img",
+     "src": "news/img/397c85f98d5b4163.jpg",
+     "cap": "© BIOGROW"
+    },
+    {
+     "t": "p",
+     "x": "\"Britse telers gooiden gebruikte kokos weg en importeerden nieuwe matten ter vervanging. Regrow houdt dat materiaal hier en geeft het een tweede seizoen. Meer telen, minder afhankelijk zijn\", aldus BioGrow."
+    },
+    {
+     "t": "p",
+     "x": "Voor meer informatie:"
+    },
+    {
+     "t": "p",
+     "x": "**BIOGROW![](https://www.groentennieuws.nl/remote/https/agfstorage.blob.core.windows.net/misc/HD_com/2026/11/30/BGL.jpg?preset=ContentCustom)**"
+    },
+    {
+     "t": "p",
+     "x": "bio-grow.co.uk/"
+    }
+   ],
+   "words": 328,
+   "origin": null,
+   "fetched": "2026-12-18",
+   "lang": "nl",
+   "excerpt": "Teeltsubstraten veranderen snel. In het VK bestond 55% van de teeltsubstraten in 2013 uit veen, en tien jaar later nog maar zo'n 25%. Dat blijkt uit een rapport dat WWF Frankrijk deze herfst…"
   },
   {
    "id": "gn-4c341b729f",
@@ -5839,6 +7137,196 @@
    "fetched": "2026-12-15",
    "lang": "en",
    "excerpt": "At Les Maraîchers de Normandie, marketed under the brand name Les Tomates du Mont Saint-Michel, production is focused on supplying high-quality tomatoes to the French domestic market. Located in…"
+  },
+  {
+   "id": "tn-188ec2f055",
+   "source": "tn",
+   "source_name": "TomatoNews",
+   "url": "https://tomatonews.com/fyeld-the-future-of-vegetable-mechanisation-is-technological-and-international/",
+   "title": "Fyeld: One Platform for High Value Crops",
+   "date": "2026-11-20",
+   "author": "Press release",
+   "tags": [
+    "tomato",
+    "green",
+    "breed",
+    "market"
+   ],
+   "lead": "news/img/5bd46ba0d12ee59a.jpg",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "**_How the Italian group built around Guaresi became a global player in specialised machinery for tomatoes and vegetables_**"
+    },
+    {
+     "t": "p",
+     "x": "From tomato harvesting to seeding, transplanting and crop protection, Fyeld now covers the entire vegetable crop cycle, with machines sold in more than 130 countries."
+    },
+    {
+     "t": "p",
+     "x": "In just a few years, Fyeld has established itself as one of the world’s leading designers and manufacturers of agricultural machinery for vegetable growing. For the Italian group, mechanisation is one of the main drivers of change in the sector."
+    },
+    {
+     "t": "p",
+     "x": "Fyeld operates across the entire production cycle of specialised crops. Its range spans seeding, transplanting, crop protection and harvesting. This gives the group a strong position in a highly specialised segment of agricultural machinery, marked by high technological content and growing international demand."
+    },
+    {
+     "t": "h",
+     "x": "From Guaresi to an international group"
+    },
+    {
+     "t": "p",
+     "x": "The Fyeld project is relatively young, but its roots lie in companies with a long industrial tradition. The aggregation began in June 2022, when Hyle Capital Partners acquired Guaresi."
+    },
+    {
+     "t": "p",
+     "x": "Founded in 1932 in Pilastri, in the province of Ferrara (Italy), Guaresi is recognised worldwide as the leading manufacturer of tomato and pepper harvesters for the processing industry. It is the original core around which the group was built. From the outset, the stated goal was to create an international industrial hub specialised in high-tech machinery for vegetable growing and High Value Crops."
+    },
+    {
+     "t": "img",
+     "src": "news/img/5bd46ba0d12ee59a.jpg",
+     "cap": "The project then accelerated quickly. In December 2022, Grim joined the group. The company designs and builds self-propelled sprayers for crop protection, and its arrival broadened the product portfolio while strengthening skills in precision farming and field data collection."
+    },
+    {
+     "t": "img",
+     "src": "news/img/8a9935dd131aa5d2.jpg",
+     "cap": null
+    },
+    {
+     "t": "p",
+     "x": "In July 2023 came Hortech, a company based near Padua with more than thirty years of experience in machines for harvesting vegetables in open fields and greenhouses. This acquisition consolidated the group’s leadership in self-propelled vegetable harvesters."
+    },
+    {
+     "t": "img",
+     "src": "news/img/e71b5a0bbfbfa334.jpg",
+     "cap": null
+    },
+    {
+     "t": "p",
+     "x": "In 2024, Fyeld acquired the German company K.U.L.T., specialised in mechanical weeding and hoeing technologies, and Toselli, focused on crop protection equipment. These additions extended the group’s technological and geographical reach."
+    },
+    {
+     "t": "p",
+     "x": "Also in December 2024, White Bridge Investments acquired a majority stake in the group, alongside the management team led by CEO Massimo Zubelli and Chairman Livio Marchiori. Hyle Capital Partners remains the main minority shareholder, confirming its confidence in the industrial project it launched two years earlier."
+    },
+    {
+     "t": "p",
+     "x": "In 2026, the group completed the first step of its new growth plan with the acquisition of Agricola Italiana, a leading company in pneumatic seed drills for vegetable crops. The deal strengthens Fyeld’s presence at the start of the crop cycle and helps create one of the most complete offers on the professional vegetable market today."
+    },
+    {
+     "t": "img",
+     "src": "news/img/8d93919fd96a6987.jpg",
+     "cap": "Pneumatic precision seed drill for vegetable crops by Agricola Italiana at work in the field"
+    },
+    {
+     "t": "h",
+     "x": "A widespread industrial structure"
+    },
+    {
+     "t": "p",
+     "x": "Alongside its acquisitions, Fyeld has built a solid industrial base spread across Italy. The group has around 230 employees and production sites in Pilastri (Ferrara), Agna and Massanzago (Padua), San Giovanni in Persiceto (Bologna) and Jesi (Ancona). From these sites, it designs, builds and sells machinery for the world’s main markets."
+    },
+    {
+     "t": "p",
+     "x": "Growth over the last few years confirms the strategy. Revenue rose from around €20 million in 2022 to €85 million in 2025, through a mix of organic growth and targeted acquisitions. This path has made Fyeld one of the most significant examples of industrial aggregation in the specialised agricultural machinery sector."
+    },
+    {
+     "t": "p",
+     "x": "International reach is one of the group’s defining features. Fyeld products are distributed through a network of dealers and resellers in more than 130 countries. Through its subsidiary Fyeld Deutschland GmbH, the group also operates directly on the German market. Key markets include Italy, Germany, France, Spain, the Netherlands, Turkey, China and the United States, where vegetable production is a strategic part of the farm economy."
+    },
+    {
+     "t": "h",
+     "x": "Hybrid tomato harvesters: the LIFE Laerthes project"
+    },
+    {
+     "t": "p",
+     "x": "More sustainable and efficient mechanisation is a key part of Fyeld’s technological path. The European LIFE Laerthes project brings together an international partnership of companies, research centres and universities, including Guaresi, Ecothea, the Politecnico di Torino and Conesa."
+    },
+    {
+     "t": "p",
+     "x": "The mission is to develop and test two prototypes of a new generation of processing tomato harvesters. The aim is twofold: to improve operating performance compared with traditional machines, and to significantly cut fossil fuel use and environmental impact per hectare worked and per tonne harvested. This responds to customers who increasingly need support for their carbon footprint certification goals."
+    },
+    {
+     "t": "p",
+     "x": "Beyond the working prototypes, the project aims to build a modular technology base that can be transferred to other self-propelled machines for transplanting, crop protection and harvesting, for both industrial vegetables and cereal commodities. Co-funded by the European Commission, it contributes to EU targets for reducing farming’s environmental impact, in particular the “zero pollution” ambition for air. It focuses on Mediterranean agriculture, aiming to strengthen the recognisability and competitiveness of its end product against tomatoes from other regions."
+    },
+    {
+     "t": "p",
+     "x": "The consortium’s strength lies in its complementary skills:"
+    },
+    {
+     "t": "li",
+     "x": "**Guaresi**, active since 1932, brings its long industrial tradition in harvesting machinery."
+    },
+    {
+     "t": "li",
+     "x": "**Ecothea**, a spin-off of the Politecnico di Torino, contributes know-how in electrification and hybridisation of power transmissions for off-road vehicles."
+    },
+    {
+     "t": "li",
+     "x": "**Politecnico di Torino** provides scientific support and validates prototype performance in the lab and in the field."
+    },
+    {
+     "t": "li",
+     "x": "**Conesa** offers agronomic expertise, test facilities and knowledge of industrial tomato processing."
+    },
+    {
+     "t": "p",
+     "x": "The technological heart of the project is the electrification of the transmission, with full-electric or hybrid solutions combining a low-impact combustion engine, batteries and integrated control software. This first step paves the way for electrifying the machine’s individual functions, replacing hydraulic systems with electric actuators for greater energy efficiency and lower power absorption."
+    },
+    {
+     "t": "p",
+     "x": "The project also uses bio-lubricants to gradually replace fossil-based mineral oils. This reduces the use of non-renewable resources and limits environmental damage in case of accidental spills on the soil."
+    },
+    {
+     "t": "img",
+     "src": "news/img/262559a11a8fc7d2.jpg",
+     "cap": "MINI G full-electric field opener"
+    },
+    {
+     "t": "h",
+     "x": "Innovation, artificial intelligence and computer vision"
+    },
+    {
+     "t": "p",
+     "x": "“ _This growth is driven above all by a strong focus on technological innovation_,” says Fyeld CEO Massimo Zubelli. “ _The machines developed by the group integrate advanced control electronics, precision farming technologies, tools for collecting and processing agronomic data, and solutions based on advanced vision systems. Artificial intelligence is also playing an increasingly important role, and is set to become one of the main drivers in the development of the agricultural machines of the future_.”"
+    },
+    {
+     "t": "p",
+     "x": "Vision systems are where this approach is most advanced. The K.U.L.T. iScan solutions use computer vision algorithms that recognise plants by their shape and colour, pinpointing their position and the point where the root emerges. This allows the machine to remove weeds mechanically while limiting the impact on the crop, and AI significantly increases working speed, opening new applications for in-row weeding even on crops that are hard to handle with automated systems."
+    },
+    {
+     "t": "img",
+     "src": "news/img/106f31292a92071a.jpg",
+     "cap": "K.U.L.T. iScan, AI-based vision system for mechanical in-row weeding"
+    },
+    {
+     "t": "p",
+     "x": "Data collected during field work is transferred to the cloud, so the algorithms keep improving and adapt to different crop conditions. The same data gives growers quantitative and qualitative information for better farm management."
+    },
+    {
+     "t": "p",
+     "x": "The industrial and strategic partnership launched in March 2026 with Agripass Robotics follows the same direction. The start-up specialises in robotics, computer vision and AI algorithms applied to field operations, and the agreement aims to speed up the development of solutions that make farming more precise, efficient and sustainable."
+    },
+    {
+     "t": "p",
+     "x": "The end goal is to guide vegetable growing towards more automated, sustainable and data-driven production models. “ _We aim to put technology at the service of the operational efficiency and competitiveness of farm businesses, confirming the leading role of Italian industry in innovation for the global agri-food sector_,” Zubelli concludes."
+    },
+    {
+     "t": "img",
+     "src": "news/img/b945c37cac88e155.jpg",
+     "cap": "SUPER G tomato harvester by Guaresi at work in the field"
+    },
+    {
+     "t": "p",
+     "x": "_Source: Fyeld/Guaresi_"
+    }
+   ],
+   "words": 1192,
+   "origin": null,
+   "fetched": "2026-12-18",
+   "lang": "en",
+   "excerpt": "_How the Italian group built around Guaresi became a global player in specialised machinery for tomatoes and vegetables_"
   },
   {
    "id": "gn-295ea9fc3d",
@@ -8310,6 +9798,40 @@
   "https://euroseeds.eu/news/agri-food-stakeholders-urge-eu-action-ahead-of-ngt-trilogue-to-strengthen-competitiveness-and-improve-efsa-performance/",
   "https://euroseeds.eu/news/european-agri-food-and-seed-sector-calls-for-science-based-approach-to-new-genomic-techniques/",
   "https://euroseeds.eu/news/innovaction-stage-2025-seed-production-processing-technologies-shaping-tomorrows-sector/",
-  "https://euroseeds.eu/news/navigating-a-wew-world-order-euroseeds-2025-explores-seed-trade-and-collaboration/"
+  "https://euroseeds.eu/news/navigating-a-wew-world-order-euroseeds-2025-explores-seed-trade-and-collaboration/",
+  "https://www.groentennieuws.nl/article/9903533/zon-ziet-kansen-voor-nieuwe-telers-van-gele-en-oranje-paprika-voor-de-klokverkoop/",
+  "https://www.groentennieuws.nl/article/9903687/nieuwe-kas-moet-dwc-duwtje-geven-duitsers-zien-toekomst-in-teelt-op-water/",
+  "https://www.groentennieuws.nl/article/9899570/glastuinbouw-lansingerland-richting-2040/",
+  "https://www.groentennieuws.nl/article/9903647/vlaams-en-nederlands-energiebeleid-voor-glastuinbouw-naast-elkaar/",
+  "https://www.groentennieuws.nl/article/9902776/technieken-slim-combineren-in-de-kas/",
+  "https://www.groentennieuws.nl/article/9901423/hoe-kan-een-teler-verduurzamen-zonder-zich-uit-de-markt-te-prijzen/",
+  "https://www.groentennieuws.nl/article/9903261/nieuwe-leerroutes-helpen-glastuinbouw-inspelen-op-actuele-vraagstukken/",
+  "https://www.groentennieuws.nl/article/9903720/f1-hybride-aardbeien-geven-telers-meer-regie-over-teeltplanning/",
+  "https://www.groentennieuws.nl/article/9901433/alle-kassen-opkweekbedrijf-over-naar-led-belichting/",
+  "https://www.goedemorgentomaat.nl/nieuws/algemeen/we-gunnen-onszelf-steeds-minder-rust",
+  "https://www.agf.nl/article/9903533/zon-ziet-kansen-voor-nieuwe-telers-van-gele-en-oranje-paprika-voor-de-klokverkoop/",
+  "https://www.agf.nl/article/9903513/bretagne-bouwt-aan-eigen-citrussector-met-20-hectare-yuzu-satsuma-en-citroenen/",
+  "https://www.hortidaily.com/article/9903381/how-controlled-vernalization-and-photoperiod-can-shorten-crop-breeding-cycles/",
+  "https://euroseeds.eu/news/european-seed-sector-endorses-a-eu-uk-regulatory-alignment-at-euroseeds2025-congress/",
+  "https://euroseeds.eu/news/euroseeds-2025-congress-what-future-for-seed-trade-and-collaboration-in-the-new-world-order/",
+  "https://euroseeds.eu/news/advancing-ri-for-the-plant-breeding-and-seed-sector/",
+  "https://euroseeds.eu/news/euroseeds-calls-on-danish-presidency-to-continue-to-drive-ngt-discussions-towards-conclusion/",
+  "https://euroseeds.eu/news/eu-grants-seed-certification-equivalence-to-ukraine/",
+  "https://euroseeds.eu/news/27-eu-agri-food-value-chain-partners-signed-a-joint-position-on-ngt-traceability-and-labelling/",
+  "https://euroseeds.eu/news/join-the-euroseeds2025-innovaction-stage-competition-and-take-and-showcase-your-seed-production-and-processing-technology-innovations/",
+  "https://euroseeds.eu/news/euroseeds-welcomes-progress-on-ngts-time-to-deliver-an-enabling-framework/",
+  "https://euroseeds.eu/news/euroseeds-welcomes-coreper-outcome-and-calls-for-a-forward-looking-approach-on-ngts/",
+  "https://euroseeds.eu/news/euroseeds-supports-european-commissions-strategy-seeding-a-new-era-for-europes-agri-food-sector/",
+  "https://euroseeds.eu/news/top-5-advancements-for-new-plant-breeding-methods-in-2024/",
+  "https://euroseeds.eu/news/invite-final-conference-innovations-for-the-future-of-plant-variety-testing-in-europe/",
+  "https://euroseeds.eu/news/new-european-commission-team-welcomed-by-the-seed-sector/",
+  "https://euroseeds.eu/news/advocating-for-a-stronger-plant-breeders-rights-system-euroseeds-endorses-essentially-derived-varieties-in-modern-breeding/",
+  "https://euroseeds.eu/news/innovaction2024-stage-breeding-technologies-pawing-the-way-for-the-seed-sector-of-tomorrow/",
+  "https://euroseeds.eu/news/efsa-confirms-equivalence-of-category-1-ngt-plants-with-conventional-breeding/",
+  "https://euroseeds.eu/news/we-are-looking-for-a-well-rounded-professional-with-hands-on-experience-in-variety-registration-processes-and-seed-marketing/",
+  "https://euroseeds.eu/news/eu-council-deadlock-on-ngts-further-delays-innovation-for-europes-plant-breeders-and-farmers/",
+  "https://euroseeds.eu/news/global-seed-organizations-unite-to-tackle-illegal-seed-practices/",
+  "https://euroseeds.eu/news/european-parliament-confirms-positive-vote-on-new-genomic-techniques-eu-council-urged-to-embrace-plant-breeding-innovation/",
+  "https://www.hortidaily.com/article/9900809/new-tomato-hybrids-in-ghana-yield-up-to-52-tons-per-hectare/"
  ]
 }
