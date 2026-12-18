@@ -1,6 +1,6 @@
 # Geplande runs · Market Intelligence
 
-Twee geplande taken werken AxIA bij. Elke run start in een nieuwe sessie en volgt dit draaiboek.
+Twee geplande taken werken AxIA bij en volgen dit draaiboek. Sinds 18 dec 2026 draaien ze allebei in één vaste sessie, "AxIA · geplande runs" (session_012UWoYwwzKSmMfaBeTw69oF). Die sessie heeft de repo als bron en mag naar `claude/happy-hamilton-i4160u` pushen. De oude taken, die elke keer een nieuwe sessie zonder repotoegang startten, staan uit ("(oud, uit)").
 
 | Taak | Wanneer (Nederlandse tijd) | Script |
 |---|---|---|
