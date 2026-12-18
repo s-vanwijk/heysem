@@ -382,8 +382,9 @@ select{appearance:none;padding-right:40px;background-image:url("data:image/svg+x
 .sg-form textarea:focus,.sg-form select:focus{outline:2px solid var(--accent);outline-offset:1px}
 .sg-row{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center}.sg-row select{border-radius:999px;min-height:46px;padding:8px 40px 8px 16px;min-width:220px}
 .sg-who{color:var(--on-deep-2);font-size:14px}.sg-note{margin:0;color:#ffd2c8;font-size:14px;min-height:1em}
-.sg-feed{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr));gap:22px;align-items:start}
-.sg-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);padding:22px 24px;display:grid;gap:10px}
+.sg-feed{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr));grid-auto-rows:1fr;gap:22px;align-items:stretch}
+.sg-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);padding:22px 24px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.sg-card .sg-foot{margin-top:auto}.sg-card blockquote{cursor:pointer}.sg-card blockquote span{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4;overflow:hidden}.sg-card blockquote.open span{-webkit-line-clamp:unset;display:block}.sg-cms ul{max-height:220px;overflow-y:auto;overscroll-behavior:contain;padding-right:4px}
 .sg-card.busy{border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 25%,transparent)}
 .sg-card h3{margin:0;font-size:19px;line-height:1.25}.sg-ins{margin:0;line-height:1.5}.sg-act{margin:0;font-size:14px;color:var(--muted)}.sg-act b{color:var(--ink)}
 .sg-card blockquote{margin:0;padding:10px 14px;border-left:3px solid var(--accent);background:var(--surface-2);border-radius:0 12px 12px 0;font-size:14px;color:var(--muted);white-space:pre-wrap;overflow-wrap:anywhere}
@@ -1501,7 +1502,7 @@ function sgCard(s){
  const ai=s.ai||{},mine=s.by&&s.by===acc.me,can=mine||acc.owner,pending=sg.busy[s.id]||ai.status==='pending',when=s.at?new Date(s.at).toLocaleDateString(lang==='nl'?'nl-NL':'en-GB',{day:'numeric',month:'short',year:'numeric'}):'';
  const head=`<div class="sg-meta"><span class="tag">${esc(sgName(s.country))}</span>${ai.cat&&SG_CAT[ai.cat]?`<span class="tag">${esc(SG_CAT[ai.cat][lang])}</span>`:''}${ai.impact&&SG_IMP[ai.impact]?`<span class="tag imp-${ai.impact}">${esc(SG_IMP[ai.impact][lang])}</span>`:''}</div>`;
  const body=pending?sgThinking():ai.status==='done'?`<h3>${esc(tx(ai.title||''))}</h3><p class="sg-ins">${esc(tx(ai.insight||''))}</p>${ai.action?`<p class="sg-act"><b>${esc(t('sg.next'))}</b> ${esc(tx(ai.action))}</p>`:''}`:`<p class="sg-err">${esc(t('sg.aiErr'))} <button class="lnk" data-retry="${esc(s.id)}">${esc(t('sg.retry'))}</button></p>`;
- return `<article class="sg-card${pending?' busy':''}" data-id="${esc(s.id)}">${head}${body}<blockquote>${esc(s.text)}</blockquote><div class="sg-foot"><span class="sg-av" aria-hidden="true">${esc((s.byName||'?').trim().charAt(0).toUpperCase())}</span><span>${esc(s.byName||t('sg.anon'))} · ${esc(when)}</span>${can?`<span class="spacer"></span>${ai.status==='done'&&!pending?`<button class="lnk" data-retry="${esc(s.id)}">${esc(t('sg.redo'))}</button>`:''}<button class="lnk" data-sgdel="${esc(s.id)}">${esc(t('sg.del'))}</button>`:''}</div>${sgComments(s)}</article>`;
+ return `<article class="sg-card${pending?' busy':''}" data-id="${esc(s.id)}">${head}${body}<blockquote><span>${esc(s.text)}</span></blockquote><div class="sg-foot"><span class="sg-av" aria-hidden="true">${esc((s.byName||'?').trim().charAt(0).toUpperCase())}</span><span>${esc(s.byName||t('sg.anon'))} · ${esc(when)}</span>${can?`<span class="spacer"></span>${ai.status==='done'&&!pending?`<button class="lnk" data-retry="${esc(s.id)}">${esc(t('sg.redo'))}</button>`:''}<button class="lnk" data-sgdel="${esc(s.id)}">${esc(t('sg.del'))}</button>`:''}</div>${sgComments(s)}</article>`;
 }
 const sgWhen=a=>a?new Date(a).toLocaleDateString(lang==='nl'?'nl-NL':'en-GB',{day:'numeric',month:'long'}):'';
 function sgComments(s){
@@ -1574,6 +1575,7 @@ $('#sgFC').addEventListener('change',e=>{sg.f.c=e.target.value;sgFeed()});
 $('#sgCats').addEventListener('click',e=>{const b=e.target.closest('[data-cat]');if(b){sg.f.cat=b.dataset.cat;sgFeed()}});
 $('#sgFeed').addEventListener('click',async e=>{
  if(e.target.closest('#sgMore')){sg.lim+=20;sgFeed();return}
+ const bq=e.target.closest('.sg-card blockquote');if(bq){bq.classList.toggle('open');return}
  const op=e.target.closest('[data-cmopen]');if(op){sg.open[op.dataset.cmopen]=1;sgFeed();$(`#sgFeed .sg-cmf[data-cmon="${CSS.escape(op.dataset.cmopen)}"] textarea`)?.focus();return}
  const cl=e.target.closest('[data-cmclose]');if(cl){delete sg.open[cl.dataset.cmclose];sgFeed();return}
  const cd=e.target.closest('[data-cmdel]');if(cd){if(!cd.dataset.sure){cd.dataset.sure=1;cd.textContent=t('sg.delSure');return}try{const [u,i]=cd.dataset.cmdel.split('/');await acc.db.doc(`sig/${u}/c/${i}`).delete()}catch(err){toast(t('sg.saveErr'))}return}
