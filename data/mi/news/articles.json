@@ -1,6 +1,270 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "articles": [
+  {
+   "id": "tn-ec4768a243",
+   "source": "tn",
+   "source_name": "TomatoNews",
+   "url": "https://tomatonews.com/what-resilience-is-worth-to-a-tomato-grower-and-to-the-factory/",
+   "title": "What resilience is worth to a tomato grower, and to the factory",
+   "date": "2026-12-21",
+   "author": "Guest writer",
+   "tags": [
+    "tomato",
+    "grow",
+    "green",
+    "breed"
+   ],
+   "lead": "news/img/94adda345e0da3e1.jpg",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "_By Carmit Oron, CEO, SaliCrop_"
+    },
+    {
+     "t": "p",
+     "x": "When a heat wave crosses a tomato region, the first question is how many tonnes were lost. A more useful question comes later, when the factory tickets are in: why did two fields go through the same week and finish so far apart, and what was that difference worth?"
+    },
+    {
+     "t": "p",
+     "x": "That difference is what I mean by resilience. It rarely appears in a budget, because it only shows in a bad year. This article suggests a simple way to put a number on it, for the grower and for the factory, whichever tools they use. I lead a seed treatment company, so I write from one corner of this subject, and I will say where our own data is strong and where it is not."
+    },
+    {
+     "t": "h",
+     "x": "Two seasons that tested the crop"
+    },
+    {
+     "t": "p",
+     "x": "In 2025, fields we followed in Extremadura went through repeated heat waves, with days of 35 to 40°C during flowering and fruit set and nights often above 21°C. In July 2026 the peaks reached 40 to 43°C. Heat was not the only problem. In September, industry analysts warned that a mite outbreak, helped by the hot and dry weather, could cost up to 30% of the Extremadura crop."
+    },
+    {
+     "t": "p",
+     "x": "The biology is well known. Research on processing tomato cultivars reports that fruit set and fruit weight fall when temperatures exceed about 32°C by day and 20°C by night during the reproductive phase. The same study compared two widely known processing hybrids and linked the yield gap between them to heat stress. Genetics matter, and so does what surrounds them."
+    },
+    {
+     "t": "h",
+     "x": "Why neighbouring fields finish apart"
+    },
+    {
+     "t": "p",
+     "x": "Four decisions come up again and again when we compare fields after harvest:"
+    },
+    {
+     "t": "li",
+     "x": "Hybrids differ in how well they hold fruit set under heat, and a hybrid that leads in a mild year may not lead in a hot one."
+    },
+    {
+     "t": "li",
+     "x": "**Planting date.** It decides whether flowering meets the hottest weeks. Late plantings often carry the highest risk."
+    },
+    {
+     "t": "li",
+     "x": "Both the amount and the timing count, as do the salts that water and soil bring to the root."
+    },
+    {
+     "t": "li",
+     "x": "**Seed and seedling.** A uniform stand and a strong root system give the plant more to work with when stress arrives. This is the part my company works on."
+    },
+    {
+     "t": "p",
+     "x": "None of these is enough alone. A field harvested three weeks late can lose what good genetics and good seed protected."
+    },
+    {
+     "t": "h",
+     "x": "What we have seen in commercial fields"
+    },
+    {
+     "t": "p",
+     "x": "The figures below compare treated and untreated seed of the same variety, in our own commercial projects."
+    },
+    {
+     "t": "p",
+     "x": "| Season and place | Untreated (t/ha) | Treated (t/ha) | Difference |"
+    },
+    {
+     "t": "p",
+     "x": "| --- | --- | --- | --- |"
+    },
+    {
+     "t": "p",
+     "x": "| Portugal 2025, one late-planted field, project with Sugal | 44 | 69 | +25 t/ha (+57%) |"
+    },
+    {
+     "t": "p",
+     "x": "| Extremadura 2025, one field with Agraz | 87.4 | 106.8 | +19.4 t/ha (+22%) |"
+    },
+    {
+     "t": "p",
+     "x": "| Extremadura 2026, average of 11 factory-weighed pairs | 76.0 | 79.9 | +3.9 t/ha (+5%) |"
+    },
+    {
+     "t": "p",
+     "x": "| Po Valley 2026, blocks of about 5 ha, 13 factory loads each | 61.5 | 69.0 | +7.4 t/ha (+12.1%) |"
+    },
+    {
+     "t": "p",
+     "x": "_Differences are calculated from unrounded data. In Portugal, the comparison is with the field average._"
+    },
+    {
+     "t": "img",
+     "src": "news/img/94adda345e0da3e1.jpg",
+     "cap": null
+    },
+    {
+     "t": "p",
+     "x": "Three things stand out."
+    },
+    {
+     "t": "p",
+     "x": "First, the largest differences came from the hardest fields. The Portuguese field was planted on 18 June and went through heat peaks, waterlogging and water shortage. It still lost money. According to the agronomists of Ag-innov, who ran the project, the loss on the treated part was about €2,600 per hectare smaller, or 44%. Resilience did not turn a bad year into a good one. It made the bad year survivable."
+    },
+    {
+     "t": "p",
+     "x": "Second, averages are more modest than headlines. Across 11 pairs in Extremadura in 2026 the gain was about 5%. One field gained 21.8 t/ha (123.4 against 101.6, +21.5%). Another finished below its control, at 90.2 against 99.0 t/ha (-8.9%), after both blocks were harvested well beyond the normal cycle of the variety. Anyone who offers a resilience tool should show the whole range."
+    },
+    {
+     "t": "p",
+     "x": "Third, quality has to be part of the calculation. In the Po Valley, °Brix rose from 4.35 to 4.90 and total rejects were 7.7% against 10.5%. Extra tonnes have value only if the factory wants them."
+    },
+    {
+     "t": "p",
+     "x": "These are commercial comparisons, not replicated scientific experiments, and results vary by variety and field."
+    },
+    {
+     "t": "h",
+     "x": "A calculation any grower can make"
+    },
+    {
+     "t": "p",
+     "x": "The value of resilience is an average over several seasons, not the result of the best one. Four numbers are enough:"
+    },
+    {
+     "t": "p",
+     "x": "1. **Tonnes protected.** For each of the last three to five seasons, estimate how many more tonnes per hectare the field would have delivered with the measure you are considering. Use your own side-by-side results where you have them. Put zero in good years if you are not sure."
+    },
+    {
+     "t": "p",
+     "x": "2. **Net price.** Take the contract price and subtract what each extra tonne costs to harvest and transport."
+    },
+    {
+     "t": "p",
+     "x": "3. **Cost per hectare.** Include the product, the labour and any change in field work."
+    },
+    {
+     "t": "p",
+     "x": "4. Multiply the average tonnes protected by the net price, then subtract the cost."
+    },
+    {
+     "t": "p",
+     "x": "Here is an example with round, hypothetical numbers. A grower expects a measure to protect 10 t/ha in a hard season, 4 t/ha in an average one and nothing in a good one. The average is 4.7 t/ha. With a contract price of €115 per tonne and €20 for harvest and transport, the net price is €95. The measure costs €180 per hectare."
+    },
+    {
+     "t": "p",
+     "x": "| Season | Tonnes protected (t/ha) | Value at €95/t | After a cost of €180/ha |"
+    },
+    {
+     "t": "p",
+     "x": "| --- | --- | --- | --- |"
+    },
+    {
+     "t": "p",
+     "x": "| Hard | 10 | €950 | +€770 |"
+    },
+    {
+     "t": "p",
+     "x": "| Average | 4 | €380 | +€200 |"
+    },
+    {
+     "t": "p",
+     "x": "| Good | 0 | €0 | -€180 |"
+    },
+    {
+     "t": "p",
+     "x": "| Three-season average | 4.7 | €443 | +€263 |"
+    },
+    {
+     "t": "p",
+     "x": "The break-even point in this example is 1.9 t/ha per season on average. That is the number to test. If your own fields do not show at least that much over several seasons, the measure does not pay, however good the story is."
+    },
+    {
+     "t": "p",
+     "x": "The last column also shows what resilience really buys. In the good year the grower pays €180 and gets nothing back. In the hard year the same decision can decide whether there is money to plant again."
+    },
+    {
+     "t": "h",
+     "x": "The same field, seen from the factory"
+    },
+    {
+     "t": "p",
+     "x": "A factory plans its season on contracted tonnes. When a region falls short, the cost is more than the missing fruit: lines run below capacity, the campaign becomes irregular, and replacement tomato or paste has to be found when everyone else is looking for it."
+    },
+    {
+     "t": "p",
+     "x": "The same arithmetic works here. If a factory contracts 500 hectares and those fields hold 5 t/ha more in a hard season, that is 2,500 tonnes that arrive as planned. The factory can compare this with what it pays per tonne to cover a shortfall."
+    },
+    {
+     "t": "p",
+     "x": "This is why I believe resilience is a shared interest. Today the grower usually pays for it alone, while part of the benefit goes to the factory through steadier deliveries. Contracts could reflect that, for example with shared measurement projects, support for growers who plant side-by-side blocks, or a share of the cost in fields with a known history of stress."
+    },
+    {
+     "t": "h",
+     "x": "Fewer inputs lost, a smaller footprint per tonne"
+    },
+    {
+     "t": "p",
+     "x": "Most of the water, fertiliser and diesel of a tomato crop is spent before anyone knows how the season will end. When the yield falls, the emissions of that hectare are divided by fewer tonnes."
+    },
+    {
+     "t": "p",
+     "x": "A life-cycle analysis of three commercial tomato fields in Spain, based on the ISO 14040 method, showed the effect from the other side. With identical inputs, higher yield meant lower CO2 emissions per tonne. The arithmetic is simple: if the inputs do not change and the yield goes from 76.0 to 79.9 t/ha, the footprint of each tonne falls by about 5%. For food companies that report emissions along their supply chain, a field that holds up in a hard year is also a climate result."
+    },
+    {
+     "t": "h",
+     "x": "What to ask for before 2027"
+    },
+    {
+     "t": "p",
+     "x": "Whatever tool you consider, a new hybrid, a biostimulant, an irrigation system or a seed treatment, I would ask for the same five things:"
+    },
+    {
+     "t": "li",
+     "x": "an untreated control in the same field, agreed before planting;"
+    },
+    {
+     "t": "li",
+     "x": "the same planting date and the same harvest day for both blocks;"
+    },
+    {
+     "t": "li",
+     "x": "areas measured and confirmed before harvest;"
+    },
+    {
+     "t": "li",
+     "x": "factory weights and factory quality for each block, not estimates;"
+    },
+    {
+     "t": "li",
+     "x": "all the results, including the fields where it did not work."
+    },
+    {
+     "t": "p",
+     "x": "The next hot July will come. Growers and factories that measured their fields in 2027 will know what resilience is worth to them, and what it is not."
+    },
+    {
+     "t": "p",
+     "x": "**About the author.** Carmit Oron is CEO of SaliCrop, an Israeli company that develops non-GMO seed treatments against heat, drought and salinity. SaliCrop’s treatment was used in the commercial projects described in this article."
+    },
+    {
+     "t": "p",
+     "x": "_**Sources:** SaliCrop commercial project data 2025 and 2026, from factory weights and partner reports. Ag-innov report on the 2025 project in Vila Franca de Xira, Portugal. Miller et al., “Contrasting processing tomato cultivars unlink yield and pollen viability under heat stress”, AoB Plants, 2021. FreshPlaza, “Mite outbreak threatens Spain’s processing tomato crop”, 4 September 2026. Sustainability report on three tomato fields in Spain, xFarm data, 2025._"
+    }
+   ],
+   "words": 1540,
+   "origin": null,
+   "fetched": "2026-12-21",
+   "lang": "en",
+   "excerpt": "When a heat wave crosses a tomato region, the first question is how many tonnes were lost. A more useful question comes later, when the factory tickets are in: why did two fields go through the same…"
+  },
   {
    "id": "gn-d399d58799",
    "source": "gn",
@@ -12618,6 +12882,26 @@
   "https://euroseeds.eu/news/euroseeds-welcomes-the-publication-of-the-commission-study-on-novel-genomic-techniques/",
   "https://euroseeds.eu/news/new-book-sets-out-plant-breeding-innovations-contribution-to-sustainability/",
   "https://tomatonews.com/how-a-research-facility-in-leamington-developed-a-top-secret-tomato-that-could-take-on-the-world/",
-  "https://tomatonews.com/cft-giubileo-ultra-more-yield-more-control-less-downtime/"
+  "https://tomatonews.com/cft-giubileo-ultra-more-yield-more-control-less-downtime/",
+  "https://euroseeds.eu/news/27-agri-food-chain-partners-call-for-the-european-commission-to-create-a-solid-framework-for-plants-obtained-by-ngts-in-a-joint-letter/",
+  "https://euroseeds.eu/news/learning-from-euroseeds-and-asta-joint-event-on-new-genomic-techniques-what-benefits-for-smes-in-the-agri-food-sector/",
+  "https://euroseeds.eu/news/euroseeds-2021-congress-first-major-event-of-the-seed-sector-since-the-end-of-2019/",
+  "https://euroseeds.eu/news/plant-breeding-is-a-game-changer-for-sustainable-agriculture-new-study-shows/",
+  "https://euroseeds.eu/news/seed-treatment-workshop/",
+  "https://euroseeds.eu/news/breeding-for-sustainability-webinar/",
+  "https://euroseeds.eu/news/ciopora-aiph-euroseeds-and-plantum-request-revision-of-the-council-regulation-ec-no-2100-94-on-community-plant-variety-rights/",
+  "https://euroseeds.eu/news/second-birthday-of-the-ecj-ruling-two-years-of-rest-in-peace-for-plant-breeding-innovation/",
+  "https://euroseeds.eu/news/euroseeds-welcomes-limitation-of-patentability-by-european-patent-office/",
+  "https://euroseeds.eu/news/production-and-movement-of-seed-under-coronavirus-restrictions/",
+  "https://euroseeds.eu/news/2020-declared-international-year-of-plant-health/",
+  "https://euroseeds.eu/news/update-26-european-business-organisations-ask-the-eu-to-submit-a-study-on-the-status-of-novel-genomic-techniques/",
+  "https://euroseeds.eu/news/the-european-seed-sector-at-the-heart-of-the-agri-food-chain/",
+  "https://euroseeds.eu/news/new-eu-plant-health-rules/",
+  "https://euroseeds.eu/news/growing-the-future-together-breeders-and-farmers-underline-the-importance-of-plant-breeding-innovation-for-sustainable-agriculture/",
+  "https://euroseeds.eu/news/promoting-seed-choice-for-smallholder-farmers/",
+  "https://euroseeds.eu/news/new-implementation-guide-on-the-eu-plant-health-regulation/",
+  "https://euroseeds.eu/news/the-global-need-for-plant-breeding-innovation/",
+  "https://euroseeds.eu/news/26-european-organisations-ask-the-eu-for-pro-innovation-rules-for-plant-breeding/",
+  "https://euroseeds.eu/news/crispr-con-conference/"
  ]
 }
