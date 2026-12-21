@@ -10,77 +10,6 @@
    "events": [
     {
      "kind": "changed",
-     "id": "haz:orange-moon",
-     "company": "haz",
-     "name": "Orange Moon",
-     "fields": [
-      {
-       "field": "res",
-       "from": [
-        "ToBRFV",
-        "ToMV",
-        "TYLCV",
-        "Mi"
-       ],
-       "to": null
-      }
-     ]
-    },
-    {
-     "kind": "changed",
-     "id": "haz:summer-soul",
-     "company": "haz",
-     "name": "Summer Soul",
-     "fields": [
-      {
-       "field": "type",
-       "from": "Loose, Cherry",
-       "to": "Cherry, Loose"
-      }
-     ]
-    },
-    {
-     "kind": "changed",
-     "id": "haz:summer-sun",
-     "company": "haz",
-     "name": "Summer Sun",
-     "fields": [
-      {
-       "field": "res",
-       "from": [
-        "ToMV",
-        "Fol",
-        "Vd"
-       ],
-       "to": null
-      }
-     ]
-    },
-    {
-     "kind": "changed",
-     "id": "haz:tentadero",
-     "company": "haz",
-     "name": "Tentadero",
-     "fields": [
-      {
-       "field": "res",
-       "from": [
-        "ToBRFV",
-        "SI",
-        "Pf"
-       ],
-       "to": null
-      }
-     ]
-    },
-    {
-     "kind": "added",
-     "id": "syn:fortelle",
-     "company": "syn",
-     "name": "Fortelle"
-    },
-    {
-     "kind": "changed",
      "id": "syn:tipl24-u301",
      "company": "syn",
      "name": "TIPL24-U301",
@@ -93,10 +22,12 @@
      ]
     },
     {
-     "kind": "removed",
-     "id": "syn:tiam25-5021",
+     "kind": "renamed",
+     "id": "syn:fortelle",
      "company": "syn",
-     "name": "TIAM25-5021"
+     "name": "Fortelle",
+     "from_name": "TIAM25-5021",
+     "from_id": "syn:tiam25-5021"
     }
    ]
   }

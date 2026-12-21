@@ -3925,7 +3925,16 @@
     "High early production",
     "Long shelf life with high firmness and good crunch"
    ],
-   "segment": "snack"
+   "segment": "snack",
+   "res": [
+    "ToBRFV",
+    "ToMV",
+    "TYLCV",
+    "Mi"
+   ],
+   "unseen": {
+    "res": "2026-12-15"
+   }
   },
   {
    "id": "haz:summer-soul",
@@ -3958,6 +3967,11 @@
    "url": "https://nl.hazera.com/en/crops/summersun/",
    "tagline": "The best tasting yellow cherry tomato on the market!",
    "type": "Cherry",
+   "res": [
+    "Vd",
+    "ToMV",
+    "Fol:1"
+   ],
    "segment": "snack"
   },
   {
@@ -3969,7 +3983,15 @@
     "High-Tech"
    ],
    "tagline": "Green miniplum for loose harvest",
-   "segment": "snack"
+   "segment": "snack",
+   "res": [
+    "ToBRFV",
+    "SI",
+    "Pf"
+   ],
+   "unseen": {
+    "res": "2026-12-15"
+   }
   },
   {
    "id": "nun:adorion-f1",

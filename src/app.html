@@ -925,7 +925,7 @@ ntags:{tomato:'Tomaat',comp:'Concurrenten',grow:'Telers',green:'Kassenbouw',bree
 'mi.segT':'Aanbod per segment','mi.segS':'Klik op een getal om de rassen te zien.',
 'mi.chT':'Wijzigingen','mi.chS':'Nieuw, verdwenen en aangepast per meting.',
 'mi.ch0':'Dit is de eerste meting. Vanaf de volgende meting zie je hier wat er verandert.','mi.flagNew':'Nu door concurrent als nieuw gemarkeerd',
-'mi.add':'Nieuw in aanbod','mi.rem':'Uit aanbod','mi.mod':'Gewijzigd',
+'mi.add':'Nieuw in aanbod','mi.rem':'Uit aanbod','mi.mod':'Gewijzigd','mi.ren':'Nieuwe naam','mi.renFrom':'voorheen','mi.unseen':'Niet meer op de site van het bedrijf getoond sinds de meting van {d}; dit is de laatst bekende waarde.',
 'mi.listT':'Alle rassen','mi.q':'Zoek ras, eigenschap of resistentie','mi.allCo':'Alle bedrijven','mi.allSeg':'Alle segmenten','mi.allTb':'ToBRFV: alles',
 'mi.tbHR':'ToBRFV HR','mi.tbIR':'ToBRFV IR / R','mi.tbNo':'Niet vermeld','mi.n':'rassen','mi.csv':'Download CSV',
 'mi.c.name':'Ras','mi.c.co':'Bedrijf','mi.c.seg':'Segment','mi.c.w':'Vruchtgewicht','mi.c.tb':'ToBRFV','mi.c.hr':'HR','mi.c.ir':'IR',
@@ -949,7 +949,7 @@ ntags:{tomato:'Tomato',comp:'Competitors',grow:'Growers',green:'Greenhouse build
 'mi.segT':'Offering per segment','mi.segS':'Click a number to see the varieties.',
 'mi.chT':'Changes','mi.chS':'New, removed and edited per measurement.',
 'mi.ch0':'This is the first measurement. From the next one on, you’ll see what changes here.','mi.flagNew':'Currently flagged as new by the competitor',
-'mi.add':'New in range','mi.rem':'Dropped','mi.mod':'Changed',
+'mi.add':'New in range','mi.rem':'Dropped','mi.mod':'Changed','mi.ren':'Renamed','mi.renFrom':'previously','mi.unseen':'No longer shown on the company website since the measurement of {d}; this is the last known value.',
 'mi.listT':'All varieties','mi.q':'Search variety, trait or resistance','mi.allCo':'All companies','mi.allSeg':'All segments','mi.allTb':'ToBRFV: all',
 'mi.tbHR':'ToBRFV HR','mi.tbIR':'ToBRFV IR / R','mi.tbNo':'Not stated','mi.n':'varieties','mi.csv':'Download CSV',
 'mi.c.name':'Variety','mi.c.co':'Company','mi.c.seg':'Segment','mi.c.w':'Fruit weight','mi.c.tb':'ToBRFV','mi.c.hr':'HR','mi.c.ir':'IR',
@@ -990,9 +990,9 @@ function renderMI(){
  $('#miMtx').innerHTML=`<thead><tr><th></th>${segs.map(s=>`<th>${esc(segName(s))}</th>`).join('')}</tr></thead><tbody>${cos.map(c=>`<tr${c.own?' class="own"':''}><td>${c.own?axMark:''}${esc(c.name)}</td>${segs.map(s=>{const n=cnt[c.id+'|'+s]||0;
   return `<td class="c${n?'':' z'}"><button data-mco="${c.id}" data-mseg="${s}" style="background:color-mix(in srgb,var(--accent) ${n?Math.round(14+76*n/mx):0}%,var(--surface-2))" aria-label="${esc(c.name)} · ${esc(segName(s))}: ${n}" ${n?'':'disabled'}>${n||'·'}</button></td>`}).join('')}</tr>`).join('')}</tbody>`;
  // changes
- const evHtml=e=>{const ic=e.kind==='added'?['add','+']:e.kind==='removed'?['rem','−']:['chg','~'];
-  const det=e.kind==='changed'?`<small>${e.fields.map(f=>`${esc(t('fields')[f.field]||f.field)}: ${esc(tx(fmtV(f.from)))} → ${esc(tx(fmtV(f.to)))}`).join(' · ')}</small>`:'';
-  return `<div class="e ${ic[0]}"><i aria-hidden="true">${ic[1]}</i><div><b>${esc(e.name)}</b> · ${esc(coName(e.company))} <small>${esc(t(e.kind==='added'?'mi.add':e.kind==='removed'?'mi.rem':'mi.mod'))}</small>${det}</div></div>`};
+ const evHtml=e=>{const ic=e.kind==='added'?['add','+']:e.kind==='removed'?['rem','−']:e.kind==='renamed'?['chg','↻']:['chg','~'];
+  const det=e.kind==='renamed'?`<small>${esc(t('mi.renFrom'))} ${esc(e.from_name)}</small>`:e.kind==='changed'?`<small>${e.fields.map(f=>`${esc(t('fields')[f.field]||f.field)}: ${esc(tx(fmtV(f.from)))} → ${esc(tx(fmtV(f.to)))}`).join(' · ')}</small>`:'';
+  return `<div class="e ${ic[0]}"><i aria-hidden="true">${ic[1]}</i><div><b>${esc(e.name)}</b> · ${esc(coName(e.company))} <small>${esc(t(e.kind==='added'?'mi.add':e.kind==='removed'?'mi.rem':e.kind==='renamed'?'mi.ren':'mi.mod'))}</small>${det}</div></div>`};
  const logs=(MI.log||[]).filter(l=>l.events.length).slice().reverse();
  $('#miEv').innerHTML=logs.length?logs.slice(0,6).map(l=>`<div class="d">${esc(fmtD(l.date))}</div>${l.events.map(evHtml).join('')}`).join('')
   :`<div class="empty">${esc(t('mi.ch0'))}</div>${nNew?`<div class="d">${esc(t('mi.flagNew'))}</div>${V.filter(v=>v.new).slice(0,miEvAll?99:5).map(v=>`<div class="e add"><i aria-hidden="true">+</i><div><b>${esc(v.name)}</b> · ${esc(coName(v.company))}<small>${esc(tx(v.tagline||v.type||''))}</small></div></div>`).join('')}${nNew>5?`<button class="pill ghost sm" id="miEvMore" style="margin-top:12px"><span>${esc(miEvAll?t('mi.less'):`+${nNew-5} ${t('mi.more')}`)}</span><span class="dot"><svg class="i"><use href="#i-down"/></svg></span></button>`:''}`:''}`;
@@ -1043,21 +1043,22 @@ function renderRas(id){
  const axAlt=own?[]:nearest(v,same.filter(x=>isOwn(x.company))).slice(0,5);
  const cmp=nearest(v,same.filter(x=>!isOwn(x.company))).slice(0,12);
  const cmpT=list=>`<div class="vt-wrap"><table class="cmp"><thead><tr><th>${esc(t('mi.c.name'))}</th><th>${esc(t('mi.c.co'))}</th><th>${esc(t('mi.c.w'))}</th><th>${esc(t('mi.c.tb'))}</th></tr></thead><tbody>${list.map(x=>`<tr${isOwn(x.company)?' class="own"':''}><td><a href="#market/rassen/${encodeURIComponent(x.id)}">${esc(x.name)}</a></td><td>${isOwn(x.company)?axMark:''}${esc(coName(x.company))}</td><td class="num">${esc(fmtW(x.fruit_weight)||'–')}</td><td>${tbBadge(x.tobrfv)}</td></tr>`).join('')}</tbody></table></div>`;
- const hist=(MI.log||[]).flatMap(l=>l.events.filter(e=>e.id===v.id).map(e=>({...e,date:l.date})));
+ const hist=(MI.log||[]).flatMap(l=>l.events.filter(e=>e.id===v.id||e.from_id===v.id).map(e=>({...e,date:l.date})));
  const hasR=v.hr?.length||v.ir?.length||v.res?.length;
  const res=hasR?`<dl class="resl">${v.hr?.length?`<dt>${esc(t('mi.hr'))}</dt><dd>${resChips(v.hr)}</dd>`:''}${v.ir?.length?`<dt>${esc(t('mi.ir'))}</dt><dd>${resChips(v.ir)}</dd>`:''}${v.res?.length?`<dt>${esc(t('mi.res'))}</dt><dd>${resChips(v.res)}</dd>`:''}</dl>`:`<p class="sub">${esc(t('mi.noDetail'))}</p>`;
- const kind=e=>t(e.kind==='added'?'mi.add':e.kind==='removed'?'mi.rem':'mi.mod');
+ const unseenR=Object.entries(v.unseen||{}).filter(([f])=>['hr','ir','res','tobrfv'].includes(f)).map(([,d])=>d).sort()[0];
+ const kind=e=>t(e.kind==='added'?'mi.add':e.kind==='removed'?'mi.rem':e.kind==='renamed'?'mi.ren':'mi.mod')+(e.kind==='renamed'?` (${t('mi.renFrom')} ${e.from_name})`:'');
  el.innerHTML=back+`<div class="rhead">${own?`<span class="bd ax">${axMark}Axia</span>`:''}<h1>${esc(v.name)}</h1>${v.new?'<span class="bd new">NEW</span>':''}${tbBadge(v.tobrfv)}</div>
  <p class="rsub">${esc(coName(v.company))} · ${esc(segName(v.segment))}${v.tagline?` · ${esc(tx(v.tagline))}`:''}</p>
  <div class="rfacts">${facts.map(([x,k],i)=>`<div class="stat${i?'':' deep'}"><b>${x?esc(x):'–'}</b><span>${esc(t(k))}</span></div>`).join('')}</div>
- <div class="rgrid"><div class="panel">${v.description?`<p>${esc(tx(v.description))}</p>`:''}<h2>${esc(t('mi.r.res'))}</h2>${res}
+ <div class="rgrid"><div class="panel">${v.description?`<p>${esc(tx(v.description))}</p>`:''}<h2>${esc(t('mi.r.res'))}</h2>${res}${unseenR?`<p class="sub">${esc(t('mi.unseen').replace('{d}',fmtD(unseenR)))}</p>`:''}
   ${v.traits?.length?`<h2>${esc(t('mi.r.tr'))}</h2><ul class="trl">${v.traits.map(x=>`<li>${esc(tx(x))}</li>`).join('')}</ul>`:''}</div>
   <div class="panel"><h2>${esc(t('mi.r.props'))}</h2><dl class="kv">${props.map(([k,x])=>`<dt>${esc(k.startsWith('mi.')?t(k):k.slice(1)[0].toUpperCase()+k.slice(2))}</dt><dd>${esc(x)}</dd>`).join('')}<dt>${esc(t('mi.r.seen'))}</dt><dd>${esc(fmtD(MI.dates[0]))}</dd></dl>
   <div class="row"><a class="pill ghost sm" href="${esc(v.url)}" target="_blank" rel="noopener"><span>${esc(t('mi.d.open'))}</span><span class="dot"><svg class="i"><use href="#i-arrow"/></svg></span></a></div></div></div>
  ${own?'':`<div class="panel axalt"><h2>${axMark}${esc(t('mi.r.ax'))}</h2><p class="sub">${esc(t('mi.r.axS'))}</p>${axAlt.length?cmpT(axAlt):`<div class="empty">${esc(t('mi.r.ax0'))}</div>`}</div>`}
  <div class="rgrid"><div class="panel"><h2>${esc(t(own?'mi.r.cmpO':'mi.r.cmp'))}</h2><p class="sub">${esc(t('mi.r.cmpS'))}</p>
   ${cmp.length?cmpT(cmp):`<div class="empty">–</div>`}</div>
-  <div class="panel"><h2>${esc(t('mi.r.hist'))}</h2>${hist.length?`<div class="ev">${hist.map(e=>`<div class="d">${esc(fmtD(e.date))}</div><div class="e"><i aria-hidden="true">${e.kind==='added'?'+':e.kind==='removed'?'−':'~'}</i><div>${esc(kind(e))}${e.fields?`<small>${e.fields.map(f=>`${esc(t('fields')[f.field]||f.field)}: ${esc(fmtV(f.from))} → ${esc(fmtV(f.to))}`).join(' · ')}</small>`:''}</div></div>`).join('')}</div>`:`<div class="empty">${esc(t('mi.r.hist0'))}</div>`}</div></div>`;
+  <div class="panel"><h2>${esc(t('mi.r.hist'))}</h2>${hist.length?`<div class="ev">${hist.map(e=>`<div class="d">${esc(fmtD(e.date))}</div><div class="e"><i aria-hidden="true">${e.kind==='added'?'+':e.kind==='removed'?'−':e.kind==='renamed'?'↻':'~'}</i><div>${esc(kind(e))}${e.fields?`<small>${e.fields.map(f=>`${esc(t('fields')[f.field]||f.field)}: ${esc(fmtV(f.from))} → ${esc(fmtV(f.to))}`).join(' · ')}</small>`:''}</div></div>`).join('')}</div>`:`<div class="empty">${esc(t('mi.r.hist0'))}</div>`}</div></div>`;
 }
 const fmtV=v=>v==null||v===''?'–':Array.isArray(v)?v.join('/')||'–':v===true?'✓':String(v);
 function renderMITable(){
@@ -1900,10 +1901,10 @@ function renderUpdates(){
  if(MI?.date&&canSee('rassen')){
   const L=lastLog();
   if(L&&L.events.length){
-   const by={};L.events.forEach(e=>{(by[e.company]=by[e.company]||{added:0,removed:0,changed:0})[e.kind]++});
-   Object.entries(by).sort((a,b)=>(b[1].added+b[1].removed+b[1].changed)-(a[1].added+a[1].removed+a[1].changed)).slice(0,3).forEach(([co,c])=>{
-    const nl=[c.added&&`${c.added} nieuw`,c.removed&&`${c.removed} uit het aanbod`,c.changed&&`${c.changed} gewijzigd`].filter(Boolean).join(', ');
-    const en=[c.added&&`${c.added} new`,c.removed&&`${c.removed} dropped`,c.changed&&`${c.changed} changed`].filter(Boolean).join(', ');
+   const by={};L.events.forEach(e=>{(by[e.company]=by[e.company]||{added:0,removed:0,changed:0,renamed:0})[e.kind]++});
+   Object.entries(by).sort((a,b)=>(b[1].added+b[1].removed+b[1].changed+b[1].renamed)-(a[1].added+a[1].removed+a[1].changed+a[1].renamed)).slice(0,3).forEach(([co,c])=>{
+    const nl=[c.added&&`${c.added} nieuw`,c.removed&&`${c.removed} uit het aanbod`,c.renamed&&`${c.renamed} met nieuwe naam`,c.changed&&`${c.changed} gewijzigd`].filter(Boolean).join(', ');
+    const en=[c.added&&`${c.added} new`,c.removed&&`${c.removed} dropped`,c.renamed&&`${c.renamed} renamed`,c.changed&&`${c.changed} changed`].filter(Boolean).join(', ');
     items.push([L.date,{nl:[`${coName(co)}: aanbod gewijzigd`,`Rassen: ${nl}.`],en:[`${coName(co)}: range changed`,`Varieties: ${en}.`]},'#market/rassen'])});
   }else if(L){items.push([L.date,{nl:['Rassen gecontroleerd','Geen wijzigingen in het aanbod van concurrenten sinds de vorige meting.'],en:['Varieties checked','No changes in competitors\' ranges since the previous measurement.']},'#market/rassen'])}
  }

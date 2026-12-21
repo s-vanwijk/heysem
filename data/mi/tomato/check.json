@@ -1,0 +1,14 @@
+{
+ "date": "2026-12-21",
+ "since": "2026-12-15",
+ "blocking": [],
+ "review": [
+  "haz: veld 'res_any' nog bij 2 van 4 rassen gelezen (was 4): opmaak site veranderd?",
+  "haz · Orange Moon: 'res' niet meer op de site gevonden; vorige waarde aangehouden",
+  "haz · Tentadero: 'res' niet meer op de site gevonden; vorige waarde aangehouden",
+  "syn · TIAM25-5021 -> Fortelle: hernoemd (zelfde gegevens), controleer"
+ ],
+ "ok": [
+  "syn · TIPL24-U301: changed"
+ ]
+}

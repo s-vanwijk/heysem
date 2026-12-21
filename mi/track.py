@@ -324,6 +324,11 @@ def p_hazera(comp):
             r["type"] = g("Crop Type")
             r["color"] = g("Skin Color")
             r["res"] = codes((g("Resistances") or "").replace(",", "/"))
+            # Nieuwere opmaak: "Resistances HR: Vd, ToMV, Fol(1)" (en eventueel "IR: ...") in de tekst
+            inl = re.search(r"Resistances\s+((?:HR|IR):[^\n]+)", d)
+            if inl and not r["res"]:
+                txt = re.sub(r"\b(?:HR|IR):\s*", "", inl.group(1)).replace(";", ",")
+                r["res"] = codes(re.sub(r"\((\d[^)]*)\)", r":\1", txt).replace(",", "/"))
             r["fruit_weight"] = b("Average fruit weight")
             r["traits"] = [clean(x) for x in (b("Fruit"), b("Plant"), b("Yield"), b("Shelf life")) if x]
             r["segment"] = segment(r.get("type"), r.get("tagline"))
@@ -423,24 +428,138 @@ PARSERS = {"rijkzwaan": p_rijkzwaan, "enza": p_enza, "syngenta": p_syngenta,
 
 
 # ---------------------------------------------------------------- diff
+# Velden waarvan het wegvallen zelf betekenis heeft (label "nieuw" eraf is echt nieuws).
+# Bij alle andere velden betekent "niet meer gevonden" meestal: site anders opgemaakt of
+# niet goed geladen. Dan houden we de vorige waarde vast en markeren we hem (zie carry()).
+ABSENCE_MEANS_CHANGE = {"new", "labels"}
+# Velden die we bij een mogelijke hernoeming vergelijken (afgeleid/label telt niet mee)
+RENAME_KEYS = ["tagline", "type", "hr", "ir", "res", "fruit_weight", "color", "plant", "specs", "segment"]
+
+
+def norm(v):
+    """Vergelijkbare vorm: volgorde in lijsten en in 'A, B'-teksten telt niet mee."""
+    if isinstance(v, list):
+        return tuple(sorted(norm(x) if isinstance(x, (list, dict)) else str(x).strip() for x in v))
+    if isinstance(v, dict):
+        return tuple(sorted((k, norm(x)) for k, x in v.items()))
+    if isinstance(v, str) and ", " in v:
+        return tuple(sorted(p.strip() for p in v.split(",")))
+    return v
+
+
+def same(a, b, field=None):
+    if norm(a) == norm(b):
+        return True
+    if field in ("hr", "ir", "res") and isinstance(a, list) and isinstance(b, list):
+        base = lambda c: re.split(r"[:(]", c, maxsplit=1)[0].strip()
+        if sorted(map(base, a)) != sorted(map(base, b)):
+            return False
+        # zelfde ziektes; alleen extra detail (bv. Fol -> Fol:1) bij codes die eerst geen detail hadden
+        return all(c == base(c) for c in set(a) - set(b))
+    return False
+
+
+def carry(prev_vs, cur_vs, prev_date):
+    """Veld dat vorige keer wél en nu niet gevonden is: vorige waarde houden + markeren.
+    Zo wordt een leesfout of verbouwde site geen 'wijziging' in TomAIto."""
+    p = {r["id"]: r for r in prev_vs}
+    held = []
+    for r in cur_vs:
+        o = p.get(r["id"])
+        if not o:
+            continue
+        unseen = dict(o.get("unseen") or {})
+        for f in TRACK:
+            if f in ABSENCE_MEANS_CHANGE or f == "segment":
+                continue
+            if r.get(f) in (None, "", [], {}) and o.get(f) not in (None, "", [], {}):
+                r[f] = o[f]
+                unseen.setdefault(f, prev_date)   # laatst echt gezien (blijft staan zolang het ontbreekt)
+                held.append((r["company"], r["name"], f))
+            else:
+                unseen.pop(f, None)
+        if unseen:
+            r["unseen"] = unseen
+        else:
+            r.pop("unseen", None)
+    return held
+
+
 def diff(old, new):
     o = {r["id"]: r for r in old}
     n = {r["id"]: r for r in new}
     ev = []
-    for k in n.keys() - o.keys():
+    added, removed = n.keys() - o.keys(), o.keys() - n.keys()
+    # Hernoeming (bv. proefcode -> handelsnaam): verdwenen + nieuw bij hetzelfde bedrijf met dezelfde gegevens
+    for k in sorted(added):
+        hit = [r for r in removed if o[r]["company"] == n[k]["company"]
+               and any(o[r].get(f) for f in RENAME_KEYS)
+               and all(same(o[r].get(f), n[k].get(f)) for f in RENAME_KEYS)]
+        if len(hit) == 1:
+            r = hit[0]
+            removed.discard(r)
+            ev.append({"kind": "renamed", "id": k, "company": n[k]["company"], "name": n[k]["name"],
+                       "from_name": o[r]["name"], "from_id": r})
+    renamed = {e["id"] for e in ev}
+    for k in added - renamed:
         ev.append({"kind": "added", "id": k, "company": n[k]["company"], "name": n[k]["name"]})
-    for k in o.keys() - n.keys():
+    for k in removed:
         ev.append({"kind": "removed", "id": k, "company": o[k]["company"], "name": o[k]["name"]})
     for k in n.keys() & o.keys():
         ch = [{"field": f, "from": o[k].get(f), "to": n[k].get(f)} for f in TRACK
-              if f != "specs" and o[k].get(f) != n[k].get(f)]
+              if f != "specs" and not same(o[k].get(f), n[k].get(f), f)]
         so, sn = o[k].get("specs") or {}, n[k].get("specs") or {}
         ch += [{"field": s, "from": so.get(s), "to": sn.get(s)} for s in sorted(set(so) | set(sn))
-               if so.get(s) != sn.get(s)]
+               if not same(so.get(s), sn.get(s))]
         if ch:
             ev.append({"kind": "changed", "id": k, "company": n[k]["company"],
                        "name": n[k]["name"], "fields": ch})
     return sorted(ev, key=lambda e: (e["company"], e["kind"], e["name"]))
+
+
+def coverage(vs):
+    """Per bedrijf: hoeveel rassen een veld hebben dat echt op de site gelezen is."""
+    out = {}
+    for r in vs:
+        c = out.setdefault(r["company"], {"n": 0})
+        c["n"] += 1
+        for f in ("tagline", "type", "res_any", "fruit_weight"):
+            val = (r.get("hr") or r.get("ir") or r.get("res")) if f == "res_any" else r.get(f)
+            seen = val and not ({"hr", "ir", "res"} & set(r.get("unseen") or {}) if f == "res_any"
+                                else f in (r.get("unseen") or {}))
+            c[f] = c.get(f, 0) + (1 if seen else 0)
+    return out
+
+
+def check_report(prev, snap, events, held):
+    """Controlerapport: wat moet een mens (of de geplande run) nalopen voor publicatie."""
+    rep = {"date": snap["date"], "since": prev["date"] if prev else None, "blocking": [], "review": [], "ok": []}
+    pc = {s["id"]: s["count"] for s in (prev or {}).get("status", [])}
+    for s in snap["status"]:
+        before = pc.get(s["id"])
+        if not s["ok"]:
+            rep["review"].append(f"{s['id']}: bron niet gelezen, vorige meting ({s.get('stale')}) aangehouden")
+        elif before and s["count"] < 0.7 * before:
+            rep["blocking"].append(f"{s['id']}: {s['count']} rassen, was {before} (meer dan 30% minder)")
+    if prev:
+        cp, cn = coverage(prev["varieties"]), coverage(snap["varieties"])
+        for co, c in cn.items():
+            for f in ("tagline", "type", "res_any", "fruit_weight"):
+                a, b = cp.get(co, {}).get(f, 0), c.get(f, 0)
+                if a >= 3 and b < 0.7 * a:
+                    rep["review"].append(f"{co}: veld '{f}' nog bij {b} van {c['n']} rassen gelezen (was {a}): opmaak site veranderd?")
+    for co, name, f in held:
+        rep["review"].append(f"{co} · {name}: '{f}' niet meer op de site gevonden; vorige waarde aangehouden")
+    for e in events:
+        if e["kind"] == "renamed":
+            rep["review"].append(f"{e['company']} · {e['from_name']} -> {e['name']}: hernoemd (zelfde gegevens), controleer")
+        elif e["kind"] == "removed":
+            rep["review"].append(f"{e['company']} · {e['name']}: uit aanbod, controleer of de pagina echt weg is")
+        elif e["kind"] == "changed" and any(f["field"] in ("hr", "ir", "res", "tobrfv") for f in e["fields"]):
+            rep["review"].append(f"{e['company']} · {e['name']}: resistenties gewijzigd, controleer op de site")
+        else:
+            rep["ok"].append(f"{e['company']} · {e['name']}: {e['kind']}")
+    return rep
 
 
 # ---------------------------------------------------------------- main
@@ -469,12 +588,17 @@ def main():
     snap = {"date": TODAY, "status": status, "varieties": sorted(allv, key=lambda r: (r["company"], r["name"]))}
 
     # Bron die nu faalt: vorige meting van dat bedrijf houden (anders lijkt alles 'verdwenen')
+    prev, held = None, []
     if prev_files:
         prev = json.load(open(os.path.join(SNAP, prev_files[-1]), encoding="utf-8"))
         for s in status:
             if not s["ok"] and any(v["company"] == s["id"] for v in prev["varieties"]):
                 snap["varieties"] += [v for v in prev["varieties"] if v["company"] == s["id"]]
                 s["stale"] = prev["date"]
+        # Velden die nu niet gevonden zijn: vorige waarde houden (geen schijnwijziging)
+        held = carry(prev["varieties"], [v for v in snap["varieties"]
+                                         if not any(s["id"] == v["company"] and s.get("stale") for s in status)],
+                     prev["date"])
         snap["varieties"].sort(key=lambda r: (r["company"], r["name"]))
 
     json.dump(snap, open(os.path.join(SNAP, TODAY + ".json"), "w", encoding="utf-8"),
@@ -482,18 +606,27 @@ def main():
 
     # Wijzigingslog opnieuw opbouwen uit alle metingen
     files = sorted(f for f in os.listdir(SNAP) if f.endswith(".json"))
-    log, prev = [], None
+    log, last = [], None
     for f in files:
         cur = json.load(open(os.path.join(SNAP, f), encoding="utf-8"))
-        if prev:
-            ev = diff(prev["varieties"], cur["varieties"])
-            log.append({"date": cur["date"], "since": prev["date"], "events": ev})
-        prev = cur
+        if last:
+            ev = diff(last["varieties"], cur["varieties"])
+            log.append({"date": cur["date"], "since": last["date"], "events": ev})
+        last = cur
     json.dump({"dates": [f[:10] for f in files], "log": log},
               open(os.path.join(DATA, "changes.json"), "w", encoding="utf-8"),
               ensure_ascii=False, indent=1)
     n = len(log[-1]["events"]) if log else 0
     print(f"\nMeting {TODAY}: {len(snap['varieties'])} rassen · {n} wijzigingen t.o.v. vorige meting")
+
+    rep = check_report(prev, snap, log[-1]["events"] if log else [], held)
+    json.dump(rep, open(os.path.join(DATA, "check.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print("\nCONTROLE (data/mi/tomato/check.json)")
+    for k, lab in (("blocking", "NIET PUBLICEREN"), ("review", "Nalopen op de site"), ("ok", "Zonder bijzonderheden")):
+        for x in rep[k]:
+            print(f"  [{lab}] {x}")
+    if not (rep["blocking"] or rep["review"] or rep["ok"]):
+        print("  geen bijzonderheden")
 
 
 if __name__ == "__main__":
