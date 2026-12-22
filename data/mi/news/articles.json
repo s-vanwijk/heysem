@@ -1,6 +1,871 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "articles": [
+  {
+   "id": "tn-aea9717f0c",
+   "source": "tn",
+   "source_name": "TomatoNews",
+   "url": "https://tomatonews.com/q4-2026-product-packaging-and-marketing-innovations/",
+   "title": "Q4 2026: Product, Packaging, and Marketing Innovations",
+   "date": "2026-12-22",
+   "author": "Madeleine Royère-Koonings",
+   "tags": [
+    "tomato",
+    "green",
+    "market"
+   ],
+   "lead": "news/img/1d4e5f12f3388ae0.jpg",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The final quarter of 2026 saw major processors and emerging brands introduce new products, new formats, collectible packaging, and viral marketing campaigns across global retail and foodservice channels."
+    },
+    {
+     "t": "p",
+     "x": "At SIAL Paris 2026, several manufacturers unveiled additions to their tomato portfolios aimed at international markets."
+    },
+    {
+     "t": "p",
+     "x": "**![](https://tomatonews.com/wp-content/uploads/2026/12/yikeda-1.png)Chinese brand YiKEDA™, operated by Qingdao Triumph Haofeng Smart Agriculture Technology Co., Ltd.**, made its international trade show debut with two dedicated beverage ranges: a 100% Not-From-Concentrate (NFC) tomato juice and a tomato water flavored beverage series. Produced from tomatoes grown across more than 267 hectares of glass greenhouses without artificial hormones, the 100% NFC juice contains no added water, sucrose, fat, sodium, preservatives, or artificial colors or flavors, and has received low-glycemic-index product certification in China. The flavored tomato water line incorporates real NFC tomato juice to offer a lighter, functional beverage format."
+    },
+    {
+     "t": "img",
+     "src": "news/img/1d4e5f12f3388ae0.jpg",
+     "cap": "Italian processors also used the Paris exhibition to highlight convenience and nutritional positioning. **Saclà** introduced two export-focused ranges, led by a 290-gram glass-jarred collection of regional Italian pasta sauces featuring a tomato-based Amatriciana alongside Carbonara, Cacio e Pepe, and Parmigiano Reggiano recipes. The company also expanded its 45-gram single-serve 2xMe mini-pesto line—designed for portion convenience and reduced food waste—with two new tomato-forward varieties: Sun-dried Tomato and Pistachio pesto and Arrabbiata pesto."
+    },
+    {
+     "t": "img",
+     "src": "news/img/18ac0c2e9c32cef5.jpg",
+     "cap": null
+    },
+    {
+     "t": "p",
+     "x": "Packaging innovation took center stage in Italy at the end of November, when **Mutti** marked the 55th anniversary of its patented finely chopped tomato pulp, Polpa, originally developed by Ugo Mutti in 1971. Following its “We Give You White Tin” activation during Fuorisalone 2026 in Milan, where visitors created 968 custom designs on blank cans, the company selected four winning consumer artworks for a limited-edition commercial collection. Rolled out on November 30 exclusively across Lidl stores in Italy while stocks last, the four collectible tins contain Mutti’s classic Polpa made from 100% Italian tomatoes processed within 24 hours of harvest."
+    },
+    {
+     "t": "img",
+     "src": "news/img/7d9c7e41a655501a.jpg",
+     "cap": null
+    },
+    {
+     "t": "p",
+     "x": "In North America, **Heinz Canada** expanded its ready-to-serve soup lineup with a flexible stand-up pouch format, featuring its Hearty Tomato and White Bean soup in a 370-gram retail pack promoted under the tagline “The hottest bag of the season”."
+    },
+    {
+     "t": "img",
+     "src": "news/img/a1aea29eeca3bf13.jpg",
+     "cap": null
+    },
+    {
+     "t": "p",
+     "x": "Closing out the year on the marketing front, **Kraft Heinz Brazil** launched a playful social and experiential campaign in early December titled “The Heinz Trim”—or _Cavanheinz_ in Portuguese, a play on _cavanhaque_ (goatee). Created with agency Africa Creative to address the everyday dilemma of getting ketchup in facial hair while eating burgers, the style shaves the area around the mouth and chin bare while shaping the remaining moustache and sideburns into Heinz’s signature keystone logo. Kicked off by Brazilian influencer Lucas Guedez and supported by a video tutorial from barber Ariel ( _Rei do Blindado_), the campaign included an offline pop-up barbershop activation in São Paulo on December 5 alongside out-of-home advertising and Amazon discount coupons for Heinz Zero Ketchup."
+    },
+    {
+     "t": "p",
+     "x": "Click here to see the ad."
+    },
+    {
+     "t": "p",
+     "x": "_Sources: Newswire, Italian Food, Heinz, Yikeda, Mutti, Saclà_"
+    }
+   ],
+   "words": 411,
+   "origin": null,
+   "fetched": "2026-12-22",
+   "lang": "en",
+   "excerpt": "The final quarter of 2026 saw major processors and emerging brands introduce new products, new formats, collectible packaging, and viral marketing campaigns across global retail and foodservice…"
+  },
+  {
+   "id": "gn-a27758d50a",
+   "source": "gn",
+   "source_name": "GroentenNieuws",
+   "url": "https://www.groentennieuws.nl/article/9887183/we-kunnen-uitgroeien-tot-een-belangrijke-leverancier-van-zweedse-tomaten/",
+   "title": "\"We kunnen uitgroeien tot een belangrijke leverancier van Zweedse tomaten\"",
+   "date": "2026-12-21",
+   "author": "Tinneke Hattingh",
+   "tags": [
+    "tomato",
+    "grow",
+    "green",
+    "market"
+   ],
+   "lead": "news/img/20448529fac3d419.jpg",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Met 20 ha tomatenkassen in bedrijf richt Frövi zich nu op stabiele productie, efficiënt gebruik van grondstoffen en een goede afstemming tussen teelt en commerciële eisen. CEO Dumitru Mititelu wil een solide teeltbedrijf opbouwen, waarbij teeltbeslissingen, personeelsplanning, pakcapaciteit en klantvraag als één geheel worden beheerd."
+    },
+    {
+     "t": "p",
+     "x": "\"Op deze schaal heeft een beslissing in de kas gevolgen voor het hele bedrijf\", zegt hij. \"Een wijziging in het teeltplan kan weken later effect hebben op de oogst, de verpakking, het personeel en de verkoop.\" De uitdaging is dan ook niet alleen om op grote schaal te blijven produceren, maar om de verschillende onderdelen van het bedrijf goed op elkaar af te stemmen. Dumitru ziet de afstemming tussen teelt, energieverbruik, personeel en klantvraag als de kern van de volgende groeifase van Frövi."
+    },
+    {
+     "t": "p",
+     "x": "\"De volgende stap is het bereiken van meer consistentie in kwaliteit en prestaties, terwijl we tegelijk commerciële relaties opbouwen die de langetermijnontwikkeling van het bedrijf ondersteunen.\""
+    },
+    {
+     "t": "img",
+     "src": "news/img/20448529fac3d419.jpg",
+     "cap": "© Eca Frövi"
+    },
+    {
+     "t": "h",
+     "x": "Restwarmte en kunstlicht"
+    },
+    {
+     "t": "p",
+     "x": "Frövi combineert de teelt van tomaten in kassen met het gebruik van overtollige warmte van nabijgelegen industrie. Zo verbindt het bedrijf glastuinbouw met een externe energiebron. Dumitru's ervaring met restwarmte en kunstlicht bepaalt zijn aanpak bij het beheren van het kasklimaat. \"Ik heb geleerd om belichting, temperatuur, plantdichtheid en vruchtzetting samen te bekijken, en die beslissingen te koppelen aan het werk dat nodig is om het gewas te verzorgen en te oogsten\", legt hij uit."
+    },
+    {
+     "t": "p",
+     "x": "Hij ziet ook mogelijkheden voor verdere technische ontwikkeling via automatisering en robotica. In plaats van ervan uit te gaan dat een bepaalde technologie automatisch verbeteringen oplevert, geeft hij de voorkeur aan proeven onder vaste teeltomstandigheden. \"We kunnen verschillende aanpakken testen in afzonderlijke kaszones, de resultaten vergelijken en bepalen wat het beste werkt onder onze omstandigheden.\""
+    },
+    {
+     "t": "p",
+     "x": "Voor hem moet de waarde van innovatie blijken uit meetbare resultaten. \"Een geslaagde proef moet een verbetering laten zien in kwaliteit, verkoopbare opbrengst, werkomstandigheden of kosten.\""
+    },
+    {
+     "t": "img",
+     "src": "news/img/aa2d85a90ccc7b9f.jpg",
+     "cap": "© Ingrid Schuster"
+    },
+    {
+     "t": "h",
+     "x": "Commerciële eisen en productkwaliteit"
+    },
+    {
+     "t": "p",
+     "x": "Voor een glastuinbouwbedrijf dat levert aan de retail moet de teeltprestatie worden beoordeeld in samenhang met de eisen van de klant. Het commerciële doel van Frövi is een betrouwbare aanvoer van Zweeds geteelde tomaten, met de kwaliteit en presentatie die retailers en consumenten verwachten."
+    },
+    {
+     "t": "p",
+     "x": "Dumitru benadrukt dat de lokale herkomst en het gebruik van industriële restwarmte het teeltmodel onderscheiden, maar dat dit geen vervanging is voor een concurrerend product. \"We werken hard aan gewaskwaliteit, oogst en verwerking, want de ervaring die de consument heeft met de tomaat is wat zorgt voor herhaalaankopen.\""
+    },
+    {
+     "t": "p",
+     "x": "Via de samenwerking met Odlarlaget wil Frövi de teeltmogelijkheden koppelen aan de eisen van de retail. Mogelijke aandachtspunten zijn het productassortiment, de verpakking, seizoensactiviteiten en de leveringsplanning. Het doel is commerciële relaties te ontwikkelen die rekening houden met de behoeften van individuele retailers, maar ook met de operationele eisen van de teler. \"Ik wil dat onze tomaten hun plek in het schap verdienen dankzij kwaliteit en aantrekkingskracht op de consument.\""
+    },
+    {
+     "t": "p",
+     "x": "Voorspelbaarheid is een belangrijk onderdeel van die relatie. De productieplanning moet een realistisch beeld geven van de te verwachten volumes en de coördinatie van de levering, maar moet ook flexibel genoeg zijn om in te spelen op veranderingen in gewasprestaties en marktvraag."
+    },
+    {
+     "t": "h",
+     "x": "Ervaring in tuinbouw en horeca"
+    },
+    {
+     "t": "p",
+     "x": "Dumitru verhuisde in 2018 vanuit Moldavië naar Zweden. Daarvoor werkte hij in de restaurantbranche, onder meer in een leidinggevende functie bij een groot restaurantbedrijf."
+    },
+    {
+     "t": "img",
+     "src": "news/img/331908dd96989865.jpg",
+     "cap": "© Eca Frövi"
+    },
+    {
+     "t": "p",
+     "x": "Die achtergrond gaf hem ervaring met voedselkwaliteit, klantverwachtingen en dagelijkse operationele aansturing. Zijn latere werk in de tuinbouw verbreedde zijn kennis van teeltsystemen en de eisen van verschillende gewassen."
+    },
+    {
+     "t": "p",
+     "x": "Zijn tuinbouwcarrière begon bij Agtira, waar hij ervaring opdeed met komkommers, tomaten, sla, aardbeien en kruiden, naast visproductie in een aquaponics systeem. Ook was hij betrokken bij de opzet van een kas op een parkeerterrein van een ICA-supermarkt, waarmee teelt en retail letterlijk dicht bij elkaar werden gebracht."
+    },
+    {
+     "t": "img",
+     "src": "news/img/8a69756cbcfc1b03.jpg",
+     "cap": "© Eca Frövi"
+    },
+    {
+     "t": "p",
+     "x": "\"Ik heb eerst geleerd hoe je eten bereidt, en daarna hoe je het teelt\", zegt hij. \"Die ervaring helpt me om de hele weg te zien: van de kas naar het winkelschap en de eettafel.\""
+    },
+    {
+     "t": "img",
+     "src": "news/img/e9ba24377c36098f.jpg",
+     "cap": "© Eca Frövi"
+    },
+    {
+     "t": "h",
+     "x": "Een goed gecoördineerde organisatie opbouwen"
+    },
+    {
+     "t": "p",
+     "x": "Nu beide kassen in productie zijn, beschrijft hij zijn huidige rol als een verschuiving: van het opzetten van het bedrijf naar het versterken van de prestaties op de lange termijn. Dat betekent het ontwikkelen van het team, het verduidelijken van verantwoordelijkheden en het zorgen voor een consistente uitvoering van technische en commerciële beslissingen."
+    },
+    {
+     "t": "p",
+     "x": "\"Ik geloof dat goed leiderschap betekent dat je mensen een duidelijke richting geeft, luistert naar hun expertise en ervoor zorgt dat ze de ondersteuning krijgen die ze nodig hebben om te slagen.\" Hij benadrukt ook hoe belangrijk het is om praktisch inzicht in de kaswerkzaamheden te behouden, terwijl specialisten de ruimte krijgen om hun expertise toe te passen."
+    },
+    {
+     "t": "p",
+     "x": "\"Ik blijf dicht genoeg bij de werkvloer om de problemen te begrijpen, maar geef specialisten de ruimte om hun werk te doen.\" Naast zijn taken bij Frövi is Dumitru betrokken bij bedrijven die substraten op basis van cellulose en indoorteelt ontwikkelen."
+    },
+    {
+     "t": "p",
+     "x": "De volgende fase van Frövi staat of valt met het vermogen om productiecapaciteit om te zetten in consistente kwaliteit, gecoördineerde bedrijfsvoering en duurzame commerciële relaties. Hij ziet de combinatie van technische kennis, beschikbare energiebronnen en klantvraag als bepalende factoren voor de toekomst van de glastuinbouw in Zweden. \"We hebben de kans om een belangrijke, langdurige bron van Zweeds geteelde tomaten te worden.\""
+    },
+    {
+     "t": "p",
+     "x": "Voor meer informatie:"
+    },
+    {
+     "t": "p",
+     "x": "Dumitru Mititelu, CEO"
+    },
+    {
+     "t": "h",
+     "x": "ECA Operator Frovi AB"
+    },
+    {
+     "t": "p",
+     "x": "Tel.: +46 738 987 325"
+    },
+    {
+     "t": "p",
+     "x": "[Dumitru@ecafrovi.se](mailto:Dumitru@ecafrovi.se?subject=Response%20to%20HortiDaily.com%20article)"
+    }
+   ],
+   "words": 897,
+   "origin": null,
+   "fetched": "2026-12-22",
+   "lang": "nl",
+   "excerpt": "Met 20 ha tomatenkassen in bedrijf richt Frövi zich nu op stabiele productie, efficiënt gebruik van grondstoffen en een goede afstemming tussen teelt en commerciële eisen. CEO Dumitru Mititelu wil…"
+  },
+  {
+   "id": "gn-e198a9920c",
+   "source": "gn",
+   "source_name": "GroentenNieuws",
+   "url": "https://www.groentennieuws.nl/article/9889470/zuid-koreaanse-teler-neemt-nederlandse-ervaring-mee-naar-familiebedrijf/",
+   "title": "Zuid-Koreaanse teler neemt Nederlandse ervaring mee naar familiebedrijf",
+   "date": "2026-12-21",
+   "author": "Tinneke Hattingh",
+   "tags": [
+    "tomato",
+    "grow",
+    "green",
+    "breed"
+   ],
+   "lead": "news/img/5ced9d0b7b211421.jpg",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Na tien jaar in Nederland te hebben gewerkt, onder meer bij tomatenteler Looye, keerde de Zuid-Koreaanse teler Taejin Kim terug naar zijn geboorteland om samen met zijn vader een glastuinbouwbedrijf op te zetten. Hij vertelt dat zijn ervaring in Nederland hem een stevige technische basis heeft gegeven op het gebied van moderne tomatenteelt onder glas. Het toepassen van die kennis in Zuid-Korea vraagt echter om aanpassingen aan de lokale infrastructuur, het klimaat en de dagelijkse bedrijfsvoering."
+    },
+    {
+     "t": "img",
+     "src": "news/img/5ced9d0b7b211421.jpg",
+     "cap": "© Taejin Kim"
+    },
+    {
+     "t": "p",
+     "x": "\"Hier beginnen voelt totaal anders dan mijn eerdere ervaringen in Nederland. Natuurlijk is het niet helemaal eerlijk om beide landen met elkaar te vergelijken, want Nederland is wereldwijd het verst ontwikkeld op het gebied van de tuinbouw. Toch is de overgang nog verrassender gebleken dan ik had verwacht\", vertelt Taejin."
+    },
+    {
+     "t": "img",
+     "src": "news/img/d4e13ebc58de23a4.jpg",
+     "cap": "© Taejin Kim"
+    },
+    {
+     "t": "p",
+     "x": "**Klimaatbeheersing in een oudere kas** Een van zijn grootste uitdagingen is het aanpassen van een bestaande Venlo-kas van ongeveer dertig jaar oud. \"Door de lagere goothoogte is het luchtvolume in de kas aanzienlijk kleiner dan in de moderne kassen met hoge goten die in Nederland gebruikelijk zijn. Daardoor schommelen de temperatuur en luchtvochtigheid binnen veel sneller. Het is dan ook bijzonder moeilijk om een stabiel microklimaat te handhaven.\""
+    },
+    {
+     "t": "p",
+     "x": "Deze beperkingen werden vooral duidelijk tijdens de opkweek en de vestiging van de jonge planten. Hoge temperaturen en sterke zonnestraling in de zomer zorgden toen voor aanzienlijke stress. De eerste maatregelen bestonden uit het koelen van de wortelzone door middel van watergift en het aanbrengen van krijt op het kasdek om de instraling te beperken."
+    },
+    {
+     "t": "p",
+     "x": "De klimaatbeheersing is inmiddels gebaseerd op het afstemmen van de ventilatie en scherminstellingen op de omstandigheden buiten de kas. \"In de zomer helpen schermen en dakventilatie om overmatige warmte en instraling te beperken, terwijl er voldoende licht beschikbaar blijft voor de fotosynthese. In de winter zorgen energieschermen ervoor dat de nachttemperaturen stabiel blijven. Ook de ventilatie moet zorgvuldig worden geregeld om de luchtvochtigheid onder controle te houden zonder dat de temperatuur plotseling daalt.\""
+    },
+    {
+     "t": "img",
+     "src": "news/img/b0ee91f5fa4787fa.jpg",
+     "cap": "© Taejin Kim"
+    },
+    {
+     "t": "p",
+     "x": "**Gewasontwikkeling en bestuiving** De eerste teeltronde maakte duidelijk hoe de beperkingen van het kasklimaat de gewasontwikkeling beïnvloeden. Binnen een maand na het planten hadden de planten hun tweede en derde bloemtros ontwikkeld. De nachttemperaturen kwamen echter regelmatig boven de 25°C uit. In combinatie met de sterke zonnestraling zorgde dit voor moeilijke omstandigheden voor de bestuiving."
+    },
+    {
+     "t": "p",
+     "x": "Het plaatsen van hommelvolken vereiste daarom een zorgvuldige timing, waarbij rekening moest worden gehouden met de weersomstandigheden buiten, de luchtvochtigheid in de kas en het bloeistadium van het gewas. \"Omdat het onder deze bouwkundige omstandigheden vrijwel onmogelijk was om de ideale temperatuur en luchtvochtigheid voor de bestuiving te handhaven, moesten we het juiste moment voor het plaatsen van de hommelvolken zorgvuldig bepalen. Daarbij moesten we de weersomstandigheden buiten afwegen tegen het bloeitempo van het gewas.\""
+    },
+    {
+     "t": "p",
+     "x": "Een daaropvolgende periode met koeler en bewolkt weer zorgde voor gunstigere omstandigheden voor de bestuivers."
+    },
+    {
+     "t": "img",
+     "src": "news/img/4eaacebf5cd1e64b.jpg",
+     "cap": "© Taejin Kim"
+    },
+    {
+     "t": "p",
+     "x": "Vervolgens bereikte de kas de eerste oogst. Daarmee realiseerde Kim als bedrijfseigenaar in Zuid-Korea een belangrijke eerste mijlpaal"
+    },
+    {
+     "t": "img",
+     "src": "news/img/61e20ceb451a40ab.jpg",
+     "cap": "© Taejin Kim"
+    },
+    {
+     "t": "p",
+     "x": "Andere uitdagingen op het gebied van gewasbeheer waren onder meer zwakke plantkoppen en het bestrijden van larven van de tomatenmineermot (Tuta absoluta). Ook ziektepreventie heeft zijn bijzondere aandacht. Daarbij gaat het vooral om het handhaven van een geschikte plantdichtheid en voldoende groeikracht, terwijl tegelijkertijd het risico op ziekten en virusoverdracht wordt beperkt."
+    },
+    {
+     "t": "p",
+     "x": "Volgens Kim waren er op het moment van zijn toelichting officieel meer dan twintig locaties positief getest. Omdat resistente rassen onder lokale telers nog niet op grote schaal beschikbaar zijn, benadrukt hij het belang van beperkte toegang tot de kas en strikte hygiëneprotocollen als preventieve maatregelen."
+    },
+    {
+     "t": "img",
+     "src": "news/img/9e7b9986c71c1828.jpg",
+     "cap": "© Taejin Kim"
+    },
+    {
+     "t": "p",
+     "x": "**Van teler naar ondernemer**\"Als teler richt je je dagelijks vooral op de teelttechnische details: het nauwkeurig afstemmen van meststoffen, het in balans houden van de vegetatieve groei en de vruchtdracht, en het dagelijks aanpassen van de watergift en klimaatinstellingen om de gewasprestaties te optimaliseren.\""
+    },
+    {
+     "t": "p",
+     "x": "Als eigenaar van een bedrijf krijgt hij er verantwoordelijkheden bij op het gebied van financiële planning, cashflow, investeringsbeslissingen, inzet van middelen en personeelsmanagement."
+    },
+    {
+     "t": "img",
+     "src": "news/img/a68a3394a7bb5491.jpg",
+     "cap": "© Taejin Kim"
+    },
+    {
+     "t": "p",
+     "x": "Het bedrijf is grotendeels afhankelijk van internationale arbeidskrachten. Dat brengt aanvullende administratieve verplichtingen met zich mee, bijvoorbeeld rond visa voor buitenlandse werknemers, arbeidscontracten en huisvestingsvoorschriften. Ook vragen interculturele communicatie en taalverschillen de nodige aandacht."
+    },
+    {
+     "t": "p",
+     "x": "De vaardigheden van medewerkers hebben rechtstreeks invloed op de teeltefficiëntie. Kim hecht daarom veel belang aan een consequente uitvoering van dieven, gewasgeleiding, het laten zakken van de planten en het oogsten. Zo wordt schade aan planten en vruchten voorkomen. Hij ziet gestructureerde, herhaaldelijke trainingen en duidelijke visuele werkinstructies als belangrijke hulpmiddelen om de vaardigheden van medewerkers te verbeteren."
+    },
+    {
+     "t": "h",
+     "x": "Arbeidsefficiëntie, investeringen en verdere ontwikkeling"
+    },
+    {
+     "t": "p",
+     "x": "Taejin beoordeelt de prestaties van zijn bedrijf aan de hand van zowel financiële indicatoren als praktische teeltparameters. Het rendement op investeringen en de terugverdientijd blijven belangrijke aandachtspunten. Hij beseft echter dat het streven naar een snelle terugverdientijd kan botsen met de noodzaak om te blijven investeren in de bedrijfsinfrastructuur."
+    },
+    {
+     "t": "p",
+     "x": "\"Een duurzame uitbreiding van de opbrengst vraagt om voortdurende herinvesteringen in bedrijfsvoorzieningen en infrastructuur\", zegt hij."
+    },
+    {
+     "t": "p",
+     "x": "Op teelttechnisch vlak zijn het handhaven van een optimale stengeldichtheid en voldoende groeikracht, en het voorkomen van ziekteoverdracht belangrijke aandachtspunten. Ook de prestaties van het personeel vormen een belangrijke graadmeter. Daarbij gaat het vooral om de vraag of routinematige teeltwerkzaamheden nauwkeurig en consequent worden uitgevoerd."
+    },
+    {
+     "t": "img",
+     "src": "news/img/6c1bb0ff756f6269.jpg",
+     "cap": "© Taejin Kim"
+    },
+    {
+     "t": "p",
+     "x": "Zijn plannen zijn erop gericht om de operationele mogelijkheden van de kas geleidelijk te verbeteren, afhankelijk van de beschikbare financiële middelen. Daarnaast wil hij de verzamelde klimaat- en gewasgegevens gebruiken om de teeltprotocollen verder te verfijnen."
+    },
+    {
+     "t": "p",
+     "x": "\"Het is niet realistisch om vanaf de eerste dag een vlekkeloze uitvoering te verwachten, zeker niet wanneer je nieuwe werkprocessen opzet en tegelijkertijd leidinggeeft aan een groeiend team. Echte vooruitgang komt voort uit gestage, stapsgewijze verbeteringen.\""
+    },
+    {
+     "t": "p",
+     "x": "In plaats van zich te richten op resultaten op korte termijn, werkt het vader-zoonteam aan een ontwikkelingsplan voor meerdere jaren. Daarbij ligt de nadruk op het verbeteren van de teelt, het versterken van het personeelsbestand en het moderniseren van de bedrijfsinfrastructuur."
+    },
+    {
+     "t": "p",
+     "x": "Voor meer informatie:"
+    },
+    {
+     "t": "h",
+     "x": "Taejin Kim"
+    },
+    {
+     "t": "p",
+     "x": "[tjk199311@gmail.com](mailto:tjk199311@gmail.com?subject=Response%20to%20HortiDaily.com%20article)"
+    },
+    {
+     "t": "p",
+     "x": "www.linkedin/taejin-kim"
+    }
+   ],
+   "words": 977,
+   "origin": null,
+   "fetched": "2026-12-22",
+   "lang": "nl",
+   "excerpt": "Na tien jaar in Nederland te hebben gewerkt, onder meer bij tomatenteler Looye, keerde de Zuid-Koreaanse teler Taejin Kim terug naar zijn geboorteland om samen met zijn vader een glastuinbouwbedrijf…"
+  },
+  {
+   "id": "gn-3d7db24d21",
+   "source": "gn",
+   "source_name": "GroentenNieuws",
+   "url": "https://www.groentennieuws.nl/article/9886407/het-beste-glas-voor-kassen-is-niet-altijd-het-glas-met-de-hoogste-lichttransmissie/",
+   "title": "\"Het beste glas voor kassen is niet altijd het glas met de hoogste lichttransmissie\"",
+   "date": "2026-12-21",
+   "author": "Arlette Sijmonsma",
+   "tags": [
+    "grow",
+    "green",
+    "breed"
+   ],
+   "lead": "news/img/c6b7f25b736ca035.jpg",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Bij de keuze van glas voor kassen geldt vaak: hoe hoger de lichtdoorlatendheid, hoe beter. Meer zonlicht betekent immers meer mogelijkheden voor fotosynthese. Maar is het glas met de hoogste lichtdoorlatendheid altijd de beste investering? \"Niet per se\", zegt Marcel Kahi, commercieel directeur bij Yuhua Glass. \"Na jaren van het leveren van glas aan kasprojecten in verschillende klimaten hebben we geleerd dat het beste glas niet altijd het glas met de hoogste specificaties is. Het is het glas dat het beste past bij het gewas, het lokale klimaat en de klimaatstrategie van de kas.\""
+    },
+    {
+     "t": "p",
+     "x": "**Twee klimaten, twee verschillende oplossingen** Het verschil tussen Nederland en Saoedi-Arabië laat dit goed zien. In Nederland, waar het een groot deel van het jaar bewolkt is en de energiekosten hoog zijn, is het maximaal benutten van daglicht een belangrijke overweging voor telers."
+    },
+    {
+     "t": "p",
+     "x": "\"Bij Nederlandse projecten zien we een groeiende voorkeur voor minder lichtverspreiding, vooral bij telers die zoveel mogelijk licht willen binnenhalen\", legt Marcel uit. \"Met hoge energiekosten telt elk beetje natuurlijk licht mee. De uitdaging is het vinden van de juiste balans tussen lichtdoorlatendheid en lichtverspreiding.\""
+    },
+    {
+     "t": "p",
+     "x": "**Saoedi-Arabië vraagt om een andere aanpak![](https://www.groentennieuws.nl/remote/https/agfstorage.blob.core.windows.net/misc/HD_com/2026/10/23/glass2.jpg?preset=ContentCustom)© Yuhua** Voor een grootschalig kasproject in Saoedi-Arabië leverde Yuhua diffuus glas met veel lichtverspreiding en zonder antireflectiecoating. Een bewuste keuze, gezien de intense zonnestraling en de zware teeltomstandigheden in de regio."
+    },
+    {
+     "t": "p",
+     "x": "\"In Saoedi-Arabië is het probleem zelden een tekort aan zonlicht, maar juist het omgaan met te veel zonnestraling en hitte\", legt Marcel uit. \"De prioriteit is om het licht goed te verdelen, in combinatie met de schaduw- en koelsystemen van de kas, zodat een geschikte teeltomgeving ontstaat.\""
+    },
+    {
+     "t": "p",
+     "x": "Opvallend genoeg betekent dit ook dat duurder glas niet automatisch een betere investering is. \"Als glasfabrikant zouden we altijd een antireflectiecoating kunnen aanbevelen voor een hogere lichtdoorlatendheid. Maar als extra licht weinig praktisch voordeel oplevert, waarom zou de teler er dan meer voor betalen? Ons doel is niet het duurste glas te verkopen. Het gaat erom het glas aan te bevelen dat het beste bij het project past.\""
+    },
+    {
+     "t": "p",
+     "x": "**Glas moet samenwerken met het klimaatsysteem** Volgens Marcel Kahi mogen lichtdoorlatendheid en lichtverspreiding nooit los van elkaar worden beoordeeld."
+    },
+    {
+     "t": "p",
+     "x": "Een kas in Noord-Europa is er vooral op gericht zoveel mogelijk daglicht op te vangen, terwijl een kas in het Midden-Oosten meer nadruk legt op het beheersen van straling, temperatuur en gewasbelasting. \"Glas is slechts één onderdeel van het geheel. Schermen, ventilatie, verwarming, koeling en de eisen van het gewas spelen allemaal een rol in de uiteindelijke keuze. Je kunt één onderdeel niet optimaliseren zonder de andere mee te nemen.\""
+    },
+    {
+     "t": "p",
+     "x": "Zelfs kassen waar hetzelfde gewas wordt geteeld, kunnen baat hebben bij verschillende glasspecificaties, afhankelijk van de locatie en de klimaatstrategie."
+    },
+    {
+     "t": "p",
+     "x": "**Meer keuze, minder compromissen** Deze visie heeft het kasglasassortiment van Yuhua gevormd. Het bedrijf biedt zowel helder floatglas als diffuus glas, met sol-gel- en geëtste antireflectiecoatingtechnologieën. Het assortiment omvat lichtdoorlatendheidsniveaus van ongeveer 89% tot 99%, met opties voor lichtverspreiding van 0%, 5%, 10%, 20%, 30%, 40%, 50%, 70% en 75%."
+    },
+    {
+     "t": "img",
+     "src": "news/img/c6b7f25b736ca035.jpg",
+     "cap": "© Yuhua"
+    },
+    {
+     "t": "p",
+     "x": "\"Dankzij zo'n breed assortiment hoeven we klanten niet te sturen naar wat er toevallig beschikbaar is\", zegt Marcel. \"We kunnen beginnen met wat het project echt nodig heeft.\""
+    },
+    {
+     "t": "p",
+     "x": "Van de koude klimaten in Noord-Europa tot de intense hitte in het Midden-Oosten blijft Yuhua glasoplossingen ontwikkelen voor verschillende gewassen en teeltomgevingen."
+    },
+    {
+     "t": "p",
+     "x": "\"Een moderne kas is een nauwkeurig ontworpen klimaatsysteem, en glas is daar een essentieel onderdeel van. Onze ambitie is om voor elk gewas en elk klimaat het juiste glas te bieden, in plaats van telers te vragen genoegen te nemen met iets dat er maar net bij in de buurt komt.\""
+    },
+    {
+     "t": "p",
+     "x": "\"Het doel is niet het glas met de hoogste lichtdoorlatendheid te verkopen. Het gaat erom telers te helpen het maximale uit hun kas te halen.\""
+    },
+    {
+     "t": "p",
+     "x": "Voor meer informatie:"
+    },
+    {
+     "t": "p",
+     "x": "Marcel Kahi"
+    },
+    {
+     "t": "h",
+     "x": "Yuhua Glass"
+    },
+    {
+     "t": "p",
+     "x": "Tel.: +86 15238085036"
+    },
+    {
+     "t": "p",
+     "x": "[Marcel@hnyxlc.com](mailto:Marcel@hnyxlc.com?subject=Response%20to%20HortiDaily.com%20article)"
+    },
+    {
+     "t": "p",
+     "x": "www.yuhua-glass.com"
+    }
+   ],
+   "words": 631,
+   "origin": null,
+   "fetched": "2026-12-22",
+   "lang": "nl",
+   "excerpt": "Bij de keuze van glas voor kassen geldt vaak: hoe hoger de lichtdoorlatendheid, hoe beter. Meer zonlicht betekent immers meer mogelijkheden voor fotosynthese. Maar is het glas met de hoogste…"
+  },
+  {
+   "id": "gn-67954042f2",
+   "source": "gn",
+   "source_name": "GroentenNieuws",
+   "url": "https://www.groentennieuws.nl/article/9901937/netcongestie-dwingt-tomatenteler-tot-eigen-stroomopwekking-voor-nieuwbouw/",
+   "title": "Netcongestie dwingt tomatenteler tot eigen stroomopwekking voor nieuwbouw",
+   "date": "2026-12-21",
+   "author": null,
+   "tags": [
+    "tomato",
+    "grow",
+    "green"
+   ],
+   "lead": "news/img/b4658e3930a4c065.jpg",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Voor zijn nieuwbouw heeft The Valley volgens directeur Joost van der Voort een netaansluiting van 10 megawatt, waarmee het bedrijf alleen mag terugleveren. Het tomatenbedrijf wacht nog op een antwoord op zijn aanvraag om stroom af te nemen. Daardoor moet het alle elektriciteit voor de nieuwe locatie zelf opwekken, zegt hij in een interview met Greenport West-Holland."
+    },
+    {
+     "t": "img",
+     "src": "news/img/b4658e3930a4c065.jpg",
+     "cap": "© Joost van der Voort │ The Valley"
+    },
+    {
+     "t": "p",
+     "x": "Joost rekent pas rond 2034 op ruimte op het net en houdt er rekening mee dat het 2040 kan worden. Intussen onderzoeken Stedin en TenneT welke bedrijven op dezelfde netring zijn aangesloten. Dat moet duidelijk maken of bedrijven met capaciteit over die kunnen delen met bedrijven die capaciteit tekortkomen."
+    },
+    {
+     "t": "p",
+     "x": "Ook de aanvoer van CO₂ beperkt de groei op het eiland. Die komt volgens Joost nu volledig in vloeibare vorm per vrachtwagen binnen. The Valley werkt daarom met Growers United aan een installatie die CO₂ uit de rookgassen van een WKK afvangt. In een proef met Value Carbon onderzoekt het bedrijf daarnaast hoe het CO₂ kan opslaan en later kan vrijgeven wanneer het gewas die nodig heeft."
+    },
+    {
+     "t": "p",
+     "x": "The Valley teelt op zeven locaties in het Westland en op Voorne-Putten, samen goed voor 49 hectare. Het bedrijf bouwt momenteel 15 hectare bij en wil in 2030 op 100 hectare uitkomen. Van der Voort licht in het volledige interview ook toe welke rol aardwarmte, batterijen en WKK's spelen bij die groei."
+    }
+   ],
+   "words": 225,
+   "origin": null,
+   "fetched": "2026-12-22",
+   "lang": "nl",
+   "excerpt": "Voor zijn nieuwbouw heeft The Valley volgens directeur Joost van der Voort een netaansluiting van 10 megawatt, waarmee het bedrijf alleen mag terugleveren. Het tomatenbedrijf wacht nog op een…"
+  },
+  {
+   "id": "fp-809be51ca2",
+   "source": "fp",
+   "source_name": "FreshPlaza",
+   "url": "https://www.freshplaza.com/north-america/article/9904391/algerian-cherry-tomatoes-are-hitting-the-french-market/",
+   "title": "Algerian cherry tomatoes are hitting the French market",
+   "date": "2026-12-21",
+   "author": null,
+   "tags": [
+    "tomato",
+    "grow",
+    "green",
+    "market"
+   ],
+   "lead": "news/img/c656d92b6350b347.jpg",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Following initial marketing trials in Rungis last year, a farm in the Biskra region, in southern Algeria, is set to supply the French market with flavorful cherry tomatoes on a more regular basis. The first shipment of the season arrived on December 18th in Perpignan, where Numidia, a company specialized in the import of Algerian fruit and vegetables, has chosen to centralize its deliveries."
+    },
+    {
+     "t": "img",
+     "src": "news/img/c656d92b6350b347.jpg",
+     "cap": "© Michaël Sanchez Escriva"
+    },
+    {
+     "t": "h",
+     "x": "A 5-hectare pilot project in greenhouses in Biskra"
+    },
+    {
+     "t": "p",
+     "x": "The farm, which is also beginning to supply the Algerian market, currently has five hectares of Dutch-designed glasshouses dedicated to cherry tomato production. This pilot project has required significant investment and is expected to eventually cover an area of 25 hectares. \"We do not always realize the scale of agricultural investment taking place in Algeria today. This type of farm demonstrates the level of technology achieved by certain producers,\" explains Walid Abdelaziz, managing director of Numidia."
+    },
+    {
+     "t": "p",
+     "x": "While Biskra's geographical location provides plenty of sunshine, crop management in semi-closed greenhouses relies on remote control of production parameters. Engineers adjust the temperature, humidity, light levels, CO₂, irrigation and nutrient supply according to the plants' needs. The irrigation water is also treated and recycled."
+    },
+    {
+     "t": "p",
+     "x": "The farm, which is Global GAP certified, prioritizes physical and biological crop protection methods, including the use of beneficial insects. According to the grower, these measures make it possible to avoid the use of chemical pesticides, from the nursery right through to harvest."
+    },
+    {
+     "t": "img",
+     "src": "news/img/2c38597a8b3af211.jpg",
+     "cap": "© Michaël Sanchez Escriva"
+    },
+    {
+     "t": "p",
+     "x": "**Volumes already pre-booked for this season![](https://www.freshplaza.com/remote/https/agfstorage.blob.core.windows.net/misc/FP_fr/2026/12/18/WhatsAppImage2026-12-14at22.01.49.jpeg?preset=ContentCustom)© Michaël Sanchez Escriva**"
+    },
+    {
+     "t": "p",
+     "x": "The launch of this campaign on the French market is the result of two years' work by Walid Abdelaziz, who is collaborating with Michaël Sanchez Escriva, Numidia's representative in France, who specializes in setting up distribution networks. \"We needed to combine our knowledge of Algerian production with a sound understanding of French distribution channels. Finding the right commercial partners is just as important as finding the right product,\" explains the importer."
+    },
+    {
+     "t": "p",
+     "x": "They selected a red elongated cherry tomato for its flavor and because it is particularly well-suited to snacking. \"A premium product available in limited quantities,\" summarizes Walid Abdelaziz. Sold in 250g trays, it had already been offered to a few partner retailers during the previous season."
+    },
+    {
+     "t": "p",
+     "x": "**Weekly deliveries from December to May![](https://www.freshplaza.com/remote/https/agfstorage.blob.core.windows.net/misc/FP_fr/2026/12/18/WhatsAppImage2026-12-14at22.01.495.jpeg?preset=ContentCustom)© Michaël Sanchez Escriva**"
+    },
+    {
+     "t": "p",
+     "x": "Distribution across France will be organized from Saint-Charles International in Perpignan. The choice of this distribution center is intended to enable rapid delivery to the country's main wholesale markets by utilizing the existing logistics network."
+    },
+    {
+     "t": "p",
+     "x": "Although the facilities in Biskra make year-round production possible, the French program is currently considering weekly deliveries from mid-December to May. \"Being able to produce all year round is one advantage. Knowing when to market the produce is another. We want to operate in a way that complements seasonal French produce,\" explains Michaël Sanchez Escriva."
+    },
+    {
+     "t": "p",
+     "x": "From a commercial perspective, the two partners favor selective distribution, particularly through wholesale markets and specialist retail networks. \"We are not seeking to increase the number of distribution points, but to build lasting relationships with partners capable of showcasing the product,\" explains Michaël Sanchez Escriva."
+    },
+    {
+     "t": "p",
+     "x": "He wishes to place this work within a broader framework. \"The aim is to give greater prominence to Algerian origins within the French market, in terms of their regional characteristics, flavors, expertise and production methods. The ambition is to introduce these products to discerning and gourmet consumers,\" explains Michael Sanchez Escriva."
+    },
+    {
+     "t": "p",
+     "x": "For further information:"
+    },
+    {
+     "t": "p",
+     "x": "Michaël Sanchez Escriva"
+    },
+    {
+     "t": "p",
+     "x": "Business Development - Algerian Origin"
+    },
+    {
+     "t": "p",
+     "x": "WhatsApp: +33 7 82 44 16 74"
+    },
+    {
+     "t": "p",
+     "x": "Publication date:"
+    },
+    {
+     "t": "p",
+     "x": "Mon 21 Dec 2026"
+    },
+    {
+     "t": "p",
+     "x": "FreshPlaza.com/[Marine Inghirami-Benaroch](mailto:marine@freshplaza.fr?subject=Reactie%20op%20Algerian%20cherry%20tomatoes%20are%20hitting%20the%20French%20market)"
+    },
+    {
+     "t": "li",
+     "x": "![](https://www.freshplaza.com/north-america/click/66097/?utm_medium=website)"
+    }
+   ],
+   "words": 584,
+   "origin": null,
+   "fetched": "2026-12-22",
+   "lang": "en",
+   "excerpt": "Following initial marketing trials in Rungis last year, a farm in the Biskra region, in southern Algeria, is set to supply the French market with flavorful cherry tomatoes on a more regular basis.…"
+  },
+  {
+   "id": "fp-22dff2a5e1",
+   "source": "fp",
+   "source_name": "FreshPlaza",
+   "url": "https://www.freshplaza.com/north-america/article/9904463/qr-based-traceability-links-tomato-harvest-and-packing-dates/",
+   "title": "QR-based traceability links tomato harvest and packing dates",
+   "date": "2026-12-21",
+   "author": null,
+   "tags": [
+    "tomato",
+    "grow"
+   ],
+   "lead": "news/img/bd7fa8c0dfac30c0.jpg",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A buyer rings the packing shed. \"I've got a carton of Roma tomatoes here. The paperwork says it was packed on the 10th. Is that when you picked them?\""
+    },
+    {
+     "t": "p",
+     "x": "\"Can you read me the batch code?\" the packer asks. Two cartons packed on the same day could contain fruit from different pickings. The code gives the shed a place to start."
+    },
+    {
+     "t": "img",
+     "src": "news/img/bd7fa8c0dfac30c0.jpg",
+     "cap": "© NTS G.R.O.W."
+    },
+    {
+     "t": "p",
+     "x": "An example from NTS G.R.O.W.'s public traceability demonstration shows a label identifying Roma tomatoes from Block 4, batch 2026-11. The same batch number appears on the product page for Yandina Farm. Its timeline gives two dates: 8 November for harvesting and 10 November for packing and labelling."
+    },
+    {
+     "t": "p",
+     "x": "The packer can now answer the question. \"That batch was picked on the 8th and packed on the 10th.\" For a buyer working out how long the fruit has been off the vine, counting from the packing date alone would miss two days."
+    },
+    {
+     "t": "h",
+     "x": "One batch number, two places to check"
+    },
+    {
+     "t": "p",
+     "x": "The batch number, 2026-11, appears on both the label identifying Roma tomatoes from Block 4 and the digital product passport for Yandina Farm. The timeline records the harvest date as 8 November and the packing and labelling date as 10 November."
+    },
+    {
+     "t": "h",
+     "x": "Beyond the batch number"
+    },
+    {
+     "t": "p",
+     "x": "In G.R.O.W., the grower records a crop batch in Farm Outputs and links a QR label to the batch and its paddock. The grower can share selected details of the season, including field work and crop inputs, on a public page that buyers open by scanning the label."
+    },
+    {
+     "t": "img",
+     "src": "news/img/8f26fa1b783ff8cd.jpg",
+     "cap": "© NTS G.R.O.W."
+    },
+    {
+     "t": "p",
+     "x": "For the packer, the first check is whether the batch on the carton matches the one on screen. If the public timeline leaves out the harvest date, the shed needs to check its picking records before giving the buyer a date."
+    },
+    {
+     "t": "h",
+     "x": "What if the shed packs two pickings together?"
+    },
+    {
+     "t": "p",
+     "x": "Suppose fruit from 8 and 9 November goes through one packing run. Can the shed trace this carton to a single picking? If the records only narrow it down to those two days, give the buyer that range. The code can only tell you what the team recorded."
+    },
+    {
+     "t": "h",
+     "x": "A five-minute check for the packing shed"
+    },
+    {
+     "t": "p",
+     "x": "Hand a colleague a carton from the last dispatch. Can they find the picking date from the code on the box? Ask which record gave them the answer and where the traceability records ended."
+    },
+    {
+     "t": "p",
+     "x": "Mary Nduku"
+    },
+    {
+     "t": "p",
+     "x": "**NTS G.R.O.W.** Tel: +61 (0)7 5472 9900"
+    },
+    {
+     "t": "p",
+     "x": "Email: [marynduku080@gmail.com](mailto:marynduku080@gmail.com?subject=Response%20to%20FreshPlaza.com%20article)"
+    },
+    {
+     "t": "p",
+     "x": "www.ntsgrow.com"
+    },
+    {
+     "t": "p",
+     "x": "Publication date:"
+    },
+    {
+     "t": "p",
+     "x": "Mon 21 Dec 2026"
+    },
+    {
+     "t": "li",
+     "x": "![](https://www.freshplaza.com/north-america/click/66097/?utm_medium=website)"
+    }
+   ],
+   "words": 408,
+   "origin": null,
+   "fetched": "2026-12-22",
+   "lang": "en",
+   "excerpt": "A buyer rings the packing shed. \"I've got a carton of Roma tomatoes here. The paperwork says it was packed on the 10th. Is that when you picked them?\""
+  },
+  {
+   "id": "fp-035ec1c23c",
+   "source": "fp",
+   "source_name": "FreshPlaza",
+   "url": "https://www.freshplaza.com/north-america/article/9904609/prices-for-early-and-mid-season-varieties-were-about-20-30-lower-than-last-year/",
+   "title": "\"Prices for early- and mid-season varieties were about 20–30% lower than last year\"",
+   "date": "2026-12-21",
+   "author": null,
+   "tags": [
+    "breed",
+    "market"
+   ],
+   "lead": "news/img/2da99587cab60859.jpg",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The apple harvest in Japan's Aomori Prefecture this year has been a bit more positive than in the last few years, when high temperatures in the summer affected the crop and caused many cases of sunburn on the fruit. A couple of years ago, very heavy snow in the winter caused structural damage to the trees, which has taken time to repair. Although this year's harvest was more positive, it was not without its challenges."
+    },
+    {
+     "t": "p",
+     "x": "\"The 2026 apple crop has had enough rain, which helped the apples grow well,\" said Hideo Obori from Aomori Trading. \"Overall, fruit sizes were larger than usual. This summer we also saw less sunburn and less damage from birds and animals than in the past three seasons. However, frequent rain during the harvest period from mid-October to mid-November made it difficult to get good color on late-season varieties.\""
+    },
+    {
+     "t": "img",
+     "src": "news/img/2da99587cab60859.jpg",
+     "cap": "© Aomori"
+    },
+    {
+     "t": "h",
+     "x": "Increase in volume from last year"
+    },
+    {
+     "t": "p",
+     "x": "In August 2026, Aomori's apple crop was forecast at 387,300 tons, about 10% more than the previous year. Production was below 400,000 tons in 2023, 2024, and 2025, and 2026 was expected to be the fourth year in a row below 400,000 tons."
+    },
+    {
+     "t": "p",
+     "x": "\"As of November 30th 2026, volumes at the main auction markets in Aomori were about the same as last year or a few percent higher,\" explains Hideo. \"Volumes at the main agricultural cooperatives were also about 8% higher than last year. Based on these figures, total production in 2026 is expected to be close to the original forecast or slightly higher.\""
+    },
+    {
+     "t": "p",
+     "x": "**Decrease in early prices, but strong demand**\"Prices for early- and mid-season varieties were about 20–30% lower than last year, when prices were high. As for late-season varieties and varieties with strong demand for CA storage and export, it was a bit better, and prices for these higher-grade apples did not fall as much. However, prices for lower-grade apples were low, bringing average prices down by about 15% compared with last year.\""
+    },
+    {
+     "t": "p",
+     "x": "For more information:"
+    },
+    {
+     "t": "p",
+     "x": "Hideo Obori"
+    },
+    {
+     "t": "h",
+     "x": "Aomori Trading Co., Ltd."
+    },
+    {
+     "t": "p",
+     "x": "Tel: +81 172 88 8115"
+    },
+    {
+     "t": "p",
+     "x": "Email: [hideo.obori@aomoritrading.com](mailto:hideo.obori@aomoritrading.com?subject=Response%20to%20FreshPlaza.com%20article)"
+    },
+    {
+     "t": "p",
+     "x": "aomori-t.jp"
+    },
+    {
+     "t": "p",
+     "x": "Publication date:"
+    },
+    {
+     "t": "p",
+     "x": "Mon 21 Dec 2026"
+    },
+    {
+     "t": "p",
+     "x": "FreshPlaza.com/[Nichola McGregor](mailto:nichola@freshplaza.com?subject=Reactie%20op%20%22Prices%20for%20early-%20and%20mid-season%20varieties%20were%20about%2020%E2%80%9330%%20lower%20than%20last%20year%22)"
+    },
+    {
+     "t": "li",
+     "x": "![](https://www.freshplaza.com/north-america/click/66097/?utm_medium=website)"
+    }
+   ],
+   "words": 350,
+   "origin": null,
+   "fetched": "2026-12-22",
+   "lang": "en",
+   "excerpt": "The apple harvest in Japan's Aomori Prefecture this year has been a bit more positive than in the last few years, when high temperatures in the summer affected the crop and caused many cases of…"
+  },
   {
    "id": "tn-ec4768a243",
    "source": "tn",
@@ -12902,6 +13767,12 @@
   "https://euroseeds.eu/news/new-implementation-guide-on-the-eu-plant-health-regulation/",
   "https://euroseeds.eu/news/the-global-need-for-plant-breeding-innovation/",
   "https://euroseeds.eu/news/26-european-organisations-ask-the-eu-for-pro-innovation-rules-for-plant-breeding/",
-  "https://euroseeds.eu/news/crispr-con-conference/"
+  "https://euroseeds.eu/news/crispr-con-conference/",
+  "https://www.groentennieuws.nl/article/9903387/kassenbouw-kan-zich-geen-hallucinaties-veroorloven/",
+  "https://www.groentennieuws.nl/article/9893731/de-laatste-20-van-de-automatisering-kan-80-van-de-investering-kosten/",
+  "https://www.groentennieuws.nl/article/9902806/nieuwe-irrigatiemodule-geeft-telers-met-eigen-sensordata-advies-per-zone/",
+  "https://www.groentennieuws.nl/article/9902708/aad-verduijn-brengt-de-kas-naar-je-toe/",
+  "https://www.groentennieuws.nl/article/9902262/hoe-houd-je-roofwantsen-en-gaasvliegen-in-de-kas/",
+  "https://www.groentennieuws.nl/article/9904325/bioteler-zoekt-natuurlijk-evenwicht-in-koude-kas/"
  ]
 }
