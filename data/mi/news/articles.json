@@ -1,6 +1,2033 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "articles": [
+  {
+   "id": "gn-c4aad7851d",
+   "source": "gn",
+   "source_name": "GroentenNieuws",
+   "url": "https://www.groentennieuws.nl/article/9903695/rien-kamman-ceo-source-ag-blikt-terug-op-2026/",
+   "title": "Rien Kamman, CEO Source.ag, blikt terug op 2026",
+   "date": "2026-12-24",
+   "author": null,
+   "tags": [
+    "green",
+    "market"
+   ],
+   "lead": "news/img/68f97ea399a93db5.jpg",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Onlangs stond hij nog met een trofee in zijn handen op het podium. Rien Kamman won de EY Emerging Entrepreneur Of The Year Award 2026. Deze zomer dronk hij champagne uit een schoen. En deze keer zit de CEO van Source.ag in een kas op kantoor in Amsterdam en wordt hij geïnterviewd door Kayla McCoskery, Marketing Specialist bij Source.ag."
+    },
+    {
+     "t": "p",
+     "x": "In The Greenhouse With... Rien | Ep. 5: A Year at Source, From the CEO's Seat. - YouTube"
+    },
+    {
+     "t": "p",
+     "x": "Tap to unmute"
+    },
+    {
+     "t": "p",
+     "x": "In The Greenhouse With... Rien | Ep. 5: A Year at Source, From the CEO's Seat. Source"
+    },
+    {
+     "t": "p",
+     "x": "Source161 subscribers"
+    },
+    {
+     "t": "p",
+     "x": "Watch on"
+    },
+    {
+     "t": "p",
+     "x": "Voor meer informatie:"
+    },
+    {
+     "t": "h",
+     "x": "Source.ag"
+    },
+    {
+     "t": "p",
+     "x": "[info@source.ag](mailto:info@source.ag?subject=Reactie%20op%20GroentenNieuws.nl%20artikel)"
+    },
+    {
+     "t": "p",
+     "x": "www.source.ag"
+    }
+   ],
+   "words": 107,
+   "origin": null,
+   "fetched": "2026-12-25",
+   "lang": "nl",
+   "excerpt": "Onlangs stond hij nog met een trofee in zijn handen op het podium. Rien Kamman won de EY Emerging Entrepreneur Of The Year Award 2026. Deze zomer dronk hij champagne uit een schoen. En deze keer zit…"
+  },
+  {
+   "id": "gn-8bf0a0b4f5",
+   "source": "gn",
+   "source_name": "GroentenNieuws",
+   "url": "https://www.groentennieuws.nl/article/9905806/dubbele-functie-voor-camera-s-in-de-kas/",
+   "title": "Dubbele functie voor camera's in de kas",
+   "date": "2026-12-24",
+   "author": null,
+   "tags": [
+    "tomato",
+    "comp",
+    "grow",
+    "green"
+   ],
+   "lead": "news/img/078f372a3c1dbb77.jpg",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "PATS breidt PATS-C uit met hommelmonitoring. De camera's die 's nachts mottenactiviteit registreren, volgen nu overdag ook vliegende hommels. Na positieve praktijkervaringen bij vijf telers is de nieuwe functie in bèta op aanvraag beschikbaar voor bestaande PATS-C-gebruikers. Zo krijgen telers dagelijks inzicht in een belangrijk signaal voor de bestuiving van hun gewas."
+    },
+    {
+     "t": "p",
+     "x": "_![](https://www.groentennieuws.nl/remote/https/agfstorage.blob.core.windows.net/misc/GN_nl/2026/12/23/1-Bumblebeeintomato.png?preset=ContentFullSmall)© PATSEen hommel aan het werk in de tomatenkas._"
+    },
+    {
+     "t": "h",
+     "x": "Bestuiving is essentieel, maar niet altijd vanzelfsprekend"
+    },
+    {
+     "t": "p",
+     "x": "Voor tomatentelers is een goede bestuiving bepalend voor de vruchtzetting en uiteindelijk de oogst. Tegelijk kunnen LED-belichting, gesloten energieschermen en wisselende klimaatomstandigheden het vlieggedrag van hommels beïnvloeden. Eén dag minder activiteit hoeft geen probleem te zijn; houdt een terugval meerdere dagen aan, dan kunnen bloemen onvoldoende worden bestoven en kan dat tot opbrengstverlies leiden."
+    },
+    {
+     "t": "p",
+     "x": "PATS-C maakt zulke trends zichtbaar, zodat telers ze kunnen vergelijken met waarnemingen in het gewas en bijvoorbeeld het effect van nieuwe hommelkasten kunnen volgen. De module meet vliegactiviteit, niet rechtstreeks bestuiving of vruchtzetting."
+    },
+    {
+     "t": "p",
+     "x": "Bij het Tomato Experience Center van BraZander in Bleiswijk, waar tomatenrassen voor De Ruiter Seeds worden beproefd, wordt die praktische waarde zichtbaar. Teeltverantwoordelijke Robert Prins vergelijkt de gemeten hommelactiviteit met zijn eigen waarnemingen in de kas. \"Met PATS-C kunnen we die ontwikkeling nu veel beter volgen. De metingen komen goed overeen met wat ik vervolgens zelf in de kas zie\", zegt Prins. Juist bij verschillende rassen, die niet allemaal even aantrekkelijk zijn voor hommels, biedt het volgen van trends over meerdere dagen aanvullende informatie."
+    },
+    {
+     "t": "img",
+     "src": "news/img/078f372a3c1dbb77.jpg",
+     "cap": "© PATS _De PATS-C-camera registreert 's nachts mottenactiviteit en kan nu ook overdag de vliegactiviteit van hommels volgen._"
+    },
+    {
+     "t": "h",
+     "x": "Van hommelactiviteit naar betere teeltbeslissingen"
+    },
+    {
+     "t": "p",
+     "x": "De bèta geeft telers nu inzicht in de ontwikkeling van de vliegactiviteit. PATS onderzoekt hoe die gegevens kunnen worden vertaald naar eenvoudige signalen voor mogelijke onderbevlieging. Een indicator voor lage activiteit en automatische waarschuwingen zijn nog in ontwikkeling."
+    },
+    {
+     "t": "p",
+     "x": "Daarnaast onderzoekt PATS samen met Blue Radix binnen het onderzoeksproject PollinAIte hoe hommelactiviteit en klimaatdata elkaar kunnen aanvullen. Het doel is om bij teeltbeslissingen, bijvoorbeeld over belichting en energieschermen, ook rekening te kunnen houden met mogelijke gevolgen voor de bestuiving. PollinAIte wordt ondersteund via de MIT-AI-regeling binnen het AiNed-programma."
+    },
+    {
+     "t": "p",
+     "x": "De hommelmonitoringmodule is in bèta op aanvraag beschikbaar voor PATS-C-gebruikers."
+    },
+    {
+     "t": "p",
+     "x": "Voor meer informatie:"
+    },
+    {
+     "t": "h",
+     "x": "PATS"
+    },
+    {
+     "t": "p",
+     "x": "[sales@pats-drones.com](mailto:sales@pats-drones.com?subject=Reactie%20op%20GroentenNieuws.nl%20artikel)"
+    },
+    {
+     "t": "p",
+     "x": "www.pats-drones.com"
+    }
+   ],
+   "words": 347,
+   "origin": null,
+   "fetched": "2026-12-25",
+   "lang": "nl",
+   "excerpt": "PATS breidt PATS-C uit met hommelmonitoring. De camera's die 's nachts mottenactiviteit registreren, volgen nu overdag ook vliegende hommels. Na positieve praktijkervaringen bij vijf telers is de…"
+  },
+  {
+   "id": "gn-a009b7673e",
+   "source": "gn",
+   "source_name": "GroentenNieuws",
+   "url": "https://www.groentennieuws.nl/article/9904308/bijna-11-meer-tomaten-dankzij-magnetisch-behandeld-water/",
+   "title": "Bijna 11% meer tomaten dankzij magnetisch behandeld water",
+   "date": "2026-12-24",
+   "author": "Arlette Sijmonsma",
+   "tags": [
+    "tomato",
+    "grow",
+    "green",
+    "breed"
+   ],
+   "lead": "news/img/0e64d93375bddb3f.jpg",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Thomas Lilja ziet zichzelf nog steeds niet als teler, maar bij Elleholms Tomatodling teelt hij al bijna twintig jaar tomaten. In die tijd bleef hij zoeken naar manieren om betere resultaten te halen, zonder zijn bedrijf extra te belasten."
+    },
+    {
+     "t": "img",
+     "src": "news/img/0e64d93375bddb3f.jpg",
+     "cap": "© Elleholm"
+    },
+    {
+     "t": "p",
+     "x": "Een eerste proef met de hydromagnetische waterbehandelingstechnologie van Abimax leverde veelbelovende resultaten op. De eindcijfers van de oogst van 2026 laten een stijging van bijna 11% zien in het behandelde gedeelte. Thomas bereidt nu een vervolgproef voor om verschillen in teeltomstandigheden uit te sluiten. \"Zelfs als we volgend jaar op de helft van die stijging uitkomen, is dat nog altijd 5%. Het kost geen extra arbeid. Het komt gewoon direct ten goede aan je resultaat.\""
+    },
+    {
+     "t": "p",
+     "x": "**Op zoek naar betere teelt** Elleholms Tomatodling is een van de grotere tomatentelers van Zweden. Het familiebedrijf, geleid door Thomas en Carola Lilja, heeft 60.000 m² kasoppervlak in Blekinge, in het zuiden van Zweden. Op deze locatie worden al sinds 1988 tomaten geteeld. De familie Lilja nam het bedrijf over in 2007."
+    },
+    {
+     "t": "img",
+     "src": "news/img/b3294bed00507118.jpg",
+     "cap": "© Elleholm"
+    },
+    {
+     "t": "p",
+     "x": "Het bedrijf teelt ronde tomaten, trostomaten en speciale rassen. Het populairste product is een verpakking met vijf kleuren kleine tomaten. \"We verpakken vijf verschillende kleuren in één verpakking. We noemen het een mix, en die is geweldig\", zegt Thomas. Hij ziet een groeiende vraag naar kleinere tomaten met een betere smaak."
+    },
+    {
+     "t": "p",
+     "x": "Betere teelt staat voortdurend centraal, maar de productie verhogen is niet eenvoudig. Met arbeidsintensieve kleine tomatenrassen en concurrentie van goedkopere telers is een hogere opbrengst niet zomaar te realiseren, zeker niet als dat meer mensen of meer druk op het bedrijf betekent. \"Uiteindelijk gaat het om betere teelt en een betere opbrengst. Daar ligt mijn belangrijkste focus\", zegt Thomas. \"Kan ik het tempo in de planten bijhouden? Kan ik er een extra tros per plant bij krijgen, of de kwaliteit of opbrengst verbeteren? Dáár ben ik in geïnteresseerd.\" Dat is ook de reden waarom hij interesse toonde toen Noorah Sodring van Spring Sweden hem kennis liet maken met de hydromagnetische waterbehandelingstechnologie van Abimax."
+    },
+    {
+     "t": "img",
+     "src": "news/img/17f5a9a4692b98c0.jpg",
+     "cap": "© Elleholm"
+    },
+    {
+     "t": "p",
+     "x": "**Van tussentijdse resultaten naar de eindoogst** De proef begon in april 2026 in een van de kasgedeelten van Elleholms. Er werden twee even grote secties vergeleken, elk beplant met 8.000 tomatenplanten van het ras Joannax Fendicia. Beide secties werden onder dezelfde omstandigheden geteeld, met aparte gesloten irrigatiesystemen om vermenging te voorkomen. In één sectie werd het water behandeld met het Magnostream Pro-systeem van Abimax, in de andere sectie bleef het irrigatiewater onbehandeld. Bij Elleholms gebruikt de kas de helft van het jaar leidingwater en de andere helft rivierwater uit de buurt."
+    },
+    {
+     "t": "p",
+     "x": "Het gewas wordt twee keer per week met de hand geplukt, waardoor de twee secties het hele seizoen met elkaar vergeleken konden worden. In de eerste zes maanden, van 27 april tot 8 oktober, produceerde de behandelde sectie 32.858 kg tomaten, tegenover 29.024 kg in de controlegroep. Dat is een verschil van 3.834 kg, ofwel 13,2%."
+    },
+    {
+     "t": "p",
+     "x": "De eindcijfers over de oogstperiode van februari tot november 2026 laten een verschil zien van 3.608 kg. De behandelde sectie produceerde 36.807 kg van 8.000 planten, tegenover 33.199 kg van hetzelfde aantal planten in de controlegroep. Over de volledige meetperiode is dat een opbrengststijging van ongeveer 10,9% in de sectie met magnetisch behandeld water."
+    },
+    {
+     "t": "p",
+     "x": "Thomas zegt dat het verschil tijdens het seizoen varieerde. \"Het begon erg goed. In het midden van het seizoen waren de resultaten vrij gelijk, maar aan het einde presteerde de behandelde sectie weer veel beter.\""
+    },
+    {
+     "t": "img",
+     "src": "news/img/6ed951fb491b2ca4.jpg",
+     "cap": "© Elleholm"
+    },
+    {
+     "t": "p",
+     "x": "Nu wil hij de proef herhalen in een vergelijkbaar gedeelte elders in de kas, om verschillen in lichtinval of locatie uit te sluiten. \"Ik gebruik een even groot gedeelte, maar op een andere plek in de kas\", legt hij uit. \"Zo kunnen we uitsluiten of het ene gedeelte meer middagzon of ochtendzon krijgt, of simpelweg meer of minder licht.\""
+    },
+    {
+     "t": "p",
+     "x": "Voor Thomas is het weghalen van die variabelen essentieel. \"Ik wil elk vraagteken weghalen en gewoon kijken of dit product het verschil maakt.\" En als dat zo is, is de rekensom eenvoudig. \"Als we volgend jaar 5% meer halen, is dat nog altijd 5%. Het betekent geen extra arbeid. Het komt gewoon direct ten goede aan het resultaat.\""
+    },
+    {
+     "t": "p",
+     "x": "Bij Elleholms werden de Magnostream Pro-units bevestigd aan bestaande waterbuizen van 70 mm, via een modulair koppelsysteem. De installatie vereist geen specialistische aanpassingen aan het leidingwerk, en de units hebben geen elektriciteit, onderhoud of vervangende onderdelen nodig."
+    },
+    {
+     "t": "img",
+     "src": "news/img/66a55685b7f6ad96.jpg",
+     "cap": "© Elleholm"
+    },
+    {
+     "t": "p",
+     "x": "**Wat gebeurt er met het water?** Abimax heeft een eigen agronoom aangesteld, Dov Adler M.Sc., die de wetenschap achter de mogelijke effecten onderzoekt. Hij voert proeven uit die betrekking hebben op kiemsnelheid, wortelontwikkeling, Brix-waarde, elektrische geleidbaarheid (EC), water- en nutriëntengebruik, en opbrengst. Het doel is niet alleen vast te stellen of de productie toeneemt, maar ook welke veranderingen in de plant en de teeltomgeving daarmee samengaan."
+    },
+    {
+     "t": "p",
+     "x": "Dov legt uit dat het Magnostream Pro-systeem continue magnetische velden gebruikt om de fysische eigenschappen van stromend water te beïnvloeden. Hij wijst op twee mogelijke effecten: veranderingen in moleculaire clustering en oppervlaktespanning. Watermoleculen vormen tijdelijke netwerken via waterstofbruggen. Adler stelt dat de magnetische behandeling de grootte van deze moleculaire clusters kan verkleinen, waardoor water makkelijker beweegt en de opname via de wortels wordt bevorderd."
+    },
+    {
+     "t": "p",
+     "x": "\"Oppervlaktespanning beïnvloedt hoe water zich over een oppervlak verspreidt. Bij hydroponics is dat belangrijk, omdat we willen dat water en opgeloste voedingsstoffen de wortels en het teeltmedium gelijkmatig bereiken. Als water die oppervlakken effectiever bevochtigt, kan dat de verdeling rondom het wortelstelsel verbeteren\", legt hij uit."
+    },
+    {
+     "t": "img",
+     "src": "news/img/74f19d1433832fbb.jpg",
+     "cap": "© Abimax"
+    },
+    {
+     "t": "p",
+     "x": "_De technologie heeft ook een achtergrond in kalkaanpak. James legt uit dat magnetische velden de balans beïnvloeden tussen calciet, een harde vorm van calciumcarbonaat, en aragoniet, een zachtere neerslag die door stromend water kan worden meegenomen. In irrigatiesystemen kan dit helpen om afzettingen te beperken die leidingen verstoppen en druppelslangen of sproeiers dichtslibben._"
+    },
+    {
+     "t": "p",
+     "x": "**Internationale vervolgstappen** De Zweedse Universiteit voor Landbouwwetenschappen heeft ook een aanvraag ingediend voor financiering van een peer-reviewed onderzoek in 2027. Dit onderzoek is bedoeld om de technologie te testen in verschillende teeltomgevingen en gewascycli."
+    },
+    {
+     "t": "p",
+     "x": "\"Wat ons interesseert is de mogelijkheid om de productie te verhogen zonder meer water, voedingsstoffen of arbeid nodig te hebben\", besluit managing partner James McDonald. \"Voor een teler is een hogere opbrengst alleen zinvol als die ook in de dagelijkse praktijk werkt.\""
+    },
+    {
+     "t": "p",
+     "x": "Abimax heeft ook een kantoor en magazijn in Tampa, Florida, VS, vanwaar het zowel commerciële als online verkoop in de VS en Canada verzorgt en producten snel en kostenefficiënt kan verzenden. Het bedrijf is actief op zoek naar een distributeur."
+    },
+    {
+     "t": "p",
+     "x": "Voor meer informatie:"
+    },
+    {
+     "t": "p",
+     "x": "**Abimax![](https://www.groentennieuws.nl/remote/https/agfstorage.blob.core.windows.net/misc/HD_com/2026/10/15/logo.jpg?preset=ContentCustom)** James McDonald, Managing Partner"
+    },
+    {
+     "t": "p",
+     "x": "[james@abimax.com](mailto:james@abimax.com?subject=Response%20to%20HortiDaily.com%20article)"
+    },
+    {
+     "t": "p",
+     "x": "https://www.abimax.co.uk/"
+    },
+    {
+     "t": "p",
+     "x": "**Elleholms Tomatodling AB![](https://www.groentennieuws.nl/remote/https/agfstorage.blob.core.windows.net/misc/HD_com/2026/12/18/elleholms.png?preset=ContentCustom)** Vragen van telers en over proeven"
+    },
+    {
+     "t": "p",
+     "x": "Contact: Thomas Lilja, eigenaar"
+    },
+    {
+     "t": "p",
+     "x": "E-mail: [thomas@elleholmstomater.se](mailto:thomas@elleholmstomater.se?subject=Response%20to%20HortiDaily.com%20article)"
+    },
+    {
+     "t": "p",
+     "x": "Telefoon: +46 76 885 41 80"
+    },
+    {
+     "t": "p",
+     "x": "Website: https://elleholmstomater.se/"
+    },
+    {
+     "t": "p",
+     "x": "**Spring Sweden** Noorah Sodring![](https://www.groentennieuws.nl/remote/https/agfstorage.blob.core.windows.net/misc/HD_com/2026/12/18/spring.jpg?preset=ContentCustom)"
+    },
+    {
+     "t": "p",
+     "x": "Telefoon: +46 736 001203"
+    },
+    {
+     "t": "p",
+     "x": "E-mail: [info@springsweden.com](mailto:info@springsweden.com?subject=Response%20to%20HortiDaily.com%20article)"
+    },
+    {
+     "t": "p",
+     "x": "Website: https://springsweden.com/en/"
+    }
+   ],
+   "words": 1110,
+   "origin": null,
+   "fetched": "2026-12-25",
+   "lang": "nl",
+   "excerpt": "Thomas Lilja ziet zichzelf nog steeds niet als teler, maar bij Elleholms Tomatodling teelt hij al bijna twintig jaar tomaten. In die tijd bleef hij zoeken naar manieren om betere resultaten te halen,…"
+  },
+  {
+   "id": "gn-9065bbb3e4",
+   "source": "gn",
+   "source_name": "GroentenNieuws",
+   "url": "https://www.groentennieuws.nl/article/9903873/slimme-energiemix-vraagt-andere-manier-van-telen-van-tomatenteler/",
+   "title": "Slimme energiemix vraagt andere manier van telen van tomatenteler",
+   "date": "2026-12-24",
+   "author": null,
+   "tags": [
+    "tomato",
+    "green"
+   ],
+   "lead": "news/img/ae5235b4a310e7a6.jpg",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Full LED, dubbele klimaatschermen, zonnepanelen, accu's en binnenkort ook aardwarmte. Bij tomatenbedrijf Bryte komen verschillende energietechnieken samen. Maar investeren in deze technieken is één ding. Ze optimaal inzetten en afstemmen op de behoefte van het gewas vraagt om nieuwe kennis en een andere teeltstrategie. Themaspecialist Robert Solleveld ging namens Kas als Energiebron op bezoek bij Erik Zwinkels en doet verslag."
+    },
+    {
+     "t": "p",
+     "x": "EnergiekNieuws 8 december 2026 - YouTube"
+    },
+    {
+     "t": "p",
+     "x": "Tap to unmute"
+    },
+    {
+     "t": "p",
+     "x": "EnergiekNieuws 8 december 2026 Kas als Energiebron"
+    },
+    {
+     "t": "p",
+     "x": "Kas als Energiebron12 subscribers"
+    },
+    {
+     "t": "p",
+     "x": "Watch on"
+    }
+   ],
+   "words": 82,
+   "origin": null,
+   "fetched": "2026-12-25",
+   "lang": "nl",
+   "excerpt": "Full LED, dubbele klimaatschermen, zonnepanelen, accu's en binnenkort ook aardwarmte. Bij tomatenbedrijf Bryte komen verschillende energietechnieken samen. Maar investeren in deze technieken is één…"
+  },
+  {
+   "id": "gn-334fc2dca5",
+   "source": "gn",
+   "source_name": "GroentenNieuws",
+   "url": "https://www.groentennieuws.nl/article/9904310/nieuwe-testkit-voor-snelle-detectie-van-tofbv-in-de-kas/",
+   "title": "Nieuwe testkit voor snelle detectie van ToFBV in de kas",
+   "date": "2026-12-24",
+   "author": null,
+   "tags": [
+    "tomato",
+    "grow",
+    "green",
+    "breed"
+   ],
+   "lead": "news/img/196673d612072ff6.jpg",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Agdia heeft de commerciële introductie aangekondigd van een snelle moleculaire testkit, waarmee het Tomato fruit blotch virus (ToFBV) ter plaatse kan worden opgespoord."
+    },
+    {
+     "t": "p",
+     "x": "Telers kunnen ook monsters opsturen naar het diagnostisch laboratorium van Agdia's Testing Services, waar een uitgebreider screeningspakket voor tomatenziekteverwekkers wordt aangeboden, inclusief een test op ToFBV."
+    },
+    {
+     "t": "p",
+     "x": "Het Tomato fruit blotch virus (Blunervirus solani, genus Blunervirus) is een pathogeenvirus dat ziekte kan veroorzaken in tomaten en mogelijk ook in andere nachtschadefamiliegewassen."
+    },
+    {
+     "t": "img",
+     "src": "news/img/196673d612072ff6.jpg",
+     "cap": "© Agdia"
+    },
+    {
+     "t": "p",
+     "x": "Het virus werd voor het eerst ontdekt in Italiaanse tomatenplanten in 2018. Sindsdien is ToFBV ook vastgesteld in Australië, België, Brazilië, Frankrijk, Griekenland, Malta, Portugal, Slovenië, Spanje en Zwitserland. Mogelijk is het virus ook aanwezig op Tunesisch grondgebied en de Canarische Eilanden, maar dat is nog niet bevestigd. De meest actuele informatie over de verspreiding van ToFBV is te vinden in de verspreidingskaart van de Europese en Mediterrane Plantenbeschermingsorganisatie (EPPO)."
+    },
+    {
+     "t": "p",
+     "x": "Het virus wordt overgedragen door de tomatengalmijt (Aculops lycopersici). Pogingen om het virus op mechanische wijze over te brengen waren niet succesvol. Het virus werd aangetroffen op de buitenste zaadschil van vruchten van besmette planten, maar planten die uit deze zaden opgroeiden, raakten niet besmet."
+    },
+    {
+     "t": "p",
+     "x": "Hoewel andere gewassen uit de nachtschadefamilie, zoals aardappelen en andere nachtschaden, mogelijk als gastheer kunnen dienen, is de tomaat momenteel het enige gewas met economische betekenis waarvan vaststaat dat het door dit virus wordt aangetast. Symptomen van een ToFBV-besmetting bij tomaten zijn onder meer:"
+    },
+    {
+     "t": "li",
+     "x": "Vruchtsymptomen: vlekkerig en ongelijkmatig rijpen, donkere plaatselijke lesies, chlorotische vlekken, chlorotische ringen en andere misvormingen aan het oppervlak."
+    },
+    {
+     "t": "li",
+     "x": "Bladsymptomen (niet bevestigd, alleen gemeld in één studie tot en met 2026): licht mozaïek, chlorose en verkleuring."
+    },
+    {
+     "t": "p",
+     "x": "Omdat bij de meeste gedocumenteerde gevallen van ToFBV-besmetting geen bladsymptomen worden gemeld, is visuele herkenning vroeg in de groeicyclus van de plant weinig betrouwbaar. De hoogste virale concentratie bleek voor te komen tussen 10 en 14 weken na besmetting (Bertin et al. 2025, Scientific Reports 15:12079)."
+    },
+    {
+     "t": "h",
+     "x": "Gevoelige en specifieke detectie van ToFBV in de kas of het veld"
+    },
+    {
+     "t": "p",
+     "x": "Omdat ToFBV zelden bladsymptomen vertoont, blijft een besmetting vaak onopgemerkt totdat vruchten vlekken vertonen en niet meer verkoopbaar zijn. Met de AmplifyRP® XRT-kit van Agdia kunnen telers een besmetting ter plaatse bevestigen in minder dan 30 minuten, zodat ze besmette planten eerder kunnen verwijderen en sneller kunnen starten met mijtenbestrijding."
+    },
+    {
+     "t": "p",
+     "x": "Er zijn uitgebreide validatiestudies uitgevoerd om aan te tonen dat de nieuwe moleculaire test die Agdia heeft ontwikkeld voor de detectie van ToFBV geschikt is voor dit doel:"
+    },
+    {
+     "t": "li",
+     "x": "De diagnostische specificiteit bedraagt 97,9% (94 van de 96 bekende negatieve monsters testten negatief). Er werd geen kruisreactiviteit waargenomen met andere ziekteverwekkers die tijdens de productvalidatie werden getest."
+    },
+    {
+     "t": "li",
+     "x": "De nieuwe test detecteerde 120 van de 125 positieve monsters, wat neerkomt op een diagnostische gevoeligheid van 96%."
+    },
+    {
+     "t": "li",
+     "x": "Deze test detecteert of kan naar verwachting detecteren (via in silico-analyse) alle bekende isolaten uit verschillende geografische regio's, waaronder Australië, België, Brazilië, Griekenland, Italië, Slovenië, Zwitserland en Tunesië."
+    },
+    {
+     "t": "p",
+     "x": "Voor meer informatie:"
+    },
+    {
+     "t": "p",
+     "x": "**Agd![](https://www.groentennieuws.nl/remote/https/agfstorage.blob.core.windows.net/misc/FD_com/2020/06/16/agdialogo.jpg?preset=ContentCustom)ia**"
+    },
+    {
+     "t": "p",
+     "x": "52642 County Road 1"
+    },
+    {
+     "t": "p",
+     "x": "Elkhart, IN 46514"
+    },
+    {
+     "t": "p",
+     "x": "Telefoon: 1-574-264-2615"
+    },
+    {
+     "t": "p",
+     "x": "Fax: 1-574-264-2153"
+    },
+    {
+     "t": "p",
+     "x": "[info@agdia.com](mailto:info@agdia.com?subject=Response%20to%20HortiDaily.com%20article)"
+    },
+    {
+     "t": "p",
+     "x": "www.agdia.com"
+    }
+   ],
+   "words": 494,
+   "origin": null,
+   "fetched": "2026-12-25",
+   "lang": "nl",
+   "excerpt": "Agdia heeft de commerciële introductie aangekondigd van een snelle moleculaire testkit, waarmee het Tomato fruit blotch virus (ToFBV) ter plaatse kan worden opgespoord."
+  },
+  {
+   "id": "tn-128b507046",
+   "source": "tn",
+   "source_name": "TomatoNews",
+   "url": "https://tomatonews.com/global-imports-of-tomato-products-updated-december-24-2026/",
+   "title": "Global Imports of Tomato Products, Updated December 24, 2026",
+   "date": "2026-12-24",
+   "author": "Madeleine Royère-Koonings",
+   "tags": [
+    "tomato",
+    "market"
+   ],
+   "lead": "news/img/1248074d40282c71.jpg",
+   "blocks": [
+    {
+     "t": "h",
+     "x": "Comparison of monthly imports over past two years"
+    },
+    {
+     "t": "p",
+     "x": "Along with its monthly summaries of the prices for pastes and canned tomatoes and of the performances of the world’s main tomato paste exporting countries ( _see linked articles below_), Tomato News is presenting updated figures of the supply volumes shipped each month by the main consumer markets for tomato products."
+    },
+    {
+     "t": "p",
+     "x": "For **tomato paste**, alongside the combined figures for the Top 20 importing countries, this article presents data for France, Germany, Japan, the Netherlands, Poland, Russia and the United Kingdom; **canned tomato** imports for Belgium, Canada, France, Germany, Japan, the Netherlands and the UK; and finally **sauces & ketchup** imports for Canada, France, Germany, the United Kingdom and the US. This provides a regular and representative overview of the situation and trends of global demand."
+    },
+    {
+     "t": "h",
+     "x": "Tomato Paste (HS codes 200290)"
+    },
+    {
+     "t": "p",
+     "x": "The list of the world’s 20 largest tomato paste importers has changed a lot over the past fifteen years, so for this article **we reviewed the Top 20** completely and rebuilt it on 2025 import volumes. To make the year-on-year comparison consistent, we also recalculated the 2024 figures on the same basis. The ranking you see here therefore differs from the one we published before."
+    },
+    {
+     "t": "p",
+     "x": "Germany is still the largest importer by a wide margin, as it has been every year since 2010. Its imports rose about 18% in 2025, to more than 337,000 tonnes. Behind it, positions have moved. The Netherlands fell from 5th to 7th and Spain from 11th to 16th. Over the longer run, Austria went from 19th place in 2010 to 9th in 2025, and the United States, which was outside the top 20 in 2010, is now 13th."
+    },
+    {
+     "t": "p",
+     "x": "To give readers more background on these changes, the **annex** at the end of this article includes an interactive dashboard. It covers every country that ranked in the top 20 in at least two years between 2010 and 2025 (27 countries in total). You can follow each country’s volumes over time, see how the top 10 changed year by year, and compare 2010 with 2025."
+    },
+    {
+     "t": "p",
+     "x": "Imports of pastes now considers the twenty biggest importers, some of which are known re-exporters: for greater clarity, the histograms present as an additional reference the curve (blue dotted lines) of the average activity of the same months of the three previous marketing years."
+    },
+    {
+     "t": "img",
+     "src": "news/img/1248074d40282c71.jpg",
+     "cap": "(*) TOP20: Austria, Belgium, Canada, France, Germany, Japan, Mexico, Netherlands, Philippines, Poland, Romania, Saudi Arabia, South Korea, Sweden, United Kingdom, Australia, Brazil, Italy, United States, Spain (list revised in November 2026)"
+    },
+    {
+     "t": "p",
+     "x": "The following seven selected countries accounted for 40% of the sector’s total imports on average over the last five years, with the remaining 60% distributed over approximately 114 countries."
+    },
+    {
+     "t": "img",
+     "src": "news/img/77604f32f0d8dcf0.jpg",
+     "cap": null
+    },
+    {
+     "t": "img",
+     "src": "news/img/66cae3678d12a59d.jpg",
+     "cap": null
+    },
+    {
+     "t": "h",
+     "x": "Canned Tomatoes (HS codes 200210)"
+    },
+    {
+     "t": "p",
+     "x": "The seven countries presented accounted for 62% of the sector’s total imports on average over the last five years, with the remaining 38% distributed over approximately 114 countries."
+    },
+    {
+     "t": "img",
+     "src": "news/img/eec9243bd7dd1209.jpg",
+     "cap": null
+    },
+    {
+     "t": "img",
+     "src": "news/img/226e7a26eb6358b3.jpg",
+     "cap": null
+    },
+    {
+     "t": "img",
+     "src": "news/img/b8fc6e46500e3546.jpg",
+     "cap": null
+    },
+    {
+     "t": "h",
+     "x": "Tomato Sauces (HS codes 210320)"
+    },
+    {
+     "t": "p",
+     "x": "These 5 countries represented almost 46% of the sector’s overall imports on average over the last five years, the other 54% being distributed among approximately 117 countries."
+    },
+    {
+     "t": "img",
+     "src": "news/img/b25c4caee8d3aa1b.jpg",
+     "cap": null
+    },
+    {
+     "t": "img",
+     "src": "news/img/46ea28e71c721452.jpg",
+     "cap": null
+    },
+    {
+     "t": "p",
+     "x": "(*) The list of the 20 largest importing countries has been updated (May 2024) according to the activities recorded in the past three marketing years. A new revision of the TOP20 list will be carried out as soon as necessary."
+    },
+    {
+     "t": "p",
+     "x": "This information is sourced from trade statistics provided by the various national customs services of the countries concerned (all of which are regularly audited for reliability by information-collecting services at a worldwide level), as well as from other official or professional sources. Countries are listed in alphabetical order."
+    },
+    {
+     "t": "h",
+     "x": "_Some complementary data_"
+    },
+    {
+     "t": "p",
+     "x": "_TOP20 monthly imports of tomato paste_"
+    },
+    {
+     "t": "img",
+     "src": "news/img/23274ffefc1f1e89.jpg",
+     "cap": null
+    },
+    {
+     "t": "p",
+     "x": "Annex – Global tomato paste imports, 2010–2025 (interactive dashboard)"
+    },
+    {
+     "t": "p",
+     "x": "Global Tomato Paste Imports Dashboard"
+    },
+    {
+     "t": "p",
+     "x": "HS 200290 · Tomato paste & purée"
+    },
+    {
+     "t": "h",
+     "x": "Global Tomato Paste Imports, 2010–2025"
+    },
+    {
+     "t": "p",
+     "x": "Annual import volumes (tonnes) of every country that ranked among the world's top 20 importers in at least two years — **27** countries in total."
+    },
+    {
+     "t": "p",
+     "x": "Unit: metric tonnes"
+    },
+    {
+     "t": "p",
+     "x": "Imports from World · annual series"
+    },
+    {
+     "t": "p",
+     "x": "Combined imports 2025"
+    },
+    {
+     "t": "p",
+     "x": "2,077,314 t"
+    },
+    {
+     "t": "p",
+     "x": "−0.4% vs 2024 · +40.5% vs 2010 (like-for-like)"
+    },
+    {
+     "t": "p",
+     "x": "Largest importer 2025"
+    },
+    {
+     "t": "p",
+     "x": "Germany"
+    },
+    {
+     "t": "p",
+     "x": "337,148 t · 16.2% of tracked total"
+    },
+    {
+     "t": "p",
+     "x": "Fastest growth 2010–2025"
+    },
+    {
+     "t": "p",
+     "x": "Austria"
+    },
+    {
+     "t": "p",
+     "x": "+9.7% per year · 22,463 → 90,217 t"
+    },
+    {
+     "t": "p",
+     "x": "Countries tracked"
+    },
+    {
+     "t": "p",
+     "x": "27"
+    },
+    {
+     "t": "p",
+     "x": "In the top 20 in at least two years"
+    },
+    {
+     "t": "h",
+     "x": "Import volume by country"
+    },
+    {
+     "t": "p",
+     "x": "Hover the chart for yearly values · hover a country in the legend to highlight its line"
+    },
+    {
+     "t": "p",
+     "x": "050,000100,000150,000200,000250,000300,000350,0002010201120122013201420152016201720182019202020212022202320242025TonnesGermanyUKItalyJapanFranceSaudi ArabiaRussia (2023)NetherlandsPolandAustriaMexicoAustraliaCanadaUSABelgiumPhilippines"
+    },
+    {
+     "t": "h",
+     "x": "Top 10 importers over time"
+    },
+    {
+     "t": "p",
+     "x": "Countries that reached the top 10 at least once · bottom lane = outside the top 10 that year (hover for exact rank)"
+    },
+    {
+     "t": "h",
+     "x": "Where volumes moved: 2010 vs 2025"
+    },
+    {
+     "t": "p",
+     "x": "○ first year available  →  ● latest year available · sorted by latest volume · CAGR = compound annual growth"
+    },
+    {
+     "t": "p",
+     "x": "_To help us best adapt this report to your needs, do not hesitate to contact the Tomato News team in order to obtain specific results or suggest extending the list to other countries where markets are significant._"
+    },
+    {
+     "t": "p",
+     "x": "_Source: Trade Data Monitor LLC, professional sources_"
+    }
+   ],
+   "words": 811,
+   "origin": null,
+   "fetched": "2026-12-25",
+   "lang": "en",
+   "excerpt": "Along with its monthly summaries of the prices for pastes and canned tomatoes and of the performances of the world’s main tomato paste exporting countries ( see linked articles below_), Tomato News…"
+  },
+  {
+   "id": "tn-0f35a91d3d",
+   "source": "tn",
+   "source_name": "TomatoNews",
+   "url": "https://tomatonews.com/mafi-launches-phased-production-for-global-markets/",
+   "title": "MAFI Launches Phased Production for Global Markets",
+   "date": "2026-12-24",
+   "author": "Press release",
+   "tags": [
+    "tomato",
+    "market"
+   ],
+   "lead": "news/img/923acf13c8fdbbc5.jpg",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "**MAFI Sets the Stage for Global Ingredient Supply with Phased Production Launch, Pioneering the Future of Food Innovation**"
+    },
+    {
+     "t": "p",
+     "x": "MAFI for Agricultural Produce Industries, an Egyptian–Emirati joint venture, is bringing its 157,000-square-meter agro-industrial complex in Sadat City, Egypt, into commercial production in phases. Located in El-Sewedy Industrial Park, the export-oriented complex brings together five specialized factories to turn Egyptian crops into food ingredients for international customers."
+    },
+    {
+     "t": "p",
+     "x": "MAFI’s portfolio includes citrus and orange cloudy concentrates, tomato and multi-fruit concentrates, fruit purées and pulps, individually quick-frozen (IQF) fruits and vegetables, and freeze-dried fruit."
+    },
+    {
+     "t": "h",
+     "x": "Five factories in one integrated complex"
+    },
+    {
+     "t": "p",
+     "x": "By integrating several processing technologies at one site, MAFI can supply ingredients across multiple product categories and make fuller use of the crops it processes. The cloudy juice facility, for example, uses orange peel to produce orange cloudy concentrate. The IQF operation has three production lines, and the freeze-drying facility combines 12 German-made cabinets with dedicated retail packaging lines and separate temperature- and humidity-controlled storage."
+    },
+    {
+     "t": "img",
+     "src": "news/img/923acf13c8fdbbc5.jpg",
+     "cap": "The citrus concentrate facility has 12 extractors and can process up to 56 tons per hour. The tomato and multi-fruit concentrate facility can process up to 60 tons per hour, equivalent to approximately 1,120 tons per day Orange & Tomato 1200 ton per day. The cloudy juice concentrate facility makes full use of orange peel and has a capacity of up to 28 tons per hour."
+    },
+    {
+     "t": "p",
+     "x": "The complex uses CFT systems for tomato and multi-fruit processing, JBT technology for citrus, cloudy juice, and IQF processing, Cabinplant equipment for IQF, and GEA systems for freeze-drying. Optical sorting, X-ray inspection, automated packaging, and warehouse management support product consistency and quality control."
+    },
+    {
+     "t": "h",
+     "x": "CFT tomato processing line"
+    },
+    {
+     "t": "img",
+     "src": "news/img/7711ccedb2d65a9e.jpg",
+     "cap": "MAFI’s advanced CFT tomato processing line boasts a raw material processing capacity of 1,200 tons per day and features a 200-metre receiving and washing area. The line incorporates dedicated sand and grass removal systems to eliminate field debris and enhance the efficiency of optical sorting."
+    },
+    {
+     "t": "p",
+     "x": "As the first production line of its kind in Egypt, it features advanced optical sorting technology that identifies and removes tomatoes with unacceptable color variations, supporting consistent product quality and helping maintain the finished product’s color within required specifications. Furthermore, four water filtration units remove organic matter, maintain consistent water clarity, and ensure a continuous supply of make-up water, supporting uninterrupted operations and efficient processing."
+    },
+    {
+     "t": "p",
+     "x": "Phase I of MAFI’s agro-industrial complex encompasses 23 production and packaging lines and units, comprising dedicated lines for tomato concentrate, fruit purée, citrus and orange cloudy concentrate, three IQF production lines, 12 freeze-drying units, and four filling lines for frozen and freeze-dried Bulk and Retail products."
+    },
+    {
+     "t": "p",
+     "x": "The complex’s annual design capacities include 44,500 metric tons of citrus products, 5,000 metric tons of orange cloudy concentrate, 25,000 metric tons are allocated to tomato concentrate, 35,000 metric tons of IQF fruits and vegetables, equally divided between strawberries and other produce, and 900 metric tons of freeze-dried fruits, including strawberries, mangoes and bananas. This integrated production model enables MAFI to diversify its offering, optimize resource utilization and address the evolving sourcing requirements of international food and beverage manufacturers."
+    },
+    {
+     "t": "h",
+     "x": "Phased commissioning and Egyptian crop sourcing"
+    },
+    {
+     "t": "p",
+     "x": "MAFI began commissioning its orange and guava processing lines on 10 December 2026, marking a significant milestone in the phased operational rollout of its agro-industrial complex. Building on this progress, the company successfully completed its mango production trials on 17 December 2026, further advancing its multi-fruit processing capabilities."
+    },
+    {
+     "t": "p",
+     "x": "The commissioning Programme continued with a scheduled dry run of the first IQF strawberry production line on 19 December 2026, in collaboration with Cabinplant and JBT. Further production trials are scheduled for 20 December, including a full eight-hour guava production shift in collaboration with CFT and additional orange processing trials with JBT."
+    },
+    {
+     "t": "p",
+     "x": "Orange production trials are scheduled to continue on 21 December, followed by further commissioning of the remaining JBT equipment on 22 December and additional production trials utilizing the second evaporator on 23 December. This phase is scheduled to conclude on 24 December with a comprehensive cleaning-in-place (CIP) cycle across the JBT processing line."
+    },
+    {
+     "t": "img",
+     "src": "news/img/90dca86abacbb10c.jpg",
+     "cap": "Tomato processing trials are scheduled to begin by the end of December 2026, with production across the complex set to progressively ramp up throughout the first four months of 2027, marking further progress towards full commercial operations."
+    },
+    {
+     "t": "img",
+     "src": "news/img/820d716519303c7f.jpg",
+     "cap": null
+    },
+    {
+     "t": "p",
+     "x": "Citrus production is scheduled to operate on a 12-hour daily shift from 1 January 2027, transitioning to round-the-clock production from 15 January. Meanwhile, tomato production is scheduled to commence on a 12-hour daily shift from 15 January, expanding to 24-hour operations from 1 February."
+    },
+    {
+     "t": "p",
+     "x": "The IQF facility will begin operations on 15 January with its first production line dedicated to strawberries, followed by the operational launch of its second and third production lines on 1 February."
+    },
+    {
+     "t": "p",
+     "x": "The freeze-drying facility is scheduled to undergo initial commissioning without products in February, followed by product trials in mid-February, with production expected to commence between late March and early April. The orange cloudy concentrate production line is scheduled for commissioning in March, with production expected to begin in mid-April 2027."
+    },
+    {
+     "t": "p",
+     "x": "This phased production rollout will progressively strengthen MAFI’s ability to supply international markets with a diversified portfolio of premium agri-food ingredients, while creating a direct link between Egyptian agricultural resources and global demand."
+    },
+    {
+     "t": "h",
+     "x": "Agricultural investment – 2027/2028"
+    },
+    {
+     "t": "p",
+     "x": "Supporting this expansion, MAFI’s preliminary agricultural plan outlines a 10,000-feddan phase in Minya dedicated to the cultivation of strawberries, tomatoes and oranges. Once fully operational, the complex is expected to support approximately 7,000 direct and indirect jobs, strengthen Egypt’s agricultural value chain and contribute to the growth of the country’s non-oil exports."
+    },
+    {
+     "t": "p",
+     "x": "_Source: MAFI_"
+    }
+   ],
+   "words": 774,
+   "origin": null,
+   "fetched": "2026-12-25",
+   "lang": "en",
+   "excerpt": "MAFI Sets the Stage for Global Ingredient Supply with Phased Production Launch, Pioneering the Future of Food Innovation"
+  },
+  {
+   "id": "tn-426d7632a8",
+   "source": "tn",
+   "source_name": "TomatoNews",
+   "url": "https://tomatonews.com/the-premiumisation-of-processed-tomatoes-how-producers-can-differentiate-in-a-competitive-market/",
+   "title": "The Premiumisation of Processed Tomatoes: How Producers Differentiate",
+   "date": "2026-12-24",
+   "author": "Guest writer",
+   "tags": [
+    "tomato",
+    "grow",
+    "breed",
+    "market"
+   ],
+   "lead": "news/img/42eec50163784fce.jpg",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "_This article was written by Patrick Young (Managing Director UK & Global Board Member, PRS IN VIVO) for Tomato News._"
+    },
+    {
+     "t": "p",
+     "x": "How different can one tomato really be from another?"
+    },
+    {
+     "t": "p",
+     "x": "For much of the processed tomato market, that question has historically been difficult for consumers to answer. Chopped tomatoes, passata and purée are familiar kitchen staples, often bought with relatively little consideration and facing intense competition from retailer own label. But now that is yet that is beginning to change."
+    },
+    {
+     "t": "p",
+     "x": "Premium brands are demonstrating that consumers can be persuaded to think much more carefully about something as apparently simple as a tin of tomatoes. Mutti is perhaps the most visible example in the UK, where its emphasis on Italian provenance, tomato quality and different varieties has helped it grow rapidly in a category traditionally dominated by own label."
+    },
+    {
+     "t": "p",
+     "x": "Premiumisation becomes possible when producers give them meaningful reasons to believe one tomato product is different from another. For the processed tomato industry, that creates opportunities far beyond making packaging look more expensive."
+    },
+    {
+     "t": "h",
+     "x": "Premiumisation starts with the tomato"
+    },
+    {
+     "t": "p",
+     "x": "There can be a temptation to think of premiumisation primarily as a branding exercise: better graphics, more sophisticated packaging and a higher price. But a premium proposition ultimately needs something underneath it."
+    },
+    {
+     "t": "p",
+     "x": "Processed tomatoes provide numerous potential points of difference, beginning with the raw goods itself. Variety, growing region, sweetness, acidity, colour, texture and solids can all influence the finished product. Some of these differences have historically mattered considerably more to producers than they have to consumers."
+    },
+    {
+     "t": "p",
+     "x": "Across European processed tomatoes we are already seeing greater emphasis on individual varieties such as Datterini, Siccagno and yellow tomatoes, alongside more specific regional provenance. Rather than simply selling ‘Italian tomatoes’, producers can increasingly tell shoppers which tomatoes, from where, and how that influences the food they cook."
+    },
+    {
+     "t": "p",
+     "x": "Wine ceased being simply red or white when consumers learned to value grape variety, region and vintage. Coffee became more differentiated as origin, roast and preparation became part of everyday consumer language. Tomatoes clearly do not need to follow exactly the same path. But premiumisation frequently involves making distinctions that were previously understood mainly by specialists more meaningful to ordinary consumers."
+    },
+    {
+     "t": "h",
+     "x": "Provenance is more powerful when it is specific"
+    },
+    {
+     "t": "p",
+     "x": "Origin is already an important signal in processed tomatoes, particularly around Italian products. But as ‘100% Italian’ becomes more common, provenance itself can become more sophisticated. Region, grower relationships, farming standards and traceability can all add greater depth. The more precisely a producer can explain where its tomatoes came from and how they were grown, the harder it becomes for the product to feel completely interchangeable with another tin on shelf."
+    },
+    {
+     "t": "p",
+     "x": "This is also becoming more relevant as consumers and retailers scrutinise global supply chains more closely. Recent questions around the origin of tomato paste used in some European products demonstrate why provenance is about more than romance. Traceability can also provide reassurance around labour standards, authenticity and production methods. For producers with strong agricultural relationships and traceable supply chains, those systems are not only operational assets. They can increasingly become part of the value proposition."
+    },
+    {
+     "t": "h",
+     "x": "Processing itself can become a point of difference"
+    },
+    {
+     "t": "p",
+     "x": "There is another part of the story that receives relatively little consumer attention: what happens between field and finished pack. For processors, characteristics such as consistency, peelability, Brix, colour and concentration are familiar technical considerations. For shoppers, they are largely invisible."
+    },
+    {
+     "t": "p",
+     "x": "But they do not have to remain so. A coarser tomato texture might better replicate something prepared at home. A particular processing technique might preserve freshness or flavour. A higher tomato content might produce a richer sauce without the need for additional ingredients."
+    },
+    {
+     "t": "p",
+     "x": "These are technical differences, but their consumer benefit can be very simple: this tastes better, cooks better or produces a better final dish. Consumers are unlikely to pay a premium simply because a production process is technically impressive. They may pay more when they understand what that process does for them."
+    },
+    {
+     "t": "h",
+     "x": "Don’t overlook format and convenience"
+    },
+    {
+     "t": "p",
+     "x": "Processed tomatoes are used in an enormous range of cooking occasions, and the package itself can make those occasions easier. Different pack sizes can reduce waste. Resealable formats can help households use only what they need. Cartons and pouches can change storage, transportation and pouring. More concentrated products can offer intensity while requiring less space."
+    },
+    {
+     "t": "p",
+     "x": "Here, premiumisation comes through usability rather than luxury. There is a danger in associating premium exclusively with traditional visual signals such as dark colours, restrained typography or ornate design. In everyday cooking categories, solving a small frustration can sometimes provide a much stronger justification for paying more."
+    },
+    {
+     "t": "h",
+     "x": "Sustainability needs to become tangible"
+    },
+    {
+     "t": "p",
+     "x": "General environmental claims are increasingly common across food and drink, meaning broad statements can struggle to differentiate one product from another. Agromonte’s recent limited-edition ‘Earth Label’, for example, used pigments derived from tomato skins, seeds and other processing residues to print the product label. The initiative made a circular-economy story physically visible on the package itself."
+    },
+    {
+     "t": "p",
+     "x": "Elsewhere, processors are exploring lighter packaging, greater recyclability and formats that reduce material use while maintaining the product protection required for shelf-stable foods. Consumers are being presented with more sustainability messages than ever. Specific evidence is generally easier to understand than an abstract promise."
+    },
+    {
+     "t": "h",
+     "x": "Health creates another opportunity – and another tension"
+    },
+    {
+     "t": "p",
+     "x": "Processed tomatoes also sit in an interesting position within changing attitudes towards food. On one hand, consumers increasingly scrutinise ingredient lists and question highly formulated foods. On the other, convenience remains enormously important."
+    },
+    {
+     "t": "p",
+     "x": "Tomato products can potentially satisfy both needs. A product containing little more than tomatoes and salt offers a reassuringly straightforward ingredient story while still saving the consumer considerable time in the kitchen. That combination of simplicity and convenience may become increasingly valuable."
+    },
+    {
+     "t": "p",
+     "x": "Again, however, producers cannot assume shoppers will identify that advantage automatically. If minimal processing, short ingredient lists or naturally occurring nutritional benefits matter, they need to be communicated clearly enough to influence the decision at shelf."
+    },
+    {
+     "t": "h",
+     "x": "The opportunity is to make quality visible"
+    },
+    {
+     "t": "p",
+     "x": "None of this means every processed tomato needs to become premium. Affordability will remain fundamental to the category, and own label will continue to satisfy millions of shoppers perfectly well. But that is precisely why the middle of the market can be uncomfortable. If one product looks, feels and communicates exactly like another, price becomes an extremely powerful basis for choice. Producers seeking a premium position therefore need to give shoppers something else to evaluate."
+    },
+    {
+     "t": "p",
+     "x": "That difference might come from a particular tomato variety. It might be a region, a farming relationship, a production technique, a distinctive texture, a cleaner ingredient list, a more useful package or a genuinely tangible sustainability advantage."
+    },
+    {
+     "t": "p",
+     "x": "The processed tomato industry already possesses enormous expertise in agriculture, varietal selection, processing and quality. Much of that expertise has historically remained behind the factory gate."
+    },
+    {
+     "t": "p",
+     "x": "_You can reach Patrick Young on LinkedIn here._"
+    }
+   ],
+   "words": 1142,
+   "origin": null,
+   "fetched": "2026-12-25",
+   "lang": "en",
+   "excerpt": "This article was written by Patrick Young (Managing Director UK & Global Board Member, PRS IN VIVO) for Tomato News."
+  },
+  {
+   "id": "gfa-96530c227f",
+   "source": "gfa",
+   "source_name": "GFactueel",
+   "url": "https://www.gfactueel.nl/grote-stijging-octrooien-blijft-uit-bij-nieuwe-veredelingstechnieken/",
+   "title": "Grote stijging octrooien blijft uit bij nieuwe veredelingstechnieken",
+   "date": "2026-12-24",
+   "author": null,
+   "tags": [
+    "tomato",
+    "grow",
+    "breed",
+    "market"
+   ],
+   "lead": "news/img/70de1dd43900edbd.jpg",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Grote stijging octrooien blijft uit bij nieuwe veredelingstechnieken Met soepeler regels voor"
+    },
+    {
+     "t": "p",
+     "x": "24 december"
+    },
+    {
+     "t": "p",
+     "x": "Glas"
+    },
+    {
+     "t": "p",
+     "x": "Nieuws"
+    },
+    {
+     "t": "img",
+     "src": "news/img/70de1dd43900edbd.jpg",
+     "cap": null
+    },
+    {
+     "t": "p",
+     "x": "Soepeler regels voor gebruik van nieuwe veredelingstechnieken kan tot meer vondsten van eigenschappen leiden en octrooien. Foto: Michel Velderman"
+    },
+    {
+     "t": "p",
+     "x": "Met soepeler regels voor nieuwe genomische technieken (NGT) kunnen veredelaars gerichter eigenschappen veranderen via de genen van een plant. In juli 2028 veranderen hiervoor wetten. Veredelaars sorteren hierop al voor, maar van een verwachte toename aan octrooien is nog altijd geen sprake."
+    },
+    {
+     "t": "p",
+     "x": "Van octrooien wordt door velen gedacht dat ze de ontwikkeling van betere rassen zouden remmen. Het doorkruist namelijk kwekersrecht, waarbij veredelaars vrij elkaars rassen mogen gebruiken om bijvoorbeeld ziekteresistente tomatenrassen te ontwikkelen. Er was altijd verwacht dat door de vrijere regels rond gebruik van nieuwe genomische technieken (zoals CRISPR-Cas) in 2028 al vooraf meer eigenschappen zouden worden beschermd met octrooien."
+    },
+    {
+     "t": "h",
+     "x": "Advies wel octrooien te gebruiken"
+    },
+    {
+     "t": "p",
+     "x": "Arend Streng, octrooispecialist van RijkZwaan, denkt dat een sterke toename van octrooiaanvragen voorlopig uit zal blijven. Streng zegt dat in het blad [Buitenstebinnen](about:blank) van Naktuinbouw, een themanummer rond dit onderwerp. Streng denkt dat het uitzoeken van gewenste eigenschappen en vastleggen daarvan veel tijd, onderzoek en geld kost. “Ik moet nog zien of we een sterke toename in het aantal octrooiaanvragen kunnen waarnemen.”"
+    },
+    {
+     "t": "p",
+     "x": "Ook kwekersrechtadvocaat Philippe de Jong ziet dat de markt voorsorteert op de soepeler regels en daarvoor advies vraagt. “Iedereen is zich aan het voorbereiden om klaar te zijn.” Toch is in de officiële cijfers nog geen sterke groei van octrooiaanvragen voor planten in Europa te zien. Wereldwijd is die groei er overigens wel. De Jong adviseert klanten om wel octrooien te gebruiken voor een goede onderhandelingspositie."
+    },
+    {
+     "t": "h",
+     "x": "Arbitrage bij octrooien"
+    },
+    {
+     "t": "p",
+     "x": "Als er meer octrooien komen op eigenschappen zal er vaker moeten worden onderhandeld. Bijvoorbeeld als veredelaars een ras op de markt willen brengen met een beschermde eigenschap in een octrooi van een concurrent. Daarvoor zijn internationaal onderhandelingsregels afgesproken en arbitrage. De bedrijven onderhandelen zelf over een vergoeding. Komen ze er niet uit? Dan kunnen onafhankelijke beoordelaars kiezen voor het voorstel van de ene of de andere partij. Ze kiezen geen compromis. Streng: “Dat stimuleert bedrijven om een zo redelijk mogelijk voorstel te doen.”"
+    },
+    {
+     "t": "h",
+     "x": "Wachten op nieuwe regels"
+    },
+    {
+     "t": "p",
+     "x": "Voordat een ras op de markt mag, wordt het eerst door Naktuinbouw onderzocht. Verschilt een ras wel van andere rassen? Lijken de planten binnen het ras voldoende op elkaar? En blijven de kenmerken bij vermeerdering gelijk? Ook voor dit DUS-onderzoek komen nieuwe regels als rassen zijn gemaakt met deze nieuwe toegestane genomische technieken (NGT-1). Wie zo’n ras op de markt wil brengen kan daarom beter wachten tot de nieuwe regels gelden. Dat is verreweg het meest praktisch, laat Naktuinbouw weten in het blad."
+    },
+    {
+     "t": "p",
+     "x": "Daarnaast werkt de Europese Commissie aan een gedragscode. Daarin komen afspraken over het delen van informatie, toestemming voor het gebruik van uitvindingen en het omgaan met conflicten. Deze gedragscode moet uiterlijk 17 januari 2028 klaar zijn."
+    }
+   ],
+   "words": 479,
+   "origin": null,
+   "fetched": "2026-12-25",
+   "lang": "nl",
+   "excerpt": "Grote stijging octrooien blijft uit bij nieuwe veredelingstechnieken Met soepeler regels voor"
+  },
+  {
+   "id": "hd-5e4f8ed435",
+   "source": "hd",
+   "source_name": "HortiDaily",
+   "url": "https://www.hortidaily.com/article/9905684/bringing-flavor-back-to-the-forefront-of-spain-s-vine-tomato-market/",
+   "title": "Bringing flavor back to the forefront of Spain's vine tomato market",
+   "date": "2026-12-24",
+   "author": null,
+   "tags": [
+    "tomato",
+    "green",
+    "breed",
+    "market"
+   ],
+   "lead": "news/img/28fbd078c7fd8052.jpg",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Few ingredients are as deeply rooted in Spanish culinary culture as the tomato. From fresh salads and traditional pan con tomate to gazpacho, salmorejo, homemade sauces and stews, tomatoes are an essential part of Spanish cuisine, enjoyed across different meals, seasons and occasions."
+    },
+    {
+     "t": "p",
+     "x": "This diversity of uses makes tomatoes on the vine a particularly relevant category for the Spanish market. Consumers need a versatile tomato that performs equally well when eaten fresh or used in cooking. However, Harmoniz, Agrosol and Consum identified an opportunity within this established category: to offer consumers that same versatility while bringing back the rich flavor and distinctive aroma of the tomatoes they grew up with."
+    },
+    {
+     "t": "p",
+     "x": "This shared understanding of the market led to the introduction of CandyWell, a new cocktail offering launched in November across Consum's supermarket network in Spain."
+    },
+    {
+     "t": "img",
+     "src": "news/img/28fbd078c7fd8052.jpg",
+     "cap": "© Harmoniz"
+    },
+    {
+     "t": "p",
+     "x": "**Rediscovering the taste of a traditional tomato** At the heart of CandyWell is a tomato that tastes the way tomatoes used to taste. Its deep, unmistakable aroma is reminiscent of traditional tomatoes, complemented by a rich, full-bodied flavor, natural sweetness, balanced acidity and a juicy texture."
+    },
+    {
+     "t": "p",
+     "x": "What makes this profile particularly relevant to the Spanish consumer is its versatility. While its aroma and flavor can be fully appreciated when eaten fresh, its sensory qualities also bring depth to cooked dishes, from traditional tomato sauces and soups to everyday Mediterranean recipes."
+    },
+    {
+     "t": "p",
+     "x": "The ambition behind CandyWell is not to introduce a specialty tomato reserved for particular occasions, but to elevate the quality of a product that already plays a central role in consumers' daily lives, making exceptional flavor part of everyday cooking."
+    },
+    {
+     "t": "img",
+     "src": "news/img/ddc87fa8bad7d5ee.jpg",
+     "cap": "© Harmoniz"
+    },
+    {
+     "t": "p",
+     "x": "**When market needs guide innovation** What makes CandyWell particularly interesting from an industry perspective is the approach behind its introduction. Harmoniz, Agrosol and Consum came together around a shared understanding of what was missing in the Spanish tomato category, turning a market opportunity into a joint project."
+    },
+    {
+     "t": "p",
+     "x": "By working together toward a clearly defined objective, the three partners were able to align innovation with the culinary habits and expectations of Spanish consumers. The result is a differentiated offering within an established category, with the potential to generate lasting demand through consumer satisfaction and repeat purchases."
+    },
+    {
+     "t": "p",
+     "x": "Following its launch at Consum, the focus is now on consolidating CandyWell's presence in the market and establishing its position within the tomato-on-the-vine category."
+    },
+    {
+     "t": "p",
+     "x": "For Harmoniz, the project reflects a broader approach to innovation: understanding the specific needs of individual markets and working closely with partners across the value chain to bring the right varieties to market."
+    },
+    {
+     "t": "p",
+     "x": "When consumer needs drive innovation, the entire value chain grows together."
+    },
+    {
+     "t": "p",
+     "x": "For more information:"
+    },
+    {
+     "t": "p",
+     "x": "**Harmoniz Seeds![](https://www.hortidaily.com/remote/https/agfstorage.blob.core.windows.net/misc/GN_nl/2024/08/06/Logo_Harmoniz.jpg?preset=ContentCustom)**"
+    },
+    {
+     "t": "p",
+     "x": "www.harmonizseed.com"
+    },
+    {
+     "t": "p",
+     "x": "Publication date:"
+    },
+    {
+     "t": "p",
+     "x": "Thu 24 Dec 2026"
+    }
+   ],
+   "words": 440,
+   "origin": null,
+   "fetched": "2026-12-25",
+   "lang": "en",
+   "excerpt": "Few ingredients are as deeply rooted in Spanish culinary culture as the tomato. From fresh salads and traditional pan con tomate to gazpacho, salmorejo, homemade sauces and stews, tomatoes are an…"
+  },
+  {
+   "id": "hd-a5325c9f46",
+   "source": "hd",
+   "source_name": "HortiDaily",
+   "url": "https://www.hortidaily.com/article/9905859/mexican-tomato-prices-surge-58-20-as-inflation-accelerates/",
+   "title": "Mexican tomato prices surge 58.20% as inflation accelerates",
+   "date": "2026-12-24",
+   "author": null,
+   "tags": [
+    "tomato",
+    "market"
+   ],
+   "lead": "news/img/efbf78bdde441a1a.jpg",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Mexico's annual inflation reached 4.68% in early December, up from 3.80% in late November and exceeding the Bloomberg median forecast of 4%, according to the country's statistics agency."
+    },
+    {
+     "t": "p",
+     "x": "Tomatoes were among the main contributors to the increase, with prices rising 58.20% year-on-year. Prices for potatoes and other tubers increased by 11.20%, while air transport costs rose by 24.49%."
+    },
+    {
+     "t": "p",
+     "x": "Headline inflation reached its highest annual rate since October 2024, exceeding the Bank of Mexico's (Banxico) target of 3%, with a tolerance of one percentage point on either side. Core inflation increased to 3.77% from 3.62% a month earlier."
+    },
+    {
+     "t": "p",
+     "x": "Banxico maintained its policy rate at 6.25% last week, following a reduction of 25 basis points in November."
+    },
+    {
+     "t": "p",
+     "x": "The central bank raised its year-end 2026 inflation forecast from 3.7% to 4% and its first-quarter 2027 forecast from 3.4% to 3.8%."
+    },
+    {
+     "t": "p",
+     "x": "Andrés Abadia, chief Latin America economist at Pantheon Macroeconomics, warned that the weakening Mexican peso could put further upward pressure on goods prices in the coming months."
+    },
+    {
+     "t": "p",
+     "x": "Frontpage photo: © Gaurav Masand | Dreamstime"
+    },
+    {
+     "t": "p",
+     "x": "Source: briefs.co"
+    },
+    {
+     "t": "p",
+     "x": "Publication date:"
+    },
+    {
+     "t": "p",
+     "x": "Thu 24 Dec 2026"
+    }
+   ],
+   "words": 179,
+   "origin": null,
+   "fetched": "2026-12-25",
+   "lang": "en",
+   "excerpt": "Mexico's annual inflation reached 4.68% in early December, up from 3.80% in late November and exceeding the Bloomberg median forecast of 4%, according to the country's statistics agency."
+  },
+  {
+   "id": "hd-8a8eb555e0",
+   "source": "hd",
+   "source_name": "HortiDaily",
+   "url": "https://www.hortidaily.com/article/9904465/turkey-how-a-tomato-grown-in-the-cold-became-a-european-staple/",
+   "title": "Turkey: How a tomato grown in the cold became a European staple",
+   "date": "2026-12-24",
+   "author": null,
+   "tags": [
+    "tomato",
+    "green",
+    "market"
+   ],
+   "lead": "news/img/b2d3c65793da5997.jpg",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "In the Diyadin district of Ağrı, between 13,500 and 14,000 tons of tomatoes are produced annually in greenhouses heated by geothermal resources. Production continues despite cold reaching minus 30 degrees, providing employment for 125 people initially, while 80 percent of the workers are women. In Ağrı, one of Turkey's coldest provinces, tomato production continues unabated despite freezing winter cold. In greenhouses heated by geothermal resources in the Diyadin district, nearly 14 thousand tons of tomatoes are grown annually."
+    },
+    {
+     "t": "p",
+     "x": "Thanks to the hot water emerging from underground at the Diyadin Agriculture-Based Specialized Greenhouse Organized Industrial Zone, production continues even on days when the air temperature drops to as low as minus 40 degrees. Pink, cluster, and cherry tomatoes are grown in greenhouses where the temperature is kept between 20 and 30 degrees."
+    },
+    {
+     "t": "p",
+     "x": "The first two phases cover a total area of 260 decares, and production is carried out in all 6 parcels of the first phase of the project. The tomatoes, produced at an annual rate of between 13 thousand 500 and 14 thousand tons, are exported to European countries, primarily the Netherlands, Germany, and France, as well as domestic markets."
+    },
+    {
+     "t": "p",
+     "x": "Currently, 125 people work in the greenhouses, which have become an important source of income for women in the region. Stating that production has started gradually in the second phase, Diyadin District Governor Furkan Korkusuz said, \"Our companies attach importance to women's employment. 80% of our employees are women. Currently, 125 personnel are working in the first phase. When the entire first and second phases enter production, we aim for employment to reach around 250-300.\""
+    },
+    {
+     "t": "p",
+     "x": "Read more at Haberler"
+    },
+    {
+     "t": "p",
+     "x": "Frontpage photo: © Roy Janssen | Dreamstime"
+    },
+    {
+     "t": "p",
+     "x": "Publication date:"
+    },
+    {
+     "t": "p",
+     "x": "Thu 24 Dec 2026"
+    }
+   ],
+   "words": 282,
+   "origin": null,
+   "fetched": "2026-12-25",
+   "lang": "en",
+   "excerpt": "In the Diyadin district of Ağrı, between 13,500 and 14,000 tons of tomatoes are produced annually in greenhouses heated by geothermal resources. Production continues despite cold reaching minus 30…"
+  },
+  {
+   "id": "hd-926ff7895e",
+   "source": "hd",
+   "source_name": "HortiDaily",
+   "url": "https://www.hortidaily.com/article/9905051/ai-is-changing-vegetable-breeding-are-we-ready/",
+   "title": "AI is changing vegetable breeding—are we ready?",
+   "date": "2026-12-24",
+   "author": null,
+   "tags": [
+    "tomato",
+    "breed"
+   ],
+   "lead": "news/img/56baa1f666a3d4e0.jpg",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Vegetable breeding is being asked to adopt artificial intelligence (AI) before assembling the data layer from which prediction is learned. In a new paper by Raman Selvakumar, Pritam Kalia and Nazim S. Gruda, the researchers argue that AI-ready breeding infrastructure, more than model architecture, now decides whether prediction broadens access to vegetable improvement or entrenches the public–private divide that already defines it."
+    },
+    {
+     "t": "p",
+     "x": "Are breeders ready? \"Not yet, and the shortfall is more institutional than technological,\" the researchers conclude."
+    },
+    {
+     "t": "p",
+     "x": "Cereal breeders have used genomic prediction routinely for more than ten years. Copying that approach to vegetables is difficult. Carrots must be harvested destructively to assess key root traits, and one seed-to-seed cycle takes around two years. In tomatoes, repeated harvests, changing fruit quality and different production environments make records hard to compare across sites and seasons."
+    },
+    {
+     "t": "p",
+     "x": "The authors call for coordinated trials across multiple environments, standardized records, shared databases and clear rules on data access. If trial records stay within individual companies, the benefits of prediction may too. Models trained on elite varieties may also perform poorly on landraces and tropical material."
+    },
+    {
+     "t": "p",
+     "x": "Even with better data, the authors say, models will still need independent validation across environments and germplasm."
+    },
+    {
+     "t": "p",
+     "x": "Read the paper here."
+    },
+    {
+     "t": "p",
+     "x": "_Raman Selvakumar, Pritam Kalia, Nazim S. Gruda, AI is changing vegetable breeding—are we ready?, Trends in Plant Science, 2026, ISSN 1360-1385,_"
+    },
+    {
+     "t": "p",
+     "x": "Frontpage photo: © Oleksandra Osadcha | Dreamstime"
+    },
+    {
+     "t": "p",
+     "x": "Publication date:"
+    },
+    {
+     "t": "p",
+     "x": "Thu 24 Dec 2026"
+    }
+   ],
+   "words": 236,
+   "origin": null,
+   "fetched": "2026-12-25",
+   "lang": "en",
+   "excerpt": "Vegetable breeding is being asked to adopt artificial intelligence (AI) before assembling the data layer from which prediction is learned. In a new paper by Raman Selvakumar, Pritam Kalia and Nazim…"
+  },
+  {
+   "id": "hd-feca33254e",
+   "source": "hd",
+   "source_name": "HortiDaily",
+   "url": "https://www.hortidaily.com/article/9899335/when-is-a-breeder-allowed-to-sell-a-new-variety/",
+   "title": "When is a breeder allowed to sell a new variety?",
+   "date": "2026-12-24",
+   "author": null,
+   "tags": [
+    "breed",
+    "market"
+   ],
+   "lead": "news/img/562327f7d386f2e0.jpg",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "In the Netherlands and across the EU, using an existing plant variety to develop a new one is generally permitted under the breeders' exemption. Once the breeder wants to sell the new variety, however, other rights come into play. What if the new variety closely resembles the original? Or if it contains a trait whose use is covered by a patent? In BuitensteBinnen, the magazine of the Dutch inspection service Naktuinbouw (link in Dutch), attorney Philippe de Jong and patent specialists Daphne Huberts and Mark Jolink explain what breeders need to consider. These questions are becoming more important as Europe introduces new rules for plants developed with techniques such as CRISPR-Cas."
+    },
+    {
+     "t": "p",
+     "x": "**A variety and an invention can each be protected** Plant breeders' rights protect a plant variety as a whole. A patent can protect a technical invention used in that variety. Philippe, an attorney at Altius in Brussels, gives the example of a pear variety with improved resistance to pear scab. If a breeder introduces that resistance into an existing variety through cisgenesis, the breeder can apply for plant breeders' rights on the new variety. The breeder can also seek a patent on the technical invention, for example on the use of the gene that confers the resistance. The two rights can therefore exist side by side."
+    },
+    {
+     "t": "p",
+     "x": "There are also limits within plant breeders' rights on using a protected variety as a starting point. With CRISPR-Cas, for example, a breeder can change a single trait while the variety otherwise remains almost identical. The result may be an essentially derived variety (EDV). In that case, the holder of the breeders' rights on the original variety must give permission before the new variety is sold. If a patent also covers the new trait, the patent holder's rights may apply as well."
+    },
+    {
+     "t": "p",
+     "x": "**Consent may be required once sales begin** In the Netherlands, the limited breeders' exemption allows breeders to use patented plant material to develop new varieties, explains Daphne of patent firm EP&C. The exemption applies to the breeding work itself. If the final variety falls within the scope of the patent, the patent holder's permission is generally required for sales. This can be arranged through a license. The distinction matters for companies that invest for years in a variety and only then decide how to bring it to market."
+    },
+    {
+     "t": "p",
+     "x": "According to Daphne, patents also offer opportunities for smaller breeding companies and start-ups. A company that invests in a trait that makes a plant more resistant to a disease can protect that invention."
+    },
+    {
+     "t": "p",
+     "x": "**Before the investment: the patent** Mark, a patent attorney at EP&C, describes what can happen when a company encounters a patent only shortly before market introduction. After years of development, a letter from the patent holder can bring sales to a halt and, in the worst case, force the company to destroy plants. For this reason, Mark monitors the patent applications filed by competitors on behalf of his clients. Before making a major investment, breeders can also have an assessment carried out to determine whether they can develop and sell a variety without infringing existing rights."
+    },
+    {
+     "t": "p",
+     "x": "Databases such as PINTO help with this initial search. Assessing a specific variety requires knowledge of both genetics and patent law, says Mark. Sometimes the trait turns out to fall outside the scope of the patent. In other cases, a breeder can look for an alternative solution or agree on a license. Companies can also grant each other permission to use their inventions."
+    },
+    {
+     "t": "p",
+     "x": "**New EU rules aim to make patents more transparent** From July 17, 2028, new EU rules will apply to plants developed with certain new genomic techniques (NGTs). Plants with changes that, under the EU criteria, could also occur naturally or through conventional breeding will be subject to a simpler procedure. These fall into category NGT-1. For all other plants, in category NGT-2, the rules for genetically modified organisms will largely continue to apply. The framework gives breeders new options for developing targeted traits, such as improved disease resistance."
+    },
+    {
+     "t": "p",
+     "x": "The EU wants to make information on patents easier to access. A public database for NGT-1 plants will include information on relevant patents and patent applications. The European Commission is also working on a code of conduct intended, among other things, to make it easier to agree on licenses and resolve disputes. It is due by January 17, 2028. According to Philippe, the practical implementation of the regulation still has to clarify how NGT plants will be monitored."
+    },
+    {
+     "t": "p",
+     "x": "Frontpage photo: © Monkey Business Images | Dreamstime"
+    },
+    {
+     "t": "p",
+     "x": "Publication date:"
+    },
+    {
+     "t": "p",
+     "x": "Thu 24 Dec 2026"
+    }
+   ],
+   "words": 759,
+   "origin": null,
+   "fetched": "2026-12-25",
+   "lang": "en",
+   "excerpt": "In the Netherlands and across the EU, using an existing plant variety to develop a new one is generally permitted under the breeders' exemption. Once the breeder wants to sell the new variety,…"
+  },
+  {
+   "id": "fp-d6f0cbb4f1",
+   "source": "fp",
+   "source_name": "FreshPlaza",
+   "url": "https://www.freshplaza.com/north-america/article/9906004/cold-weather-continues-to-cut-moroccan-tomato-and-pepper-volumes/",
+   "title": "Cold weather continues to cut Moroccan tomato and pepper volumes",
+   "date": "2026-12-24",
+   "author": null,
+   "tags": [
+    "tomato",
+    "grow",
+    "market"
+   ],
+   "lead": "news/img/61f9c251448788d2.jpg",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Moroccan early vegetable growers are short of product just as European buyers return to the market. Cold weather in the main growing areas has sharply reduced tomato and pepper volumes since the start of December, reversing the situation seen in November."
+    },
+    {
+     "t": "img",
+     "src": "news/img/61f9c251448788d2.jpg",
+     "cap": "© Krone F&V"
+    },
+    {
+     "t": "p",
+     "x": "\"Tomato and pepper volumes have dropped considerably over the last three weeks,\" Abderrahmane Zouhir, CEO of Krone F&V, says. \"The weather is too cold, both in Chtouka and in Dakhla. And yet, there is a lot of demand.\""
+    },
+    {
+     "t": "p",
+     "x": "The season's larger harvests came too early to benefit from this demand, the exporter explains. \"We had significant harvests between November 10 and 30, but demand was weak at that time. Since the beginning of December, it has been the other way around. Belgian and Dutch volumes started to decline, which created demand in Europe, but now we are the ones with lower volumes,\" Zouhir says."
+    },
+    {
+     "t": "p",
+     "x": "In peppers, Spanish buyers remain active. \"We are still seeing strong demand from Spain for peppers too. It is a continuation of the thrips problem that Spanish growers have been facing,\" Zouhir says."
+    },
+    {
+     "t": "p",
+     "x": "Krone F&V is closing the year with a limited range of products. \"At this year-end, we are exporting cherry tomatoes as well as Kapia and California peppers, but it is very quiet. Prices are currently high. We have avoided round tomatoes altogether because of ToBRFV,\" Zouhir concludes."
+    },
+    {
+     "t": "p",
+     "x": "For more information:"
+    },
+    {
+     "t": "p",
+     "x": "Abderrahmane Zouhir"
+    },
+    {
+     "t": "h",
+     "x": "Krone F&V"
+    },
+    {
+     "t": "p",
+     "x": "Tel: +212 600 179737"
+    },
+    {
+     "t": "p",
+     "x": "Email: [abderrahmane.zouhir@krone-fv.com](mailto:abderrahmane.zouhir@krone-fv.com?subject=Response%20to%20FreshPlaza.com%20article)"
+    },
+    {
+     "t": "p",
+     "x": "www.krone-fv.com"
+    },
+    {
+     "t": "p",
+     "x": "Publication date:"
+    },
+    {
+     "t": "p",
+     "x": "Thu 24 Dec 2026"
+    },
+    {
+     "t": "p",
+     "x": "FreshPlaza.com/[Youness Bensaid](mailto:youness.bensaid@freshplaza.com?subject=Reactie%20op%20Cold%20weather%20continues%20to%20cut%20Moroccan%20tomato%20and%20pepper%20volumes)"
+    },
+    {
+     "t": "li",
+     "x": "![](https://www.freshplaza.com/north-america/click/66097/?utm_medium=website)"
+    }
+   ],
+   "words": 248,
+   "origin": null,
+   "fetched": "2026-12-25",
+   "lang": "en",
+   "excerpt": "Moroccan early vegetable growers are short of product just as European buyers return to the market. Cold weather in the main growing areas has sharply reduced tomato and pepper volumes since the…"
+  },
+  {
+   "id": "tn-4449301a19",
+   "source": "tn",
+   "source_name": "TomatoNews",
+   "url": "https://tomatonews.com/new-trial-shows-eating-tomato-paste-every-day-can-lower-high-blood-pressure/",
+   "title": "New Trial Shows Eating Tomato Paste Every Day Can Lower High Blood Pressure",
+   "date": "2026-12-23",
+   "author": "Madeleine Royère-Koonings",
+   "tags": [
+    "tomato"
+   ],
+   "lead": "news/img/329bf32c3d58905f.jpg",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Adding a few spoonfuls of ordinary tomato paste to your daily diet could help bring down high blood pressure, according to a clinical trial published in December 2026 in the **_Journal of Hypertension_**. Researchers followed 42 adults aged 40 to 55 over two three-month periods, comparing a daily serving of tomato paste against a low-tomato control diet, with a one-month break in between."
+    },
+    {
+     "t": "p",
+     "x": "During the tomato paste phase, participants ate about 0.5 grams of paste for every kilogram of body weight each day—roughly 35 grams, or about two tablespoons, for a 70-kilogram adult. That everyday serving delivered around 38 milligrams of lycopene, the natural antioxidant pigment that gives tomatoes their red color. Across the entire group, the top blood pressure reading (systolic) dropped by an average of 3.5 mmHg. The results were even stronger among volunteers whose lab tests confirmed they had faithfully eaten the paste every day, with systolic pressure falling by 6.7 mmHg and the bottom reading (diastolic) dipping by 3.1 mmHg. Most notably, the benefits showed up strictly in people who started the study with elevated or high blood pressure, who saw drops of 7.8 mmHg systolic and 4.0 mmHg diastolic, while people with normal blood pressure saw no significant change."
+    },
+    {
+     "t": "p",
+     "x": "This is by no means the first study to link tomatoes with healthier blood pressure, though earlier results have often been mixed depending on the form of tomato used. A 2019 systematic review in _Advances in Nutrition_ examined 11 human studies on lycopene and metabolic syndrome—a cluster of risk factors that includes high blood pressure—and found that all three intervention trials included in the review reported significant protective effects from a lycopene-rich beverage. Similarly, a landmark 2006 pilot study found that taking concentrated tomato extract capsules for eight weeks lowered blood pressure in patients with mild hypertension, and a 2021 _Phytomedicine_ review of 11 clinical trials concluded that standardized tomato extracts consistently worked—especially for hypertensive patients—whereas general tomato diets and synthetic lycopene pills fell short. Other large reviews have likewise come back split, with a 2023 analysis reporting lower blood pressure and improved cholesterol while reviews from 2020 and 2023 found no clear overall effect."
+    },
+    {
+     "t": "p",
+     "x": "What makes the 2026 _Journal of Hypertension_ study stand out is that it achieves those meaningful reductions using a simple, affordable pantry staple—everyday tomato paste—rather than specialized pills or extracts. It also ran longer than many earlier trials, adjusted the serving size to each participant’s body weight, and verified compliance through biological markers instead of relying purely on food diaries. Interestingly, tests showed no change in urinary nitric oxide, suggesting that the tomato compounds are likely relaxing blood vessels through a different pathway than researchers had previously assumed."
+    },
+    {
+     "t": "p",
+     "x": "Beyond blood pressure, the new findings add to a well-established body of evidence highlighting why processed tomatoes hold a special place in nutrition. Because cooking and concentrating tomatoes break down cell walls, the body absorbs lycopene much more easily from paste, sauce, or soup than from raw tomatoes, especially when paired with a bit of olive oil. In addition to lycopene, tomatoes supply potassium, vitamin C, fiber, and other plant compounds that work together to fight cellular oxidative stress and inflammation. Across decades of research, regular tomato consumption has been linked to healthier cholesterol levels, better blood flow, protection of skin against UV damage, and support for eye, bone, and prostate health."
+    },
+    {
+     "t": "p",
+     "x": "_Sources: López-Solís, R., Ramírez-Carrasco, P., Gutierrez-Alcalde, E., Donat-Vargas, C., Casas, R., Estruch, R., Corrado, M., & Lamuela-Raventós, R. M. (2026). Effects of tomato paste on blood pressure: a randomized crossover trial. Journal of Hypertension. https://doi.org/10.1097/HJH.0000000000004519 (ClinicalTrials.gov: NCT05891977)_"
+    },
+    {
+     "t": "p",
+     "x": "_Previous studies:_"
+    },
+    {
+     "t": "li",
+     "x": "_Effect of tomato, lycopene and related products on blood pressure: A systematic review and network meta-analysis (2021). Phytomedicine, 88, 153512._"
+    },
+    {
+     "t": "p",
+     "x": "_DOI: https://doi.org/10.1016/j.phymed.2021.153512_"
+    },
+    {
+     "t": "li",
+     "x": "_Murcia-Lesmes, D., et al. (2023). Association between tomato consumption and blood pressure in an older population at high cardiovascular risk: observational analysis of PREDIMED trial. European Journal of Preventive Cardiology, 31(8), 922–931. https://doi.org/10.1093/eurjpc/zwad363_"
+    },
+    {
+     "t": "li",
+     "x": "_Role of lycopene from tomato on cardiovascular risk: an umbrella review of systematic reviews and meta-analyses (2025/2026). Food & Function, 17(2), 622._"
+    },
+    {
+     "t": "p",
+     "x": "_https://doi.org/10.1039/d5fo04213e_"
+    },
+    {
+     "t": "li",
+     "x": "_Senkus, K. E., Tan, L., & Crowe-White, K. M. (2019). Lycopene and metabolic syndrome: A systematic review of the literature. Advances in Nutrition, 10(1), 19–29. https://doi.org/10.1093/advances/nmy069_"
+    }
+   ],
+   "words": 702,
+   "origin": null,
+   "fetched": "2026-12-25",
+   "lang": "en",
+   "excerpt": "Adding a few spoonfuls of ordinary tomato paste to your daily diet could help bring down high blood pressure, according to a clinical trial published in December 2026 in the _Journal of…"
+  },
+  {
+   "id": "hd-a29b23809e",
+   "source": "hd",
+   "source_name": "HortiDaily",
+   "url": "https://www.hortidaily.com/article/9905580/enza-zaden-s-grifone-f1-wins-tomato-excellent-2026-award-in-italy/",
+   "title": "Enza Zaden's Grifone F1 wins Tomato Excellent 2026 award in Italy",
+   "date": "2026-12-23",
+   "author": null,
+   "tags": [
+    "tomato",
+    "comp",
+    "grow",
+    "breed"
+   ],
+   "lead": "news/img/fe092020f64c39b8.jpg",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Enza Zaden's Grifone F1 has been recognized with the Tomato Excellent 2026 award in the Cuor di Bue tomato category. The award highlights the value of combining traditional tomato characteristics with breeding innovations that support growers and meet market needs."
+    },
+    {
+     "t": "p",
+     "x": "The award was presented on 26 November during the sixth edition of Tomato Excellent, held at SiciliaFiera in Catania, Italy, as part of FRUTECH. The event brings together professionals from across the tomato value chain to exchange knowledge and evaluate varieties."
+    },
+    {
+     "t": "p",
+     "x": "Grifone F1 was selected as the winner in the Cuor di Bue category, where it was evaluated alongside several other varieties."
+    },
+    {
+     "t": "img",
+     "src": "news/img/fe092020f64c39b8.jpg",
+     "cap": "© Enza Zaden"
+    },
+    {
+     "t": "p",
+     "x": "**Building on tradition through innovation** Grifone F1 has a long history within Enza Zaden's tomato portfolio. It was one of the first varieties developed at the company's research station in Santa Croce Camerina, Italy, and continues to play an important role in the Cuor di Bue segment."
+    },
+    {
+     "t": "p",
+     "x": "The variety combines the recognisable characteristics of traditional Cuor di Bue tomatoes with improvements that respond to the practical needs of growers."
+    },
+    {
+     "t": "p",
+     "x": "Grifone F1 produces high quality fruits with the characteristic green shoulder, attractive colouring during ripening and strong commercial appeal. At the same time, it offers greater uniformity in fruit development compared to traditional Cuor di Bue varieties."
+    },
+    {
+     "t": "p",
+     "x": "Its more consistent fruit setting, uniform trusses and fruits of similar shape and size contribute to more regular production and more concentrated harvesting periods. These characteristics can help growers achieve greater consistency throughout the growing cycle."
+    },
+    {
+     "t": "p",
+     "x": "**Recognising the value of continuous improvement** Alongside Grifone F1, Tiepolo F1 represents another important variety within Enza Zaden's Cuor di Bue portfolio, particularly for markets where tomatoes are harvested at the red stage."
+    },
+    {
+     "t": "p",
+     "x": "Together, these varieties demonstrate how Enza Zaden's breeding activities continue to develop established tomato segments while respecting the characteristics that make them valued by growers, customers and consumers."
+    },
+    {
+     "t": "p",
+     "x": "The recognition at Tomato Excellent is particularly meaningful because the 2026 edition introduced a broader voting process, allowing more participants to contribute to the evaluation. This provided an opportunity for professionals across the tomato value chain to share their perspectives on the participating varieties."
+    },
+    {
+     "t": "p",
+     "x": "For more information:"
+    },
+    {
+     "t": "p",
+     "x": "**Enza Zaden![](https://www.hortidaily.com/remote/https/agfstorage.blob.core.windows.net/misc/AGF_nl/2024/11/22/enzasnoep.jpg?preset=ContentCustom)** [info@enzazaden.com](mailto:info@enzazaden.com?subject=Reaction%20to%20HortiDaily.com%20article)"
+    },
+    {
+     "t": "p",
+     "x": "www.enzazaden.com"
+    },
+    {
+     "t": "p",
+     "x": "Publication date:"
+    },
+    {
+     "t": "p",
+     "x": "Wed 23 Dec 2026"
+    }
+   ],
+   "words": 362,
+   "origin": null,
+   "fetched": "2026-12-25",
+   "lang": "en",
+   "excerpt": "Enza Zaden's Grifone F1 has been recognized with the Tomato Excellent 2026 award in the Cuor di Bue tomato category. The award highlights the value of combining traditional tomato characteristics…"
+  },
+  {
+   "id": "hd-9f0f161e19",
+   "source": "hd",
+   "source_name": "HortiDaily",
+   "url": "https://www.hortidaily.com/article/9904312/carboliva-biochar-increases-tomato-production-by-23-compared-to-sheep-manure/",
+   "title": "Carboliva biochar increases tomato production by 23% compared to sheep manure",
+   "date": "2026-12-23",
+   "author": null,
+   "tags": [
+    "tomato",
+    "green",
+    "market"
+   ],
+   "lead": "news/img/c5103dc63b3202b3.jpg",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Replacing hygienized sheep manure with Carboliva biochar increased the number of marketable tomatoes per square meter by 23% in a trial conducted by the Tecnova Technology Centre, which also compared blends of both materials in different proportions. The biochar treatment also reduced salinity and nitrate concentration in the soil solution, suggesting lower leaching losses. In addition, the blend containing 40% biochar allowed the harvest to be brought forward."
+    },
+    {
+     "t": "p",
+     "x": "Since 2017, Carboliva has been working to reduce particulate emissions generated during olive pomace drying. The company has since expanded its activity to include the conversion of olive stone and pulp into biochar through a continuous pyrolysis process carried out in a patented kiln. The project draws on knowledge accumulated by the Espuny family, who have been active in the Andalusian olive oil sector since 1917. \"What started as a search for alternatives to reduce the environmental impact of an industrial process became an opportunity to transform a traditionally underused byproduct into two high-value-added resources: biochar and renewable thermal energy,\" says Álvaro Espuny, CEO and founder of Carboliva."
+    },
+    {
+     "t": "p",
+     "x": "The gases produced during the process are used to generate renewable thermal energy, which feeds back into the process itself and other industrial uses. \"We produce biochar exclusively from olive stone and pulp, which offer particularly interesting quality and consistency.\""
+    },
+    {
+     "t": "img",
+     "src": "news/img/c5103dc63b3202b3.jpg",
+     "cap": "© Carboliva"
+    },
+    {
+     "t": "p",
+     "x": "_Beatriz Espuny and Álvaro Espuny_"
+    },
+    {
+     "t": "p",
+     "x": "**Peat and growing media**\"Biochar opens up an interesting opportunity to develop more sustainable growing media and reduce dependence on conventional raw materials, particularly in those agricultural sectors that use large volumes of peat,\" Álvaro explains. \"Its use as a partial peat substitute makes it possible to explore alternatives with a lower environmental footprint, since the extraction of peat from northern European bogs is associated with significant CO₂ emissions.\" Carboliva biochar has potential applications in early-season production, protected horticulture, greenhouses, and soft fruit cultivation, in growing media with a reduced environmental impact."
+    },
+    {
+     "t": "p",
+     "x": "\"Biochar retains nitrogen and releases it gradually — it does not fix it.\" This occurs through four mechanisms acting simultaneously: the exchange and absorption of ammonium and ammonia at oxygenated functional groups, the capture of nitrate within micro- and nanopores, temporary microbial immobilization, and shifts in nitrifying and denitrifying communities that favour complete reduction to N₂. \"A large proportion of the retained nitrogen remains available to plants.\" The porous structure of the material also promotes water and nutrient retention and creates a favourable environment for beneficial microorganisms."
+    },
+    {
+     "t": "p",
+     "x": "**Rates and management** ![](https://www.hortidaily.com/remote/https/agfstorage.blob.core.windows.net/misc/HD_es/2026/12/18/FotoBiochardePulpapellets4mm.png?preset=ContentCustom)© CarbolivaThe recommended approach is to mix two parts of well-matured compost with one part of olive pulp biochar, as this delivers the biochar to the plant 'activated' with nutrients and microorganisms, so it contributes to fertility from the moment it is applied to the soil. Cost and response time depend on factors such as crop type, soil, rate, and management practices on each farm."
+    },
+    {
+     "t": "p",
+     "x": "\"As a general rule, in the absence of a soil analysis for a specific farm,\" says Álvaro, \"if one third of the organic fertilizer is replaced with biochar, a gradual improvement can be expected, because biochar degrades very slowly and remains in the soil for years. In our experience, the effects tend to become more apparent from the second year onwards.\""
+    },
+    {
+     "t": "p",
+     "x": "**CE marking and carbon**\"In 2026 we became the first Spanish company to obtain CE marking as a European Union fertilizer for a biochar produced from olive byproducts.\" The certification, granted under Regulation (EU) 2019/1009, allows the product to be sold across all 27 member states under harmonized legislation."
+    },
+    {
+     "t": "p",
+     "x": "Carboliva markets three CE-marked products: olive pulp biochar and olive stone biochar, both as organic soil amendments, and olive pulp biochar fertilizer, as a solid organic fertilizer. All three are suitable for use in organic crop production in accordance with standard UNE 142500:2026 and hold the European Biochar Certificate (EBC)."
+    },
+    {
+     "t": "p",
+     "x": "Biochar contributes to removing carbon from the atmosphere by remaining stably stored in the soil. \"Carbon credit generation also opens up a new economic opportunity for the agricultural sector,\" says the Carboliva CEO. \"As European systems for certifying and recognizing carbon sequestration on farms become more widely adopted, growers will be able to play an increasingly significant role in this market.\""
+    },
+    {
+     "t": "img",
+     "src": "news/img/7e4980ce5193811c.jpg",
+     "cap": "© Carboliva"
+    },
+    {
+     "t": "p",
+     "x": "_Installed kiln_"
+    },
+    {
+     "t": "p",
+     "x": "In the meantime, Carboliva facilitates the certification and trading of the carbon credits generated by the on-farm application of its olive pulp biochar and shares part of the resulting income with the grower: €150 per treated hectare."
+    },
+    {
+     "t": "p",
+     "x": "With CE marking in place, the commercial strategy focuses on expanding sales in Spain and other European markets. \"On the industrial side, we currently have a production capacity of 5,000 tonnes of biochar per year and the potential to reach 200,000 tonnes per year as demand continues to grow.\""
+    },
+    {
+     "t": "h",
+     "x": "Carboliva"
+    },
+    {
+     "t": "p",
+     "x": "Tel: +34 639 116 293"
+    },
+    {
+     "t": "p",
+     "x": "[hola@carboliva.es](mailto:hola@carboliva.es?subject=Respuesta%20a%20HortiDaily.es%20art%C3%ADculo)"
+    },
+    {
+     "t": "p",
+     "x": "www.carboliva.es"
+    },
+    {
+     "t": "p",
+     "x": "Frontpage photo: © Carboliva"
+    },
+    {
+     "t": "p",
+     "x": "Publication date:"
+    },
+    {
+     "t": "p",
+     "x": "Wed 23 Dec 2026"
+    },
+    {
+     "t": "p",
+     "x": "HortiDaily.com/[Mauricio Garcia](mailto:mauricio@agfnl.onmicrosoft.com?subject=Reactie%20op%20Carboliva%20biochar%20increases%20tomato%20production%20by%2023%%20compared%20to%20sheep%20manure)"
+    }
+   ],
+   "words": 795,
+   "origin": null,
+   "fetched": "2026-12-25",
+   "lang": "en",
+   "excerpt": "Replacing hygienized sheep manure with Carboliva biochar increased the number of marketable tomatoes per square meter by 23% in a trial conducted by the Tecnova Technology Centre, which also compared…"
+  },
+  {
+   "id": "hd-da09f4782c",
+   "source": "hd",
+   "source_name": "HortiDaily",
+   "url": "https://www.hortidaily.com/article/9904128/uk-project-targets-robotic-harvesting-of-on-the-vine-tomatoes/",
+   "title": "UK project targets robotic harvesting of on-the-vine tomatoes",
+   "date": "2026-12-23",
+   "author": null,
+   "tags": [
+    "tomato",
+    "grow",
+    "green",
+    "market"
+   ],
+   "lead": "news/img/85a3be37d4a7858f.jpg",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Researchers at the University of Lincoln are working with industry partners to develop robotic tomato harvesting technology that could help British growers increase output and reduce the UK's reliance on imports."
+    },
+    {
+     "t": "p",
+     "x": "The university has partnered with Dogtooth Technologies and APS Group as part of Project Vitrum, a research and development project focused on developing and testing robotic harvesting systems for on-the-vine tomatoes."
+    },
+    {
+     "t": "img",
+     "src": "news/img/85a3be37d4a7858f.jpg",
+     "cap": "© Dogtooth Technologies"
+    },
+    {
+     "t": "p",
+     "x": "The UK currently supplies just 17% of the tomatoes it consumes, down from 60% in the late 1990s. Rising labor costs and uncertainty surrounding seasonal labor availability continue to put pressure on growers and constrain investment in domestic cultivation."
+    },
+    {
+     "t": "p",
+     "x": "Supported by funding through the Department for Environment, Food and Rural Affairs' (Defra) Farming Innovation Program, delivered in partnership with Innovate UK, the project will adapt Dogtooth Technologies' existing commercial robotic strawberry harvesting technology for tomato cultivation."
+    },
+    {
+     "t": "p",
+     "x": "Harvesting on-the-vine tomatoes requires robots to identify and pick whole trusses containing several fruits while avoiding damage or contamination."
+    },
+    {
+     "t": "p",
+     "x": "Drawing on the University of Lincoln's research in robot perception, crop quality, and food safety, the project will combine AI-powered machine vision and robot control with robotic arms and hygiene controls. The technology will aim to harvest more than 90% of eligible tomato trusses, with less than 1% wastage."
+    },
+    {
+     "t": "img",
+     "src": "news/img/0518b1bfa118543e.jpg",
+     "cap": "© Dogtooth Technologies"
+    },
+    {
+     "t": "p",
+     "x": "Four prototype robots will be tested across two APS Group glasshouses over two harvest seasons, allowing researchers to refine the technology under commercial growing conditions and assess harvesting speed, reliability, and its impact on crop quality."
+    },
+    {
+     "t": "p",
+     "x": "Alongside harvesting, the technology will collect crop data to help growers monitor crop performance and make operational decisions."
+    },
+    {
+     "t": "p",
+     "x": "Prof. Grzegorz Cielniak, the University of Lincoln's Principal Investigator for Project Vitrum, said: \"The project builds on the University of Lincoln's internationally recognised expertise in agricultural robotics, AI and food safety to advance research in automated crop monitoring and hygienic robot design."
+    },
+    {
+     "t": "p",
+     "x": "\"Working closely with our industry partners, we aim to translate these innovations into practical technologies that improve crop quality, productivity and sustainability in commercial horticulture.\""
+    },
+    {
+     "t": "img",
+     "src": "news/img/434938161227582f.jpg",
+     "cap": "© Dogtooth Technologies"
+    },
+    {
+     "t": "p",
+     "x": "The partnership combines Dogtooth Technologies' experience in robotic harvesting, APS Group's experience in commercial tomato cultivation, and the University of Lincoln's research in agricultural robotics."
+    },
+    {
+     "t": "p",
+     "x": "By developing a robotic harvesting system that aims to be reliable and cost-effective, Project Vitrum seeks to support investment in British glasshouse cultivation, help domestic growers meet more of the UK's tomato demand, and open international markets for UK-developed agricultural technology."
+    },
+    {
+     "t": "p",
+     "x": "For more information:"
+    },
+    {
+     "t": "h",
+     "x": "University of Lincoln"
+    },
+    {
+     "t": "p",
+     "x": "Tel: +44 (0) 1522 882000"
+    },
+    {
+     "t": "p",
+     "x": "www.news.lincoln.ac.uk"
+    },
+    {
+     "t": "p",
+     "x": "Publication date:"
+    },
+    {
+     "t": "p",
+     "x": "Wed 23 Dec 2026"
+    }
+   ],
+   "words": 411,
+   "origin": null,
+   "fetched": "2026-12-25",
+   "lang": "en",
+   "excerpt": "Researchers at the University of Lincoln are working with industry partners to develop robotic tomato harvesting technology that could help British growers increase output and reduce the UK's…"
+  },
+  {
+   "id": "hd-127bf49cbe",
+   "source": "hd",
+   "source_name": "HortiDaily",
+   "url": "https://www.hortidaily.com/article/9904139/uk-expands-tariff-free-quotas-for-moroccan-tomatoes-and-cucumbers/",
+   "title": "UK expands tariff-free quotas for Moroccan tomatoes and cucumbers",
+   "date": "2026-12-23",
+   "author": null,
+   "tags": [
+    "tomato",
+    "grow",
+    "green",
+    "market"
+   ],
+   "lead": "news/img/efbf78bdde441a1a.jpg",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The UK and Morocco have reached an agreement in principle to expand agricultural tariff-rate quotas following the conclusion of an agri-tariff review announced on 17 December. The agreement will increase tariff-free access for Moroccan tomatoes and cucumbers, while British exporters will gain increased access to the Moroccan market for milk powder, broad beans, and animal feed."
+    },
+    {
+     "t": "p",
+     "x": "The UK must complete domestic procedures before the agreement enters into force."
+    },
+    {
+     "t": "p",
+     "x": "Morocco's tariff-free tomato quota will increase from 47,510 tons to 140,000 tons over three years. The cucumber quota will rise from 2,288 tons to 9,000 tons over the same period. Moroccan clementines will receive year-round tariff-free and quota-free access to the British market."
+    },
+    {
+     "t": "h",
+     "x": "Concerns over UK growing season"
+    },
+    {
+     "t": "p",
+     "x": "The National Farmers' Union (NFU) has raised concerns that the agreement does not account for the extension of the British tomato and cucumber growing season. While the exact periods have not been announced, the expanded quotas are expected to apply between approximately November and May."
+    },
+    {
+     "t": "p",
+     "x": "The NFU noted that commercial tomato and cucumber cultivation begins in March, while investments in LED lighting have enabled British glasshouse growers to cultivate crops during winter."
+    },
+    {
+     "t": "p",
+     "x": "Moroccan tomatoes currently benefit from preferential out-of-quota tariffs of 3.5% from 1 November to 14 May and 5.7% from 15 May to 31 October. For cucumbers, the out-of-quota duty remains at 12%."
+    },
+    {
+     "t": "p",
+     "x": "As Morocco already exports tomato volumes exceeding its existing quota, the NFU considers an immediate increase in import volumes unlikely. However, the expanded quota is expected to increase the price competitiveness of Moroccan tomatoes at a time when British growers' margins are under pressure."
+    },
+    {
+     "t": "p",
+     "x": "The NFU has called on the government to align its trade policy with the objectives of the Horticulture Sector Growth Plan, including competitiveness, seasonal extension, and import displacement. It also urged action on energy costs and planning barriers affecting domestic horticulture."
+    },
+    {
+     "t": "h",
+     "x": "British exports to Morocco"
+    },
+    {
+     "t": "p",
+     "x": "Under the agreement, Morocco will increase its tariff-rate quota for British dried broad beans from 272 tons to 10,000 tons by the third year. The milk powder quota will increase to 3,400 tons, while the animal feed quota will rise to 37,000 tons."
+    },
+    {
+     "t": "p",
+     "x": "In-quota tariffs on milk powder and dried broad beans will fall to 0% within three years."
+    },
+    {
+     "t": "p",
+     "x": "UK trade minister Anas Sarwar said: \"This agreement will strengthen our trading relationship with Morocco, supporting British businesses while giving consumers greater choice and access to fresh produce.\""
+    },
+    {
+     "t": "h",
+     "x": "NFU"
+    },
+    {
+     "t": "p",
+     "x": "Tel: +1 202 554 1600"
+    },
+    {
+     "t": "p",
+     "x": "Email: [press@nfudc.org](mailto:press@nfudc.org?subject=Response%20to%20FreshPlaza.com%20article)"
+    },
+    {
+     "t": "p",
+     "x": "www.nfu.org"
+    },
+    {
+     "t": "p",
+     "x": "Source: DNE Africa"
+    },
+    {
+     "t": "p",
+     "x": "Frontpage photo: © Gaurav Masand | Dreamstime"
+    },
+    {
+     "t": "p",
+     "x": "Publication date:"
+    },
+    {
+     "t": "p",
+     "x": "Wed 23 Dec 2026"
+    }
+   ],
+   "words": 421,
+   "origin": null,
+   "fetched": "2026-12-25",
+   "lang": "en",
+   "excerpt": "The UK and Morocco have reached an agreement in principle to expand agricultural tariff-rate quotas following the conclusion of an agri-tariff review announced on 17 December. The agreement will…"
+  },
   {
    "id": "gn-26b1fb6f69",
    "source": "gn",
@@ -15342,6 +17369,16 @@
   "https://www.agf.nl/article/9904223/belgische-consument-koopt-meer-biofruit-areaal-blijft-achter/",
   "https://www.agf.nl/article/9901861/biologisch-groeit-alleen-als-telers-en-supermarkten-samen-optrekken/",
   "https://www.agf.nl/article/9882280/eerste-volledige-oogst-80-hectare-italiaanse-appelbomen-onder-hagelnet/",
-  "https://www.agf.nl/article/9897391/1-700-hectare-md2-ananas-en-40-containers-per-week-naar-europa/"
+  "https://www.agf.nl/article/9897391/1-700-hectare-md2-ananas-en-40-containers-per-week-naar-europa/",
+  "https://www.groentennieuws.nl/article/9904519/telers-beseffen-steeds-beter-dat-preventie-meer-oplevert-dan-herstel/",
+  "https://www.groentennieuws.nl/article/9896512/als-een-ras-moeilijk-groeit-wil-ik-begrijpen-waarom/",
+  "https://www.groentennieuws.nl/article/9905681/marokkaanse-tomatenaanvoer-valt-tegen-door-aanhoudende-kou/",
+  "https://www.groentennieuws.nl/article/9905679/hoe-een-vertical-farm-van-eetbare-bloemen-met-hightech-overleefde/",
+  "https://www.groentennieuws.nl/article/9897819/natte-kas-best-bekeken-social-media-bericht-van-de-dag-2026/",
+  "https://www.groentennieuws.nl/article/9905821/aardbeiendag-2027-brengt-studenten-en-telers-samen/",
+  "https://www.groentennieuws.nl/article/9904821/elke-technologie-die-we-demonstreren-moet-economisch-zinvol-zijn-voor-een-indiase-teler/",
+  "https://www.agf.nl/article/9905682/sinds-twee-weken-opleving-op-knolselderijmarkt-maar-areaalkrimp-nodig-voor-structurele-verbetering/",
+  "https://www.agf.nl/article/9905998/groen-licht-voor-overnameactiviteiten-funghi-door-zon/",
+  "https://www.hortidaily.com/article/9904391/algerian-cherry-tomatoes-are-hitting-the-french-market/"
  ]
 }
