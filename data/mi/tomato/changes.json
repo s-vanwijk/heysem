@@ -1,7 +1,8 @@
 {
  "dates": [
   "2026-12-15",
-  "2026-12-21"
+  "2026-12-21",
+  "2026-12-28"
  ],
  "log": [
   {
@@ -28,6 +29,286 @@
      "name": "Fortelle",
      "from_name": "TIAM25-5021",
      "from_id": "syn:tiam25-5021"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "since": "2026-12-21",
+   "events": [
+    {
+     "kind": "changed",
+     "id": "drt:luminity",
+     "company": "drt",
+     "name": "Luminity",
+     "fields": [
+      {
+       "field": "Voordelen",
+       "from": "Goed opbrengstpotentieel en betrouwbare productlevering dankzij regelmatige vruchtzetting en een goed gemiddeld vruchtgewicht (+2% in kg/m² en +11,9% in AFW in Belgische UNLIT proeflocaties vergeleken met TOM370 tot augustus 2025).; Het hele jaar door beschikbare aantrekkelijke en smakelijke vruchten voor de consument.; Verlengd teeltpotentieel onder ToBRFV-geïnfecteerde omstandigheden.; Potentieel minder gewasbescherming nodig.; Minder afval en sorteerkosten voor alle partners in de waardeketen dankzij de lange houdbaarheid en hoge fruitkwaliteit.",
+       "to": "Goed opbrengstpotentieel en betrouwbare aanvoer dankzij regelmatige vruchtzetting en gemiddeld vruchtgewicht (+2% kg/m² en +11,9% gemiddeld vruchtgewicht op Belgische onbelichte proeflocaties ten opzichte van TOM370 tot augustus 2025); Aantrekkelijke, smakelijke vruchten voor consumenten, met potentieel voor jaarronde beschikbaarheid; Potentieel voor een langere teeltduur onder met ToBRFV besmette omstandigheden; Mogelijk minder gewasbescherming nodig; Potentieel minder uitval en sorteerwerk in de waardeketen dankzij de lange houdbaarheid en hoge vruchtkwaliteit; Significant betere smaak, zoetheid en °Brix dan marktreferentie TOM378 in Belgische smaakbeoordelingen door Viaverda in mei en juli 2025"
+      }
+     ]
+    },
+    {
+     "kind": "changed",
+     "id": "drt:riboski",
+     "company": "drt",
+     "name": "Riboski",
+     "fields": [
+      {
+       "field": "Voordelen",
+       "from": "Verlengde teelt onder Tomato brown rugose fruit-geïnfecteerde omstandigheden; Hoog opbrengstpotentieel dankzij het gemiddeld vruchtgewicht van 290 tot 340 gram, afhankelijk van snoeistrategie en stengeldichtheid; Heeft mogelijk minder gewasbescherming nodig dan andere rassen in dit segment; Minder afval dankzij de lange houdbaarheid",
+       "to": "Potentieel voor een langere teelt onder omstandigheden met Tomato brown rugose fruit virus (ToBRFV); Hoog opbrengstpotentieel dankzij een gemiddeld vruchtgewicht van 290 tot 340 g, afhankelijk van snoeistrategie en stengeldichtheid; Mogelijk minder gewasbescherming nodig dan bij andere rassen in dit segment; De lange houdbaarheid kan helpen om vruchtverlies na de oogst te beperken; Het hoge gemiddelde vruchtgewicht en het gemakkelijke plukken ondersteunen een hoge oogstsnelheid per kilogram; Het goede uithoudingsvermogen van de plant ondersteunt een hoog opbrengstpotentieel in de herfst, tegen het einde van de teelt; Mogelijk minder tijd en kosten voor gewasbescherming"
+      }
+     ]
+    },
+    {
+     "kind": "added",
+     "id": "enza:annalou",
+     "company": "enza",
+     "name": "Annalou",
+     "site_new": true
+    },
+    {
+     "kind": "added",
+     "id": "enza:avalantino-rei",
+     "company": "enza",
+     "name": "Avalantino-Rei",
+     "site_new": false
+    },
+    {
+     "kind": "added",
+     "id": "enza:dellerose",
+     "company": "enza",
+     "name": "Dellerose",
+     "site_new": false
+    },
+    {
+     "kind": "added",
+     "id": "enza:domessa",
+     "company": "enza",
+     "name": "Domessa",
+     "site_new": false
+    },
+    {
+     "kind": "added",
+     "id": "enza:e15b-43887",
+     "company": "enza",
+     "name": "E15B.43887",
+     "site_new": false
+    },
+    {
+     "kind": "added",
+     "id": "enza:e15b43624",
+     "company": "enza",
+     "name": "E15B43624",
+     "site_new": false
+    },
+    {
+     "kind": "added",
+     "id": "enza:e15c43561",
+     "company": "enza",
+     "name": "E15C43561",
+     "site_new": false
+    },
+    {
+     "kind": "added",
+     "id": "enza:e15c43567",
+     "company": "enza",
+     "name": "E15C43567",
+     "site_new": false
+    },
+    {
+     "kind": "added",
+     "id": "enza:e15c43635",
+     "company": "enza",
+     "name": "E15C43635",
+     "site_new": false
+    },
+    {
+     "kind": "added",
+     "id": "enza:e15m43403",
+     "company": "enza",
+     "name": "E15M43403",
+     "site_new": false
+    },
+    {
+     "kind": "added",
+     "id": "enza:e15m43905",
+     "company": "enza",
+     "name": "E15M43905",
+     "site_new": false
+    },
+    {
+     "kind": "added",
+     "id": "enza:goudski",
+     "company": "enza",
+     "name": "Goudski",
+     "site_new": false
+    },
+    {
+     "kind": "added",
+     "id": "enza:kornati",
+     "company": "enza",
+     "name": "Kornati",
+     "site_new": false
+    },
+    {
+     "kind": "added",
+     "id": "enza:kurakao",
+     "company": "enza",
+     "name": "Kurakao",
+     "site_new": false
+    },
+    {
+     "kind": "added",
+     "id": "enza:oraniva",
+     "company": "enza",
+     "name": "Oraniva",
+     "site_new": false
+    },
+    {
+     "kind": "added",
+     "id": "enza:palmoria",
+     "company": "enza",
+     "name": "Palmoria",
+     "site_new": false
+    },
+    {
+     "kind": "added",
+     "id": "enza:proza",
+     "company": "enza",
+     "name": "Proza",
+     "site_new": false
+    },
+    {
+     "kind": "added",
+     "id": "enza:runtino",
+     "company": "enza",
+     "name": "Runtino",
+     "site_new": false
+    },
+    {
+     "kind": "added",
+     "id": "enza:saint-anna-flow",
+     "company": "enza",
+     "name": "Saint Anna Flow",
+     "site_new": false
+    },
+    {
+     "kind": "added",
+     "id": "enza:savira",
+     "company": "enza",
+     "name": "Savira",
+     "site_new": false
+    },
+    {
+     "kind": "added",
+     "id": "enza:stylino",
+     "company": "enza",
+     "name": "Stylino",
+     "site_new": false
+    },
+    {
+     "kind": "added",
+     "id": "enza:sunega",
+     "company": "enza",
+     "name": "Sunega",
+     "site_new": false
+    },
+    {
+     "kind": "added",
+     "id": "enza:sunstream-heaven",
+     "company": "enza",
+     "name": "Sunstream Heaven",
+     "site_new": true
+    },
+    {
+     "kind": "added",
+     "id": "enza:walseza",
+     "company": "enza",
+     "name": "Walseza",
+     "site_new": false
+    },
+    {
+     "kind": "changed",
+     "id": "enza:ardiles-reina",
+     "company": "enza",
+     "name": "Ardiles Reina",
+     "fields": [
+      {
+       "field": "type",
+       "from": "Midi pruim",
+       "to": "Pruim"
+      }
+     ]
+    },
+    {
+     "kind": "changed",
+     "id": "enza:loviza",
+     "company": "enza",
+     "name": "Loviza",
+     "fields": [
+      {
+       "field": "segment",
+       "from": "beef",
+       "to": "truss"
+      },
+      {
+       "field": "type",
+       "from": "Klein vlees",
+       "to": "Tros"
+      }
+     ]
+    },
+    {
+     "kind": "changed",
+     "id": "enza:manganaro",
+     "company": "enza",
+     "name": "Manganaro",
+     "fields": [
+      {
+       "field": "type",
+       "from": "Vleestomaat",
+       "to": "Klein vlees"
+      }
+     ]
+    },
+    {
+     "kind": "changed",
+     "id": "enza:montague",
+     "company": "enza",
+     "name": "Montague",
+     "fields": [
+      {
+       "field": "fruit_weight",
+       "from": null,
+       "to": "43 - 48 grams"
+      },
+      {
+       "field": "tagline",
+       "from": "Smakelijke cocktailtomaat",
+       "to": "Smakelijk cocktailtomaat met stevig fruit en een goede houdbaarheid."
+      }
+     ]
+    },
+    {
+     "kind": "changed",
+     "id": "enza:tobinaro",
+     "company": "enza",
+     "name": "Tobinaro",
+     "fields": [
+      {
+       "field": "segment",
+       "from": "truss",
+       "to": "beef"
+      },
+      {
+       "field": "type",
+       "from": "Tros",
+       "to": "Klein vlees"
+      }
+     ]
     }
    ]
   }

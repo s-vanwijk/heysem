@@ -176,7 +176,8 @@ def p_enza(comp):
         if tag in hr or tag in ir or "/" in tag and ":" in tag:
             tag = ""
         out.append(rec(comp, name, m.group(1), type=typ, segment=segment(typ), tagline=tag, code=code,
-                       hr=hr, ir=ir, tobrfv=tobrfv(hr, ir) or ("HR" if hrflag else None)))
+                       hr=hr, ir=ir, tobrfv=tobrfv(hr, ir) or ("HR" if hrflag else None),
+                       new=True if "new-product" in chunk else None))
     if comp.get("details"):
         KEYS = ["Gewas", "Type", "Subtype", "Resistenties HR", "Resistenties IR", "Tolerantie",
                 "Artificial Lighting", "Raseigenschappen", "Vorm", "Gewicht", "Kleur", "Plant type",
@@ -454,8 +455,9 @@ def same(a, b, field=None):
         base = lambda c: re.split(r"[:(]", c, maxsplit=1)[0].strip()
         if sorted(map(base, a)) != sorted(map(base, b)):
             return False
-        # zelfde ziektes; alleen extra detail (bv. Fol -> Fol:1) bij codes die eerst geen detail hadden
-        return all(c == base(c) for c in set(a) - set(b))
+        # zelfde ziektes; alleen meer of minder detail (Fol <-> Fol:1) door andere opmaak op de site
+        da, db = set(a) - set(b), set(b) - set(a)
+        return all(c == base(c) for c in da) or all(c == base(c) for c in db)
     return False
 
 
@@ -502,12 +504,18 @@ def diff(old, new):
                        "from_name": o[r]["name"], "from_id": r})
     renamed = {e["id"] for e in ev}
     for k in added - renamed:
-        ev.append({"kind": "added", "id": k, "company": n[k]["company"], "name": n[k]["name"]})
+        # site_new: het bedrijf zelf noemt het ras nieuw. Zonder dat label is het alleen "voor het eerst gezien"
+        # (bv. omdat de lijst op de site nu meer rassen toont), niet per se nieuw in het aanbod.
+        ev.append({"kind": "added", "id": k, "company": n[k]["company"], "name": n[k]["name"],
+                   "site_new": bool(n[k].get("new"))})
     for k in removed:
         ev.append({"kind": "removed", "id": k, "company": o[k]["company"], "name": o[k]["name"]})
+    # Bedrijf waarvan we het label "nieuw" vorige keer nog niet lazen: dat label nu niet als wijziging tellen
+    new_known = {r["company"] for r in old if r.get("new")}
     for k in n.keys() & o.keys():
         ch = [{"field": f, "from": o[k].get(f), "to": n[k].get(f)} for f in TRACK
-              if f != "specs" and not same(o[k].get(f), n[k].get(f), f)]
+              if f != "specs" and not same(o[k].get(f), n[k].get(f), f)
+              and not (f == "new" and n[k]["company"] not in new_known)]
         so, sn = o[k].get("specs") or {}, n[k].get("specs") or {}
         ch += [{"field": s, "from": so.get(s), "to": sn.get(s)} for s in sorted(set(so) | set(sn))
                if not same(so.get(s), sn.get(s))]
@@ -553,6 +561,8 @@ def check_report(prev, snap, events, held):
     for e in events:
         if e["kind"] == "renamed":
             rep["review"].append(f"{e['company']} · {e['from_name']} -> {e['name']}: hernoemd (zelfde gegevens), controleer")
+        elif e["kind"] == "added" and not e.get("site_new"):
+            rep["review"].append(f"{e['company']} · {e['name']}: voor het eerst gezien, maar niet als nieuw gemarkeerd op de site")
         elif e["kind"] == "removed":
             rep["review"].append(f"{e['company']} · {e['name']}: uit aanbod, controleer of de pagina echt weg is")
         elif e["kind"] == "changed" and any(f["field"] in ("hr", "ir", "res", "tobrfv") for f in e["fields"]):

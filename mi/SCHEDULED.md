@@ -28,6 +28,9 @@ Twee geplande taken werken TomAIto bij en volgen dit draaiboek. Sinds 18 dec 202
    Het script beschermt al tegen de bekendste schijnwijzigingen: een veld dat niet meer gevonden wordt houdt zijn vorige waarde (met de melding "niet meer op de site getoond sinds …" in TomAIto),
    een andere volgorde telt niet, extra detail bij een bestaande resistentie (Fol -> Fol:1) telt niet, en een ras met een nieuwe naam maar dezelfde gegevens wordt één hernoeming.
    Alleen het label "nieuw" en andere labels tellen als wijziging als ze wegvallen.
+   Een ras dat voor het eerst in de lijst staat maar door het bedrijf niet als nieuw is gemarkeerd, toont TomAIto als "voor het eerst gezien" (niet als "nieuw in aanbod"):
+   vaak toont de site dan gewoon meer rassen dan eerst. Meld dat ook zo.
+   Lukt een pagina niet (Firecrawl-limiet), dan blijft de vorige waarde staan; de volgende meting haalt hem opnieuw op.
 6. **Opslaan.** Commit (`data/`, `news/img/`, `index.html`, eventueel `mi/`) met een korte Nederlandse boodschap, bv. "Nieuws 2027-01-05: 4 nieuw", en push naar `claude/happy-hamilton-i4160u`.
 7. **Publiceren.** Artifact slug `82002296-3b8f-4cc9-988a-8ad42af65a25` (TomAIto).
    (Met de Artifact-tool: `action: "read"` of `list` met `scope: "files"` op de artifact-URL, daarna `publish` met `index.html` als `file_path` en de afbeeldingen in `files`; bestanden die je weglaat blijven staan, afbeeldingen die weg moeten geef je als `null` mee.)
