@@ -51,7 +51,9 @@ TAGS = [("comp", K_COMP), ("grow", K_GROWER), ("green", K_GREEN), ("breed", K_BR
 
 K_OTHER = W("zeegras", "seagrass", "cannabis", "amaryllis", "paprika", "komkommer", "\\bsla\\b", "bloem", "rozen", "chrysant", "orchidee",
             "aardbei", "blauwe bes", "blackberr", "braam", "bramen", "raspberr", "framboz", "clementin", "mandarin", "walnut", "walnoot",
-            "broccoli", "potato", "aardappel", "asparag", "asperge", "grapevine", "\\bgrape", "\\bcitrus", "bes(sen)?\\b", "druiv", "appel", "peren", "citrus", "avocado", "wijn", "thee", "tulp")
+            "broccoli", "potato", "aardappel", "asparag", "asperge", "grapevine", "\\bgrape", "\\bcitrus", "bes(sen)?\\b", "druiv", "appel", "peren", "citrus", "avocado", "wijn", "thee", "tulp",
+            "strawberr", "\\bapples?\\b", "\\bpears?\\b", "mango", "papaya", "papaja", "banan", "kiwi", "spinach", "spinazie", "lettuce", "cucumber",
+            "\\bonions?\\b", "\\buien\\b", "carrot", "wortel", "melon", "meloen", "watermelon", "cherries", "kersen\\b", "blueberr", "berries")
 K_FLOWER = W("bloem", "bloemen", "sierteelt", "potplant", "kamerplant", "perkplant", "snijbloem", "rozen", "\\broos\\b", "tulp",
               "chrysant", "orchidee", "amaryllis", "boomkwekerij", "flower", "flowers", "floricult", "ornamental", "dutch flower group",
               "royal floraholland", "floraholland", "bollen", "lelie", "gerbera", "anthurium", "phalaenopsis")
@@ -79,7 +81,14 @@ def relevant(title, text, src):
     if src.get("kind") == "seed":          # zaadsector (Plantum, Euroseeds): beleid rond veredeling en zaad
         return bool(K_SEED.search(t)) and not K_SEED_BAD.search(t)
     if src.get("strict"):                  # brede vakbladen: alleen echt over tomaat of zaadbedrijven
-        return bool(K_TOMATO.search(t)) or len(K_TOMATO.findall(b)) >= 3 or bool(K_COMP.search(t)) or bool(K_BREED.search(t))
+        if K_TOMATO.search(t) or K_COMP.search(t) or len(K_TOMATO.findall(b)) >= 3:
+            return True
+        # veredeling/zaad in de kop: wel, tenzij het duidelijk over een ander gewas gaat
+        # (aardbei-, appel-, mango- of spinazierassen zonder tomaat in de tekst)
+        if not K_BREED.search(t):
+            return False
+        other = len(K_OTHER.findall(b[:4000]))
+        return not (other >= 3 and len(K_TOMATO.findall(b)) == 0)
     if src.get("kind") == "sector":        # vaksite voor tomatentelers: ruimer
         return any(k.search(t) for k in (K_TOMATO, K_GREEN, K_GROWER, K_COMP, K_ORG, K_BREED)) or \
             len(K_TOMATO.findall(b)) + len(K_GREEN.findall(b)) + len(K_GROWER.findall(b)) >= 3
